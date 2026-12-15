@@ -1,1 +1,252 @@
-PHRlbXBsYXRlPgogIDxkaXYgY2xhc3M9InN0YXRzLXZpZXciPgogICAgPCEtLSDliqDovb3kuK0gLS0+CiAgICA8ZGl2IHYtaWY9ImxvYWRpbmciIGNsYXNzPSJzdGF0dXMtYXJlYSI+CiAgICAgIDxlbC1pY29uIGNsYXNzPSJsb2FkaW5nLWljb24iPjxMb2FkaW5nIC8+PC9lbC1pY29uPgogICAgICA8c3Bhbj7mraPlnKjliqDovb3miJDmnKznu5/orqEuLi48L3NwYW4+CiAgICA8L2Rpdj4KCiAgICA8IS0tIOWKoOi9veWksei0pSAtLT4KICAgIDxkaXYgdi1lbHNlLWlmPSJsb2FkRXJyb3IiIGNsYXNzPSJzdGF0dXMtYXJlYSBlcnJvciI+CiAgICAgIDxwPnt7IGxvYWRFcnJvciB9fTwvcD4KICAgICAgPGVsLWJ1dHRvbiBAY2xpY2s9ImxvYWRTdGF0cyIgc2l6ZT0ic21hbGwiIHR5cGU9InByaW1hcnkiPumHjeivlTwvZWwtYnV0dG9uPgogICAgPC9kaXY+CgogICAgPCEtLSDnqbrmlbDmja4gLS0+CiAgICA8ZGl2IHYtZWxzZS1pZj0iaXNFbXB0eSIgY2xhc3M9InN0YXR1cy1hcmVhIj4KICAgICAgPGVsLWljb24gY2xhc3M9ImVtcHR5LWljb24iPjxEYXRhQW5hbHlzaXMgLz48L2VsLWljb24+CiAgICAgIDxwPuaaguaXoOS9v+eUqOiusOW9lTwvcD4KICAgICAgPHAgY2xhc3M9ImhpbnQiPuW8gOWni+S9v+eUqOWvueivneaIlumdouivleWKn+iDveWQju+8jOi/memHjOS8muaYvuekuuaIkOacrOe7n+iuoTwvcD4KICAgIDwvZGl2PgoKICAgIDwhLS0g5q2j5bi45pi+56S6IC0tPgogICAgPHRlbXBsYXRlIHYtZWxzZT4KICAgICAgPGRpdiBjbGFzcz0ic3RhdHMtY2FyZHMiPgogICAgICAgIDxkaXYgY2xhc3M9InN0YXQtY2FyZCBjYXJkLXdyYXBwZXIiPgogICAgICAgICAgPGRpdiBjbGFzcz0ic3RhdC1sYWJlbCI+5LuK5pel6LCD55SoPC9kaXY+CiAgICAgICAgICA8ZGl2IGNsYXNzPSJzdGF0LXZhbHVlIj57eyB0b2RheVN0YXRzLnRvdGFsX2NhbGxzIH19PC9kaXY+CiAgICAgICAgPC9kaXY+CiAgICAgICAgPGRpdiBjbGFzcz0ic3RhdC1jYXJkIGNhcmQtd3JhcHBlciI+CiAgICAgICAgICA8ZGl2IGNsYXNzPSJzdGF0LWxhYmVsIj7ku4rml6UgVG9rZW48L2Rpdj4KICAgICAgICAgIDxkaXYgY2xhc3M9InN0YXQtdmFsdWUiPnt7IHRvZGF5U3RhdHMudG90YWxfdG9rZW5zLnRvTG9jYWxlU3RyaW5nKCkgfX08L2Rpdj4KICAgICAgICA8L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzPSJzdGF0LWNhcmQgY2FyZC13cmFwcGVyIj4KICAgICAgICAgIDxkaXYgY2xhc3M9InN0YXQtbGFiZWwiPuS7iuaXpei0ueeUqDwvZGl2PgogICAgICAgICAgPGRpdiBjbGFzcz0ic3RhdC12YWx1ZSI+wqV7eyB0b2RheVN0YXRzLnRvdGFsX2Nvc3QudG9GaXhlZCg2KSB9fTwvZGl2PgogICAgICAgIDwvZGl2PgogICAgICA8L2Rpdj4KCiAgICAgIDxkaXYgY2xhc3M9InN0YXRzLXNlY3Rpb24gY2FyZC13cmFwcGVyIj4KICAgICAgICA8aDM+6L+R5pyf5raI6ICX6LaL5Yq/PC9oMz4KICAgICAgICA8ZGl2IGNsYXNzPSJzZWN0aW9uLXBsYWNlaG9sZGVyIj7otovlir/lm77ooajlsIblnKjlkI7nu63niYjmnKzkuK3mj5Dkvps8L2Rpdj4KICAgICAgPC9kaXY+CgogICAgICA8ZGl2IGNsYXNzPSJzdGF0cy1zZWN0aW9uIGNhcmQtd3JhcHBlciI+CiAgICAgICAgPGgzPuWOhuWPsue7n+iuoTwvaDM+CiAgICAgICAgPGRpdiBjbGFzcz0iaGlzdG9yeS10YWJsZSI+CiAgICAgICAgICA8ZGl2IGNsYXNzPSJoaXN0b3J5LXJvdyBoaXN0b3J5LWhlYWRlciI+CiAgICAgICAgICAgIDxzcGFuPuaXtumXtOautTwvc3Bhbj4KICAgICAgICAgICAgPHNwYW4+6LCD55So5qyh5pWwPC9zcGFuPgogICAgICAgICAgICA8c3Bhbj5Ub2tlbiDmtojogJc8L3NwYW4+CiAgICAgICAgICAgIDxzcGFuPui0ueeUqDwvc3Bhbj4KICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPGRpdiBjbGFzcz0iaGlzdG9yeS1yb3ciIHYtZm9yPSJpdGVtIGluIGhpc3RvcnlJdGVtcyIgOmtleT0iaXRlbS5sYWJlbCI+CiAgICAgICAgICAgIDxzcGFuPnt7IGl0ZW0ubGFiZWwgfX08L3NwYW4+CiAgICAgICAgICAgIDxzcGFuPnt7IGl0ZW0udG90YWxfY2FsbHMgfX08L3NwYW4+CiAgICAgICAgICAgIDxzcGFuPnt7IGl0ZW0udG90YWxfdG9rZW5zLnRvTG9jYWxlU3RyaW5nKCkgfX08L3NwYW4+CiAgICAgICAgICAgIDxzcGFuPsKle3sgaXRlbS50b3RhbF9jb3N0LnRvRml4ZWQoNikgfX08L3NwYW4+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICA8L2Rpdj4KICAgICAgPC9kaXY+CiAgICA8L3RlbXBsYXRlPgogIDwvZGl2Pgo8L3RlbXBsYXRlPgoKPHNjcmlwdCBzZXR1cCBsYW5nPSJ0cyI+CmltcG9ydCB7IHJlZiwgY29tcHV0ZWQsIG9uTW91bnRlZCB9IGZyb20gJ3Z1ZScKaW1wb3J0IHsgTG9hZGluZywgRGF0YUFuYWx5c2lzIH0gZnJvbSAnQGVsZW1lbnQtcGx1cy9pY29ucy12dWUnCgpjb25zdCB0b2RheVN0YXRzID0gcmVmKHsgdG90YWxfY2FsbHM6IDAsIHRvdGFsX3Rva2VuczogMCwgdG90YWxfY29zdDogMCB9KQpjb25zdCB3ZWVrU3RhdHMgPSByZWYoeyB0b3RhbF9jYWxsczogMCwgdG90YWxfdG9rZW5zOiAwLCB0b3RhbF9jb3N0OiAwIH0pCmNvbnN0IGFsbFN0YXRzID0gcmVmKHsgdG90YWxfY2FsbHM6IDAsIHRvdGFsX3Rva2VuczogMCwgdG90YWxfY29zdDogMCB9KQoKY29uc3QgbG9hZGluZyA9IHJlZih0cnVlKQpjb25zdCBsb2FkRXJyb3IgPSByZWYoJycpCmNvbnN0IGlzRW1wdHkgPSByZWYoZmFsc2UpCgpvbk1vdW50ZWQoKCkgPT4gewogIGxvYWRTdGF0cygpCn0pCgpmdW5jdGlvbiBsb2FkU3RhdHMoKSB7CiAgbG9hZGluZy52YWx1ZSA9IHRydWUKICBsb2FkRXJyb3IudmFsdWUgPSAnJwoKICBjb25zdCB0cnlGZXRjaCA9ICgpID0+IHsKICAgIGNvbnN0IGJhY2tlbmQgPSAod2luZG93IGFzIGFueSkuYmFja2VuZE9iagogICAgaWYgKCFiYWNrZW5kIHx8ICFiYWNrZW5kLmdldF9jb3N0X3N0YXRzKSB7CiAgICAgIHJldHVybiBmYWxzZQogICAgfQoKICAgIC8vIFFXZWJDaGFubmVsOiBAcHlxdFNsb3QocmVzdWx0PXN0cikg5piv5Zue6LCD5qih5byPCiAgICBiYWNrZW5kLmdldF9jb3N0X3N0YXRzKChyYXc6IGFueSkgPT4gewogICAgICBsb2FkaW5nLnZhbHVlID0gZmFsc2UKICAgICAgdHJ5IHsKICAgICAgICBjb25zdCBzdHIgPSB0eXBlb2YgcmF3ID09PSAnc3RyaW5nJyA/IHJhdyA6IEpTT04uc3RyaW5naWZ5KHJhdykKICAgICAgICBjb25zdCBkYXRhID0gSlNPTi5wYXJzZShzdHIpCiAgICAgICAgT2JqZWN0LmFzc2lnbih0b2RheVN0YXRzLnZhbHVlLCBkYXRhLnRvZGF5IHx8IHt9KQogICAgICAgIE9iamVjdC5hc3NpZ24od2Vla1N0YXRzLnZhbHVlLCBkYXRhLndlZWsgfHwge30pCiAgICAgICAgT2JqZWN0LmFzc2lnbihhbGxTdGF0cy52YWx1ZSwgZGF0YS5hbGwgfHwge30pCgogICAgICAgIC8vIOWIpOaWreaYr+WQpuS4uuepugogICAgICAgIGNvbnN0IHRvdGFsID0KICAgICAgICAgIChhbGxTdGF0cy52YWx1ZS50b3RhbF9jYWxscyB8fCAwKSArCiAgICAgICAgICAoYWxsU3RhdHMudmFsdWUudG90YWxfdG9rZW5zIHx8IDApICsKICAgICAgICAgIChhbGxTdGF0cy52YWx1ZS50b3RhbF9jb3N0IHx8IDApCiAgICAgICAgaXNFbXB0eS52YWx1ZSA9IHRvdGFsID09PSAwCiAgICAgIH0gY2F0Y2ggKGUpIHsKICAgICAgICBjb25zb2xlLmVycm9yKCfop6PmnpDmiJDmnKznu5/orqHlpLHotKU6JywgZSkKICAgICAgICBsb2FkRXJyb3IudmFsdWUgPSAn6Kej5p6Q5pWw5o2u5aSx6LSl77yM6K+36YeN6K+VJwogICAgICB9CiAgICB9KQogICAgcmV0dXJuIHRydWUKICB9CgogIC8vIOeri+WNs+WwneivleS4gOasoQogIGlmICh0cnlGZXRjaCgpKSByZXR1cm4KCiAgLy8g5ZCO56uv5bCa5pyq5bCx57uq77yM6L2u6K+i562J5b6F77yI5pyA5aSaIDUg56eS77yJCiAgbGV0IGF0dGVtcHRzID0gMAogIGNvbnN0IGludGVydmFsID0gc2V0SW50ZXJ2YWwoKCkgPT4gewogICAgYXR0ZW1wdHMrKwogICAgaWYgKHRyeUZldGNoKCkpIHsKICAgICAgY2xlYXJJbnRlcnZhbChpbnRlcnZhbCkKICAgIH0gZWxzZSBpZiAoYXR0ZW1wdHMgPiAxNikgewogICAgICBjbGVhckludGVydmFsKGludGVydmFsKQogICAgICBsb2FkaW5nLnZhbHVlID0gZmFsc2UKICAgICAgbG9hZEVycm9yLnZhbHVlID0gJ+WQjuerr+acquWwsee7qu+8jOivt+eojeWQjumHjeivlScKICAgIH0KICB9LCAzMDApCn0KCmNvbnN0IGhpc3RvcnlJdGVtcyA9IGNvbXB1dGVkKCgpID0+IFsKICB7IGxhYmVsOiAn5LuK5pelJywgLi4udG9kYXlTdGF0cy52YWx1ZSB9LAogIHsgbGFiZWw6ICfmnKzlkagnLCAuLi53ZWVrU3RhdHMudmFsdWUgfSwKICB7IGxhYmVsOiAn5YWo6YOoJywgLi4uYWxsU3RhdHMudmFsdWUgfSwKXSkKPC9zY3JpcHQ+Cgo8c3R5bGUgc2NvcGVkPgouc3RhdHMtdmlldyB7CiAgaGVpZ2h0OiAxMDAlOwogIG92ZXJmbG93LXk6IGF1dG87CiAgcGFkZGluZzogMjRweDsKfQoKLnN0YXR1cy1hcmVhIHsKICBkaXNwbGF5OiBmbGV4OwogIGZsZXgtZGlyZWN0aW9uOiBjb2x1bW47CiAgYWxpZ24taXRlbXM6IGNlbnRlcjsKICBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjsKICBwYWRkaW5nOiA4MHB4IDIwcHg7CiAgY29sb3I6IHZhcigtLXRleHQtc2Vjb25kYXJ5KTsKICBnYXA6IDEycHg7Cn0KCi5zdGF0dXMtYXJlYS5lcnJvciB7CiAgY29sb3I6IHZhcigtLWRhbmdlci1jb2xvcik7Cn0KCi5zdGF0dXMtYXJlYSBwIHsKICBtYXJnaW46IDA7CiAgZm9udC1zaXplOiAxNHB4Owp9Cgouc3RhdHVzLWFyZWEgLmhpbnQgewogIGZvbnQtc2l6ZTogMTJweDsKICBvcGFjaXR5OiAwLjc7Cn0KCi5sb2FkaW5nLWljb24gewogIGZvbnQtc2l6ZTogMjhweDsKICBhbmltYXRpb246IHJvdGF0ZSAxLjJzIGxpbmVhciBpbmZpbml0ZTsKfQoKLmVtcHR5LWljb24gewogIGZvbnQtc2l6ZTogNDhweDsKICBvcGFjaXR5OiAwLjQ7Cn0KCkBrZXlmcmFtZXMgcm90YXRlIHsKICB0byB7CiAgICB0cmFuc2Zvcm06IHJvdGF0ZSgzNjBkZWcpOwogIH0KfQoKLnN0YXRzLWNhcmRzIHsKICBkaXNwbGF5OiBncmlkOwogIGdyaWQtdGVtcGxhdGUtY29sdW1uczogcmVwZWF0KDMsIDFmcik7CiAgZ2FwOiAxNnB4OwogIG1hcmdpbi1ib3R0b206IDI0cHg7Cn0KCi5zdGF0LWNhcmQgewogIHRleHQtYWxpZ246IGNlbnRlcjsKICBwYWRkaW5nOiAyNHB4IDE2cHg7Cn0KCi5zdGF0LWxhYmVsIHsKICBmb250LXNpemU6IDE0cHg7CiAgY29sb3I6IHZhcigtLXRleHQtc2Vjb25kYXJ5KTsKICBtYXJnaW4tYm90dG9tOiA4cHg7Cn0KCi5zdGF0LXZhbHVlIHsKICBmb250LXNpemU6IDI0cHg7CiAgZm9udC13ZWlnaHQ6IDcwMDsKICBjb2xvcjogdmFyKC0tdGV4dC1wcmltYXJ5KTsKICBmb250LXZhcmlhbnQtbnVtZXJpYzogdGFidWxhci1udW1zOwp9Cgouc3RhdHMtc2VjdGlvbiB7CiAgcGFkZGluZzogMjBweDsKICBtYXJnaW4tYm90dG9tOiAyMHB4Owp9Cgouc3RhdHMtc2VjdGlvbiBoMyB7CiAgZm9udC1zaXplOiAxNnB4OwogIGZvbnQtd2VpZ2h0OiA2MDA7CiAgbWFyZ2luLWJvdHRvbTogMTZweDsKfQoKLnNlY3Rpb24tcGxhY2Vob2xkZXIgewogIHBhZGRpbmc6IDQwcHggMDsKICB0ZXh0LWFsaWduOiBjZW50ZXI7CiAgY29sb3I6IHZhcigtLXRleHQtc2Vjb25kYXJ5KTsKICBmb250LXNpemU6IDE0cHg7Cn0KCi5oaXN0b3J5LXRhYmxlIHsKICBkaXNwbGF5OiBmbGV4OwogIGZsZXgtZGlyZWN0aW9uOiBjb2x1bW47Cn0KCi5oaXN0b3J5LXJvdyB7CiAgZGlzcGxheTogZ3JpZDsKICBncmlkLXRlbXBsYXRlLWNvbHVtbnM6IDFmciAxZnIgMWZyIDFmcjsKICBwYWRkaW5nOiAxMHB4IDA7CiAgYm9yZGVyLWJvdHRvbTogMXB4IHNvbGlkIHZhcigtLWJvcmRlci1jb2xvcik7CiAgZm9udC1zaXplOiAxNHB4Owp9CgouaGlzdG9yeS1yb3c6bGFzdC1jaGlsZCB7CiAgYm9yZGVyLWJvdHRvbTogbm9uZTsKfQoKLmhpc3RvcnktaGVhZGVyIHsKICBmb250LXdlaWdodDogNjAwOwogIGNvbG9yOiB2YXIoLS10ZXh0LXNlY29uZGFyeSk7CiAgZm9udC1zaXplOiAxM3B4OwogIGJvcmRlci1ib3R0b20td2lkdGg6IDA7Cn0KPC9zdHlsZT4=
+<template>
+  <div class="stats-view">
+    <!-- 加载中 -->
+    <div v-if="loading" class="status-area">
+      <el-icon class="loading-icon"><Loading /></el-icon>
+      <span>正在加载成本统计...</span>
+    </div>
+
+    <!-- 加载失败 -->
+    <div v-else-if="loadError" class="status-area error">
+      <p>{{ loadError }}</p>
+      <el-button @click="loadStats" size="small" type="primary">重试</el-button>
+    </div>
+
+    <!-- 空数据 -->
+    <div v-else-if="isEmpty" class="status-area">
+      <el-icon class="empty-icon"><DataAnalysis /></el-icon>
+      <p>暂无使用记录</p>
+      <p class="hint">开始使用对话或面试功能后，这里会显示成本统计</p>
+    </div>
+
+    <!-- 正常显示 -->
+    <template v-else>
+      <div class="stats-cards">
+        <div class="stat-card card-wrapper">
+          <div class="stat-label">今日调用</div>
+          <div class="stat-value">{{ todayStats.total_calls }}</div>
+        </div>
+        <div class="stat-card card-wrapper">
+          <div class="stat-label">今日 Token</div>
+          <div class="stat-value">{{ todayStats.total_tokens.toLocaleString() }}</div>
+        </div>
+        <div class="stat-card card-wrapper">
+          <div class="stat-label">今日费用</div>
+          <div class="stat-value">¥{{ todayStats.total_cost.toFixed(6) }}</div>
+        </div>
+      </div>
+
+      <div class="stats-section card-wrapper">
+        <h3>近期消耗趋势</h3>
+        <div class="section-placeholder">趋势图表将在后续版本中提供</div>
+      </div>
+
+      <div class="stats-section card-wrapper">
+        <h3>历史统计</h3>
+        <div class="history-table">
+          <div class="history-row history-header">
+            <span>时间段</span>
+            <span>调用次数</span>
+            <span>Token 消耗</span>
+            <span>费用</span>
+          </div>
+          <div class="history-row" v-for="item in historyItems" :key="item.label">
+            <span>{{ item.label }}</span>
+            <span>{{ item.total_calls }}</span>
+            <span>{{ item.total_tokens.toLocaleString() }}</span>
+            <span>¥{{ item.total_cost.toFixed(6) }}</span>
+          </div>
+        </div>
+      </div>
+    </template>
+  </div>
+</template>
+
+<script setup lang="ts">
+import { ref, computed, onMounted } from 'vue'
+import { Loading, DataAnalysis } from '@element-plus/icons-vue'
+
+const todayStats = ref({ total_calls: 0, total_tokens: 0, total_cost: 0 })
+const weekStats = ref({ total_calls: 0, total_tokens: 0, total_cost: 0 })
+const allStats = ref({ total_calls: 0, total_tokens: 0, total_cost: 0 })
+
+const loading = ref(true)
+const loadError = ref('')
+const isEmpty = ref(false)
+
+onMounted(() => {
+  loadStats()
+})
+
+function loadStats() {
+  loading.value = true
+  loadError.value = ''
+
+  const tryFetch = () => {
+    const backend = (window as any).backendObj
+    if (!backend || !backend.get_cost_stats) {
+      return false
+    }
+
+    // QWebChannel: @pyqtSlot(result=str) 是回调模式
+    backend.get_cost_stats((raw: any) => {
+      loading.value = false
+      try {
+        const str = typeof raw === 'string' ? raw : JSON.stringify(raw)
+        const data = JSON.parse(str)
+        Object.assign(todayStats.value, data.today || {})
+        Object.assign(weekStats.value, data.week || {})
+        Object.assign(allStats.value, data.all || {})
+
+        // 判断是否为空
+        const total =
+          (allStats.value.total_calls || 0) +
+          (allStats.value.total_tokens || 0) +
+          (allStats.value.total_cost || 0)
+        isEmpty.value = total === 0
+      } catch (e) {
+        console.error('解析成本统计失败:', e)
+        loadError.value = '解析数据失败，请重试'
+      }
+    })
+    return true
+  }
+
+  // 立即尝试一次
+  if (tryFetch()) return
+
+  // 后端尚未就绪，轮询等待（最多 5 秒）
+  let attempts = 0
+  const interval = setInterval(() => {
+    attempts++
+    if (tryFetch()) {
+      clearInterval(interval)
+    } else if (attempts > 16) {
+      clearInterval(interval)
+      loading.value = false
+      loadError.value = '后端未就绪，请稍后重试'
+    }
+  }, 300)
+}
+
+const historyItems = computed(() => [
+  { label: '今日', ...todayStats.value },
+  { label: '本周', ...weekStats.value },
+  { label: '全部', ...allStats.value },
+])
+</script>
+
+<style scoped>
+.stats-view {
+  height: 100%;
+  overflow-y: auto;
+  padding: 24px;
+}
+
+.status-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 20px;
+  color: var(--text-secondary);
+  gap: 12px;
+}
+
+.status-area.error {
+  color: var(--danger-color);
+}
+
+.status-area p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.status-area .hint {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.loading-icon {
+  font-size: 28px;
+  animation: rotate 1.2s linear infinite;
+}
+
+.empty-icon {
+  font-size: 48px;
+  opacity: 0.4;
+}
+
+@keyframes rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.stats-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.stat-card {
+  text-align: center;
+  padding: 24px 16px;
+}
+
+.stat-label {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.stat-value {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+.stats-section {
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.stats-section h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.section-placeholder {
+  padding: 40px 0;
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.history-table {
+  display: flex;
+  flex-direction: column;
+}
+
+.history-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border-color);
+  font-size: 14px;
+}
+
+.history-row:last-child {
+  border-bottom: none;
+}
+
+.history-header {
+  font-weight: 600;
+  color: var(--text-secondary);
+  font-size: 13px;
+  border-bottom-width: 0;
+}
+</style>

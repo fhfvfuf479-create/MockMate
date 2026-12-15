@@ -1,1 +1,520 @@
-IiIiQUkg6Z2i6K+V5Yqp5omLIOKAlCDlupTnlKjlhaXlj6MKClB5UXQ2ICsgUVdlYkVuZ2luZSArIFZ1ZSAzIOWJjeerr+a3t+WQiOaetuaehOOAggrliqDovb0gVnVlIOWJjeerr+aehOW7uuS6p+eJqe+8jOmAmui/hyBRV2ViQ2hhbm5lbCDkuI4gUHl0aG9uIOWQjuerr+mAmuS/oeOAggoK6YCa6L+HIHJ1bi5weSDlkK/liqjvvIzkuI3opoHnm7TmjqXov5DooYzmraTmlofku7bjgIIKIiIiCgppbXBvcnQgY3R5cGVzCmltcG9ydCBvcwppbXBvcnQgc3lzCmltcG9ydCBsb2dnaW5nCmZyb20gY3R5cGVzIGltcG9ydCB3aW50eXBlcwoKZnJvbSBQeVF0Ni5RdENvcmUgaW1wb3J0IFFVcmwsIFF0LCBRU2l6ZQpmcm9tIFB5UXQ2LlF0R3VpIGltcG9ydCBRSWNvbiwgUUFjdGlvbiwgUUZvbnQsIFFDb2xvcgpmcm9tIFB5UXQ2LlF0V2lkZ2V0cyBpbXBvcnQgKAogICAgUUFwcGxpY2F0aW9uLAogICAgUU1haW5XaW5kb3csCiAgICBRVkJveExheW91dCwKICAgIFFIQm94TGF5b3V0LAogICAgUVdpZGdldCwKICAgIFFMYWJlbCwKICAgIFFQdXNoQnV0dG9uLAogICAgUURpYWxvZywKICAgIFFHcmFwaGljc0Ryb3BTaGFkb3dFZmZlY3QsCiAgICBRU3lzdGVtVHJheUljb24sCiAgICBRTWVudSwKICAgIFFNZXNzYWdlQm94LAogICAgUUZyYW1lLAopCgoKIyDilIDilIAgZnJvemVuIOi3r+W+hOW3peWFtyDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKZGVmIF9pc19mcm96ZW4oKSAtPiBib29sOgogICAgcmV0dXJuIGdldGF0dHIoc3lzLCAiZnJvemVuIiwgRmFsc2UpCgoKZGVmIF9nZXRfYXBwX2RpcigpIC0+IHN0cjoKICAgICIiIui/lOWbnuW6lOeUqOagueebruW9le+8muW8gOWPkeaooeW8jz3pobnnm67moLnnm67lvZXvvIzmiZPljIXmqKHlvI89ZXhlIOaJgOWcqOebruW9lSIiIgogICAgaWYgX2lzX2Zyb3plbigpOgogICAgICAgIHJldHVybiBvcy5wYXRoLmRpcm5hbWUoc3lzLmV4ZWN1dGFibGUpCiAgICByZXR1cm4gb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKSkKCgpkZWYgX2dldF9yZXNvdXJjZV9kaXIoKSAtPiBzdHI6CiAgICAiIiLov5Tlm57lj6ror7votYTmupDnm67lvZXvvJrmiZPljIXmqKHlvI89c3lzLl9NRUlQQVNT77yM5byA5Y+R5qih5byPPemhueebruagueebruW9lSIiIgogICAgaWYgX2lzX2Zyb3plbigpOgogICAgICAgIHJldHVybiBzeXMuX01FSVBBU1MgICMgdHlwZTogaWdub3JlW2F0dHItZGVmaW5lZF0KICAgIHJldHVybiBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChfX2ZpbGVfXykpKQpmcm9tIFB5UXQ2LlF0V2ViRW5naW5lV2lkZ2V0cyBpbXBvcnQgUVdlYkVuZ2luZVZpZXcKZnJvbSBQeVF0Ni5RdFdlYkNoYW5uZWwgaW1wb3J0IFFXZWJDaGFubmVsCgpmcm9tIHNyYy5icmlkZ2UgaW1wb3J0IEJyaWRnZUJhY2tlbmQKCmxvZyA9IGxvZ2dpbmcuZ2V0TG9nZ2VyKCJhcHAiKQoKIyDnqpflj6PmoLflvI/vvIjlkK/nlKjlj6/osIPmlbTlpKflsI/ovrnmoYYgKyBBZXJvIFNuYXDvvIkKR1dMX1NUWUxFID0gLTE2CldTX1RISUNLRlJBTUUgPSAweDAwMDQwMDAwCgojIFNldFdpbmRvd1BvcyDmoIflv5cKU1dQX0ZSQU1FQ0hBTkdFRCA9IDB4MDAyMApTV1BfTk9NT1ZFID0gMHgwMDAyClNXUF9OT1NJWkUgPSAweDAwMDEKU1dQX05PWk9SREVSID0gMHgwMDA0CgojIFdpbmRvd3MgMTEgRFdNIOWchuinkuWxnuaApwpEV01XQV9XSU5ET1dfQ09STkVSX1BSRUZFUkVOQ0UgPSAzMwpEV01XQ1BfUk9VTkQgPSAyCgoKY2xhc3MgTWFpbldpbmRvdyhRTWFpbldpbmRvdyk6CiAgICAiIiJBSSDpnaLor5XliqnmiYvkuLvnqpflj6Mg4oCUIOaXoOi+ueahhiArIOiHque7mOagh+mimOagjyIiIgoKICAgIGRlZiBfX2luaXRfXyhzZWxmKSAtPiBOb25lOgogICAgICAgIHN1cGVyKCkuX19pbml0X18oTm9uZSwgUXQuV2luZG93VHlwZS5GcmFtZWxlc3NXaW5kb3dIaW50KQogICAgICAgIHNlbGYuX2JhY2tlbmQgPSBOb25lCiAgICAgICAgc2VsZi5fdHJheV9pY29uID0gTm9uZQogICAgICAgIHNlbGYuX21heGltaXplZCA9IEZhbHNlCgogICAgICAgIHNlbGYuc2V0V2luZG93VGl0bGUoIkFJIOmdouivleWKqeaJiyIpCiAgICAgICAgc2VsZi5zZXRNaW5pbXVtU2l6ZSgxMTAwLCA3MjApCiAgICAgICAgc2VsZi5yZXNpemUoMTI4MCwgODAwKQoKICAgICAgICAjIOeql+WPo+WbvuaghwogICAgICAgIGljb25fcGF0aCA9IHNlbGYuX2ZpbmRfaWNvbigpCiAgICAgICAgaWYgaWNvbl9wYXRoIGFuZCBvcy5wYXRoLmV4aXN0cyhpY29uX3BhdGgpOgogICAgICAgICAgICBzZWxmLnNldFdpbmRvd0ljb24oUUljb24oaWNvbl9wYXRoKSkKCiAgICAgICAgIyDkuK3lpK7luIPlsYAKICAgICAgICBjZW50cmFsX3dpZGdldCA9IFFXaWRnZXQoKQogICAgICAgIGNlbnRyYWxfd2lkZ2V0LnNldE9iamVjdE5hbWUoImNlbnRyYWxXaWRnZXQiKQogICAgICAgIHNlbGYuc2V0Q2VudHJhbFdpZGdldChjZW50cmFsX3dpZGdldCkKICAgICAgICBsYXlvdXQgPSBRVkJveExheW91dChjZW50cmFsX3dpZGdldCkKICAgICAgICBsYXlvdXQuc2V0Q29udGVudHNNYXJnaW5zKDAsIDAsIDAsIDApCiAgICAgICAgbGF5b3V0LnNldFNwYWNpbmcoMCkKCiAgICAgICAgIyBRV2ViRW5naW5lVmlldwogICAgICAgIHNlbGYuX3dlYnZpZXcgPSBRV2ViRW5naW5lVmlldygpCiAgICAgICAgc2VsZi5fd2Vidmlldy5zZXRPYmplY3ROYW1lKCJ3ZWJ2aWV3IikKICAgICAgICBsYXlvdXQuYWRkV2lkZ2V0KHNlbGYuX3dlYnZpZXcpCgogICAgICAgICMg6YWN572uIFFXZWJDaGFubmVsCiAgICAgICAgbG9nLmluZm8oIuato+WcqOWIneWni+WMliBCcmlkZ2VCYWNrZW5kLi4uIikKICAgICAgICBzZWxmLl9zZXR1cF9jaGFubmVsKCkKCiAgICAgICAgIyDliqDovb3liY3nq68KICAgICAgICBzZWxmLl9sb2FkX2Zyb250ZW5kKCkKCiAgICAgICAgIyDns7vnu5/miZjnm5gKICAgICAgICBzZWxmLl9zZXR1cF90cmF5KCkKCiAgICAgICAgbG9nLmluZm8oIk1haW5XaW5kb3cg5Yid5aeL5YyW5a6M5oiQIikKCiAgICAjIOKUgOKUgCDlpJbop4Ig4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACgogICAgZGVmIF9hcHBseV9yb3VuZGVkX2Nvcm5lcnMoc2VsZikgLT4gTm9uZToKICAgICAgICAiIiLlnKggV2luZG93cyAxMSDkuIrlkK/nlKjljp/nlJ/lnIbop5Lnqpflj6MiIiIKICAgICAgICBpZiBzeXMucGxhdGZvcm0gIT0gIndpbjMyIjoKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgdHJ5OgogICAgICAgICAgICBwcmVmZXJlbmNlID0gY3R5cGVzLmNfaW50KERXTVdDUF9ST1VORCkKICAgICAgICAgICAgY3R5cGVzLndpbmRsbC5kd21hcGkuRHdtU2V0V2luZG93QXR0cmlidXRlKAogICAgICAgICAgICAgICAgd2ludHlwZXMuSFdORChpbnQoc2VsZi53aW5JZCgpKSksCiAgICAgICAgICAgICAgICBjdHlwZXMuY191aW50KERXTVdBX1dJTkRPV19DT1JORVJfUFJFRkVSRU5DRSksCiAgICAgICAgICAgICAgICBjdHlwZXMuYnlyZWYocHJlZmVyZW5jZSksCiAgICAgICAgICAgICAgICBjdHlwZXMuc2l6ZW9mKHByZWZlcmVuY2UpLAogICAgICAgICAgICApCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICAgICAgcGFzcyAgIyDpnZ4gV2luMTEg5oiWIERXTSDkuI3lj6/nlKgKCiAgICBkZWYgX2VuYWJsZV93aW5kb3dfc25hcChzZWxmKSAtPiBOb25lOgogICAgICAgICIiIuWQr+eUqCBBZXJvIFNuYXAg5ZC46ZmE77yI5ouW5Yqo5Yiw6aG26YOo5pyA5aSn5YyW44CB5bem5Y+z5Y2K5bGP44CB5Zub6KeS5YiG5bGP77yJIiIiCiAgICAgICAgaWYgc3lzLnBsYXRmb3JtICE9ICJ3aW4zMiI6CiAgICAgICAgICAgIHJldHVybgogICAgICAgIHRyeToKICAgICAgICAgICAgaHduZCA9IGludChzZWxmLndpbklkKCkpCiAgICAgICAgICAgIHVzZXIzMiA9IGN0eXBlcy53aW5kbGwudXNlcjMyCgogICAgICAgICAgICAjIOaYvuW8j+WjsOaYjiA2NCDkvY3lj4LmlbDnsbvlnovvvIzpgb/lhY0gT3ZlcmZsb3dFcnJvcgogICAgICAgICAgICB1c2VyMzIuR2V0V2luZG93TG9uZ1B0clcuYXJndHlwZXMgPSBbd2ludHlwZXMuSFdORCwgY3R5cGVzLmNfaW50XQogICAgICAgICAgICB1c2VyMzIuR2V0V2luZG93TG9uZ1B0clcucmVzdHlwZSA9IGN0eXBlcy5jX2xvbmdsb25nCiAgICAgICAgICAgIHVzZXIzMi5TZXRXaW5kb3dMb25nUHRyVy5hcmd0eXBlcyA9IFt3aW50eXBlcy5IV05ELCBjdHlwZXMuY19pbnQsIGN0eXBlcy5jX2xvbmdsb25nXQoKICAgICAgICAgICAgIyDojrflj5blvZPliY3nqpflj6PmoLflvI8KICAgICAgICAgICAgc3R5bGUgPSB1c2VyMzIuR2V0V2luZG93TG9uZ1B0clcod2ludHlwZXMuSFdORChod25kKSwgR1dMX1NUWUxFKQogICAgICAgICAgICAjIOa3u+WKoCBXU19USElDS0ZSQU1F77yI5Y+v6LCD5pW05aSn5bCP6L655qGGICsgQWVybyBTbmFwIOWQuOmZhO+8iQogICAgICAgICAgICBzdHlsZSB8PSBXU19USElDS0ZSQU1FCiAgICAgICAgICAgIHVzZXIzMi5TZXRXaW5kb3dMb25nUHRyVyh3aW50eXBlcy5IV05EKGh3bmQpLCBHV0xfU1RZTEUsIHN0eWxlKQoKICAgICAgICAgICAgIyDliLfmlrDnqpflj6PmoYbmnrYKICAgICAgICAgICAgdXNlcjMyLlNldFdpbmRvd1BvcygKICAgICAgICAgICAgICAgIHdpbnR5cGVzLkhXTkQoaHduZCksIE5vbmUsCiAgICAgICAgICAgICAgICAwLCAwLCAwLCAwLAogICAgICAgICAgICAgICAgU1dQX0ZSQU1FQ0hBTkdFRCB8IFNXUF9OT01PVkUgfCBTV1BfTk9TSVpFIHwgU1dQX05PWk9SREVSLAogICAgICAgICAgICApCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBleGM6CiAgICAgICAgICAgIGxvZy53YXJuaW5nKCLlkK/nlKggQWVybyBTbmFwIOWksei0pTogJXMiLCBleGMpCgogICAgZGVmIF9maW5kX2ljb24oc2VsZikgLT4gc3RyOgogICAgICAgIGNhbmRpZGF0ZXMgPSBbCiAgICAgICAgICAgIG9zLnBhdGguam9pbihvcy5wYXRoLmRpcm5hbWUoX19maWxlX18pLCAiLi4iLCAiZnJvbnRlbmQiLCAicHVibGljIiwgImZhdmljb24uaWNvIiksCiAgICAgICAgICAgIG9zLnBhdGguam9pbihvcy5wYXRoLmRpcm5hbWUoX19maWxlX18pLCAiLi4iLCAiZnJvbnRlbmQiLCAic3JjIiwgImFzc2V0cyIsICJsb2dvLnBuZyIpLAogICAgICAgIF0KICAgICAgICBmb3IgcGF0aCBpbiBjYW5kaWRhdGVzOgogICAgICAgICAgICBpZiBvcy5wYXRoLmV4aXN0cyhwYXRoKToKICAgICAgICAgICAgICAgIHJldHVybiBwYXRoCiAgICAgICAgcmV0dXJuICIiCgogICAgIyDilIDilIAgUVdlYkNoYW5uZWwgLyDliY3nq68g4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACgogICAgZGVmIF9zZXR1cF9jaGFubmVsKHNlbGYpIC0+IE5vbmU6CiAgICAgICAgY29uZmlnX3BhdGggPSBvcy5wYXRoLmpvaW4ob3MuZ2V0Y3dkKCksICJjb25maWcuanNvbiIpCiAgICAgICAgc2VsZi5fY2hhbm5lbCA9IFFXZWJDaGFubmVsKCkKICAgICAgICBzZWxmLl9iYWNrZW5kID0gQnJpZGdlQmFja2VuZChjb25maWdfcGF0aCwgcGFyZW50X3dpbmRvdz1zZWxmKQogICAgICAgIHNlbGYuX2NoYW5uZWwucmVnaXN0ZXJPYmplY3QoImJhY2tlbmQiLCBzZWxmLl9iYWNrZW5kKQogICAgICAgIHNlbGYuX3dlYnZpZXcucGFnZSgpLnNldFdlYkNoYW5uZWwoc2VsZi5fY2hhbm5lbCkKICAgICAgICBsb2cuaW5mbygiUVdlYkNoYW5uZWwg6YWN572u5a6M5oiQIikKCiAgICBkZWYgX2xvYWRfZnJvbnRlbmQoc2VsZikgLT4gTm9uZToKICAgICAgICBkaXN0X3BhdGggPSBzZWxmLl9maW5kX2Rpc3QoKQogICAgICAgIGlmIGRpc3RfcGF0aDoKICAgICAgICAgICAgaW5kZXhfcGF0aCA9IG9zLnBhdGguam9pbihkaXN0X3BhdGgsICJpbmRleC5odG1sIikKICAgICAgICAgICAgc2VsZi5fd2Vidmlldy5sb2FkKFFVcmwuZnJvbUxvY2FsRmlsZShvcy5wYXRoLmFic3BhdGgoaW5kZXhfcGF0aCkpKQogICAgICAgICAgICBsb2cuaW5mbygi5Yqg6L295YmN56uvOiAlcyIsIGluZGV4X3BhdGgpCiAgICAgICAgZWxzZToKICAgICAgICAgICAgbG9nLndhcm5pbmcoIuacquaJvuWIsOWJjeerr+aehOW7uuS6p+eJqSIpCiAgICAgICAgICAgIHNlbGYuX3dlYnZpZXcuc2V0SHRtbCgKICAgICAgICAgICAgICAgICIiIjxodG1sPjxib2R5IHN0eWxlPSJmb250LWZhbWlseTpzYW5zLXNlcmlmO2Rpc3BsYXk6ZmxleDsKICAgICAgICAgICAgICAgIGFsaWduLWl0ZW1zOmNlbnRlcjtqdXN0aWZ5LWNvbnRlbnQ6Y2VudGVyO2hlaWdodDoxMDB2aDsKICAgICAgICAgICAgICAgIGJhY2tncm91bmQ6I2Y1ZjVmNTsiPgogICAgICAgICAgICAgICAgPGRpdiBzdHlsZT0idGV4dC1hbGlnbjpjZW50ZXIiPgogICAgICAgICAgICAgICAgPGgxPkFJIOmdouivleWKqeaJizwvaDE+CiAgICAgICAgICAgICAgICA8cD7liY3nq6/mlofku7bmnKrmib7liLDvvIzor7flhYjmnoTlu7rvvJo8L3A+CiAgICAgICAgICAgICAgICA8cHJlIHN0eWxlPSJiYWNrZ3JvdW5kOiNlZWU7cGFkZGluZzoxMHB4O2JvcmRlci1yYWRpdXM6OHB4OyI+CmNkIGZyb250ZW5kICYmIG5wbSBydW4gYnVpbGQ8L3ByZT48L2Rpdj48L2JvZHk+PC9odG1sPiIiIgogICAgICAgICAgICApCgogICAgZGVmIF9maW5kX2Rpc3Qoc2VsZikgLT4gc3RyOgogICAgICAgIHJlc291cmNlX3Jvb3QgPSBfZ2V0X3Jlc291cmNlX2RpcigpCiAgICAgICAgY2FuZGlkYXRlcyA9IFsKICAgICAgICAgICAgb3MucGF0aC5qb2luKHJlc291cmNlX3Jvb3QsICJmcm9udGVuZCIsICJkaXN0IiksCiAgICAgICAgICAgIG9zLnBhdGguam9pbihyZXNvdXJjZV9yb290LCAiLi4iLCAiZnJvbnRlbmQiLCAiZGlzdCIpLAogICAgICAgIF0KICAgICAgICBmb3IgcGF0aCBpbiBjYW5kaWRhdGVzOgogICAgICAgICAgICBpZiBvcy5wYXRoLmV4aXN0cyhvcy5wYXRoLmpvaW4ocGF0aCwgImluZGV4Lmh0bWwiKSk6CiAgICAgICAgICAgICAgICByZXR1cm4gcGF0aAogICAgICAgIHJldHVybiAiIgoKICAgICMg4pSA4pSAIOezu+e7n+aJmOebmCDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKCiAgICBkZWYgX3NldHVwX3RyYXkoc2VsZikgLT4gTm9uZToKICAgICAgICBpZiBub3QgUVN5c3RlbVRyYXlJY29uLmlzU3lzdGVtVHJheUF2YWlsYWJsZSgpOgogICAgICAgICAgICByZXR1cm4KICAgICAgICBzZWxmLl90cmF5X2ljb24gPSBRU3lzdGVtVHJheUljb24oc2VsZikKICAgICAgICBzZWxmLl90cmF5X2ljb24uc2V0VG9vbFRpcCgiQUkg6Z2i6K+V5Yqp5omLIikKCiAgICAgICAgdHJheV9tZW51ID0gUU1lbnUoKQogICAgICAgIHNob3dfYWN0aW9uID0gUUFjdGlvbigi5pi+56S656qX5Y+jIiwgc2VsZikKICAgICAgICBzaG93X2FjdGlvbi50cmlnZ2VyZWQuY29ubmVjdChzZWxmLl9zaG93X2Zyb21fdHJheSkKICAgICAgICB0cmF5X21lbnUuYWRkQWN0aW9uKHNob3dfYWN0aW9uKQogICAgICAgIHF1aXRfYWN0aW9uID0gUUFjdGlvbigi6YCA5Ye6Iiwgc2VsZikKICAgICAgICBxdWl0X2FjdGlvbi50cmlnZ2VyZWQuY29ubmVjdChRQXBwbGljYXRpb24ucXVpdCkKICAgICAgICB0cmF5X21lbnUuYWRkQWN0aW9uKHF1aXRfYWN0aW9uKQogICAgICAgIHNlbGYuX3RyYXlfaWNvbi5zZXRDb250ZXh0TWVudSh0cmF5X21lbnUpCiAgICAgICAgc2VsZi5fdHJheV9pY29uLnNob3coKQoKICAgIGRlZiBfc2hvd19mcm9tX3RyYXkoc2VsZikgLT4gTm9uZToKICAgICAgICBzZWxmLnNob3dOb3JtYWwoKQogICAgICAgIHNlbGYuYWN0aXZhdGVXaW5kb3coKQogICAgICAgIHNlbGYucmFpc2VfKCkKCiAgICAjIOKUgOKUgCDnqpflj6PmjqfliLbvvIjkvpsgQnJpZGdlQmFja2VuZCDosIPnlKjvvInilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKCiAgICBkZWYgdG9nZ2xlX21heGltaXplKHNlbGYpIC0+IE5vbmU6CiAgICAgICAgIiIi5YiH5o2i5pyA5aSn5YyWIC8g6L+Y5Y6fIiIiCiAgICAgICAgaWYgc2VsZi5fbWF4aW1pemVkOgogICAgICAgICAgICBzZWxmLnNob3dOb3JtYWwoKQogICAgICAgICAgICBzZWxmLl9tYXhpbWl6ZWQgPSBGYWxzZQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIHNlbGYuc2hvd01heGltaXplZCgpCiAgICAgICAgICAgIHNlbGYuX21heGltaXplZCA9IFRydWUKCiAgICBkZWYgY2hhbmdlRXZlbnQoc2VsZiwgZXZlbnQpIC0+IE5vbmU6CiAgICAgICAgIiIi55uR5ZCs56qX5Y+j54q25oCB5Y+Y5YyW77yI6Z2e5qCH6aKY5qCP5oyJ6ZKu6Kem5Y+R5pe25Lmf5ZCM5q2l54q25oCB77yJIiIiCiAgICAgICAgc3VwZXIoKS5jaGFuZ2VFdmVudChldmVudCkKCiAgICBkZWYgY2xvc2VFdmVudChzZWxmLCBldmVudCkgLT4gTm9uZToKICAgICAgICAjIOehruiupOW8ueeql+W3sueUsSBCcmlkZ2VCYWNrZW5kLndpbmRvd19jbG9zZSgpIOeLrOeri+WkhOeQhu+8jAogICAgICAgICMgY2xvc2VFdmVudCDnm7TmjqXmlL7ooYzljbPlj6/jgIIKICAgICAgICBldmVudC5hY2NlcHQoKQoKICAgIGRlZiBtb3VzZURvdWJsZUNsaWNrRXZlbnQoc2VsZiwgZXZlbnQpIC0+IE5vbmU6CiAgICAgICAgIiIi5Y+M5Ye75qCH6aKY5qCP5Yy65Z+f5YiH5o2i5pyA5aSn5YyWIiIiCiAgICAgICAgaWYgZXZlbnQuYnV0dG9uKCkgPT0gUXQuTW91c2VCdXR0b24uTGVmdEJ1dHRvbjoKICAgICAgICAgICAgIyDku4XlvZPlj4zlh7vlnKjpobbpg6ggNDBweCDljLrln5/ml7bop6blj5EKICAgICAgICAgICAgaWYgZXZlbnQucG9zaXRpb24oKS55KCkgPD0gNDA6CiAgICAgICAgICAgICAgICBzZWxmLnRvZ2dsZV9tYXhpbWl6ZSgpCiAgICAgICAgICAgICAgICByZXR1cm4KICAgICAgICBzdXBlcigpLm1vdXNlRG91YmxlQ2xpY2tFdmVudChldmVudCkKCgojID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQojIOiHquWumuS5ieehruiupOWvueivneahhu+8iOS4juWJjeerr+mjjuagvOe7n+S4gO+8muWchuinkuOAgeeZveW6leOAgUVsZW1lbnQgUGx1cyDphY3oibLvvIkKIyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KCiMg6YCA5Ye65a+56K+d5qGG5qC35byPCkRJQUxPR19RU1MgPSAiIiIKUURpYWxvZyNNb2Rlcm5Db25maXJtRGlhbG9nIHsKICAgIGJhY2tncm91bmQ6ICNmZmZmZmY7CiAgICBib3JkZXItcmFkaXVzOiAxMnB4Owp9ClFMYWJlbCNEaWFsb2dUaXRsZSB7CiAgICBjb2xvcjogIzMwMzEzMzsKICAgIGZvbnQtc2l6ZTogMTZweDsKICAgIGZvbnQtd2VpZ2h0OiA2MDA7CiAgICBwYWRkaW5nOiAwOwogICAgYmFja2dyb3VuZDogdHJhbnNwYXJlbnQ7Cn0KUUxhYmVsI0RpYWxvZ01lc3NhZ2UgewogICAgY29sb3I6ICM2MDYyNjY7CiAgICBmb250LXNpemU6IDE0cHg7CiAgICBsaW5lLWhlaWdodDogMS42OwogICAgcGFkZGluZzogMDsKICAgIGJhY2tncm91bmQ6IHRyYW5zcGFyZW50Owp9ClFMYWJlbCNEaWFsb2dJY29uIHsKICAgIGJhY2tncm91bmQ6IHRyYW5zcGFyZW50OwogICAgY29sb3I6ICM0MDllZmY7Cn0KUVB1c2hCdXR0b24jUHJpbWFyeUJ0biB7CiAgICBiYWNrZ3JvdW5kOiAjNDA5ZWZmOwogICAgY29sb3I6ICNmZmZmZmY7CiAgICBib3JkZXI6IG5vbmU7CiAgICBib3JkZXItcmFkaXVzOiA2cHg7CiAgICBwYWRkaW5nOiA5cHggMjBweDsKICAgIGZvbnQtc2l6ZTogMTRweDsKICAgIGZvbnQtd2VpZ2h0OiA1MDA7CiAgICBtaW4td2lkdGg6IDg4cHg7Cn0KUVB1c2hCdXR0b24jUHJpbWFyeUJ0bjpob3ZlciB7IGJhY2tncm91bmQ6ICM2NmIxZmY7IH0KUVB1c2hCdXR0b24jUHJpbWFyeUJ0bjpwcmVzc2VkIHsgYmFja2dyb3VuZDogIzNhOGVlNjsgfQoKUVB1c2hCdXR0b24jRGFuZ2VyQnRuIHsKICAgIGJhY2tncm91bmQ6ICNmZmZmZmY7CiAgICBjb2xvcjogI2Y1NmM2YzsKICAgIGJvcmRlcjogMXB4IHNvbGlkICNmNTZjNmM7CiAgICBib3JkZXItcmFkaXVzOiA2cHg7CiAgICBwYWRkaW5nOiA5cHggMjBweDsKICAgIGZvbnQtc2l6ZTogMTRweDsKICAgIGZvbnQtd2VpZ2h0OiA1MDA7CiAgICBtaW4td2lkdGg6IDg4cHg7Cn0KUVB1c2hCdXR0b24jRGFuZ2VyQnRuOmhvdmVyIHsgYmFja2dyb3VuZDogI2ZlZjBmMDsgY29sb3I6ICNmNzg5ODk7IGJvcmRlci1jb2xvcjogI2Y3ODk4OTsgfQpRUHVzaEJ1dHRvbiNEYW5nZXJCdG46cHJlc3NlZCB7IGJhY2tncm91bmQ6ICNmYmM0YzQ7IH0KClFQdXNoQnV0dG9uI1BsYWluQnRuIHsKICAgIGJhY2tncm91bmQ6ICNmZmZmZmY7CiAgICBjb2xvcjogIzYwNjI2NjsKICAgIGJvcmRlcjogMXB4IHNvbGlkICNkY2RmZTY7CiAgICBib3JkZXItcmFkaXVzOiA2cHg7CiAgICBwYWRkaW5nOiA5cHggMjBweDsKICAgIGZvbnQtc2l6ZTogMTRweDsKICAgIGZvbnQtd2VpZ2h0OiA1MDA7CiAgICBtaW4td2lkdGg6IDg4cHg7Cn0KUVB1c2hCdXR0b24jUGxhaW5CdG46aG92ZXIgeyBjb2xvcjogIzQwOWVmZjsgYm9yZGVyLWNvbG9yOiAjYzZlMmZmOyBiYWNrZ3JvdW5kOiAjZWNmNWZmOyB9ClFQdXNoQnV0dG9uI1BsYWluQnRuOnByZXNzZWQgeyBjb2xvcjogIzNhOGVlNjsgYm9yZGVyLWNvbG9yOiAjM2E4ZWU2OyB9CgpRRnJhbWUjRGl2aWRlciB7CiAgICBiYWNrZ3JvdW5kOiAjZWJlZWY1OwogICAgYm9yZGVyOiBub25lOwogICAgbWF4LWhlaWdodDogMXB4Owp9CiIiIgoKCmNsYXNzIE1vZGVybkNvbmZpcm1EaWFsb2coUURpYWxvZyk6CiAgICAiIiLkuI7liY3nq68gRWxlbWVudCBQbHVzIOmjjuagvOS4gOiHtOeahOaooeaAgeehruiupOWvueivneahhuOAggoKICAgIOaUr+aMgeS4ieenjeaMiemSru+8iGNhbmNlbCAvIGRpc2NhcmQgLyBjb25maXJt77yJ5Lul6YCC6YWN44CM5L+d5a2YIC8g5LiN5L+d5a2YIC8g5Y+W5raI44CN5LiJ6YCJ5oup44CCCgogICAg6L+U5Zue5YC877yIZXhlY++8iToKICAgICAgICAxMCA9IOW3suehruiupCAvIOS/neWtmOW5tumAgOWHuu+8iFJFU1VMVF9DT05GSVJN77yJCiAgICAgICAgMTEgPSDlj5bmtojvvIhSRVNVTFRfQ0FOQ0VM77yJCiAgICAgICAgMTIgPSDkuKLlvIMgLyDkuI3kv53lrZjlubbpgIDlh7rvvIhSRVNVTFRfRElTQ0FSRO+8iQogICAgIiIiCgogICAgIyDoh6rlrprkuYnov5Tlm57lgLzvvIjpgb/lvIAgUURpYWxvZy5BY2NlcHRlZD0xIC8gUmVqZWN0ZWQ9MO+8jOS7peWFjeaMiemSruWIpOaWrea3t+S5se+8iQogICAgUkVTVUxUX0NPTkZJUk0gPSAxMAogICAgUkVTVUxUX0NBTkNFTCA9IDExCiAgICBSRVNVTFRfRElTQ0FSRCA9IDEyCgogICAgZGVmIF9faW5pdF9fKAogICAgICAgIHNlbGYsCiAgICAgICAgcGFyZW50LAogICAgICAgIHRpdGxlOiBzdHIgPSAi6YCA5Ye656Gu6K6kIiwKICAgICAgICBtZXNzYWdlOiBzdHIgPSAiIiwKICAgICAgICBjb25maXJtX3RleHQ6IHN0ciA9ICLnoa7lrpoiLAogICAgICAgIGNhbmNlbF90ZXh0OiBzdHIgPSAi5Y+W5raIIiwKICAgICAgICBkaXNjYXJkX3RleHQ6IHN0ciA9IE5vbmUsCiAgICAgICAgaWNvbl90ZXh0OiBzdHIgPSAiPyIsCiAgICAgICAgaWNvbl9jb2xvcjogc3RyID0gIiM0MDllZmYiLAogICAgKSAtPiBOb25lOgogICAgICAgIHN1cGVyKCkuX19pbml0X18ocGFyZW50KQogICAgICAgIHNlbGYuc2V0T2JqZWN0TmFtZSgiTW9kZXJuQ29uZmlybURpYWxvZyIpCiAgICAgICAgc2VsZi5zZXRXaW5kb3dUaXRsZSh0aXRsZSkKICAgICAgICAjIOaXoOi+ueahhiArIOiHquWumuWGheWuue+8iOS/neaMgeeql+WPo+Wchuinku+8iQogICAgICAgIHNlbGYuc2V0V2luZG93RmxhZ3MoCiAgICAgICAgICAgIFF0LldpbmRvd1R5cGUuRGlhbG9nCiAgICAgICAgICAgIHwgUXQuV2luZG93VHlwZS5GcmFtZWxlc3NXaW5kb3dIaW50CiAgICAgICAgICAgIHwgUXQuV2luZG93VHlwZS5XaW5kb3dTdGF5c09uVG9wSGludAogICAgICAgICkKICAgICAgICBzZWxmLnNldE1vZGFsKFRydWUpCiAgICAgICAgc2VsZi5zZXRGaXhlZFNpemUoNDQwLCAyMjApCiAgICAgICAgc2VsZi5zZXRTdHlsZVNoZWV0KERJQUxPR19RU1MpCgogICAgICAgICMg6Zi05b2xCiAgICAgICAgc2hhZG93ID0gUUdyYXBoaWNzRHJvcFNoYWRvd0VmZmVjdChzZWxmKQogICAgICAgIHNoYWRvdy5zZXRCbHVyUmFkaXVzKDI0KQogICAgICAgIHNoYWRvdy5zZXRPZmZzZXQoMCwgNikKICAgICAgICBzaGFkb3cuc2V0Q29sb3IoUUNvbG9yKDAsIDAsIDAsIDgwKSkKICAgICAgICBzZWxmLnNldEdyYXBoaWNzRWZmZWN0KHNoYWRvdykKCiAgICAgICAgIyDkuLvluIPlsYAKICAgICAgICBsYXlvdXQgPSBRVkJveExheW91dChzZWxmKQogICAgICAgIGxheW91dC5zZXRDb250ZW50c01hcmdpbnMoMjQsIDIyLCAyNCwgMTgpCiAgICAgICAgbGF5b3V0LnNldFNwYWNpbmcoMCkKCiAgICAgICAgIyDilIDilIAg5qCH6aKY6KGM77yI5Zu+5qCHICsg5qCH6aKY77yJ4pSA4pSACiAgICAgICAgdGl0bGVfcm93ID0gUUhCb3hMYXlvdXQoKQogICAgICAgIHRpdGxlX3Jvdy5zZXRTcGFjaW5nKDEyKQogICAgICAgIHRpdGxlX3Jvdy5zZXRDb250ZW50c01hcmdpbnMoMCwgMCwgMCwgMCkKCiAgICAgICAgaWNvbl9sYWJlbCA9IFFMYWJlbChpY29uX3RleHQpCiAgICAgICAgaWNvbl9sYWJlbC5zZXRPYmplY3ROYW1lKCJEaWFsb2dJY29uIikKICAgICAgICBpY29uX2ZvbnQgPSBRRm9udCgpCiAgICAgICAgaWNvbl9mb250LnNldFBvaW50U2l6ZSgyMikKICAgICAgICBpY29uX2ZvbnQuc2V0Qm9sZChUcnVlKQogICAgICAgIGljb25fbGFiZWwuc2V0Rm9udChpY29uX2ZvbnQpCiAgICAgICAgaWNvbl9sYWJlbC5zZXRTdHlsZVNoZWV0KAogICAgICAgICAgICBmImNvbG9yOiB7aWNvbl9jb2xvcn07IGJhY2tncm91bmQ6IHJnYmEoNjQsMTU4LDI1NSwwLjEwKTsgIgogICAgICAgICAgICAiYm9yZGVyLXJhZGl1czogNTAlOyBwYWRkaW5nOiAwcHg7IG1pbi13aWR0aDogMzZweDsgbWF4LXdpZHRoOiAzNnB4OyAiCiAgICAgICAgICAgICJtaW4taGVpZ2h0OiAzNnB4OyBtYXgtaGVpZ2h0OiAzNnB4OyIKICAgICAgICApCiAgICAgICAgaWNvbl9sYWJlbC5zZXRBbGlnbm1lbnQoUXQuQWxpZ25tZW50RmxhZy5BbGlnbkNlbnRlcikKICAgICAgICB0aXRsZV9yb3cuYWRkV2lkZ2V0KGljb25fbGFiZWwsIDAsIFF0LkFsaWdubWVudEZsYWcuQWxpZ25Ub3ApCgogICAgICAgIHRpdGxlX2xhYmVsID0gUUxhYmVsKHRpdGxlKQogICAgICAgIHRpdGxlX2xhYmVsLnNldE9iamVjdE5hbWUoIkRpYWxvZ1RpdGxlIikKICAgICAgICB0aXRsZV9yb3cuYWRkV2lkZ2V0KHRpdGxlX2xhYmVsLCAxLCBRdC5BbGlnbm1lbnRGbGFnLkFsaWduVkNlbnRlcikKCiAgICAgICAgbGF5b3V0LmFkZExheW91dCh0aXRsZV9yb3cpCiAgICAgICAgbGF5b3V0LmFkZFNwYWNpbmcoMTQpCgogICAgICAgICMg4pSA4pSAIOaPkOekuuaWh+ahiCDilIDilIAKICAgICAgICBtc2dfbGFiZWwgPSBRTGFiZWwobWVzc2FnZSkKICAgICAgICBtc2dfbGFiZWwuc2V0T2JqZWN0TmFtZSgiRGlhbG9nTWVzc2FnZSIpCiAgICAgICAgbXNnX2xhYmVsLnNldFdvcmRXcmFwKFRydWUpCiAgICAgICAgbXNnX2xhYmVsLnNldEFsaWdubWVudChRdC5BbGlnbm1lbnRGbGFnLkFsaWduVG9wKQogICAgICAgIGxheW91dC5hZGRXaWRnZXQobXNnX2xhYmVsKQogICAgICAgIGxheW91dC5hZGRTcGFjaW5nKDE4KQoKICAgICAgICAjIOKUgOKUgCDliIbpmpTnur8g4pSA4pSACiAgICAgICAgZGl2aWRlciA9IFFGcmFtZSgpCiAgICAgICAgZGl2aWRlci5zZXRPYmplY3ROYW1lKCJEaXZpZGVyIikKICAgICAgICBkaXZpZGVyLnNldEZyYW1lU2hhcGUoUUZyYW1lLlNoYXBlLkhMaW5lKQogICAgICAgIGxheW91dC5hZGRXaWRnZXQoZGl2aWRlcikKICAgICAgICBsYXlvdXQuYWRkU3BhY2luZygxNCkKCiAgICAgICAgIyDilIDilIAg5oyJ6ZKu6KGMIOKUgOKUgAogICAgICAgIGJ0bl9yb3cgPSBRSEJveExheW91dCgpCiAgICAgICAgYnRuX3Jvdy5zZXRTcGFjaW5nKDEwKQogICAgICAgIGJ0bl9yb3cuYWRkU3RyZXRjaCgxKQoKICAgICAgICBjYW5jZWxfYnRuID0gUVB1c2hCdXR0b24oY2FuY2VsX3RleHQpCiAgICAgICAgY2FuY2VsX2J0bi5zZXRPYmplY3ROYW1lKCJQbGFpbkJ0biIpCiAgICAgICAgY2FuY2VsX2J0bi5zZXRDdXJzb3IoUXQuQ3Vyc29yU2hhcGUuUG9pbnRpbmdIYW5kQ3Vyc29yKQogICAgICAgIGNhbmNlbF9idG4uY2xpY2tlZC5jb25uZWN0KGxhbWJkYTogc2VsZi5kb25lKHNlbGYuUkVTVUxUX0NBTkNFTCkpCiAgICAgICAgc2VsZi5fY2FuY2VsX2J0biA9IGNhbmNlbF9idG4KCiAgICAgICAgY29uZmlybV9idG4gPSBRUHVzaEJ1dHRvbihjb25maXJtX3RleHQpCiAgICAgICAgY29uZmlybV9idG4uc2V0T2JqZWN0TmFtZSgiUHJpbWFyeUJ0biIpCiAgICAgICAgY29uZmlybV9idG4uc2V0Q3Vyc29yKFF0LkN1cnNvclNoYXBlLlBvaW50aW5nSGFuZEN1cnNvcikKICAgICAgICBjb25maXJtX2J0bi5zZXREZWZhdWx0KFRydWUpCiAgICAgICAgY29uZmlybV9idG4uY2xpY2tlZC5jb25uZWN0KGxhbWJkYTogc2VsZi5kb25lKHNlbGYuUkVTVUxUX0NPTkZJUk0pKQogICAgICAgIHNlbGYuX2NvbmZpcm1fYnRuID0gY29uZmlybV9idG4KCiAgICAgICAgaWYgZGlzY2FyZF90ZXh0OgogICAgICAgICAgICBkaXNjYXJkX2J0biA9IFFQdXNoQnV0dG9uKGRpc2NhcmRfdGV4dCkKICAgICAgICAgICAgZGlzY2FyZF9idG4uc2V0T2JqZWN0TmFtZSgiRGFuZ2VyQnRuIikKICAgICAgICAgICAgZGlzY2FyZF9idG4uc2V0Q3Vyc29yKFF0LkN1cnNvclNoYXBlLlBvaW50aW5nSGFuZEN1cnNvcikKICAgICAgICAgICAgZGlzY2FyZF9idG4uY2xpY2tlZC5jb25uZWN0KHNlbGYuX29uX2Rpc2NhcmRfY2xpY2tlZCkKICAgICAgICAgICAgc2VsZi5fZGlzY2FyZF9idG4gPSBkaXNjYXJkX2J0bgoKICAgICAgICAjIOS7juWPs+W+gOW3puW4g+WxgO+8muehruiupCDihpIg5LiN5L+d5a2YIOKGkiDlj5bmtojvvIjlj5bmtojmlL7mnIDlj7PovrnvvIkKICAgICAgICAjIOazqOaEj++8muaMiemSrumhuuW6j+aMieeUqOaIt+aIquWbvu+8iOS/neWtmOOAgeS4jeS/neWtmOOAgeWPlua2iO+8ieOAguS9huabtOWQiOeQhueahOmhuuW6j+aYr+OAjOasoeimgeKGkuS4u+imgeKGkuWPlua2iOOAjQogICAgICAgICMg6L+Z6YeM6YeH55SoIOS4u+KGkuWNsemZqeKGkuWPlua2iCDnmoTlt6bkvqflr7npvZDmjpLliJcKICAgICAgICBidG5fcm93LmFkZFdpZGdldChjb25maXJtX2J0bikKICAgICAgICBpZiBkaXNjYXJkX3RleHQ6CiAgICAgICAgICAgIGJ0bl9yb3cuYWRkV2lkZ2V0KGRpc2NhcmRfYnRuKQogICAgICAgIGJ0bl9yb3cuYWRkV2lkZ2V0KGNhbmNlbF9idG4pCgogICAgICAgIGxheW91dC5hZGRMYXlvdXQoYnRuX3JvdykKICAgICAgICBzZWxmLnNldFJlc3VsdCA9IHNlbGYuX3NldF9yZXN1bHRfaW50ZXJuYWwgICMgdHlwZTogaWdub3JlW2Fzc2lnbm1lbnRdCgogICAgZGVmIF9vbl9kaXNjYXJkX2NsaWNrZWQoc2VsZikgLT4gTm9uZToKICAgICAgICAiIiLngrnlh7vjgIzkuI3kv53lrZjjgI3mjInpkq7nmoTlm57osIMiIiIKICAgICAgICBzZWxmLmRvbmUoc2VsZi5SRVNVTFRfRElTQ0FSRCkKCiAgICBkZWYgZG9uZShzZWxmLCByZXN1bHQ6IGludCkgLT4gTm9uZToKICAgICAgICBzdXBlcigpLmRvbmUocmVzdWx0KQoKICAgIGRlZiBrZXlQcmVzc0V2ZW50KHNlbGYsIGV2ZW50KSAtPiBOb25lOgogICAgICAgIGlmIGV2ZW50LmtleSgpID09IFF0LktleS5LZXlfRXNjYXBlOgogICAgICAgICAgICBzZWxmLmRvbmUoc2VsZi5SRVNVTFRfQ0FOQ0VMKQogICAgICAgICAgICByZXR1cm4KICAgICAgICBzdXBlcigpLmtleVByZXNzRXZlbnQoZXZlbnQpCgoKZGVmIG1haW4oKSAtPiBpbnQ6CiAgICAiIiLlupTnlKjlhaXlj6Plh73mlbDjgILov5Tlm54gZXhpdCBjb2Rl44CCIiIiCiAgICBwcm9qZWN0X3Jvb3QgPSBfZ2V0X2FwcF9kaXIoKQogICAgb3MuY2hkaXIocHJvamVjdF9yb290KQoKICAgIG9zLm1ha2VkaXJzKCJkYXRhIiwgZXhpc3Rfb2s9VHJ1ZSkKICAgIG9zLm1ha2VkaXJzKCJkYXRhL3F1ZXN0aW9ucyIsIGV4aXN0X29rPVRydWUpCiAgICBvcy5tYWtlZGlycygiZGF0YS9pbnRlcnZpZXdzIiwgZXhpc3Rfb2s9VHJ1ZSkKCiAgICBleGlzdGluZyA9IFFBcHBsaWNhdGlvbi5pbnN0YW5jZSgpCiAgICBpZiBleGlzdGluZzoKICAgICAgICBhcHAgPSBleGlzdGluZwogICAgICAgIGxvZy5pbmZvKCLlpI3nlKjlt7LmnIkgUUFwcGxpY2F0aW9uIikKICAgIGVsc2U6CiAgICAgICAgYXBwID0gUUFwcGxpY2F0aW9uKHN5cy5hcmd2KQogICAgICAgIGFwcC5zZXRBcHBsaWNhdGlvbk5hbWUoIkFJIOmdouivleWKqeaJiyIpCiAgICAgICAgYXBwLnNldE9yZ2FuaXphdGlvbk5hbWUoIkFJLUludGVydmlldy1Bc3Npc3RhbnQiKQogICAgICAgIGFwcC5zZXRTdHlsZSgiRnVzaW9uIikKCiAgICB0cnk6CiAgICAgICAgd2luZG93ID0gTWFpbldpbmRvdygpCiAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgIGxvZy5leGNlcHRpb24oIk1haW5XaW5kb3cg5Yid5aeL5YyW5aSx6LSlIikKICAgICAgICBRTWVzc2FnZUJveC5jcml0aWNhbCgKICAgICAgICAgICAgTm9uZSwKICAgICAgICAgICAgIuWQr+WKqOWksei0pSIsCiAgICAgICAgICAgIGYi56qX5Y+j5Yid5aeL5YyW5aSx6LSl77yM6K+35p+l55yL5pel5b+XOlxue29zLnBhdGguam9pbihwcm9qZWN0X3Jvb3QsICdydW4ubG9nJyl9IiwKICAgICAgICApCiAgICAgICAgcmV0dXJuIDEKCiAgICB3aW5kb3cuc2hvdygpCiAgICB3aW5kb3cuX2FwcGx5X3JvdW5kZWRfY29ybmVycygpICAjIOW/hemhu+WcqOeql+WPo+aYvuekuuWQjuiwg+eUqAogICAgd2luZG93Ll9lbmFibGVfd2luZG93X3NuYXAoKSAgICAgIyDlkK/nlKggQWVybyBTbmFwIOWSjOi+uee8mOiwg+aVtOWkp+WwjwogICAgbG9nLmluZm8oIuS4u+eql+WPo+W3suaYvuekuiIpCiAgICByZXR1cm4gYXBwLmV4ZWMoKQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICBzeXMuZXhpdChtYWluKCkpCg==
+"""AI 面试助手 — 应用入口
+
+PyQt6 + QWebEngine + Vue 3 前端混合架构。
+加载 Vue 前端构建产物，通过 QWebChannel 与 Python 后端通信。
+
+通过 run.py 启动，不要直接运行此文件。
+"""
+
+import ctypes
+import os
+import sys
+import logging
+from ctypes import wintypes
+
+from PyQt6.QtCore import QUrl, Qt, QSize
+from PyQt6.QtGui import QIcon, QAction, QFont, QColor
+from PyQt6.QtWidgets import (
+    QApplication,
+    QMainWindow,
+    QVBoxLayout,
+    QHBoxLayout,
+    QWidget,
+    QLabel,
+    QPushButton,
+    QDialog,
+    QGraphicsDropShadowEffect,
+    QSystemTrayIcon,
+    QMenu,
+    QMessageBox,
+    QFrame,
+)
+
+
+# ── frozen 路径工具 ───────────────────────────────────────────
+def _is_frozen() -> bool:
+    return getattr(sys, "frozen", False)
+
+
+def _get_app_dir() -> str:
+    """返回应用根目录：开发模式=项目根目录，打包模式=exe 所在目录"""
+    if _is_frozen():
+        return os.path.dirname(sys.executable)
+    return os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def _get_resource_dir() -> str:
+    """返回只读资源目录：打包模式=sys._MEIPASS，开发模式=项目根目录"""
+    if _is_frozen():
+        return sys._MEIPASS  # type: ignore[attr-defined]
+    return os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+from PyQt6.QtWebEngineWidgets import QWebEngineView
+from PyQt6.QtWebChannel import QWebChannel
+
+from src.bridge import BridgeBackend
+
+log = logging.getLogger("app")
+
+# 窗口样式（启用可调整大小边框 + Aero Snap）
+GWL_STYLE = -16
+WS_THICKFRAME = 0x00040000
+
+# SetWindowPos 标志
+SWP_FRAMECHANGED = 0x0020
+SWP_NOMOVE = 0x0002
+SWP_NOSIZE = 0x0001
+SWP_NOZORDER = 0x0004
+
+# Windows 11 DWM 圆角属性
+DWMWA_WINDOW_CORNER_PREFERENCE = 33
+DWMWCP_ROUND = 2
+
+
+class MainWindow(QMainWindow):
+    """AI 面试助手主窗口 — 无边框 + 自绘标题栏"""
+
+    def __init__(self) -> None:
+        super().__init__(None, Qt.WindowType.FramelessWindowHint)
+        self._backend = None
+        self._tray_icon = None
+        self._maximized = False
+
+        self.setWindowTitle("AI 面试助手")
+        self.setMinimumSize(1100, 720)
+        self.resize(1280, 800)
+
+        # 窗口图标
+        icon_path = self._find_icon()
+        if icon_path and os.path.exists(icon_path):
+            self.setWindowIcon(QIcon(icon_path))
+
+        # 中央布局
+        central_widget = QWidget()
+        central_widget.setObjectName("centralWidget")
+        self.setCentralWidget(central_widget)
+        layout = QVBoxLayout(central_widget)
+        layout.setContentsMargins(0, 0, 0, 0)
+        layout.setSpacing(0)
+
+        # QWebEngineView
+        self._webview = QWebEngineView()
+        self._webview.setObjectName("webview")
+        layout.addWidget(self._webview)
+
+        # 配置 QWebChannel
+        log.info("正在初始化 BridgeBackend...")
+        self._setup_channel()
+
+        # 加载前端
+        self._load_frontend()
+
+        # 系统托盘
+        self._setup_tray()
+
+        log.info("MainWindow 初始化完成")
+
+    # ── 外观 ──────────────────────────────────────────────────────
+
+    def _apply_rounded_corners(self) -> None:
+        """在 Windows 11 上启用原生圆角窗口"""
+        if sys.platform != "win32":
+            return
+        try:
+            preference = ctypes.c_int(DWMWCP_ROUND)
+            ctypes.windll.dwmapi.DwmSetWindowAttribute(
+                wintypes.HWND(int(self.winId())),
+                ctypes.c_uint(DWMWA_WINDOW_CORNER_PREFERENCE),
+                ctypes.byref(preference),
+                ctypes.sizeof(preference),
+            )
+        except Exception:
+            pass  # 非 Win11 或 DWM 不可用
+
+    def _enable_window_snap(self) -> None:
+        """启用 Aero Snap 吸附（拖动到顶部最大化、左右半屏、四角分屏）"""
+        if sys.platform != "win32":
+            return
+        try:
+            hwnd = int(self.winId())
+            user32 = ctypes.windll.user32
+
+            # 显式声明 64 位参数类型，避免 OverflowError
+            user32.GetWindowLongPtrW.argtypes = [wintypes.HWND, ctypes.c_int]
+            user32.GetWindowLongPtrW.restype = ctypes.c_longlong
+            user32.SetWindowLongPtrW.argtypes = [wintypes.HWND, ctypes.c_int, ctypes.c_longlong]
+
+            # 获取当前窗口样式
+            style = user32.GetWindowLongPtrW(wintypes.HWND(hwnd), GWL_STYLE)
+            # 添加 WS_THICKFRAME（可调整大小边框 + Aero Snap 吸附）
+            style |= WS_THICKFRAME
+            user32.SetWindowLongPtrW(wintypes.HWND(hwnd), GWL_STYLE, style)
+
+            # 刷新窗口框架
+            user32.SetWindowPos(
+                wintypes.HWND(hwnd), None,
+                0, 0, 0, 0,
+                SWP_FRAMECHANGED | SWP_NOMOVE | SWP_NOSIZE | SWP_NOZORDER,
+            )
+        except Exception as exc:
+            log.warning("启用 Aero Snap 失败: %s", exc)
+
+    def _find_icon(self) -> str:
+        candidates = [
+            os.path.join(os.path.dirname(__file__), "..", "frontend", "public", "favicon.ico"),
+            os.path.join(os.path.dirname(__file__), "..", "frontend", "src", "assets", "logo.png"),
+        ]
+        for path in candidates:
+            if os.path.exists(path):
+                return path
+        return ""
+
+    # ── QWebChannel / 前端 ─────────────────────────────────────────
+
+    def _setup_channel(self) -> None:
+        config_path = os.path.join(os.getcwd(), "config.json")
+        self._channel = QWebChannel()
+        self._backend = BridgeBackend(config_path, parent_window=self)
+        self._channel.registerObject("backend", self._backend)
+        self._webview.page().setWebChannel(self._channel)
+        log.info("QWebChannel 配置完成")
+
+    def _load_frontend(self) -> None:
+        dist_path = self._find_dist()
+        if dist_path:
+            index_path = os.path.join(dist_path, "index.html")
+            self._webview.load(QUrl.fromLocalFile(os.path.abspath(index_path)))
+            log.info("加载前端: %s", index_path)
+        else:
+            log.warning("未找到前端构建产物")
+            self._webview.setHtml(
+                """<html><body style="font-family:sans-serif;display:flex;
+                align-items:center;justify-content:center;height:100vh;
+                background:#f5f5f5;">
+                <div style="text-align:center">
+                <h1>AI 面试助手</h1>
+                <p>前端文件未找到，请先构建：</p>
+                <pre style="background:#eee;padding:10px;border-radius:8px;">
+cd frontend && npm run build</pre></div></body></html>"""
+            )
+
+    def _find_dist(self) -> str:
+        resource_root = _get_resource_dir()
+        candidates = [
+            os.path.join(resource_root, "frontend", "dist"),
+            os.path.join(resource_root, "..", "frontend", "dist"),
+        ]
+        for path in candidates:
+            if os.path.exists(os.path.join(path, "index.html")):
+                return path
+        return ""
+
+    # ── 系统托盘 ───────────────────────────────────────────────────
+
+    def _setup_tray(self) -> None:
+        if not QSystemTrayIcon.isSystemTrayAvailable():
+            return
+        self._tray_icon = QSystemTrayIcon(self)
+        self._tray_icon.setToolTip("AI 面试助手")
+
+        tray_menu = QMenu()
+        show_action = QAction("显示窗口", self)
+        show_action.triggered.connect(self._show_from_tray)
+        tray_menu.addAction(show_action)
+        quit_action = QAction("退出", self)
+        quit_action.triggered.connect(QApplication.quit)
+        tray_menu.addAction(quit_action)
+        self._tray_icon.setContextMenu(tray_menu)
+        self._tray_icon.show()
+
+    def _show_from_tray(self) -> None:
+        self.showNormal()
+        self.activateWindow()
+        self.raise_()
+
+    # ── 窗口控制（供 BridgeBackend 调用）────────────────────────────
+
+    def toggle_maximize(self) -> None:
+        """切换最大化 / 还原"""
+        if self._maximized:
+            self.showNormal()
+            self._maximized = False
+        else:
+            self.showMaximized()
+            self._maximized = True
+
+    def changeEvent(self, event) -> None:
+        """监听窗口状态变化（非标题栏按钮触发时也同步状态）"""
+        super().changeEvent(event)
+
+    def closeEvent(self, event) -> None:
+        # 确认弹窗已由 BridgeBackend.window_close() 独立处理，
+        # closeEvent 直接放行即可。
+        event.accept()
+
+    def mouseDoubleClickEvent(self, event) -> None:
+        """双击标题栏区域切换最大化"""
+        if event.button() == Qt.MouseButton.LeftButton:
+            # 仅当双击在顶部 40px 区域时触发
+            if event.position().y() <= 40:
+                self.toggle_maximize()
+                return
+        super().mouseDoubleClickEvent(event)
+
+
+# ============================================================
+# 自定义确认对话框（与前端风格统一：圆角、白底、Element Plus 配色）
+# ============================================================
+
+# 退出对话框样式
+DIALOG_QSS = """
+QDialog#ModernConfirmDialog {
+    background: #ffffff;
+    border-radius: 12px;
+}
+QLabel#DialogTitle {
+    color: #303133;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 0;
+    background: transparent;
+}
+QLabel#DialogMessage {
+    color: #606266;
+    font-size: 14px;
+    line-height: 1.6;
+    padding: 0;
+    background: transparent;
+}
+QLabel#DialogIcon {
+    background: transparent;
+    color: #409eff;
+}
+QPushButton#PrimaryBtn {
+    background: #409eff;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 9px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    min-width: 88px;
+}
+QPushButton#PrimaryBtn:hover { background: #66b1ff; }
+QPushButton#PrimaryBtn:pressed { background: #3a8ee6; }
+
+QPushButton#DangerBtn {
+    background: #ffffff;
+    color: #f56c6c;
+    border: 1px solid #f56c6c;
+    border-radius: 6px;
+    padding: 9px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    min-width: 88px;
+}
+QPushButton#DangerBtn:hover { background: #fef0f0; color: #f78989; border-color: #f78989; }
+QPushButton#DangerBtn:pressed { background: #fbc4c4; }
+
+QPushButton#PlainBtn {
+    background: #ffffff;
+    color: #606266;
+    border: 1px solid #dcdfe6;
+    border-radius: 6px;
+    padding: 9px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    min-width: 88px;
+}
+QPushButton#PlainBtn:hover { color: #409eff; border-color: #c6e2ff; background: #ecf5ff; }
+QPushButton#PlainBtn:pressed { color: #3a8ee6; border-color: #3a8ee6; }
+
+QFrame#Divider {
+    background: #ebeef5;
+    border: none;
+    max-height: 1px;
+}
+"""
+
+
+class ModernConfirmDialog(QDialog):
+    """与前端 Element Plus 风格一致的模态确认对话框。
+
+    支持三种按钮（cancel / discard / confirm）以适配「保存 / 不保存 / 取消」三选择。
+
+    返回值（exec）:
+        10 = 已确认 / 保存并退出（RESULT_CONFIRM）
+        11 = 取消（RESULT_CANCEL）
+        12 = 丢弃 / 不保存并退出（RESULT_DISCARD）
+    """
+
+    # 自定义返回值（避开 QDialog.Accepted=1 / Rejected=0，以免按钮判断混乱）
+    RESULT_CONFIRM = 10
+    RESULT_CANCEL = 11
+    RESULT_DISCARD = 12
+
+    def __init__(
+        self,
+        parent,
+        title: str = "退出确认",
+        message: str = "",
+        confirm_text: str = "确定",
+        cancel_text: str = "取消",
+        discard_text: str = None,
+        icon_text: str = "?",
+        icon_color: str = "#409eff",
+    ) -> None:
+        super().__init__(parent)
+        self.setObjectName("ModernConfirmDialog")
+        self.setWindowTitle(title)
+        # 无边框 + 自定内容（保持窗口圆角）
+        self.setWindowFlags(
+            Qt.WindowType.Dialog
+            | Qt.WindowType.FramelessWindowHint
+            | Qt.WindowType.WindowStaysOnTopHint
+        )
+        self.setModal(True)
+        self.setFixedSize(440, 220)
+        self.setStyleSheet(DIALOG_QSS)
+
+        # 阴影
+        shadow = QGraphicsDropShadowEffect(self)
+        shadow.setBlurRadius(24)
+        shadow.setOffset(0, 6)
+        shadow.setColor(QColor(0, 0, 0, 80))
+        self.setGraphicsEffect(shadow)
+
+        # 主布局
+        layout = QVBoxLayout(self)
+        layout.setContentsMargins(24, 22, 24, 18)
+        layout.setSpacing(0)
+
+        # ── 标题行（图标 + 标题）──
+        title_row = QHBoxLayout()
+        title_row.setSpacing(12)
+        title_row.setContentsMargins(0, 0, 0, 0)
+
+        icon_label = QLabel(icon_text)
+        icon_label.setObjectName("DialogIcon")
+        icon_font = QFont()
+        icon_font.setPointSize(22)
+        icon_font.setBold(True)
+        icon_label.setFont(icon_font)
+        icon_label.setStyleSheet(
+            f"color: {icon_color}; background: rgba(64,158,255,0.10); "
+            "border-radius: 50%; padding: 0px; min-width: 36px; max-width: 36px; "
+            "min-height: 36px; max-height: 36px;"
+        )
+        icon_label.setAlignment(Qt.AlignmentFlag.AlignCenter)
+        title_row.addWidget(icon_label, 0, Qt.AlignmentFlag.AlignTop)
+
+        title_label = QLabel(title)
+        title_label.setObjectName("DialogTitle")
+        title_row.addWidget(title_label, 1, Qt.AlignmentFlag.AlignVCenter)
+
+        layout.addLayout(title_row)
+        layout.addSpacing(14)
+
+        # ── 提示文案 ──
+        msg_label = QLabel(message)
+        msg_label.setObjectName("DialogMessage")
+        msg_label.setWordWrap(True)
+        msg_label.setAlignment(Qt.AlignmentFlag.AlignTop)
+        layout.addWidget(msg_label)
+        layout.addSpacing(18)
+
+        # ── 分隔线 ──
+        divider = QFrame()
+        divider.setObjectName("Divider")
+        divider.setFrameShape(QFrame.Shape.HLine)
+        layout.addWidget(divider)
+        layout.addSpacing(14)
+
+        # ── 按钮行 ──
+        btn_row = QHBoxLayout()
+        btn_row.setSpacing(10)
+        btn_row.addStretch(1)
+
+        cancel_btn = QPushButton(cancel_text)
+        cancel_btn.setObjectName("PlainBtn")
+        cancel_btn.setCursor(Qt.CursorShape.PointingHandCursor)
+        cancel_btn.clicked.connect(lambda: self.done(self.RESULT_CANCEL))
+        self._cancel_btn = cancel_btn
+
+        confirm_btn = QPushButton(confirm_text)
+        confirm_btn.setObjectName("PrimaryBtn")
+        confirm_btn.setCursor(Qt.CursorShape.PointingHandCursor)
+        confirm_btn.setDefault(True)
+        confirm_btn.clicked.connect(lambda: self.done(self.RESULT_CONFIRM))
+        self._confirm_btn = confirm_btn
+
+        if discard_text:
+            discard_btn = QPushButton(discard_text)
+            discard_btn.setObjectName("DangerBtn")
+            discard_btn.setCursor(Qt.CursorShape.PointingHandCursor)
+            discard_btn.clicked.connect(self._on_discard_clicked)
+            self._discard_btn = discard_btn
+
+        # 从右往左布局：确认 → 不保存 → 取消（取消放最右边）
+        # 注意：按钮顺序按用户截图（保存、不保存、取消）。但更合理的顺序是「次要→主要→取消」
+        # 这里采用 主→危险→取消 的左侧对齐排列
+        btn_row.addWidget(confirm_btn)
+        if discard_text:
+            btn_row.addWidget(discard_btn)
+        btn_row.addWidget(cancel_btn)
+
+        layout.addLayout(btn_row)
+        self.setResult = self._set_result_internal  # type: ignore[assignment]
+
+    def _on_discard_clicked(self) -> None:
+        """点击「不保存」按钮的回调"""
+        self.done(self.RESULT_DISCARD)
+
+    def done(self, result: int) -> None:
+        super().done(result)
+
+    def keyPressEvent(self, event) -> None:
+        if event.key() == Qt.Key.Key_Escape:
+            self.done(self.RESULT_CANCEL)
+            return
+        super().keyPressEvent(event)
+
+
+def main() -> int:
+    """应用入口函数。返回 exit code。"""
+    project_root = _get_app_dir()
+    os.chdir(project_root)
+
+    os.makedirs("data", exist_ok=True)
+    os.makedirs("data/questions", exist_ok=True)
+    os.makedirs("data/interviews", exist_ok=True)
+
+    existing = QApplication.instance()
+    if existing:
+        app = existing
+        log.info("复用已有 QApplication")
+    else:
+        app = QApplication(sys.argv)
+        app.setApplicationName("AI 面试助手")
+        app.setOrganizationName("AI-Interview-Assistant")
+        app.setStyle("Fusion")
+
+    try:
+        window = MainWindow()
+    except Exception:
+        log.exception("MainWindow 初始化失败")
+        QMessageBox.critical(
+            None,
+            "启动失败",
+            f"窗口初始化失败，请查看日志:\n{os.path.join(project_root, 'run.log')}",
+        )
+        return 1
+
+    window.show()
+    window._apply_rounded_corners()  # 必须在窗口显示后调用
+    window._enable_window_snap()     # 启用 Aero Snap 和边缘调整大小
+    log.info("主窗口已显示")
+    return app.exec()
+
+
+if __name__ == "__main__":
+    sys.exit(main())

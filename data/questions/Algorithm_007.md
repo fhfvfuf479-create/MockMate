@@ -1,1 +1,74 @@
-LS0tCmNhdGVnb3J5OiDnrpfms5UKdGFnczogW+WKqOaAgeinhOWIkiwg5om+6Zu26ZKx6Zeu6aKYLCDog4zljIXpl67popjlj5jkvZNdCmRpZmZpY3VsdHk6IOaYkwotLS0KCiMjIOmbtumSseWFkeaNou+8iENvaW4gQ2hhbmdl77yJCgrnu5nlrprkuI3lkIzpnaLpop3nmoTnoazluIEgY29pbnMg5ZKM5LiA5Liq5oC76YeR6aKdIGFtb3VudO+8jOe8luWGmeS4gOS4quWHveaVsOadpeiuoeeul+WPr+S7peWHkeaIkOaAu+mHkemineaJgOmcgOeahOacgOWwkeehrOW4geS4quaVsOOAguWmguaenOayoeacieS7u+S9leS4gOenjeehrOW4gee7hOWQiOiDvee7hOaIkOaAu+mHkemine+8jOi/lOWbniAtMeOAguS9oOWPr+S7peiupOS4uuavj+enjeehrOW4geeahOaVsOmHj+aYr+aXoOmZkOeahOOAggoK6K+35YiG5Yir5L2/55So6Ieq6aG25ZCR5LiL77yI6K6w5b+G5YyW6YCS5b2S77yJ5ZKM6Ieq5bqV5ZCR5LiK77yI5Yqo5oCB6KeE5YiS77yJ5Lik56eN5pa55byP5a6e546w44CCCgoqKuekuuS+iyoq77yaCmBgYArovpPlhaU6IGNvaW5zID0gWzEsIDIsIDVdLCBhbW91bnQgPSAxMQrovpPlh7o6IDMK6Kej6YeKOiAxMSA9IDUgKyA1ICsgMQoK6L6T5YWlOiBjb2lucyA9IFsyXSwgYW1vdW50ID0gMwrovpPlh7o6IC0xCmBgYAoKIyMjIOWPguiAg+etlOahiAoK6Zu26ZKx5YWR5o2i5piv5Yqo5oCB6KeE5YiS55qE57uP5YW45YWl6Zeo6Zeu6aKY44CC5a6a5LmJIGRwW2ldIOihqOekuuWHkeWHuumHkeminSBpIOaJgOmcgOeahOacgOWwkeehrOW4geaVsOOAgueKtuaAgei9rOenu+aWueeoi+S4uiBkcFtpXSA9IG1pbihkcFtpIC0gY29pbl0gKyAxKSDlr7nmiYDmnIkgY29pbiDiiaQgaeOAgui+ueeVjOadoeS7tiBkcFswXSA9IDDvvIjlh5Hlh7ogMCDlhYPkuI3pnIDopoHnoazluIHvvInjgIIKCuiHqumhtuWQkeS4i+aWueazleS9v+eUqOiusOW/huWMlumAkuW9ku+8jOS7jiBhbW91bnQg5byA5aeL6YCS5b2S5YiG6Kej77yM55So5pWw57uE5oiWIE1hcCDnvJPlrZjlt7LorqHnrpfnu5Pmnpzpgb/lhY3ph43lpI3orqHnrpfjgILoh6rlupXlkJHkuIrmlrnms5Xku47lsI/pop3liLDlpKfpop3pgJLmjqjloavlhYUgZHAg5pWw57uE44CC5Lik56eN5pa55rOV5pe26Ze05Z2H5Li6IE8obiDDlyBrKe+8iG4g5Li66YeR6aKd77yMayDkuLrnoazluIHnp43nsbvmlbDvvInvvIznqbrpl7QgTyhuKeOAggoK6L+Z5Liq6Zeu6aKY5pys6LSo5LiK5piv5a6M5YWo6IOM5YyF6Zeu6aKY55qE5Y+Y5L2T77yI5q+P56eN56Gs5biB5peg6ZmQ5L2/55So77yJ77yM55CG6Kej5YW254q25oCB6L2s56e75ZKM5Yid5aeL5YyW5pa55byP77yIZHAg5Yid5aeL5YyW5Li65peg56m35aSn5oiWIGFtb3VudCsx77yJ5piv5o6M5o+hIERQIOeahOWFs+mUruS4gOatpeOAguW9k+mXrumimOS7jiLmnIDlsJHnoazluIHmlbAi5Y+Y5Li6Iue7hOWQiOaAu+aVsCLml7bvvIznirbmgIHovaznp7vmlrnnqIvlj5jkuLogZHBbaV0gPSBkcFtpXSArIGRwW2ktY29pbl3vvIzljbMgQ29pbiBDaGFuZ2UgMu+8jOino+azleaAnei3r+acieacrOi0qOS4jeWQjOOAggoKYGBgamF2YQovLyDoh6rlupXlkJHkuIogRFAKcHVibGljIGludCBjb2luQ2hhbmdlKGludFtdIGNvaW5zLCBpbnQgYW1vdW50KSB7CiAgICBpbnRbXSBkcCA9IG5ldyBpbnRbYW1vdW50ICsgMV07CiAgICBBcnJheXMuZmlsbChkcCwgYW1vdW50ICsgMSk7ICAvLyDliJ3lp4vljJbkuLrkuI3lj6/ovr4KICAgIGRwWzBdID0gMDsKICAgIGZvciAoaW50IGkgPSAxOyBpIDw9IGFtb3VudDsgaSsrKSB7CiAgICAgICAgZm9yIChpbnQgY29pbiA6IGNvaW5zKSB7CiAgICAgICAgICAgIGlmIChpID49IGNvaW4pIHsKICAgICAgICAgICAgICAgIGRwW2ldID0gTWF0aC5taW4oZHBbaV0sIGRwW2kgLSBjb2luXSArIDEpOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQogICAgcmV0dXJuIGRwW2Ftb3VudF0gPiBhbW91bnQgPyAtMSA6IGRwW2Ftb3VudF07Cn0KCi8vIOiHqumhtuWQkeS4i++8iOiusOW/huWMlumAkuW9ku+8iQpwdWJsaWMgaW50IGNvaW5DaGFuZ2VNZW1vKGludFtdIGNvaW5zLCBpbnQgYW1vdW50KSB7CiAgICBpbnRbXSBtZW1vID0gbmV3IGludFthbW91bnQgKyAxXTsKICAgIEFycmF5cy5maWxsKG1lbW8sIC0yKTsgIC8vIC0yIOihqOekuuacquiuoeeulwogICAgcmV0dXJuIGRmcyhjb2lucywgYW1vdW50LCBtZW1vKTsKfQoKcHJpdmF0ZSBpbnQgZGZzKGludFtdIGNvaW5zLCBpbnQgYW1vdW50LCBpbnRbXSBtZW1vKSB7CiAgICBpZiAoYW1vdW50IDwgMCkgcmV0dXJuIC0xOwogICAgaWYgKGFtb3VudCA9PSAwKSByZXR1cm4gMDsKICAgIGlmIChtZW1vW2Ftb3VudF0gIT0gLTIpIHJldHVybiBtZW1vW2Ftb3VudF07CiAgICBpbnQgbWluID0gSW50ZWdlci5NQVhfVkFMVUU7CiAgICBmb3IgKGludCBjb2luIDogY29pbnMpIHsKICAgICAgICBpbnQgc3ViID0gZGZzKGNvaW5zLCBhbW91bnQgLSBjb2luLCBtZW1vKTsKICAgICAgICBpZiAoc3ViID49IDApIG1pbiA9IE1hdGgubWluKG1pbiwgc3ViICsgMSk7CiAgICB9CiAgICBtZW1vW2Ftb3VudF0gPSAobWluID09IEludGVnZXIuTUFYX1ZBTFVFKSA/IC0xIDogbWluOwogICAgcmV0dXJuIG1lbW9bYW1vdW50XTsKfQpgYGAKCiMjIyDogIPmn6XopoHngrkKCi0g5Yqo5oCB6KeE5YiS55qE5qC45b+D6KaB57Sg77ya5pyA5LyY5a2Q57uT5p6E44CB54q25oCB5a6a5LmJ44CB54q25oCB6L2s56e75pa556iL44CB6L6555WM5p2h5Lu2Ci0gZHAg5pWw57uE55qE5Yid5aeL5YyW5oqA5ben77yI5peg56m35aSnL+S4jeWPr+i+vuWAvOeahOmAieWPlu+8iQotIOiHqumhtuWQkeS4i++8iOiusOW/huWMlumAkuW9ku+8ieS4juiHquW6leWQkeS4iu+8iOmAkuaOqO+8ieeahOetieS7t+aAp+WSjOi9rOaNogotIOWujOWFqOiDjOWMhemXrumimO+8iOeJqeWTgeaXoOmZkO+8ieS4jiAwLTEg6IOM5YyF77yI54mp5ZOB5pyJ6ZmQ77yJ55qE54q25oCB6L2s56e75Yy65YirCi0g5pe26Ze0L+epuumXtOWkjeadguW6puWIhuaekO+8jOS7peWPiuepuumXtOS8mOWMlu+8iOa7muWKqOaVsOe7hO+8ieeahOWPr+iDvQo=
+---
+category: 算法
+tags: [动态规划, 找零钱问题, 背包问题变体]
+difficulty: 易
+---
+
+## 零钱兑换（Coin Change）
+
+给定不同面额的硬币 coins 和一个总金额 amount，编写一个函数来计算可以凑成总金额所需的最少硬币个数。如果没有任何一种硬币组合能组成总金额，返回 -1。你可以认为每种硬币的数量是无限的。
+
+请分别使用自顶向下（记忆化递归）和自底向上（动态规划）两种方式实现。
+
+**示例**：
+```
+输入: coins = [1, 2, 5], amount = 11
+输出: 3
+解释: 11 = 5 + 5 + 1
+
+输入: coins = [2], amount = 3
+输出: -1
+```
+
+### 参考答案
+
+零钱兑换是动态规划的经典入门问题。定义 dp[i] 表示凑出金额 i 所需的最少硬币数。状态转移方程为 dp[i] = min(dp[i - coin] + 1) 对所有 coin ≤ i。边界条件 dp[0] = 0（凑出 0 元不需要硬币）。
+
+自顶向下方法使用记忆化递归，从 amount 开始递归分解，用数组或 Map 缓存已计算结果避免重复计算。自底向上方法从小额到大额递推填充 dp 数组。两种方法时间均为 O(n × k)（n 为金额，k 为硬币种类数），空间 O(n)。
+
+这个问题本质上是完全背包问题的变体（每种硬币无限使用），理解其状态转移和初始化方式（dp 初始化为无穷大或 amount+1）是掌握 DP 的关键一步。当问题从"最少硬币数"变为"组合总数"时，状态转移方程变为 dp[i] = dp[i] + dp[i-coin]，即 Coin Change 2，解法思路有本质不同。
+
+```java
+// 自底向上 DP
+public int coinChange(int[] coins, int amount) {
+    int[] dp = new int[amount + 1];
+    Arrays.fill(dp, amount + 1);  // 初始化为不可达
+    dp[0] = 0;
+    for (int i = 1; i <= amount; i++) {
+        for (int coin : coins) {
+            if (i >= coin) {
+                dp[i] = Math.min(dp[i], dp[i - coin] + 1);
+            }
+        }
+    }
+    return dp[amount] > amount ? -1 : dp[amount];
+}
+
+// 自顶向下（记忆化递归）
+public int coinChangeMemo(int[] coins, int amount) {
+    int[] memo = new int[amount + 1];
+    Arrays.fill(memo, -2);  // -2 表示未计算
+    return dfs(coins, amount, memo);
+}
+
+private int dfs(int[] coins, int amount, int[] memo) {
+    if (amount < 0) return -1;
+    if (amount == 0) return 0;
+    if (memo[amount] != -2) return memo[amount];
+    int min = Integer.MAX_VALUE;
+    for (int coin : coins) {
+        int sub = dfs(coins, amount - coin, memo);
+        if (sub >= 0) min = Math.min(min, sub + 1);
+    }
+    memo[amount] = (min == Integer.MAX_VALUE) ? -1 : min;
+    return memo[amount];
+}
+```
+
+### 考查要点
+
+- 动态规划的核心要素：最优子结构、状态定义、状态转移方程、边界条件
+- dp 数组的初始化技巧（无穷大/不可达值的选取）
+- 自顶向下（记忆化递归）与自底向上（递推）的等价性和转换
+- 完全背包问题（物品无限）与 0-1 背包（物品有限）的状态转移区别
+- 时间/空间复杂度分析，以及空间优化（滚动数组）的可能

@@ -1,1 +1,55 @@
-LS0tCmNhdGVnb3J5OiDorqHnrpfmnLrnvZHnu5wKdGFnczogW+e8k+WtmCwgSFRUUOe8k+WtmCwg5by657yT5a2YLCDljY/llYbnvJPlrZgsIOaAp+iDveS8mOWMll0KZGlmZmljdWx0eTog5LitCi0tLQoKIyMg6K+36K+m57uG6Kej6YeK5rWP6KeI5Zmo55qEIEhUVFAg57yT5a2Y562W55Wl77ya5by657yT5a2Y5ZKM5Y2P5ZWG57yT5a2Y55qE5Yy65Yir5LiO6YWN5ZCICgpIVFRQIOe8k+WtmOaYr+WJjeerr+aAp+iDveS8mOWMlueahOaguOW/g+aJi+aute+8jOWQiOeQhuWIqeeUqOe8k+WtmOWPr+S7peWkp+W5heWHj+Wwkee9kee7nOivt+axguOAgeWKoOW/q+mhtemdouWKoOi9veOAguivt+ivpue7huivtOaYjuW8uue8k+WtmO+8iENhY2hlLUNvbnRyb2wgLyBFeHBpcmVz77yJ5ZKM5Y2P5ZWG57yT5a2Y77yIRVRhZyAvIExhc3QtTW9kaWZpZWTvvInnmoTlt6XkvZzljp/nkIbjgIHnm7jlhbMgSFRUUCDlpLTpg6jlrZfmrrXnmoTlkKvkuYnjgIHnvJPlrZjlhrPnrZbmtYHnqIvlm77vvIzku6Xlj4rlrp7pmYXpobnnm67kuK3nmoTnvJPlrZjnrZbnlaXmnIDkvbPlrp7ot7XjgIIKCiMjIyDlj4LogIPnrZTmoYgKCioqSFRUUCDnvJPlrZjnrZbnlaXliIbnsbsqKu+8mgoKKioxLiDlvLrnvJPlrZjvvIhTdHJvbmcgQ2FjaGXvvIkqKu+8mua1j+iniOWZqOS4jeWQkeacjeWKoeWZqOWPkemAgeivt+axgu+8jOebtOaOpeS9v+eUqOacrOWcsOe8k+WtmOOAggotIGBFeHBpcmVzYO+8iEhUVFAvMS4w77yJ77ya5oyH5a6a6LWE5rqQ6L+H5pyf55qE57ud5a+55pe26Ze077yIR01UIOagvOW8j++8ieOAgue8uueCueaYr+S+nei1luWuouaIt+err+aXtumXtO+8jOWPr+iDveS4jeWHhuehruOAggotIGBDYWNoZS1Db250cm9sYO+8iEhUVFAvMS4x77yM5LyY5YWI5L2/55So77yJ77yaCiAgLSBgbWF4LWFnZT1OYO+8mui1hOa6kOWcqCBOIOenkuWGheacieaViO+8iOebuOWvueaXtumXtO+8jOS8mOS6jiBFeHBpcmVz77yJ44CCCiAgLSBgcHVibGljYO+8muWPr+iiq+S7u+S9leS4remXtOiKgueCue+8iENETuOAgeS7o+eQhu+8iee8k+WtmOOAggogIC0gYHByaXZhdGVg77ya5LuF5rWP6KeI5Zmo5Y+v57yT5a2Y77yMQ0ROIOS4jee8k+WtmO+8iOmAgueUqOS6juS4quaAp+WMluWGheWuue+8ieOAggogIC0gYG5vLWNhY2hlYO+8muavj+asoeS9v+eUqOWJjemcgOmqjOivge+8iOi/m+WFpeWNj+WVhue8k+WtmOa1geeoi++8ieOAggogIC0gYG5vLXN0b3JlYO+8muemgeatoue8k+WtmO+8jOWujOWFqOS4jeWtmOWCqOOAggogIC0gYGltbXV0YWJsZWDvvJrotYTmupDlhoXlrrnmsLjkuI3lj5jmm7TvvIzljbPkvb/lvLrliLbliLfmlrDkuZ/kuI3ph43mlrDpqozor4HjgIIKCioqMi4g5Y2P5ZWG57yT5a2Y77yITmVnb3RpYXRpb24gQ2FjaGXvvIkqKu+8mua1j+iniOWZqOWPkemAgeivt+axgu+8jOacjeWKoeWZqOWIpOaWrei1hOa6kOaYr+WQpuS/ruaUue+8jOacquS/ruaUueWImei/lOWbniAzMDQgTm90IE1vZGlmaWVk44CCCi0gYExhc3QtTW9kaWZpZWQgLyBJZi1Nb2RpZmllZC1TaW5jZWDvvJrln7rkuo7otYTmupDmnIDlkI7kv67mlLnml7bpl7TjgIIKICAtIOacjeWKoeWZqOWTjeW6lOWktCBgTGFzdC1Nb2RpZmllZDogVHVlLCAwMSBKYW4gMjAyNCAwMDowMDowMCBHTVRgCiAgLSDmtY/op4jlmajkuIvmrKHor7fmsYLlpLQgYElmLU1vZGlmaWVkLVNpbmNlOiBUdWUsIDAxIEphbiAyMDI0IDAwOjAwOjAwIEdNVGAKICAtIOacjeWKoeWZqOavlOWvue+8jOacquS/ruaUuei/lOWbniAzMDTvvIzkv67mlLnliJnov5Tlm54gMjAwICsg5paw6LWE5rqQ44CCCiAgLSDnvLrpmbfvvJrml7bpl7Tnsr7luqbkuLrnp5LnuqfvvJvmlofku7blhoXlrrnmnKrlj5jkvYYgbXRpbWUg5Y+Y5YyW5pe25aSx5pWI44CCCi0gYEVUYWcgLyBJZi1Ob25lLU1hdGNoYO+8iOS8mOWFiOS9v+eUqO+8ie+8muWfuuS6jui1hOa6kOWGheWuueeahOWTiOW4jOWAvO+8iOWmguaWh+S7tiBNRDXvvInjgIIKICAtIOacjeWKoeWZqOWTjeW6lOWktCBgRVRhZzogImFiYzEyMyJgCiAgLSDmtY/op4jlmajkuIvmrKHor7fmsYLlpLQgYElmLU5vbmUtTWF0Y2g6ICJhYmMxMjMiYAogIC0g5pyN5Yqh5Zmo5q+U5a+5IEVUYWfvvIzmnKrlj5jov5Tlm54gMzA044CCCiAgLSDkvJjlir/vvJrnsr7noa7liLDlhoXlrrnnuqfliKvvvIzkuI3lj5fml7bpl7Tnsr7luqblkozkv67mlLnml7bpl7Tlj5jljJblvbHlk43jgIIKCioq57yT5a2Y5Yaz562W5rWB56iLKirvvJoKMS4g5qOA5p+l5by657yT5a2Y77yaYENhY2hlLUNvbnRyb2w6IG1heC1hZ2VgIOacqui/h+acnyDihpIg55u05o6l5L2/55So57yT5a2Y77yIMjAwIGZyb20gZGlzay9tZW1vcnkgY2FjaGXvvInjgIIKMi4g5by657yT5a2Y6L+H5pyfIOKGkiDlj5HpgIHor7fmsYLvvIzmkLrluKYgYElmLU5vbmUtTWF0Y2hgIOWSjC/miJYgYElmLU1vZGlmaWVkLVNpbmNlYOOAggozLiDmnI3liqHlmajliKTmlq3otYTmupDmnKrlj5gg4oaSIOi/lOWbniAzMDQgTm90IE1vZGlmaWVk77yM5rWP6KeI5Zmo57ut55So57yT5a2Y5bm25pu05paw6L+H5pyf5pe26Ze044CCCjQuIOi1hOa6kOW3suWPmCDihpIg6L+U5ZueIDIwMCBPSyArIOaWsOi1hOa6kOOAggoKKirmnIDkvbPlrp7ot7UqKu+8mgotICoqSFRNTCDmlofku7YqKu+8mmBDYWNoZS1Db250cm9sOiBuby1jYWNoZWDvvIjmiJbnn63mnJ8gbWF4LWFnZe+8ie+8jOehruS/neWPiuaXtuabtOaWsOOAggotICoq5bimIEhhc2gg55qE6Z2Z5oCB6LWE5rqQKirvvIhgYXBwLmExYjJjMy5qc2DjgIFgc3R5bGUuZDRlNWY2LmNzc2DvvInvvJpgQ2FjaGUtQ29udHJvbDogbWF4LWFnZT0zMTUzNjAwMCwgaW1tdXRhYmxlYO+8jOawuOS5hee8k+WtmOOAggotICoq5LiN5bimIEhhc2gg55qE6LWE5rqQKirvvJrkvb/nlKjljY/llYbnvJPlrZjvvIzphY3lkIggYG1heC1hZ2VgIOefreacn+W8uue8k+WtmOOAggoKIyMjIOiAg+afpeimgeeCuQoKLSBFeHBpcmVzIOS4jiBDYWNoZS1Db250cm9sIOeahOWMuuWIq+WSjOS8mOWFiOe6pwotIEVUYWcg5LiOIExhc3QtTW9kaWZpZWQg55qE5LyY5YWI57qn5ZKM5ZCE6Ieq5LyY5YqjCi0gMzA0IOWTjeW6lOS4jiAyMDAgKGZyb20gY2FjaGUpIOeahOadpea6kOWMuuWIqwotIGBuby1jYWNoZWAg5ZKMIGBuby1zdG9yZWAg55qE6K+t5LmJ5beu5byCCi0g57yT5a2Y5L2N572u77yaTWVtb3J5IENhY2hl44CBRGlzayBDYWNoZeOAgVNlcnZpY2UgV29ya2VyIOeahOS8mOWFiOe6pwotIOW4piBoYXNoIOmdmeaAgei1hOa6kCArIOawuOS5heW8uue8k+WtmOeahOW3peeoi+acgOS9s+Wunui3tQo=
+---
+category: 计算机网络
+tags: [缓存, HTTP缓存, 强缓存, 协商缓存, 性能优化]
+difficulty: 中
+---
+
+## 请详细解释浏览器的 HTTP 缓存策略：强缓存和协商缓存的区别与配合
+
+HTTP 缓存是前端性能优化的核心手段，合理利用缓存可以大幅减少网络请求、加快页面加载。请详细说明强缓存（Cache-Control / Expires）和协商缓存（ETag / Last-Modified）的工作原理、相关 HTTP 头部字段的含义、缓存决策流程图，以及实际项目中的缓存策略最佳实践。
+
+### 参考答案
+
+**HTTP 缓存策略分类**：
+
+**1. 强缓存（Strong Cache）**：浏览器不向服务器发送请求，直接使用本地缓存。
+- `Expires`（HTTP/1.0）：指定资源过期的绝对时间（GMT 格式）。缺点是依赖客户端时间，可能不准确。
+- `Cache-Control`（HTTP/1.1，优先使用）：
+  - `max-age=N`：资源在 N 秒内有效（相对时间，优于 Expires）。
+  - `public`：可被任何中间节点（CDN、代理）缓存。
+  - `private`：仅浏览器可缓存，CDN 不缓存（适用于个性化内容）。
+  - `no-cache`：每次使用前需验证（进入协商缓存流程）。
+  - `no-store`：禁止缓存，完全不存储。
+  - `immutable`：资源内容永不变更，即使强制刷新也不重新验证。
+
+**2. 协商缓存（Negotiation Cache）**：浏览器发送请求，服务器判断资源是否修改，未修改则返回 304 Not Modified。
+- `Last-Modified / If-Modified-Since`：基于资源最后修改时间。
+  - 服务器响应头 `Last-Modified: Tue, 01 Jan 2024 00:00:00 GMT`
+  - 浏览器下次请求头 `If-Modified-Since: Tue, 01 Jan 2024 00:00:00 GMT`
+  - 服务器比对，未修改返回 304，修改则返回 200 + 新资源。
+  - 缺陷：时间精度为秒级；文件内容未变但 mtime 变化时失效。
+- `ETag / If-None-Match`（优先使用）：基于资源内容的哈希值（如文件 MD5）。
+  - 服务器响应头 `ETag: "abc123"`
+  - 浏览器下次请求头 `If-None-Match: "abc123"`
+  - 服务器比对 ETag，未变返回 304。
+  - 优势：精确到内容级别，不受时间精度和修改时间变化影响。
+
+**缓存决策流程**：
+1. 检查强缓存：`Cache-Control: max-age` 未过期 → 直接使用缓存（200 from disk/memory cache）。
+2. 强缓存过期 → 发送请求，携带 `If-None-Match` 和/或 `If-Modified-Since`。
+3. 服务器判断资源未变 → 返回 304 Not Modified，浏览器续用缓存并更新过期时间。
+4. 资源已变 → 返回 200 OK + 新资源。
+
+**最佳实践**：
+- **HTML 文件**：`Cache-Control: no-cache`（或短期 max-age），确保及时更新。
+- **带 Hash 的静态资源**（`app.a1b2c3.js`、`style.d4e5f6.css`）：`Cache-Control: max-age=31536000, immutable`，永久缓存。
+- **不带 Hash 的资源**：使用协商缓存，配合 `max-age` 短期强缓存。
+
+### 考查要点
+
+- Expires 与 Cache-Control 的区别和优先级
+- ETag 与 Last-Modified 的优先级和各自优劣
+- 304 响应与 200 (from cache) 的来源区别
+- `no-cache` 和 `no-store` 的语义差异
+- 缓存位置：Memory Cache、Disk Cache、Service Worker 的优先级
+- 带 hash 静态资源 + 永久强缓存的工程最佳实践

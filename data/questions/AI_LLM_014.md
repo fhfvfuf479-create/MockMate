@@ -1,1 +1,44 @@
-LS0tCmNhdGVnb3J5OiBBSS9MTE0KdGFnczogW1Byb21wdCBFbmdpbmVlcmluZywgWmVyby1TaG90LCBGZXctU2hvdCwg5o+Q56S6562W55WlXQpkaWZmaWN1bHR5OiDmmJMKLS0tCgojIyDor7fmr5TovoNaZXJvLVNob3QgUHJvbXB0aW5n5ZKMRmV3LVNob3QgUHJvbXB0aW5n55qE5Yy65Yir5Y+K6YCC55So5Zy65pmvCgpaZXJvLVNob3TlkoxGZXctU2hvdCBQcm9tcHRpbmfmmK/lpKfor63oqIDmqKHlnovmnIDln7rnoYDnmoTkuKTnp43kvb/nlKjmlrnlvI/vvIznkIbop6PlroPku6znmoTnibnngrnlkozpgILnlKjlnLrmma/mmK9Qcm9tcHQgRW5naW5lZXJpbmfnmoTlhaXpl6jln7rnoYDjgIIKCiMjIyDlj4LogIPnrZTmoYgKCioqWmVyby1TaG90IFByb21wdGluZ++8iOmbtuagt+acrOaPkOekuu+8ie+8mioqIOaMh+WcqOS4jeaPkOS+m+S7u+S9leekuuS+i+eahOaDheWGteS4i++8jOebtOaOpeWQkUxMTeaPj+i/sOS7u+WKoeW5tuimgeaxguWFtuWujOaIkOOAguaooeWei+S7heS+nemdoOmihOiuree7g+mYtuauteiOt+W+l+eahOefpeivhuWSjOaMh+S7pOeQhuino+iDveWKm+adpeaJp+ihjOS7u+WKoeOAguS+i+Wmgu+8miLor7flsIbku6XkuIvlj6XlrZDnv7vor5HmiJDoi7HmlofvvJrku4rlpKnlpKnmsJTnnJ/lpb3jgIIi6L+Z56eN5pa55byP566A5Y2V55u05o6l77yMTExN5Yet5YCf5Zyo5rW36YeP6K6t57uD5pWw5o2u5Lit56ev57Sv55qE6K+t6KiA6IO95Yqb55u05o6l5a6M5oiQ5Lu75Yqh44CCCgoqKkZldy1TaG90IFByb21wdGluZ++8iOWwkeagt+acrOaPkOekuu+8ie+8mioqIOaMh+WcqFByb21wdOS4reaPkOS+m+WwkemHj++8iOmAmuW4uDEtNeS4qu+8iei+k+WFpS3ovpPlh7rnpLrkvovvvIzorqlMTE3pgJrov4fov5nkupvnpLrkvovnkIbop6Pku7vliqHmqKHlvI/vvIznhLblkI7lr7nmlrDnmoTovpPlhaXnlJ/miJDnm7jlupTnmoTovpPlh7rjgILkvovlpoLvvJoKCmBgYArmraPpnaIg4oaSIOi/memDqOeUteW9seWkqueyvuW9qeS6hu+8jOa8lOaKgOWHuuiJsu+8gQrotJ/pnaIg4oaSIOaVheS6i+aDheiKguaLluayk++8jOa1qui0ueS6huS4pOS4quWwj+aXtuOAggrmraPpnaIg4oaSIOi/meWutumkkOWOheeahOacjeWKoeaAgeW6puS4gOa1ge+8jOiPnOWTgeaWsOmynOe+juWRs+OAggpb5paw6L6T5YWlXSDihpIg6L+Z5pys5Lmm55qE5YaF5a655aSq5rWF5LqG77yM5LiN5YC86L+Z5Liq5Lu344CCClvovpPlh7pdIOKGkiA/CmBgYAoK6YCa6L+H56S65L6L77yMTExN6IO95pu05YeG56Gu5Zyw55CG6Kej5Lu75Yqh6KaB5rGC44CB6L6T5Ye65qC85byP5ZKM5o6o55CG5qih5byP44CCCgoqKuS4pOiAheeahOWvueavlO+8mioqCgp8IOe7tOW6piB8IFplcm8tU2hvdCB8IEZldy1TaG90IHwKfC0tLS0tLXwtLS0tLS0tLS0tLXwtLS0tLS0tLS0tfAp8IOWunueOsOWkjeadguW6piB8IOS9ju+8jOebtOaOpeaPj+i/sOS7u+WKoSB8IOS4re+8jOmcgOimgeaehOmAoOekuuS+iyB8CnwgVG9rZW7mtojogJcgfCDlsJEgfCDovoPlpJrvvIjnpLrkvovljaDnlKhUb2tlbu+8iSB8Cnwg6L6T5Ye65qC85byP5o6n5Yi2IHwg5byx77yM5qih5Z6L5Y+v6IO96Ieq6KGM5Yaz5a6a5qC85byPIHwg5by677yM6YCa6L+H56S65L6L6KeE6IyD5qC85byPIHwKfCDku7vliqHnkIbop6Plh4bnoa7luqYgfCDkvp3otZbmqKHlnovnkIbop6PlipvvvIzlj6/og73lgY/lt64gfCDpgJrov4fnpLrkvovlr7npvZDvvIzmm7Tlh4bnoa4gfAp8IOmAgueUqOWcuuaZryB8IOeugOWNleS7u+WKoeOAgeaooeWei+W3suaciei+g+W8uuiDveWKmyB8IOWkjeadguS7u+WKoeOAgeagvOW8j+imgeaxguS4peagvCB8CgoqKumAgueUqOWcuuaZr+W7uuiuru+8mioqIOWvueS6jue/u+ivkeOAgeaRmOimgeOAgeeugOWNlemXruetlOetiUxMTeWcqOmihOiuree7g+S4reW3suWFheWIhuWtpuS5oOeahOS7u+WKoe+8jFplcm8tU2hvdOmAmuW4uOW3sui2s+Wkn+WlveOAguWvueS6jumcgOimgeeJueWumui+k+WHuuagvOW8j++8iOWmgkpTT07op6PmnpDjgIHnibnlrprmoIfms6jkvZPns7vvvInjgIHmtonlj4rpoobln5/kuJPmnInmnK/or63miJbmjqjnkIbojIPlvI/nmoTku7vliqHvvIjlpoLnibnlrprnmoTliIbnsbvmoIflh4bjgIHlpI3mnYLnmoTlpJrmraXmjqjnkIbvvInvvIxGZXctU2hvdOiDveaYvuiRl+aPkOWNh+aViOaenOOAguWcqOWunumZheW6lOeUqOS4re+8jOW7uuiuruWFiOeUqFplcm8tU2hvdOW/q+mAn+mqjOivge+8jOWmguaenOaViOaenOS4jeeQhuaDs+WGjea3u+WKoEZldy1TaG9056S65L6L6L+b6KGM5LyY5YyW44CC6YCJ5oup56S65L6L5pe25bqU56Gu5L+d5YW25Luj6KGo5oCn44CB5aSa5qC35oCn5ZKM5q2j56Gu5oCn77yM6YG/5YWN5byV5YWl5YGP6KeB44CCCgojIyMg6ICD5p+l6KaB54K5CgotIOeQhuino1plcm8tU2hvdOWSjEZldy1TaG9055qE5a6a5LmJ5ZKM5Yy65YirCi0g5o6M5o+h5Lik6ICF55qE6YCC55So5Zy65pmv5ZKM6YCJ5oup562W55WlCi0g5LqG6KejRmV3LVNob3TnpLrkvovnmoTmnoTpgKDljp/liJnvvIjku6PooajmgKfjgIHlpJrmoLfmgKfjgIHmraPnoa7mgKfvvIkKLSDnkIbop6NUb2tlbua2iOiAl+S4juaViOaenOS5i+mXtOeahOadg+ihoQo=
+---
+category: AI/LLM
+tags: [Prompt Engineering, Zero-Shot, Few-Shot, 提示策略]
+difficulty: 易
+---
+
+## 请比较Zero-Shot Prompting和Few-Shot Prompting的区别及适用场景
+
+Zero-Shot和Few-Shot Prompting是大语言模型最基础的两种使用方式，理解它们的特点和适用场景是Prompt Engineering的入门基础。
+
+### 参考答案
+
+**Zero-Shot Prompting（零样本提示）：** 指在不提供任何示例的情况下，直接向LLM描述任务并要求其完成。模型仅依靠预训练阶段获得的知识和指令理解能力来执行任务。例如："请将以下句子翻译成英文：今天天气真好。"这种方式简单直接，LLM凭借在海量训练数据中积累的语言能力直接完成任务。
+
+**Few-Shot Prompting（少样本提示）：** 指在Prompt中提供少量（通常1-5个）输入-输出示例，让LLM通过这些示例理解任务模式，然后对新的输入生成相应的输出。例如：
+
+```
+正面 → 这部电影太精彩了，演技出色！
+负面 → 故事情节拖沓，浪费了两个小时。
+正面 → 这家餐厅的服务态度一流，菜品新鲜美味。
+[新输入] → 这本书的内容太浅了，不值这个价。
+[输出] → ?
+```
+
+通过示例，LLM能更准确地理解任务要求、输出格式和推理模式。
+
+**两者的对比：**
+
+| 维度 | Zero-Shot | Few-Shot |
+|------|-----------|----------|
+| 实现复杂度 | 低，直接描述任务 | 中，需要构造示例 |
+| Token消耗 | 少 | 较多（示例占用Token） |
+| 输出格式控制 | 弱，模型可能自行决定格式 | 强，通过示例规范格式 |
+| 任务理解准确度 | 依赖模型理解力，可能偏差 | 通过示例对齐，更准确 |
+| 适用场景 | 简单任务、模型已有较强能力 | 复杂任务、格式要求严格 |
+
+**适用场景建议：** 对于翻译、摘要、简单问答等LLM在预训练中已充分学习的任务，Zero-Shot通常已足够好。对于需要特定输出格式（如JSON解析、特定标注体系）、涉及领域专有术语或推理范式的任务（如特定的分类标准、复杂的多步推理），Few-Shot能显著提升效果。在实际应用中，建议先用Zero-Shot快速验证，如果效果不理想再添加Few-Shot示例进行优化。选择示例时应确保其代表性、多样性和正确性，避免引入偏见。
+
+### 考查要点
+
+- 理解Zero-Shot和Few-Shot的定义和区别
+- 掌握两者的适用场景和选择策略
+- 了解Few-Shot示例的构造原则（代表性、多样性、正确性）
+- 理解Token消耗与效果之间的权衡

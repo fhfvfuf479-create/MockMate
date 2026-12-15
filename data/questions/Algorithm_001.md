@@ -1,1 +1,62 @@
-LS0tCmNhdGVnb3J5OiDnrpfms5UKdGFnczogW+S6jOWIhuaQnOe0oiwg5p+l5om+LCDmkJzntKLnrpfms5VdCmRpZmZpY3VsdHk6IOaYkwotLS0KCiMjIOS6jOWIhuaQnOe0ou+8iEJpbmFyeSBTZWFyY2jvvIkKCuWunueOsOS4gOS4quS6jOWIhuaQnOe0oueul+azle+8jOWcqOW3suaOkuW6j+eahOaVtOaVsOaVsOe7hOS4reafpeaJvuebruagh+WAvOOAguWmguaenOebruagh+WAvOWtmOWcqO+8jOi/lOWbnuWFtue0ouW8le+8m+WmguaenOS4jeWtmOWcqO+8jOi/lOWbniAtMeOAggoKKirov5vpmLbopoHmsYIqKu+8mgoxLiDlnKjljIXlkKvph43lpI3lhYPntKDnmoTmjpLluo/mlbDnu4TkuK3vvIzmib7liLDnm67moIflgLznrKzkuIDmrKHlh7rnjrDnmoTkvY3nva7vvIhsb3dlcl9ib3VuZO+8iQoyLiDliIbmnpDkuozliIbmkJzntKLnmoTovrnnlYzmnaHku7blpITnkIbvvIzpgb/lhY3mrbvlvqrnjq8KCioq56S65L6LKirvvJoKYGBgCui+k+WFpTogbnVtcyA9IFstMSwwLDMsNSw5LDEyXSwgdGFyZ2V0ID0gOQrovpPlh7o6IDQKCui+k+WFpTogbnVtcyA9IFstMSwwLDMsNSw5LDEyXSwgdGFyZ2V0ID0gMgrovpPlh7o6IC0xCmBgYAoKIyMjIOWPguiAg+etlOahiAoK5LqM5YiG5pCc57Si55qE5qC45b+D5oCd5oOz5piv5q+P5qyh5bCG5pCc57Si56m66Ze05YeP5Y2K77yM5LuO6ICM5Zyo5a+55pWw5pe26Ze05YaF5om+5Yiw55uu5qCH44CC5pe26Ze05aSN5p2C5bqmIE8obG9nIG4p77yM56m66Ze05aSN5p2C5bqmIE8oMSnjgILlrp7njrDkuK3mnIDlpKfnmoTpmr7ngrnlnKjkuo7ovrnnlYzmnaHku7bnmoTlpITnkIbvvIzlsKTlhbbmmK8gd2hpbGUg5b6q546v5p2h5Lu25ZKMIG1pZCDnmoTmm7TmlrDmlrnlvI/jgIIKCuWvueS6juagh+WHhuS6jOWIhuaQnOe0ou+8jOS9v+eUqOW3pumXreWPs+mXreWMuumXtCBgW2xlZnQsIHJpZ2h0XWDvvIzlvqrnjq/mnaHku7bkuLogYGxlZnQgPD0gcmlnaHRg77yM5b2TIHRhcmdldCDlsI/kuo7kuK3pl7TlgLzml7YgYHJpZ2h0ID0gbWlkIC0gMWDvvIzlpKfkuo7ml7YgYGxlZnQgPSBtaWQgKyAxYOOAgui/meenjeWGmeazleacgOebtOinguS4lOS4jeaYk+WHuumUmeOAggoK5a+55LqO5p+l5om+55uu5qCH5YC856ys5LiA5qyh5Ye6546w55qE5L2N572u77yIbG93ZXJfYm91bmTvvInvvIzlvZMgYG51bXNbbWlkXSA+PSB0YXJnZXRgIOaXtiBgcmlnaHQgPSBtaWQgLSAxYO+8jOS9humcgOimgemineWkluiusOW9leetlOahiOOAguWPpuS4gOenjeW4uOingeaKgOW3p+aYr+S9v+eUqOW3pumXreWPs+W8gOWMuumXtCBgW2xlZnQsIHJpZ2h0KWDvvIzlvqrnjq/mnaHku7bkuLogYGxlZnQgPCByaWdodGDjgILov5nkuKTnp43lhpnms5Xpg73pnIDopoHmoLnmja7lhbfkvZPpl67popjngbXmtLvpgInmi6njgIIKCmBgYGphdmEKcHVibGljIGludCBiaW5hcnlTZWFyY2goaW50W10gbnVtcywgaW50IHRhcmdldCkgewogICAgaW50IGxlZnQgPSAwLCByaWdodCA9IG51bXMubGVuZ3RoIC0gMTsKICAgIHdoaWxlIChsZWZ0IDw9IHJpZ2h0KSB7CiAgICAgICAgaW50IG1pZCA9IGxlZnQgKyAocmlnaHQgLSBsZWZ0KSAvIDI7ICAvLyDpmLLmraLmuqLlh7oKICAgICAgICBpZiAobnVtc1ttaWRdID09IHRhcmdldCkgcmV0dXJuIG1pZDsKICAgICAgICBlbHNlIGlmIChudW1zW21pZF0gPCB0YXJnZXQpIGxlZnQgPSBtaWQgKyAxOwogICAgICAgIGVsc2UgcmlnaHQgPSBtaWQgLSAxOwogICAgfQogICAgcmV0dXJuIC0xOwp9CgovLyDmn6Xmib7nrKzkuIDkuKogPj0gdGFyZ2V0IOeahOS9jee9ru+8iGxvd2VyX2JvdW5k77yJCnB1YmxpYyBpbnQgbG93ZXJCb3VuZChpbnRbXSBudW1zLCBpbnQgdGFyZ2V0KSB7CiAgICBpbnQgbGVmdCA9IDAsIHJpZ2h0ID0gbnVtcy5sZW5ndGg7CiAgICB3aGlsZSAobGVmdCA8IHJpZ2h0KSB7CiAgICAgICAgaW50IG1pZCA9IGxlZnQgKyAocmlnaHQgLSBsZWZ0KSAvIDI7CiAgICAgICAgaWYgKG51bXNbbWlkXSA+PSB0YXJnZXQpIHJpZ2h0ID0gbWlkOwogICAgICAgIGVsc2UgbGVmdCA9IG1pZCArIDE7CiAgICB9CiAgICByZXR1cm4gbGVmdDsgIC8vIOi/lOWbnuaPkuWFpeS9jee9rgp9CmBgYAoKIyMjIOiAg+afpeimgeeCuQoKLSDkuozliIbmkJzntKLnmoTovrnnlYzmnaHku7blpITnkIbvvIhsZWZ0IDw9IHJpZ2h0IHZzIGxlZnQgPCByaWdodO+8iQotIG1pZCDorqHnrpfml7YgYGxlZnQgKyAocmlnaHQgLSBsZWZ0KSAvIDJgIOmYsuatouaVtOaVsOa6ouWHugotIGxvd2VyX2JvdW5kIC8gdXBwZXJfYm91bmQg562J5Y+Y5L2T6Zeu6aKY55qE5a6e546wCi0g6K+G5Yir5Y+v5Lul6L2s5YyW5Li65LqM5YiG5pCc57Si55qE6Zeu6aKY77yI5aaCIuacgOWkp+WAvOacgOWwj+WMliLnrYnkuozliIbnrZTmoYjlnLrmma/vvIkKLSDml7bpl7Qv56m66Ze05aSN5p2C5bqm5YiG5p6Q77yaTyhsb2cgbikg55qE5pe26Ze05LyY5Yq/Cg==
+---
+category: 算法
+tags: [二分搜索, 查找, 搜索算法]
+difficulty: 易
+---
+
+## 二分搜索（Binary Search）
+
+实现一个二分搜索算法，在已排序的整数数组中查找目标值。如果目标值存在，返回其索引；如果不存在，返回 -1。
+
+**进阶要求**：
+1. 在包含重复元素的排序数组中，找到目标值第一次出现的位置（lower_bound）
+2. 分析二分搜索的边界条件处理，避免死循环
+
+**示例**：
+```
+输入: nums = [-1,0,3,5,9,12], target = 9
+输出: 4
+
+输入: nums = [-1,0,3,5,9,12], target = 2
+输出: -1
+```
+
+### 参考答案
+
+二分搜索的核心思想是每次将搜索空间减半，从而在对数时间内找到目标。时间复杂度 O(log n)，空间复杂度 O(1)。实现中最大的难点在于边界条件的处理，尤其是 while 循环条件和 mid 的更新方式。
+
+对于标准二分搜索，使用左闭右闭区间 `[left, right]`，循环条件为 `left <= right`，当 target 小于中间值时 `right = mid - 1`，大于时 `left = mid + 1`。这种写法最直观且不易出错。
+
+对于查找目标值第一次出现的位置（lower_bound），当 `nums[mid] >= target` 时 `right = mid - 1`，但需要额外记录答案。另一种常见技巧是使用左闭右开区间 `[left, right)`，循环条件为 `left < right`。这两种写法都需要根据具体问题灵活选择。
+
+```java
+public int binarySearch(int[] nums, int target) {
+    int left = 0, right = nums.length - 1;
+    while (left <= right) {
+        int mid = left + (right - left) / 2;  // 防止溢出
+        if (nums[mid] == target) return mid;
+        else if (nums[mid] < target) left = mid + 1;
+        else right = mid - 1;
+    }
+    return -1;
+}
+
+// 查找第一个 >= target 的位置（lower_bound）
+public int lowerBound(int[] nums, int target) {
+    int left = 0, right = nums.length;
+    while (left < right) {
+        int mid = left + (right - left) / 2;
+        if (nums[mid] >= target) right = mid;
+        else left = mid + 1;
+    }
+    return left;  // 返回插入位置
+}
+```
+
+### 考查要点
+
+- 二分搜索的边界条件处理（left <= right vs left < right）
+- mid 计算时 `left + (right - left) / 2` 防止整数溢出
+- lower_bound / upper_bound 等变体问题的实现
+- 识别可以转化为二分搜索的问题（如"最大值最小化"等二分答案场景）
+- 时间/空间复杂度分析：O(log n) 的时间优势

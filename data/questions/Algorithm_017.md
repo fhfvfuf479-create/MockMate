@@ -1,1 +1,83 @@
-LS0tCmNhdGVnb3J5OiDnrpfms5UKdGFnczogW+WTiOW4jOeisOaSniwg5byA5pS+5a+75Z2A5rOVLCDmi4npk77ms5UsIOWTiOW4jOWGsueqgV0KZGlmZmljdWx0eTog5LitCi0tLQoKIyMg5ZOI5biM56Kw5pKe77yISGFzaCBDb2xsaXNpb27vvInop6PlhrPnrZbnlaUKCuWTiOW4jOeisOaSnuaYr+aMh+S4jeWQjOeahCBrZXkg6YCa6L+H5ZOI5biM5Ye95pWw5pig5bCE5Yiw5ZCM5LiA5Liq5pWw57uE57Si5byV5L2N572u44CC6K+36K+m57uG6ZiQ6L+w5Lul5LiL56Kw5pKe6Kej5Yaz562W55Wl77yM5bm257uZ5Ye656S65L6L5Luj56CB77yaCgoxLiAqKuWIhuemu+mTvuihqOazle+8iFNlcGFyYXRlIENoYWluaW5n77yJKirvvJrmr4/kuKrmobbnu7TmiqTkuIDkuKrpk77ooajvvIjmiJbnuqLpu5HmoJHvvIkKMi4gKirlvIDmlL7lr7vlnYDms5XvvIhPcGVuIEFkZHJlc3NpbmfvvIkqKu+8mgogICAtIOe6v+aAp+aOoua1i++8iExpbmVhciBQcm9iaW5n77yJCiAgIC0g5LqM5qyh5o6i5rWL77yIUXVhZHJhdGljIFByb2JpbmfvvIkKICAgLSDlj4zlk4jluIzvvIhEb3VibGUgSGFzaGluZ++8iQoK6K+35YiG5p6Q5ZCE56eN562W55Wl55qE5LyY57y654K577yM5Lul5Y+K5Li65LuA5LmIIEphdmEgSGFzaE1hcCDlnKggSmF2YSA4IOS4reWwhumTvuihqOaUueS4uue6oum7keagkeOAggoKIyMjIOWPguiAg+etlOahiAoK5ZOI5biM56Kw5pKe5piv5ZOI5biM6KGo6K6+6K6h5Lit5LiN5Y+v6YG/5YWN55qE6Zeu6aKY44CC6Kej5Yaz562W55Wl5Li76KaB5YiG5Li65Lik5aSn57G777yaCgoqKuWIhuemu+mTvuihqOazle+8iOmTvuWcsOWdgOazle+8iSoq77ya5q+P5Liq5qG257u05oqk5LiA5Liq6ZO+6KGo77yM56Kw5pKe5pe25paw5YWD57Sg6L+95Yqg5Yiw6ZO+6KGo5bC+6YOo77yI5oiW5aS06YOo77yJ44CC5LyY54K55piv5a6e546w566A5Y2V44CB6KOF6L295Zug5a2Q5Y+v5aSn5LqOIDHjgIHliKDpmaTmlrnkvr/vvJvnvLrngrnmmK/lhoXlrZjnoo7niYfljJbjgIHnvJPlrZjkuI3lj4vlpb3vvIjpk77ooajoioLngrnliIbmlaPvvInjgIJKYXZhIDcg5Y+K5LmL5YmN55qEIEhhc2hNYXAg5L2/55So5q2k5pa55byP44CCSmF2YSA4IOS8mOWMlu+8muW9k+mTvuihqOmVv+W6pui2hei/hyA4IOaXtui9rOWMluS4uue6oum7keagke+8jOaQnOe0ouaXtumXtOS7jiBPKG4pIOmZjeS4uiBPKGxvZyBuKe+8jOacieaViOaKteW+oeWTiOW4jOeisOaSnuaUu+WHu+KAlOKAlOaUu+WHu+iAheeyvuW/g+aehOmAoOWkp+mHj+eisOaSniBrZXkg5a+86Ie06ZO+6KGo6YCA5YyW5Li6IE8obikg55qE5ouS57ud5pyN5Yqh5pS75Ye744CCCgoqKuW8gOaUvuWvu+WdgOazlSoq77ya5omA5pyJ5YWD57Sg55u05o6l5a2Y5YKo5Zyo5pWw57uE5Lit77yM6YCa6L+H5o6i5rWL5bqP5YiX5a+75om+56m65L2N44CCCi0gKirnur/mgKfmjqLmtYsqKu+8mmBpbmRleCA9IChoYXNoICsgaSkgJSBjYXBhY2l0eWDjgILlrp7njrDmnIDnroDljZXjgIHnvJPlrZjlj4vlpb3vvIzkvYbkvJrkuqfnlJ8i5LiA5qyh6IGa6ZuGIu+8iHByaW1hcnkgY2x1c3RlcmluZ++8ieKAlOKAlOi/nue7reeahOW3suWNoOeUqOS9jee9ruW9ouaIkOewh++8jOaWsOWFg+e0oOabtOWuueaYk+iQveWFpeewh+S4reOAggotICoq5LqM5qyh5o6i5rWLKirvvJpgaW5kZXggPSAoaGFzaCArIGnCsikgJSBjYXBhY2l0eWDjgILlh4/lsJHkuIDmrKHogZrpm4bvvIzkvYblj6/og73lr7zoh7Qi5LqM5qyh6IGa6ZuGIu+8iHNlY29uZGFyeSBjbHVzdGVyaW5n77yJ4oCU4oCU55u45ZCM5Yid5aeL5ZOI5biM55qE5YWD57Sg5o6i5rWL5bqP5YiX55u45ZCM44CCCi0gKirlj4zlk4jluIwqKu+8mmBpbmRleCA9IChoYXNoMSArIGkgw5cgaGFzaDIpICUgY2FwYWNpdHlg44CC5L2/55So56ys5LqM5Liq54us56uL5ZOI5biM5Ye95pWw55Sf5oiQ5q2l6ZW/77yM5Yeg5LmO5raI6Zmk6IGa6ZuG6Zeu6aKY77yM5L2G6ZyA6KaB5L+d6K+BIGhhc2gyIOS4jiBjYXBhY2l0eSDkupLotKjjgIIKCuWIoOmZpOaTjeS9nOWcqOW8gOaUvuWvu+WdgOS4rei+g+Wkjeadgu+8muS4jeiDveeugOWNlee9ruepuu+8iOS8muaJk+aWreaOoua1i+mTvu+8ie+8jOmAmuW4uOS9v+eUqOaDsOaAp+WIoOmZpO+8iOagh+iusOS4uuWIoOmZpOeKtuaAge+8ieOAglRocmVhZExvY2FsIOeahCBUaHJlYWRMb2NhbE1hcCDkvb/nlKjnur/mgKfmjqLmtYvnmoTlvIDmlL7lr7vlnYDms5XjgIIKCmBgYGphdmEKLy8g5byA5pS+5a+75Z2A5rOVIC0g57q/5oCn5o6i5rWLCmNsYXNzIExpbmVhclByb2JpbmdIYXNoTWFwPEssIFY+IHsKICAgIHByaXZhdGUgS1tdIGtleXM7CiAgICBwcml2YXRlIFZbXSB2YWx1ZXM7CiAgICBwcml2YXRlIGJvb2xlYW5bXSBkZWxldGVkOwogICAgcHJpdmF0ZSBpbnQgc2l6ZSwgY2FwYWNpdHk7CiAgICAKICAgIHB1YmxpYyB2b2lkIHB1dChLIGtleSwgViB2YWx1ZSkgewogICAgICAgIGludCBpZHggPSBoYXNoKGtleSk7CiAgICAgICAgaW50IGkgPSAwOwogICAgICAgIHdoaWxlIChrZXlzW2lkeF0gIT0gbnVsbCAmJiAha2V5c1tpZHhdLmVxdWFscyhrZXkpKSB7CiAgICAgICAgICAgIGlkeCA9IChpZHggKyAxKSAlIGNhcGFjaXR5OwogICAgICAgIH0KICAgICAgICBpZiAoa2V5c1tpZHhdID09IG51bGwpIHsKICAgICAgICAgICAga2V5c1tpZHhdID0ga2V5OwogICAgICAgICAgICBzaXplKys7CiAgICAgICAgfQogICAgICAgIHZhbHVlc1tpZHhdID0gdmFsdWU7CiAgICAgICAgaWYgKChkb3VibGUpIHNpemUgLyBjYXBhY2l0eSA+IDAuNSkgcmVoYXNoKCk7CiAgICB9CiAgICAKICAgIHB1YmxpYyBWIGdldChLIGtleSkgewogICAgICAgIGludCBpZHggPSBoYXNoKGtleSk7CiAgICAgICAgd2hpbGUgKGtleXNbaWR4XSAhPSBudWxsKSB7CiAgICAgICAgICAgIGlmIChrZXlzW2lkeF0uZXF1YWxzKGtleSkpIHJldHVybiB2YWx1ZXNbaWR4XTsKICAgICAgICAgICAgaWR4ID0gKGlkeCArIDEpICUgY2FwYWNpdHk7CiAgICAgICAgfQogICAgICAgIHJldHVybiBudWxsOwogICAgfQogICAgCiAgICBwdWJsaWMgdm9pZCByZW1vdmUoSyBrZXkpIHsKICAgICAgICBpbnQgaWR4ID0gaGFzaChrZXkpOwogICAgICAgIHdoaWxlIChrZXlzW2lkeF0gIT0gbnVsbCkgewogICAgICAgICAgICBpZiAoa2V5c1tpZHhdLmVxdWFscyhrZXkpKSB7CiAgICAgICAgICAgICAgICBrZXlzW2lkeF0gPSBudWxsOyAvLyDnroDljJbniYjvvIzlrp7pmYXpnIDmg7DmgKfliKDpmaQKICAgICAgICAgICAgICAgIHNpemUtLTsgcmV0dXJuOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGlkeCA9IChpZHggKyAxKSAlIGNhcGFjaXR5OwogICAgICAgIH0KICAgIH0KfQpgYGAKCiMjIyDogIPmn6XopoHngrkKCi0g5YiG56a76ZO+6KGo5rOVIHZzIOW8gOaUvuWvu+WdgOazleeahOaguOW/g+WMuuWIq+WSjOmAieaLqeS+neaNrgotIOe6v+aAp+aOoua1i+eahOS4gOasoeiBmumbhu+8iFByaW1hcnkgQ2x1c3RlcmluZ++8iemXrumimOWPiuaIkOWboAotIOS6jOasoeaOoua1i+eahOatpemVv+iuoeeul+WFrOW8j++8iGnCsu+8ieWSjOS6jOasoeiBmumbhumXrumimAotIOWPjOWTiOW4jOWmguS9lea2iOmZpOiBmumbhu+8mmhhc2gyIOmcgOS4juWuuemHj+S6kui0qOS4lOS4jeS4uiAwCi0g5byA5pS+5a+75Z2A5Lit5Yig6Zmk5pON5L2c55qE5oOw5oCn5Yig6Zmk562W55WlCi0gSmF2YSA4IEhhc2hNYXAg6ZO+6KGo6L2s57qi6buR5qCR55qE6ZiI5YC877yIOO+8ieWPiuWFtuWuieWFqOaEj+S5ie+8iOmYsiBERG9T77yJCg==
+---
+category: 算法
+tags: [哈希碰撞, 开放寻址法, 拉链法, 哈希冲突]
+difficulty: 中
+---
+
+## 哈希碰撞（Hash Collision）解决策略
+
+哈希碰撞是指不同的 key 通过哈希函数映射到同一个数组索引位置。请详细阐述以下碰撞解决策略，并给出示例代码：
+
+1. **分离链表法（Separate Chaining）**：每个桶维护一个链表（或红黑树）
+2. **开放寻址法（Open Addressing）**：
+   - 线性探测（Linear Probing）
+   - 二次探测（Quadratic Probing）
+   - 双哈希（Double Hashing）
+
+请分析各种策略的优缺点，以及为什么 Java HashMap 在 Java 8 中将链表改为红黑树。
+
+### 参考答案
+
+哈希碰撞是哈希表设计中不可避免的问题。解决策略主要分为两大类：
+
+**分离链表法（链地址法）**：每个桶维护一个链表，碰撞时新元素追加到链表尾部（或头部）。优点是实现简单、装载因子可大于 1、删除方便；缺点是内存碎片化、缓存不友好（链表节点分散）。Java 7 及之前的 HashMap 使用此方式。Java 8 优化：当链表长度超过 8 时转化为红黑树，搜索时间从 O(n) 降为 O(log n)，有效抵御哈希碰撞攻击——攻击者精心构造大量碰撞 key 导致链表退化为 O(n) 的拒绝服务攻击。
+
+**开放寻址法**：所有元素直接存储在数组中，通过探测序列寻找空位。
+- **线性探测**：`index = (hash + i) % capacity`。实现最简单、缓存友好，但会产生"一次聚集"（primary clustering）——连续的已占用位置形成簇，新元素更容易落入簇中。
+- **二次探测**：`index = (hash + i²) % capacity`。减少一次聚集，但可能导致"二次聚集"（secondary clustering）——相同初始哈希的元素探测序列相同。
+- **双哈希**：`index = (hash1 + i × hash2) % capacity`。使用第二个独立哈希函数生成步长，几乎消除聚集问题，但需要保证 hash2 与 capacity 互质。
+
+删除操作在开放寻址中较复杂：不能简单置空（会打断探测链），通常使用惰性删除（标记为删除状态）。ThreadLocal 的 ThreadLocalMap 使用线性探测的开放寻址法。
+
+```java
+// 开放寻址法 - 线性探测
+class LinearProbingHashMap<K, V> {
+    private K[] keys;
+    private V[] values;
+    private boolean[] deleted;
+    private int size, capacity;
+    
+    public void put(K key, V value) {
+        int idx = hash(key);
+        int i = 0;
+        while (keys[idx] != null && !keys[idx].equals(key)) {
+            idx = (idx + 1) % capacity;
+        }
+        if (keys[idx] == null) {
+            keys[idx] = key;
+            size++;
+        }
+        values[idx] = value;
+        if ((double) size / capacity > 0.5) rehash();
+    }
+    
+    public V get(K key) {
+        int idx = hash(key);
+        while (keys[idx] != null) {
+            if (keys[idx].equals(key)) return values[idx];
+            idx = (idx + 1) % capacity;
+        }
+        return null;
+    }
+    
+    public void remove(K key) {
+        int idx = hash(key);
+        while (keys[idx] != null) {
+            if (keys[idx].equals(key)) {
+                keys[idx] = null; // 简化版，实际需惰性删除
+                size--; return;
+            }
+            idx = (idx + 1) % capacity;
+        }
+    }
+}
+```
+
+### 考查要点
+
+- 分离链表法 vs 开放寻址法的核心区别和选择依据
+- 线性探测的一次聚集（Primary Clustering）问题及成因
+- 二次探测的步长计算公式（i²）和二次聚集问题
+- 双哈希如何消除聚集：hash2 需与容量互质且不为 0
+- 开放寻址中删除操作的惰性删除策略
+- Java 8 HashMap 链表转红黑树的阈值（8）及其安全意义（防 DDoS）

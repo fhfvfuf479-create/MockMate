@@ -1,1 +1,440 @@
-LyoqCiAqIFFXZWJDaGFubmVsIOahpeaOpeW3peWFtwogKgogKiDlsIHoo4XkuI4gUHl0aG9uIOWQjuerr+eahCBRV2ViQ2hhbm5lbCDpgJrkv6HjgIIKICog5Zyo5qGM6Z2i546v5aKD5Lit6YCa6L+HIFFXZWJDaGFubmVsIOmAmuS/oe+8m+WcqOa1j+iniOWZqOW8gOWPkeeOr+Wig+S4reeUqOaooeaLn+aVsOaNruOAggogKi8KCmltcG9ydCB7IHVzZUFwcFN0b3JlIH0gZnJvbSAnQC9zdG9yZXMnCmltcG9ydCB7IEVsTm90aWZpY2F0aW9uIH0gZnJvbSAnZWxlbWVudC1wbHVzJwoKbGV0IGJhY2tlbmQ6IGFueSA9IG51bGwKbGV0IGluaXRpYWxpemVkID0gZmFsc2UKCi8qKgogKiDliJ3lp4vljJblkI7nq6/ov57mjqUKICovCmV4cG9ydCBmdW5jdGlvbiBpbml0QmFja2VuZCgpOiBQcm9taXNlPHZvaWQ+IHsKICByZXR1cm4gbmV3IFByb21pc2UoKHJlc29sdmUpID0+IHsKICAgIGNvbnN0IHN0b3JlID0gdXNlQXBwU3RvcmUoKQoKICAgIC8vIOajgOafpeaYr+WQpuWcqCBRV2ViRW5naW5lIOeOr+Wig+S4rQogICAgaWYgKHR5cGVvZiAod2luZG93IGFzIGFueSkuUVdlYkNoYW5uZWwgIT09ICd1bmRlZmluZWQnICYmICh3aW5kb3cgYXMgYW55KS5xdCkgewogICAgICBuZXcgKHdpbmRvdyBhcyBhbnkpLlFXZWJDaGFubmVsKCh3aW5kb3cgYXMgYW55KS5xdC53ZWJDaGFubmVsVHJhbnNwb3J0LCAoY2hhbm5lbDogYW55KSA9PiB7CiAgICAgICAgYmFja2VuZCA9IGNoYW5uZWwub2JqZWN0cy5iYWNrZW5kCiAgICAgICAgOyh3aW5kb3cgYXMgYW55KS5iYWNrZW5kT2JqID0gYmFja2VuZCAgLy8g5pq06Zyy57uZ5YWo5bGA77yM5L6b56qX5Y+j5o6n5Yi25L2/55SoCiAgICAgICAgc3RvcmUuc2V0Q29ubmVjdGVkKHRydWUpCiAgICAgICAgc3RvcmUuc2V0QmFja2VuZFJlYWR5KHRydWUpCiAgICAgICAgc2V0dXBMaXN0ZW5lcnMoKQogICAgICAgIGxvYWRJbml0aWFsRGF0YSgpCiAgICAgICAgcmVzb2x2ZSgpCiAgICAgIH0pCiAgICB9IGVsc2UgewogICAgICAvLyDmtY/op4jlmajlvIDlj5HmqKHlvI8gLSDmqKHmi5/lkI7nq68KICAgICAgY29uc29sZS5sb2coJ1tCcmlkZ2VdIOW8gOWPkeaooeW8jyAtIFFXZWJDaGFubmVsIOS4jeWPr+eUqO+8jOS9v+eUqOaooeaLn+aVsOaNricpCiAgICAgIHNldFRpbWVvdXQoKCkgPT4gewogICAgICAgIHN0b3JlLnNldENvbm5lY3RlZCh0cnVlKQogICAgICAgIHN0b3JlLnNldEJhY2tlbmRSZWFkeSh0cnVlKQogICAgICAgIC8vIOaooeaLn+WIneWni+WMlgogICAgICAgIHN0b3JlLmNvbmZpZyA9IHsKICAgICAgICAgIHRoZW1lOiAnbGlnaHQnLAogICAgICAgICAga25vd2xlZGdlX2Jhc2VfcGF0aDogJ0Q6L09ic2lkaWFuIFZhdWx0L0tub3dsZWRnZSBCYXNlJywKICAgICAgICAgIGludGVydmlld3NfcGF0aDogJ0Q6L09ic2lkaWFuIFZhdWx0L0ludGVydmlld3MnLAogICAgICAgICAgcmFnX21vZGU6ICd0ZmlkZicsCiAgICAgICAgfQogICAgICAgIHN0b3JlLnZlcnNpb24gPSAnMS4wLjAnCiAgICAgICAgcmVzb2x2ZSgpCiAgICAgIH0sIDUwMCkKICAgIH0KICB9KQp9CgpmdW5jdGlvbiBzZXR1cExpc3RlbmVycygpIHsKICBpZiAoIWJhY2tlbmQpIHJldHVybgoKICAvLyBSQUcg57uT5p6c55uR5ZCsCiAgaWYgKGJhY2tlbmQucmFnX3Jlc3VsdCkgewogICAgYmFja2VuZC5yYWdfcmVzdWx0LmNvbm5lY3QoKHJlc3VsdEpzb246IHN0cmluZykgPT4gewogICAgICBjb25zdCBzdG9yZSA9IHVzZUFwcFN0b3JlKCkKICAgICAgdHJ5IHsKICAgICAgICBjb25zdCBkYXRhID0gSlNPTi5wYXJzZShyZXN1bHRKc29uKQogICAgICAgIHN0b3JlLnJhZ1Jlc3VsdC5hbnN3ZXIgPSBkYXRhLmFuc3dlciB8fCAnJwogICAgICAgIHN0b3JlLnJhZ1Jlc3VsdC5zb3VyY2VzID0gZGF0YS5zb3VyY2VzIHx8IFtdCiAgICAgICAgc3RvcmUucmFnUmVzdWx0LmNvc3QgPSBkYXRhLmNvc3QgfHwge30KICAgICAgICBzdG9yZS5yYWdMb2FkaW5nID0gZmFsc2UKICAgICAgfSBjYXRjaCAoZSkgewogICAgICAgIGNvbnNvbGUuZXJyb3IoJ0ZhaWxlZCB0byBwYXJzZSBSQUcgcmVzdWx0OicsIGUpCiAgICAgICAgc3RvcmUucmFnTG9hZGluZyA9IGZhbHNlCiAgICAgIH0KICAgIH0pCiAgfQoKICAvLyBSQUcg6ZSZ6K+v55uR5ZCsCiAgaWYgKGJhY2tlbmQucmFnX2Vycm9yKSB7CiAgICBiYWNrZW5kLnJhZ19lcnJvci5jb25uZWN0KChlcnJvck1zZzogc3RyaW5nKSA9PiB7CiAgICAgIGNvbnN0IHN0b3JlID0gdXNlQXBwU3RvcmUoKQogICAgICBzdG9yZS5yYWdFcnJvciA9IGVycm9yTXNnCiAgICAgIHN0b3JlLnJhZ0xvYWRpbmcgPSBmYWxzZQogICAgfSkKICB9CgogIC8vIOmdouivlei/m+W6puebkeWQrAogIGlmIChiYWNrZW5kLmludGVydmlld19wcm9ncmVzcykgewogICAgYmFja2VuZC5pbnRlcnZpZXdfcHJvZ3Jlc3MuY29ubmVjdCgoZXZlbnRUeXBlOiBzdHJpbmcsIGRhdGFKc29uOiBzdHJpbmcpID0+IHsKICAgICAgY29uc3Qgc3RvcmUgPSB1c2VBcHBTdG9yZSgpCiAgICAgIHRyeSB7CiAgICAgICAgY29uc3QgZGF0YSA9IEpTT04ucGFyc2UoZGF0YUpzb24pCgogICAgICAgIGlmIChldmVudFR5cGUgPT09ICdhZ2VudF9zdGF0ZScpIHsKICAgICAgICAgIHN0b3JlLmludGVydmlld1N0YXRlID0gZGF0YS5zdGF0ZQogICAgICAgICAgc3RvcmUuaW50ZXJ2aWV3QWN0aXZlID0gZGF0YS5zdGF0ZSAhPT0gJ0ZJTklTSEVEJwoKICAgICAgICAgIC8vIOa3u+WKoCBBSSDmtojmga8KICAgICAgICAgIHN0b3JlLmFkZEludGVydmlld01lc3NhZ2UoewogICAgICAgICAgICByb2xlOiAnYWknLAogICAgICAgICAgICBjb250ZW50OiBkYXRhLnJlc3BvbnNlLAogICAgICAgICAgICB0aW1lOiBuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCksCiAgICAgICAgICB9KQoKICAgICAgICAgIGlmIChkYXRhLnNjb3JlKSB7CiAgICAgICAgICAgIHN0b3JlLmludGVydmlld1Njb3JlID0gZGF0YS5zY29yZQogICAgICAgICAgfQogICAgICAgICAgaWYgKGRhdGEuY29tcGxldGlvbl9yYXRlKSB7CiAgICAgICAgICAgIHN0b3JlLmludGVydmlld0NvbXBsZXRpb25SYXRlID0gZGF0YS5jb21wbGV0aW9uX3JhdGUKICAgICAgICAgIH0KICAgICAgICB9IGVsc2UgaWYgKGV2ZW50VHlwZSA9PT0gJ21pZHdheV9zYXZlZCcpIHsKICAgICAgICAgIHN0b3JlLmludGVydmlld0FjdGl2ZSA9IGZhbHNlCiAgICAgICAgICBzdG9yZS5pbnRlcnZpZXdTdGF0ZSA9ICdGSU5JU0hFRCcKICAgICAgICAgIGlmIChkYXRhLnNjb3JlICE9PSB1bmRlZmluZWQpIHsKICAgICAgICAgICAgc3RvcmUuaW50ZXJ2aWV3U2NvcmUgPSBkYXRhLnNjb3JlCiAgICAgICAgICB9CiAgICAgICAgICBpZiAoZGF0YS5wYXJ0aWFsX3Njb3JlICE9PSB1bmRlZmluZWQpIHsKICAgICAgICAgICAgc3RvcmUuaW50ZXJ2aWV3U2NvcmUgPSBkYXRhLnBhcnRpYWxfc2NvcmUKICAgICAgICAgIH0KICAgICAgICAgIGlmIChkYXRhLmNvbXBsZXRpb25fcmF0ZSAhPT0gdW5kZWZpbmVkKSB7CiAgICAgICAgICAgIHN0b3JlLmludGVydmlld0NvbXBsZXRpb25SYXRlID0gZGF0YS5jb21wbGV0aW9uX3JhdGUKICAgICAgICAgIH0KICAgICAgICB9IGVsc2UgaWYgKGV2ZW50VHlwZSA9PT0gJ2FyY2hpdmVfZG9uZScpIHsKICAgICAgICAgIGlmIChkYXRhLm9rICYmIGRhdGEucGF0aCkgewogICAgICAgICAgICBzdG9yZS5zZXRBcmNoaXZlZFBhdGgoZGF0YS5wYXRoLCBkYXRhLmludGVydmlld3NfcGF0aCB8fCAnJykKICAgICAgICAgICAgY29uc3QgZm4gPSAoZGF0YS5maWxlbmFtZSB8fCAnJykucmVwbGFjZSgvXC5tZCQvLCAnJykgfHwgJ+mdouivleiusOW9lScKICAgICAgICAgICAgRWxOb3RpZmljYXRpb24oewogICAgICAgICAgICAgIHRpdGxlOiAn5bey5L+d5a2Y6Z2i6K+V6K6w5b2VJywKICAgICAgICAgICAgICBtZXNzYWdlOiBgJHtmbn0g5bey5b2S5qGj5Yiw77yaJHtkYXRhLnBhdGh9YCwKICAgICAgICAgICAgICB0eXBlOiAnc3VjY2VzcycsCiAgICAgICAgICAgICAgZHVyYXRpb246IDYwMDAsCiAgICAgICAgICAgIH0pCiAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBjb25zb2xlLndhcm4oJ1thcmNoaXZlX2RvbmVdIGZhaWxlZDonLCBkYXRhLmVycm9yKQogICAgICAgICAgfQogICAgICAgIH0KICAgICAgfSBjYXRjaCAoZSkgewogICAgICAgIGNvbnNvbGUuZXJyb3IoJ0ZhaWxlZCB0byBwYXJzZSBpbnRlcnZpZXcgcHJvZ3Jlc3M6JywgZSkKICAgICAgfQogICAgfSkKICB9CgogIC8vIOmdouivlemUmeivr+ebkeWQrAogIGlmIChiYWNrZW5kLmludGVydmlld19lcnJvcikgewogICAgYmFja2VuZC5pbnRlcnZpZXdfZXJyb3IuY29ubmVjdCgoZXJyb3JNc2c6IHN0cmluZykgPT4gewogICAgICBjb25zb2xlLmVycm9yKCdJbnRlcnZpZXcgZXJyb3I6JywgZXJyb3JNc2cpCiAgICB9KQogIH0KCiAgLy8g5qOA5p+l5pu05paw57uT5p6c55uR5ZCsCiAgaWYgKGJhY2tlbmQudXBkYXRlX2NoZWNrX3Jlc3VsdCkgewogICAgYmFja2VuZC51cGRhdGVfY2hlY2tfcmVzdWx0LmNvbm5lY3QoKHJlc3VsdEpzb246IHN0cmluZykgPT4gewogICAgICBjb25zb2xlLmxvZygnVXBkYXRlIGNoZWNrIHJlc3VsdDonLCByZXN1bHRKc29uKQogICAgfSkKICB9Cn0KCmZ1bmN0aW9uIGxvYWRJbml0aWFsRGF0YSgpIHsKICBpZiAoIWJhY2tlbmQpIHJldHVybgoKICBjb25zdCBzdG9yZSA9IHVzZUFwcFN0b3JlKCkKCiAgLy8g6I635Y+W54mI5pys5Y+3CiAgdHJ5IHsKICAgIGJhY2tlbmQuZ2V0X3ZlcnNpb24oKHJlc3VsdDogc3RyaW5nKSA9PiB7CiAgICAgIHN0b3JlLnZlcnNpb24gPSByZXN1bHQKICAgIH0pCiAgfSBjYXRjaCAoZSkge30KCiAgLy8g6I635Y+W6YWN572uCiAgdHJ5IHsKICAgIGJhY2tlbmQuZ2V0X2NvbmZpZygocmVzdWx0OiBzdHJpbmcpID0+IHsKICAgICAgdHJ5IHsKICAgICAgICBzdG9yZS5zZXRDb25maWcoSlNPTi5wYXJzZShyZXN1bHQpKQogICAgICB9IGNhdGNoIChlKSB7fQogICAgfSkKICB9IGNhdGNoIChlKSB7fQoKICAvLyDojrflj5bnn6Xor4blupPnu5/orqEKICB0cnkgewogICAgYmFja2VuZC5nZXRfa25vd2xlZGdlX3N0YXRzKChyZXN1bHQ6IHN0cmluZykgPT4gewogICAgICB0cnkgewogICAgICAgIE9iamVjdC5hc3NpZ24oc3RvcmUua25vd2xlZGdlU3RhdHMsIEpTT04ucGFyc2UocmVzdWx0KSkKICAgICAgfSBjYXRjaCAoZSkge30KICAgIH0pCiAgfSBjYXRjaCAoZSkge30KCiAgLy8g6I635Y+W5oiQ5pys57uf6K6hCiAgdHJ5IHsKICAgIGJhY2tlbmQuZ2V0X2Nvc3Rfc3RhdHMoKHJlc3VsdDogc3RyaW5nKSA9PiB7CiAgICAgIHRyeSB7CiAgICAgICAgT2JqZWN0LmFzc2lnbihzdG9yZS5jb3N0U3RhdHMsIEpTT04ucGFyc2UocmVzdWx0KSkKICAgICAgfSBjYXRjaCAoZSkge30KICAgIH0pCiAgfSBjYXRjaCAoZSkge30KfQoKLyoqCiAqIOaJp+ihjCBSQUcg5p+l6K+iCiAqLwpleHBvcnQgZnVuY3Rpb24gcmFnUXVlcnkocXVlcnk6IHN0cmluZykgewogIGNvbnN0IHN0b3JlID0gdXNlQXBwU3RvcmUoKQogIHN0b3JlLnJhZ0xvYWRpbmcgPSB0cnVlCiAgc3RvcmUucmFnRXJyb3IgPSAnJwoKICBpZiAoYmFja2VuZCkgewogICAgYmFja2VuZC5yYWdfcXVlcnkocXVlcnkpCiAgfSBlbHNlIHsKICAgIC8vIOW8gOWPkeaooeW8j+aooeaLnwogICAgc2V0VGltZW91dCgoKSA9PiB7CiAgICAgIHN0b3JlLnJhZ1Jlc3VsdC5hbnN3ZXIgPSBg6L+Z5piv5a+5IiR7cXVlcnl9IueahOaooeaLn+WbnuetlOOAguWcqOahjOmdoueOr+Wig+S4re+8jOi/memHjOS8muaYvuekuuWfuuS6juefpeivhuW6k+eahFJBR+WinuW8uuWbnuetlOOAgmAKICAgICAgc3RvcmUucmFnUmVzdWx0LnNvdXJjZXMgPSBbCiAgICAgICAgeyBkb2NfaWQ6ICdQeXRob24vMDAxLm1kJywgc2NvcmU6IDAuODUsIHByZXZpZXc6ICdQeXRob27oo4XppbDlmajnm7jlhbMuLi4nIH0sCiAgICAgICAgeyBkb2NfaWQ6ICdLbm93bGVkZ2UgQmFzZS9ub3Rlcy5tZCcsIHNjb3JlOiAwLjcyLCBwcmV2aWV3OiAn55+l6K+G56yU6K6w5YaF5a65Li4uJyB9LAogICAgICBdCiAgICAgIHN0b3JlLnJhZ0xvYWRpbmcgPSBmYWxzZQogICAgfSwgMTAwMCkKICB9Cn0KCi8qKgogKiDlkK/liqjpnaLor5UKICovCmV4cG9ydCBmdW5jdGlvbiBzdGFydEludGVydmlldyhjb25maWc6IG9iamVjdCkgewogIGlmIChiYWNrZW5kKSB7CiAgICBiYWNrZW5kLnN0YXJ0X2ludGVydmlldyhKU09OLnN0cmluZ2lmeShjb25maWcpKQogIH0KfQoKLyoqCiAqIOaPkOS6pOWbnuetlAogKi8KZXhwb3J0IGZ1bmN0aW9uIHN1Ym1pdEFuc3dlcihhbnN3ZXI6IHN0cmluZykgewogIGNvbnN0IHN0b3JlID0gdXNlQXBwU3RvcmUoKQogIC8vIOa3u+WKoOeUqOaIt+a2iOaBrwogIHN0b3JlLmFkZEludGVydmlld01lc3NhZ2UoewogICAgcm9sZTogJ3VzZXInLAogICAgY29udGVudDogYW5zd2VyLAogICAgdGltZTogbmV3IERhdGUoKS50b0lTT1N0cmluZygpLAogIH0pCgogIGlmIChiYWNrZW5kKSB7CiAgICBiYWNrZW5kLnN1Ym1pdF9hbnN3ZXIoYW5zd2VyKQogIH0KfQoKLyoqCiAqIOS4remAlOS/neWtmOW5tumAgOWHugogKi8KZXhwb3J0IGZ1bmN0aW9uIHNhdmVNaWR3YXkoKSB7CiAgaWYgKGJhY2tlbmQpIHsKICAgIGJhY2tlbmQuc2F2ZV9taWR3YXkoKQogIH0KfQoKLyoqCiAqIOaUvuW8g+W9k+WJjemdouivle+8jOebtOaOpemAgOWHuu+8iOS4jeS/neWtmO+8iQogKi8KZXhwb3J0IGZ1bmN0aW9uIGRpc2NhcmRJbnRlcnZpZXcoKSB7CiAgY29uc3QgYmUgPSBiYWNrZW5kIHx8ICh3aW5kb3cgYXMgYW55KS5iYWNrZW5kT2JqCiAgaWYgKGJlICYmIGJlLmRpc2NhcmRfaW50ZXJ2aWV3KSB7CiAgICBiZS5kaXNjYXJkX2ludGVydmlldygpCiAgfQp9CgovKioKICog5b2S5qGj6Z2i6K+V57uT5p6cCiAqLwpleHBvcnQgZnVuY3Rpb24gYXJjaGl2ZUludGVydmlldyhzZXNzaW9uRGF0YTogYW55LCBzY29yZTogbnVtYmVyLCBjb21wbGV0aW9uUmF0ZTogbnVtYmVyLCB0cmFuc2NyaXB0OiBzdHJpbmcpIHsKICBpZiAoYmFja2VuZCkgewogICAgYmFja2VuZC5hcmNoaXZlX2ludGVydmlldyhKU09OLnN0cmluZ2lmeSh7CiAgICAgIHNlc3Npb246IHNlc3Npb25EYXRhLAogICAgICBzY29yZSwKICAgICAgY29tcGxldGlvbl9yYXRlOiBjb21wbGV0aW9uUmF0ZSwKICAgICAgdHJhbnNjcmlwdCwKICAgIH0pKQogIH0KfQoKLyoqCiAqIOiOt+WPluWNleadoemdouivleiusOW9leivpuaDhe+8iG1hcmtkb3duIOWFqOaWh++8iQogKi8KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIGdldEludGVydmlld0RldGFpbChmaWxlbmFtZTogc3RyaW5nKTogUHJvbWlzZTx7IG9rOiBib29sZWFuOyBjb250ZW50Pzogc3RyaW5nOyBmaWxlbmFtZT86IHN0cmluZzsgZXJyb3I/OiBzdHJpbmcgfT4gewogIGlmICghYmFja2VuZCkgewogICAgcmV0dXJuIHsgb2s6IGZhbHNlLCBlcnJvcjogJ+WQjuerr+acqui/nuaOpScgfQogIH0KICB0cnkgewogICAgY29uc3QgcmVzdWx0ID0gYXdhaXQgY2FsbFN5bmMoJ2dldF9pbnRlcnZpZXdfZGV0YWlsJywgZmlsZW5hbWUpCiAgICBpZiAocmVzdWx0ICYmIHR5cGVvZiByZXN1bHQgPT09ICdvYmplY3QnKSByZXR1cm4gcmVzdWx0CiAgICByZXR1cm4geyBvazogZmFsc2UsIGVycm9yOiAn5ZON5bqU5qC85byP5byC5bi4JyB9CiAgfSBjYXRjaCAoZTogYW55KSB7CiAgICByZXR1cm4geyBvazogZmFsc2UsIGVycm9yOiBlPy5tZXNzYWdlIHx8ICfor7vlj5blpLHotKUnIH0KICB9Cn0KCi8qKgogKiDliKDpmaTpnaLor5XorrDlvZXvvIjlkIzmraXliKDpmaQgbWQg5rqQ5paH5Lu2ICsg5ZCM5q2l55Sf5oiQ55qEIGh0bWwvcGRmL2RvY3gg5a+85Ye65paH5Lu277yJCiAqLwpleHBvcnQgYXN5bmMgZnVuY3Rpb24gZGVsZXRlSW50ZXJ2aWV3KGZpbGVuYW1lOiBzdHJpbmcpOiBQcm9taXNlPHsgb2s6IGJvb2xlYW47IGRlbGV0ZWQ/OiBzdHJpbmdbXTsgZXJyb3I/OiBzdHJpbmcgfT4gewogIGlmICghYmFja2VuZCkgewogICAgcmV0dXJuIHsgb2s6IGZhbHNlLCBlcnJvcjogJ+WQjuerr+acqui/nuaOpScgfQogIH0KICB0cnkgewogICAgY29uc3QgcmVzdWx0ID0gYXdhaXQgY2FsbFN5bmMoJ2RlbGV0ZV9pbnRlcnZpZXcnLCBmaWxlbmFtZSkKICAgIGlmIChyZXN1bHQgJiYgdHlwZW9mIHJlc3VsdCA9PT0gJ29iamVjdCcpIHJldHVybiByZXN1bHQKICAgIHJldHVybiB7IG9rOiBmYWxzZSwgZXJyb3I6ICflk43lupTmoLzlvI/lvILluLgnIH0KICB9IGNhdGNoIChlOiBhbnkpIHsKICAgIHJldHVybiB7IG9rOiBmYWxzZSwgZXJyb3I6IGU/Lm1lc3NhZ2UgfHwgJ+WIoOmZpOWksei0pScgfQogIH0KfQoKLyoqCiAqIOWwhumdouivleiusOW9leWvvOWHuuS4uuaMh+WumuagvOW8jwogKiBAcGFyYW0gZm10ICdtZCcgfCAnaHRtbCcgfCAncGRmJyB8ICdkb2N4JwogKi8KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIGV4cG9ydEludGVydmlldygKICBmaWxlbmFtZTogc3RyaW5nLAogIGZtdDogJ21kJyB8ICdodG1sJyB8ICdwZGYnIHwgJ2RvY3gnCik6IFByb21pc2U8eyBvazogYm9vbGVhbjsgcGF0aD86IHN0cmluZzsgZmlsZW5hbWU/OiBzdHJpbmc7IGVycm9yPzogc3RyaW5nIH0+IHsKICBpZiAoIWJhY2tlbmQpIHsKICAgIHJldHVybiB7IG9rOiBmYWxzZSwgZXJyb3I6ICflkI7nq6/mnKrov57mjqUnIH0KICB9CiAgdHJ5IHsKICAgIGNvbnN0IHJlc3VsdCA9IGF3YWl0IGNhbGxTeW5jKCdleHBvcnRfaW50ZXJ2aWV3JywgZmlsZW5hbWUsIGZtdCkKICAgIGlmIChyZXN1bHQgJiYgdHlwZW9mIHJlc3VsdCA9PT0gJ29iamVjdCcpIHJldHVybiByZXN1bHQKICAgIHJldHVybiB7IG9rOiBmYWxzZSwgZXJyb3I6ICflk43lupTmoLzlvI/lvILluLgnIH0KICB9IGNhdGNoIChlOiBhbnkpIHsKICAgIHJldHVybiB7IG9rOiBmYWxzZSwgZXJyb3I6IGU/Lm1lc3NhZ2UgfHwgJ+WvvOWHuuWksei0pScgfQogIH0KfQoKLyoqCiAqIOezu+e7n+aWh+S7tuWPpuWtmOS4uuWvueivneahhu+8iOWwhuWQjuWPsOWvvOWHuueahOS4tOaXtuaWh+S7tuWkjeWItuWIsOeUqOaIt+aMh+WumuS9jee9ru+8iQogKi8KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIHNhdmVGaWxlRGlhbG9nKAogIHNvdXJjZVBhdGg6IHN0cmluZywKICBzdWdnZXN0ZWROYW1lOiBzdHJpbmcKKTogUHJvbWlzZTx7IG9rOiBib29sZWFuOyBzYXZlZF9wYXRoPzogc3RyaW5nOyBjYW5jZWxsZWQ/OiBib29sZWFuOyBlcnJvcj86IHN0cmluZyB9PiB7CiAgaWYgKCFiYWNrZW5kKSB7CiAgICByZXR1cm4geyBvazogZmFsc2UsIGVycm9yOiAn5ZCO56uv5pyq6L+e5o6lJyB9CiAgfQogIHRyeSB7CiAgICBjb25zdCByZXN1bHQgPSBhd2FpdCBjYWxsU3luYygnc2F2ZV9maWxlX2RpYWxvZycsIHNvdXJjZVBhdGgsIHN1Z2dlc3RlZE5hbWUpCiAgICBpZiAocmVzdWx0ICYmIHR5cGVvZiByZXN1bHQgPT09ICdvYmplY3QnKSByZXR1cm4gcmVzdWx0CiAgICByZXR1cm4geyBvazogZmFsc2UsIGVycm9yOiAn5ZON5bqU5qC85byP5byC5bi4JyB9CiAgfSBjYXRjaCAoZTogYW55KSB7CiAgICByZXR1cm4geyBvazogZmFsc2UsIGVycm9yOiBlPy5tZXNzYWdlIHx8ICfkv53lrZjlpLHotKUnIH0KICB9Cn0KCi8qKgogKiDlvLnlh7rns7vnu5/nm67lvZXpgInmi6nlr7nor53moYbvvIjorr7nva7pobXpgInmi6nlrZjmoaPot6/lvoTkvb/nlKjvvIkKICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBzZWxlY3REaXJlY3RvcnkoY3VycmVudFBhdGg6IHN0cmluZyk6IFByb21pc2U8ewogIG9rOiBib29sZWFuCiAgcGF0aD86IHN0cmluZwogIGNhbmNlbGxlZD86IGJvb2xlYW4KICBlcnJvcj86IHN0cmluZwp9PiB7CiAgaWYgKCFiYWNrZW5kKSB7CiAgICByZXR1cm4geyBvazogZmFsc2UsIGVycm9yOiAn5ZCO56uv5pyq6L+e5o6lJyB9CiAgfQogIHRyeSB7CiAgICBjb25zdCByZXN1bHQgPSBhd2FpdCBjYWxsU3luYygnc2VsZWN0X2RpcmVjdG9yeScsIGN1cnJlbnRQYXRoKQogICAgaWYgKHJlc3VsdCAmJiB0eXBlb2YgcmVzdWx0ID09PSAnb2JqZWN0JykgcmV0dXJuIHJlc3VsdAogICAgcmV0dXJuIHsgb2s6IGZhbHNlLCBlcnJvcjogJ+WTjeW6lOagvOW8j+W8guW4uCcgfQogIH0gY2F0Y2ggKGU6IGFueSkgewogICAgcmV0dXJuIHsgb2s6IGZhbHNlLCBlcnJvcjogZT8ubWVzc2FnZSB8fCAn6YCJ5oup55uu5b2V5aSx6LSlJyB9CiAgfQp9CgovKioKICog55So57O757uf6buY6K6k5bqU55So5omT5byA5paH5Lu25oiW55uu5b2V77yIV2luZG93cyDkuIvnm67lvZXnlKggZXhwbG9yZXIgLyDmlofku7bnlKggZXhwbG9yZXIgL3NlbGVjdO+8iQogKi8KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIG9wZW5QYXRoKHBhdGg6IHN0cmluZyk6IFByb21pc2U8eyBvazogYm9vbGVhbjsgZXJyb3I/OiBzdHJpbmcgfT4gewogIGlmICghYmFja2VuZCkgewogICAgcmV0dXJuIHsgb2s6IGZhbHNlLCBlcnJvcjogJ+WQjuerr+acqui/nuaOpScgfQogIH0KICB0cnkgewogICAgY29uc3QgcmVzdWx0ID0gYXdhaXQgY2FsbFN5bmMoJ29wZW5fcGF0aCcsIHBhdGgpCiAgICBpZiAocmVzdWx0ICYmIHR5cGVvZiByZXN1bHQgPT09ICdvYmplY3QnKSByZXR1cm4gcmVzdWx0CiAgICByZXR1cm4geyBvazogZmFsc2UsIGVycm9yOiAn5ZON5bqU5qC85byP5byC5bi4JyB9CiAgfSBjYXRjaCAoZTogYW55KSB7CiAgICByZXR1cm4geyBvazogZmFsc2UsIGVycm9yOiBlPy5tZXNzYWdlIHx8ICfmiZPlvIDlpLHotKUnIH0KICB9Cn0KCi8qKgogKiDmm7TmlrDphY3nva4KICovCmV4cG9ydCBmdW5jdGlvbiB1cGRhdGVDb25maWcodXBkYXRlczogb2JqZWN0KSB7CiAgaWYgKGJhY2tlbmQpIHsKICAgIGJhY2tlbmQudXBkYXRlX2NvbmZpZyhKU09OLnN0cmluZ2lmeSh1cGRhdGVzKSkKICB9Cn0KCi8qKgogKiDmo4Dmn6Xmm7TmlrAKICovCmV4cG9ydCBmdW5jdGlvbiBjaGVja1VwZGF0ZSgpIHsKICBpZiAoYmFja2VuZCkgewogICAgYmFja2VuZC5jaGVja191cGRhdGUoKQogIH0KICByZXR1cm4gbmV3IFByb21pc2UoKHJlc29sdmUpID0+IHsKICAgIHNldFRpbWVvdXQoKCkgPT4gewogICAgICByZXNvbHZlKHsgaGFzX3VwZGF0ZTogZmFsc2UsIGN1cnJlbnQ6ICcxLjAuMCcgfSkKICAgIH0sIDIwMDApCiAgfSkKfQoKLyoqCiAqIOWcqOezu+e7n+a1j+iniOWZqOS4reaJk+W8gCBVUkwKICovCmV4cG9ydCBmdW5jdGlvbiBvcGVuVXJsKHVybDogc3RyaW5nKTogdm9pZCB7CiAgY29uc3QgYmUgPSBiYWNrZW5kIHx8ICh3aW5kb3cgYXMgYW55KS5iYWNrZW5kT2JqCiAgaWYgKCFiZSB8fCAhYmUub3Blbl91cmwpIHJldHVybgogIHRyeSB7CiAgICBiZS5vcGVuX3VybCh1cmwpCiAgfSBjYXRjaCAoZSkgewogICAgY29uc29sZS5lcnJvcignb3BlblVybCBmYWlsZWQ6JywgZSkKICB9Cn0KCi8qKgogKiDosIPnlKjlkI7nq6/lkIzmraXmlrnms5UKICovCmV4cG9ydCBmdW5jdGlvbiBjYWxsU3luYyhtZXRob2Q6IHN0cmluZywgLi4uYXJnczogYW55W10pOiBQcm9taXNlPGFueT4gewogIHJldHVybiBuZXcgUHJvbWlzZSgocmVzb2x2ZSwgcmVqZWN0KSA9PiB7CiAgICBpZiAoIWJhY2tlbmQpIHsKICAgICAgcmVqZWN0KG5ldyBFcnJvcignQmFja2VuZCBub3QgY29ubmVjdGVkJykpCiAgICAgIHJldHVybgogICAgfQogICAgdHJ5IHsKICAgICAgY29uc3QgY2FsbGJhY2sgPSAocmVzdWx0OiBzdHJpbmcpID0+IHsKICAgICAgICB0cnkgewogICAgICAgICAgcmVzb2x2ZShKU09OLnBhcnNlKHJlc3VsdCkpCiAgICAgICAgfSBjYXRjaCB7CiAgICAgICAgICByZXNvbHZlKHJlc3VsdCkKICAgICAgICB9CiAgICAgIH0KICAgICAgOyhiYWNrZW5kIGFzIGFueSlbbWV0aG9kXSguLi5hcmdzLCBjYWxsYmFjaykKICAgIH0gY2F0Y2ggKGUpIHsKICAgICAgcmVqZWN0KGUpCiAgICB9CiAgfSkKfQo=
+/**
+ * QWebChannel 桥接工具
+ *
+ * 封装与 Python 后端的 QWebChannel 通信。
+ * 在桌面环境中通过 QWebChannel 通信；在浏览器开发环境中用模拟数据。
+ */
+
+import { useAppStore } from '@/stores'
+import { ElNotification } from 'element-plus'
+
+let backend: any = null
+let initialized = false
+
+/**
+ * 初始化后端连接
+ */
+export function initBackend(): Promise<void> {
+  return new Promise((resolve) => {
+    const store = useAppStore()
+
+    // 检查是否在 QWebEngine 环境中
+    if (typeof (window as any).QWebChannel !== 'undefined' && (window as any).qt) {
+      new (window as any).QWebChannel((window as any).qt.webChannelTransport, (channel: any) => {
+        backend = channel.objects.backend
+        ;(window as any).backendObj = backend  // 暴露给全局，供窗口控制使用
+        store.setConnected(true)
+        store.setBackendReady(true)
+        setupListeners()
+        loadInitialData()
+        resolve()
+      })
+    } else {
+      // 浏览器开发模式 - 模拟后端
+      console.log('[Bridge] 开发模式 - QWebChannel 不可用，使用模拟数据')
+      setTimeout(() => {
+        store.setConnected(true)
+        store.setBackendReady(true)
+        // 模拟初始化
+        store.config = {
+          theme: 'light',
+          knowledge_base_path: 'D:/Obsidian Vault/Knowledge Base',
+          interviews_path: 'D:/Obsidian Vault/Interviews',
+          rag_mode: 'tfidf',
+        }
+        store.version = '1.0.0'
+        resolve()
+      }, 500)
+    }
+  })
+}
+
+function setupListeners() {
+  if (!backend) return
+
+  // RAG 结果监听
+  if (backend.rag_result) {
+    backend.rag_result.connect((resultJson: string) => {
+      const store = useAppStore()
+      try {
+        const data = JSON.parse(resultJson)
+        store.ragResult.answer = data.answer || ''
+        store.ragResult.sources = data.sources || []
+        store.ragResult.cost = data.cost || {}
+        store.ragLoading = false
+      } catch (e) {
+        console.error('Failed to parse RAG result:', e)
+        store.ragLoading = false
+      }
+    })
+  }
+
+  // RAG 错误监听
+  if (backend.rag_error) {
+    backend.rag_error.connect((errorMsg: string) => {
+      const store = useAppStore()
+      store.ragError = errorMsg
+      store.ragLoading = false
+    })
+  }
+
+  // 面试进度监听
+  if (backend.interview_progress) {
+    backend.interview_progress.connect((eventType: string, dataJson: string) => {
+      const store = useAppStore()
+      try {
+        const data = JSON.parse(dataJson)
+
+        if (eventType === 'agent_state') {
+          store.interviewState = data.state
+          store.interviewActive = data.state !== 'FINISHED'
+
+          // 添加 AI 消息
+          store.addInterviewMessage({
+            role: 'ai',
+            content: data.response,
+            time: new Date().toISOString(),
+          })
+
+          if (data.score) {
+            store.interviewScore = data.score
+          }
+          if (data.completion_rate) {
+            store.interviewCompletionRate = data.completion_rate
+          }
+        } else if (eventType === 'midway_saved') {
+          store.interviewActive = false
+          store.interviewState = 'FINISHED'
+          if (data.score !== undefined) {
+            store.interviewScore = data.score
+          }
+          if (data.partial_score !== undefined) {
+            store.interviewScore = data.partial_score
+          }
+          if (data.completion_rate !== undefined) {
+            store.interviewCompletionRate = data.completion_rate
+          }
+        } else if (eventType === 'archive_done') {
+          if (data.ok && data.path) {
+            store.setArchivedPath(data.path, data.interviews_path || '')
+            const fn = (data.filename || '').replace(/\.md$/, '') || '面试记录'
+            ElNotification({
+              title: '已保存面试记录',
+              message: `${fn} 已归档到：${data.path}`,
+              type: 'success',
+              duration: 6000,
+            })
+          } else {
+            console.warn('[archive_done] failed:', data.error)
+          }
+        }
+      } catch (e) {
+        console.error('Failed to parse interview progress:', e)
+      }
+    })
+  }
+
+  // 面试错误监听
+  if (backend.interview_error) {
+    backend.interview_error.connect((errorMsg: string) => {
+      console.error('Interview error:', errorMsg)
+    })
+  }
+
+  // 检查更新结果监听
+  if (backend.update_check_result) {
+    backend.update_check_result.connect((resultJson: string) => {
+      console.log('Update check result:', resultJson)
+    })
+  }
+}
+
+function loadInitialData() {
+  if (!backend) return
+
+  const store = useAppStore()
+
+  // 获取版本号
+  try {
+    backend.get_version((result: string) => {
+      store.version = result
+    })
+  } catch (e) {}
+
+  // 获取配置
+  try {
+    backend.get_config((result: string) => {
+      try {
+        store.setConfig(JSON.parse(result))
+      } catch (e) {}
+    })
+  } catch (e) {}
+
+  // 获取知识库统计
+  try {
+    backend.get_knowledge_stats((result: string) => {
+      try {
+        Object.assign(store.knowledgeStats, JSON.parse(result))
+      } catch (e) {}
+    })
+  } catch (e) {}
+
+  // 获取成本统计
+  try {
+    backend.get_cost_stats((result: string) => {
+      try {
+        Object.assign(store.costStats, JSON.parse(result))
+      } catch (e) {}
+    })
+  } catch (e) {}
+}
+
+/**
+ * 执行 RAG 查询
+ */
+export function ragQuery(query: string) {
+  const store = useAppStore()
+  store.ragLoading = true
+  store.ragError = ''
+
+  if (backend) {
+    backend.rag_query(query)
+  } else {
+    // 开发模式模拟
+    setTimeout(() => {
+      store.ragResult.answer = `这是对"${query}"的模拟回答。在桌面环境中，这里会显示基于知识库的RAG增强回答。`
+      store.ragResult.sources = [
+        { doc_id: 'Python/001.md', score: 0.85, preview: 'Python装饰器相关...' },
+        { doc_id: 'Knowledge Base/notes.md', score: 0.72, preview: '知识笔记内容...' },
+      ]
+      store.ragLoading = false
+    }, 1000)
+  }
+}
+
+/**
+ * 启动面试
+ */
+export function startInterview(config: object) {
+  if (backend) {
+    backend.start_interview(JSON.stringify(config))
+  }
+}
+
+/**
+ * 提交回答
+ */
+export function submitAnswer(answer: string) {
+  const store = useAppStore()
+  // 添加用户消息
+  store.addInterviewMessage({
+    role: 'user',
+    content: answer,
+    time: new Date().toISOString(),
+  })
+
+  if (backend) {
+    backend.submit_answer(answer)
+  }
+}
+
+/**
+ * 中途保存并退出
+ */
+export function saveMidway() {
+  if (backend) {
+    backend.save_midway()
+  }
+}
+
+/**
+ * 放弃当前面试，直接退出（不保存）
+ */
+export function discardInterview() {
+  const be = backend || (window as any).backendObj
+  if (be && be.discard_interview) {
+    be.discard_interview()
+  }
+}
+
+/**
+ * 归档面试结果
+ */
+export function archiveInterview(sessionData: any, score: number, completionRate: number, transcript: string) {
+  if (backend) {
+    backend.archive_interview(JSON.stringify({
+      session: sessionData,
+      score,
+      completion_rate: completionRate,
+      transcript,
+    }))
+  }
+}
+
+/**
+ * 获取单条面试记录详情（markdown 全文）
+ */
+export async function getInterviewDetail(filename: string): Promise<{ ok: boolean; content?: string; filename?: string; error?: string }> {
+  if (!backend) {
+    return { ok: false, error: '后端未连接' }
+  }
+  try {
+    const result = await callSync('get_interview_detail', filename)
+    if (result && typeof result === 'object') return result
+    return { ok: false, error: '响应格式异常' }
+  } catch (e: any) {
+    return { ok: false, error: e?.message || '读取失败' }
+  }
+}
+
+/**
+ * 删除面试记录（同步删除 md 源文件 + 同步生成的 html/pdf/docx 导出文件）
+ */
+export async function deleteInterview(filename: string): Promise<{ ok: boolean; deleted?: string[]; error?: string }> {
+  if (!backend) {
+    return { ok: false, error: '后端未连接' }
+  }
+  try {
+    const result = await callSync('delete_interview', filename)
+    if (result && typeof result === 'object') return result
+    return { ok: false, error: '响应格式异常' }
+  } catch (e: any) {
+    return { ok: false, error: e?.message || '删除失败' }
+  }
+}
+
+/**
+ * 将面试记录导出为指定格式
+ * @param fmt 'md' | 'html' | 'pdf' | 'docx'
+ */
+export async function exportInterview(
+  filename: string,
+  fmt: 'md' | 'html' | 'pdf' | 'docx'
+): Promise<{ ok: boolean; path?: string; filename?: string; error?: string }> {
+  if (!backend) {
+    return { ok: false, error: '后端未连接' }
+  }
+  try {
+    const result = await callSync('export_interview', filename, fmt)
+    if (result && typeof result === 'object') return result
+    return { ok: false, error: '响应格式异常' }
+  } catch (e: any) {
+    return { ok: false, error: e?.message || '导出失败' }
+  }
+}
+
+/**
+ * 系统文件另存为对话框（将后台导出的临时文件复制到用户指定位置）
+ */
+export async function saveFileDialog(
+  sourcePath: string,
+  suggestedName: string
+): Promise<{ ok: boolean; saved_path?: string; cancelled?: boolean; error?: string }> {
+  if (!backend) {
+    return { ok: false, error: '后端未连接' }
+  }
+  try {
+    const result = await callSync('save_file_dialog', sourcePath, suggestedName)
+    if (result && typeof result === 'object') return result
+    return { ok: false, error: '响应格式异常' }
+  } catch (e: any) {
+    return { ok: false, error: e?.message || '保存失败' }
+  }
+}
+
+/**
+ * 弹出系统目录选择对话框（设置页选择存档路径使用）
+ */
+export async function selectDirectory(currentPath: string): Promise<{
+  ok: boolean
+  path?: string
+  cancelled?: boolean
+  error?: string
+}> {
+  if (!backend) {
+    return { ok: false, error: '后端未连接' }
+  }
+  try {
+    const result = await callSync('select_directory', currentPath)
+    if (result && typeof result === 'object') return result
+    return { ok: false, error: '响应格式异常' }
+  } catch (e: any) {
+    return { ok: false, error: e?.message || '选择目录失败' }
+  }
+}
+
+/**
+ * 用系统默认应用打开文件或目录（Windows 下目录用 explorer / 文件用 explorer /select）
+ */
+export async function openPath(path: string): Promise<{ ok: boolean; error?: string }> {
+  if (!backend) {
+    return { ok: false, error: '后端未连接' }
+  }
+  try {
+    const result = await callSync('open_path', path)
+    if (result && typeof result === 'object') return result
+    return { ok: false, error: '响应格式异常' }
+  } catch (e: any) {
+    return { ok: false, error: e?.message || '打开失败' }
+  }
+}
+
+/**
+ * 更新配置
+ */
+export function updateConfig(updates: object) {
+  if (backend) {
+    backend.update_config(JSON.stringify(updates))
+  }
+}
+
+/**
+ * 检查更新
+ */
+export function checkUpdate() {
+  if (backend) {
+    backend.check_update()
+  }
+  return new Promise((resolve) => {
+    setTimeout(() => {
+      resolve({ has_update: false, current: '1.0.0' })
+    }, 2000)
+  })
+}
+
+/**
+ * 在系统浏览器中打开 URL
+ */
+export function openUrl(url: string): void {
+  const be = backend || (window as any).backendObj
+  if (!be || !be.open_url) return
+  try {
+    be.open_url(url)
+  } catch (e) {
+    console.error('openUrl failed:', e)
+  }
+}
+
+/**
+ * 调用后端同步方法
+ */
+export function callSync(method: string, ...args: any[]): Promise<any> {
+  return new Promise((resolve, reject) => {
+    if (!backend) {
+      reject(new Error('Backend not connected'))
+      return
+    }
+    try {
+      const callback = (result: string) => {
+        try {
+          resolve(JSON.parse(result))
+        } catch {
+          resolve(result)
+        }
+      }
+      ;(backend as any)[method](...args, callback)
+    } catch (e) {
+      reject(e)
+    }
+  })
+}

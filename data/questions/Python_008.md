@@ -1,1 +1,58 @@
-LS0tCmNhdGVnb3J5OiBQeXRob24KdGFnczogW2FyZ3MsIGt3YXJncywg5Ye95pWw5Y+C5pWwXQpkaWZmaWN1bHR5OiDkuK0KLS0tCgojIyAqYXJnc+WSjCoqa3dhcmdz55qE5L2c55So5piv5LuA5LmI77yf5Zyo5LuA5LmI5Zy65pmv5LiL5L2/55So77yfCgrlnKhQeXRob27lh73mlbDlrprkuYnkuK3nu4/luLjnnIvliLAgYCphcmdzYCDlkowgYCoqa3dhcmdzYCDlj4LmlbDjgILor7fop6Pph4rlroPku6znmoTkvZznlKjjgIHljLrliKvku6Xlj4rlnKjlrp7pmYXlvIDlj5HkuK3nmoTlupTnlKjlnLrmma/vvIzlubbor7TmmI4gUHl0aG9uIDMg5Lit5YWz6ZSu5a2X5LuF5Y+C5pWw5ZKM5L2N572u5LuF5Y+C5pWw55qE55So5rOV44CCCgojIyMg5Y+C6ICD562U5qGICgpgKmFyZ3NgIOWSjCBgKiprd2FyZ3NgIOaYr1B5dGhvbuS4reWkhOeQhuWPr+WPmOWPguaVsOeahOacuuWItu+8jOWFgeiuuOWHveaVsOaOpeWPl+S7u+aEj+aVsOmHj+eahOS9jee9ruWPguaVsOWSjOWFs+mUruWtl+WPguaVsOOAggoKYCphcmdzYCDnlKjkuo7mlLbpm4blpJrkvZnnmoTkvY3nva7lj4LmlbDvvIzlsIblhbbmiZPljIXmiJDkuIDkuKrlhYPnu4TjgIJgYXJnc2Ag5piv57qm5a6a5L+X5oiQ55qE5ZCN56ew77yM5a6e6ZmF5Y+v5Lul5piv5Lu75L2V5ZCI5rOV5qCH6K+G56ym77yM5pif5Y+3IGAqYCDmiY3mmK/lhbPplK7jgIJgKiprd2FyZ3NgIOeUqOS6juaUtumbhuWkmuS9meeahOWFs+mUruWtl+WPguaVsO+8jOWwhuWFtuaJk+WMheaIkOS4gOS4quWtl+WFuOOAguS4pOiAheWQjOaXtuS9v+eUqOaXtu+8jGAqYXJnc2Ag5b+F6aG75ZyoIGAqKmt3YXJnc2Ag5LmL5YmN44CCCgpgYGBweXRob24KZGVmIGZ1bmMoKmFyZ3MsICoqa3dhcmdzKToKICAgIHByaW50KGYi5L2N572u5Y+C5pWwOiB7YXJnc30iKSAgICAgICMg5YWD57uECiAgICBwcmludChmIuWFs+mUruWtl+WPguaVsDoge2t3YXJnc30iKSAgICMg5a2X5YW4CgpmdW5jKDEsIDIsIDMsIG5hbWU9IkFsaWNlIiwgYWdlPTMwKQojIOS9jee9ruWPguaVsDogKDEsIDIsIDMpCiMg5YWz6ZSu5a2X5Y+C5pWwOiB7J25hbWUnOiAnQWxpY2UnLCAnYWdlJzogMzB9CmBgYAoK5Zyo5Ye95pWw6LCD55So5pe277yMYCpgIOWSjCBgKipgIOS5n+acieWvueW6lOeahOino+WMheS9nOeUqOOAgmAqYCDlj6/ku6XlsIbliJfooajmiJblhYPnu4Top6PljIXkuLrkvY3nva7lj4LmlbDvvIxgKipgIOWPr+S7peWwhuWtl+WFuOino+WMheS4uuWFs+mUruWtl+WPguaVsOOAggoK5bi46KeB55qE5L2/55So5Zy65pmv5YyF5ous77ya56ys5LiA77yM57yW5YaZ6YCa55So6KOF6aWw5Zmo5pe277yM6KOF6aWw5Zmo55qE5YyF6KOF5Ye95pWw6ZyA6KaB6YCP5Lyg5Lu75oSP5Y+C5pWw57uZ6KKr6KOF6aWw5Ye95pWw44CC56ys5LqM77yM57yW5YaZ54G15rS755qEQVBJ5o6l5Y+j5oiW5bel5Y6C5Ye95pWw77yM5YWB6K645o6l5Y+X5Lu75oSP5Y+C5pWw5bm25Lyg6YCS57uZ5bqV5bGC5a6e546w44CC56ys5LiJ77yM5a6e546w5Ye95pWw57un5om/5oiW5Luj55CG5qih5byP5pe277yM5a2Q5Ye95pWw5bCG5Y+C5pWw6YCP5Lyg57uZ54i25Ye95pWw44CCCgpgYGBweXRob24KZGVmIGxvZyhmdW5jKToKICAgIGRlZiB3cmFwcGVyKCphcmdzLCAqKmt3YXJncyk6CiAgICAgICAgcHJpbnQoZiLosIPnlKgge2Z1bmMuX19uYW1lX199IikKICAgICAgICByZXR1cm4gZnVuYygqYXJncywgKiprd2FyZ3MpCiAgICByZXR1cm4gd3JhcHBlcgpgYGAKClB5dGhvbiAz6L+Y5byV5YWl5LqG5L2N572u5LuF5Y+C5pWw5ZKM5YWz6ZSu5a2X5LuF5Y+C5pWw55qE6K+t5rOV44CC5L2N572u5LuF5Y+C5pWw5L2/55SoIGAvYCDliIbpmpTvvIzlnKggYC9gIOS5i+WJjeeahOWPguaVsOWPquiDvemAmui/h+S9jee9ruS8oOmAku+8m+WFs+mUruWtl+S7heWPguaVsOS9v+eUqCBgKmAg5YiG6ZqU77yM5ZyoIGAqYCDkuYvlkI7nmoTlj4LmlbDlj6rog73pgJrov4flhbPplK7lrZfkvKDpgJLjgIIKCmBgYHB5dGhvbgojIGEsIGIg5Li65L2N572u5LuF5Y+C5pWwLCBjLCBkIOS4uuWFs+mUruWtl+S7heWPguaVsApkZWYgZnVuYyhhLCBiLCAvLCBjLCBkKToKICAgIHBhc3MKCmRlZiBmdW5jMihhLCBiLCAqLCBjLCBkKToKICAgIHBhc3MKYGBgCgrov5nkupvnibnmgKfkvb/lvpdBUEnorr7orqHmm7TliqDmmI7noa7vvIzpgb/lhY3kuoblj4LmlbDlkI3lj5jmm7Tlr7zoh7TnmoTlhbzlrrnmgKfpl67popjjgILnibnliKvmmK/lnKjnvJblhpnlupPmiJbmoYbmnrbml7bvvIzkvY3nva7ku4Xlj4LmlbDlj6/ku6XpmpDol4/lhoXpg6jlj4LmlbDlkI3vvIzogIzlhbPplK7lrZfku4Xlj4LmlbDlj6/ku6XlvLrliLbosIPnlKjogIXkvb/nlKjlhbPplK7lrZfku6Xmj5Dpq5jlj6/or7vmgKfjgIIKCiMjIyDogIPmn6XopoHngrkKCi0gYCphcmdzYCDmlLbpm4bkvY3nva7lj4LmlbDkuLrlhYPnu4TvvIxgKiprd2FyZ3NgIOaUtumbhuWFs+mUruWtl+WPguaVsOS4uuWtl+WFuAotIOWPguaVsOmhuuW6j+inhOWIme+8muS9jee9ruWPguaVsCDihpIgKmFyZ3Mg4oaSIOm7mOiupOWPguaVsCDihpIgKiprd2FyZ3MKLSBgKmAg5ZKMIGAqKmAg5Zyo5Ye95pWw6LCD55So5pe255qE6Kej5YyF5L2c55SoCi0g5L2N572u5LuF5Y+C5pWw77yIYC9g77yJ5ZKM5YWz6ZSu5a2X5LuF5Y+C5pWw77yIYCpg77yJ55qEIFB5dGhvbiAzIOaWsOivreazlQotIOWcqOijhemlsOWZqOOAgUFQSeiuvuiuoeS4remAj+S8oOWPguaVsOeahOWunumZheW6lOeUqAo=
+---
+category: Python
+tags: [args, kwargs, 函数参数]
+difficulty: 中
+---
+
+## *args和**kwargs的作用是什么？在什么场景下使用？
+
+在Python函数定义中经常看到 `*args` 和 `**kwargs` 参数。请解释它们的作用、区别以及在实际开发中的应用场景，并说明 Python 3 中关键字仅参数和位置仅参数的用法。
+
+### 参考答案
+
+`*args` 和 `**kwargs` 是Python中处理可变参数的机制，允许函数接受任意数量的位置参数和关键字参数。
+
+`*args` 用于收集多余的位置参数，将其打包成一个元组。`args` 是约定俗成的名称，实际可以是任何合法标识符，星号 `*` 才是关键。`**kwargs` 用于收集多余的关键字参数，将其打包成一个字典。两者同时使用时，`*args` 必须在 `**kwargs` 之前。
+
+```python
+def func(*args, **kwargs):
+    print(f"位置参数: {args}")      # 元组
+    print(f"关键字参数: {kwargs}")   # 字典
+
+func(1, 2, 3, name="Alice", age=30)
+# 位置参数: (1, 2, 3)
+# 关键字参数: {'name': 'Alice', 'age': 30}
+```
+
+在函数调用时，`*` 和 `**` 也有对应的解包作用。`*` 可以将列表或元组解包为位置参数，`**` 可以将字典解包为关键字参数。
+
+常见的使用场景包括：第一，编写通用装饰器时，装饰器的包装函数需要透传任意参数给被装饰函数。第二，编写灵活的API接口或工厂函数，允许接受任意参数并传递给底层实现。第三，实现函数继承或代理模式时，子函数将参数透传给父函数。
+
+```python
+def log(func):
+    def wrapper(*args, **kwargs):
+        print(f"调用 {func.__name__}")
+        return func(*args, **kwargs)
+    return wrapper
+```
+
+Python 3还引入了位置仅参数和关键字仅参数的语法。位置仅参数使用 `/` 分隔，在 `/` 之前的参数只能通过位置传递；关键字仅参数使用 `*` 分隔，在 `*` 之后的参数只能通过关键字传递。
+
+```python
+# a, b 为位置仅参数, c, d 为关键字仅参数
+def func(a, b, /, c, d):
+    pass
+
+def func2(a, b, *, c, d):
+    pass
+```
+
+这些特性使得API设计更加明确，避免了参数名变更导致的兼容性问题。特别是在编写库或框架时，位置仅参数可以隐藏内部参数名，而关键字仅参数可以强制调用者使用关键字以提高可读性。
+
+### 考查要点
+
+- `*args` 收集位置参数为元组，`**kwargs` 收集关键字参数为字典
+- 参数顺序规则：位置参数 → *args → 默认参数 → **kwargs
+- `*` 和 `**` 在函数调用时的解包作用
+- 位置仅参数（`/`）和关键字仅参数（`*`）的 Python 3 新语法
+- 在装饰器、API设计中透传参数的实际应用

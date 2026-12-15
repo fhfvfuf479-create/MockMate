@@ -1,1 +1,22 @@
-aW1wb3J0IHsgZGVmaW5lQ29uZmlnIH0gZnJvbSAndml0ZScKaW1wb3J0IHZ1ZSBmcm9tICdAdml0ZWpzL3BsdWdpbi12dWUnCmltcG9ydCB7IHJlc29sdmUgfSBmcm9tICdwYXRoJwoKZXhwb3J0IGRlZmF1bHQgZGVmaW5lQ29uZmlnKHsKICBwbHVnaW5zOiBbdnVlKCldLAogIHJlc29sdmU6IHsKICAgIGFsaWFzOiB7CiAgICAgICdAJzogcmVzb2x2ZShfX2Rpcm5hbWUsICdzcmMnKSwKICAgIH0sCiAgfSwKICBiYXNlOiAnLi8nLAogIHNlcnZlcjogewogICAgcG9ydDogNTE3NCwKICAgIHByb3h5OiB7fSwKICB9LAogIGJ1aWxkOiB7CiAgICBvdXREaXI6ICdkaXN0JywKICAgIGFzc2V0c0RpcjogJ2Fzc2V0cycsCiAgICBzb3VyY2VtYXA6IGZhbHNlLAogIH0sCn0pCg==
+import { defineConfig } from 'vite'
+import vue from '@vitejs/plugin-vue'
+import { resolve } from 'path'
+
+export default defineConfig({
+  plugins: [vue()],
+  resolve: {
+    alias: {
+      '@': resolve(__dirname, 'src'),
+    },
+  },
+  base: './',
+  server: {
+    port: 5174,
+    proxy: {},
+  },
+  build: {
+    outDir: 'dist',
+    assetsDir: 'assets',
+    sourcemap: false,
+  },
+})

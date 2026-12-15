@@ -1,1 +1,232 @@
-IyBNb2NrTWF0ZQoKPiDln7rkuo4gUkFHICsgQWdlbnQg5aSa6L2u5a+56K+d55qEIEFJIOmdouivleaooeaLn+ezu+e7nwoKTW9ja01hdGUg5piv5LiA5Liq5qGM6Z2i56uv6Z2i6K+V6L6F5Yqp5bel5YW377yM6YCa6L+HIEFJIOmpseWKqOeahOaooeaLn+mdouivleW4ruWKqeS9oOmrmOaViOWkh+iAg+OAguWug+e7k+WQiOajgOe0ouWinuW8uueUn+aIkO+8iFJBR++8ieS4juWkmui9ruWvueivnSBBZ2VudO+8jOaooeaLn+ecn+WunumdouivleWcuuaZr+S4reeahOaPkOmXruOAgei/vemXruOAgeivhOS8sOWFqOa1geeoi++8jOW5tuaPkOS+m+efpeivhuW6k+euoeeQhuOAgemdouivleW9kuaho+OAgeaIkOacrOe7n+iuoeetieWKn+iDveOAggoKIyMg5qC45b+D5Yqf6IO9CgojIyMg5qih5ouf6Z2i6K+VCgotICoq5aSa6L2u5a+56K+d6Z2i6K+VKirvvJpBZ2VudCDnirbmgIHmnLrpqbHliqjlrozmlbTnmoTpnaLor5XmtYHnqIvvvIjlvIDlnLog4oaSIOaPkOmXriDihpIg6L+96ZeuIOKGkiDor4TkvLAg4oaSIOe7k+adn++8iQotICoq5pm66IO96L+96ZeuKirvvJrmoLnmja7kvaDnmoTlm57nrZTotKjph4/oh6rliqjnlJ/miJDot5/ov5vpl67popjvvIzmqKHmi5/nnJ/lrp7pnaLor5XlrpjnmoTmt7HmjJbooYzkuLoKLSAqKuWNs+aXtuivhOS8sCoq77ya5q+P6L2u5Zue562U5ZCO57uZ5Ye66K+E5YiG5ZKM5pS56L+b5bu66K6uCi0gKiroh6rliqjlvZLmoaMqKu+8mumdouivlee7k+adn+WQjuiHquWKqOS/neWtmOiusOW9le+8jOaUr+aMgeWvvOWHuuS4uiBNYXJrZG93biAvIEhUTUwgLyBQREYgLyBET0NYCgojIyMg55+l6K+G5qOA57SiIChSQUcpCgotICoq5Y+M5qih5byP5qOA57SiKirvvJrmlK/mjIEgVEYtSURG77yI56a757q/6buY6K6k77yJ5ZKM5aSW6YOoIEVtYmVkZGluZyBBUEkg5Lik56eN5ZCR6YeP5qOA57Si5pa55byPCi0gKirnn6Xor4blupPnrqHnkIYqKu+8muWKoOi9vSBNYXJrZG93biDnn6Xor4bmlofku7bvvIzoh6rliqjop6PmnpAgWUFNTCBmcm9udG1hdHRlciDlhYPmlbDmja4KLSAqKuaWh+S7tuebkeWQrCoq77ya55+l6K+G5bqT5paH5Lu25Y+Y5pu05pe26Ieq5Yqo6YeN5bu657Si5byV77yM5peg6ZyA5omL5Yqo5Yi35pawCi0gKirkuIrkuIvmlofms6jlhaUqKu+8muajgOe0ouWIsOeahOefpeivhueJh+auteiHquWKqOazqOWFpSBMTE0g5o+Q56S66K+N77yM6K6p6Z2i6K+V6Zeu562U5pu057K+5YeGCgojIyMg5YW25LuW5Yqf6IO9CgotICoqUkFHIOWvueivnSoq77ya54us56uL5LqO5qih5ouf6Z2i6K+V55qE55+l6K+G6Zeu562U5qih5byP77yM6ZqP5pe25p+l6ZiF55+l6K+G54K5Ci0gKirmiJDmnKzov73ouKoqKu+8muaMieaXpS/lkagv5pyI57uf6K6hIExMTSBUb2tlbiDmtojogJfkuI7otLnnlKgKLSAqKuWkmuS+m+W6lOWVhioq77ya5pSv5oyB6YWN572u5aSa5LiqIExMTSDkvpvlupTllYbvvIzngbXmtLvliIfmjaIKLSAqKuS4u+mimOWIh+aNoioq77ya5rWF6ImyL+a3seiJsi/ot5/pmo/ns7vnu5/kuInnp43kuLvpopjmqKHlvI8KCiMjIOaKgOacr+agiAoKfCDlsYLnuqcgfCDmioDmnK8gfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18Cnwg5qGM6Z2i5aOzIHwgUHlRdDYgKyBRV2ViRW5naW5lIHwg56qX5Y+j5a655Zmo44CB57O757uf5omY55uYIHwKfCDliY3nq68gfCBWdWUgMyArIFR5cGVTY3JpcHQgKyBFbGVtZW50IFBsdXMgKyBQaW5pYSArIEVDaGFydHMgfCDljZXpobXlupTnlKggfAp8IOmAmuS/oSB8IFFXZWJDaGFubmVsIHwgUHl0aG9uIOKGlCBKYXZhU2NyaXB0IOWPjOWQkeiwg+eUqCB8CnwgTExNIHwgRGVlcFNlZWsgQVBJ77yIT3BlbkFJIOWFvOWuueWNj+iuru+8iSB8IOmdouivlemXruetlOOAgeWGheWuueeUn+aIkCB8Cnwg5qOA57SiIHwgVEYtSURGIChzY2lraXQtbGVhcm4pIC8g5aSW6YOoIEVtYmVkZGluZyBBUEkgfCDlkJHph4/mo4DntKIgfAp8IOaJk+WMhSB8IFB5SW5zdGFsbGVyIHwgV2luZG93cyDljZXnm67lvZUgRVhFIHwKCiMjIOWuieijhQoKIyMjIOeOr+Wig+imgeaxggoKLSAqKlB5dGhvbioqID49IDMuMTEKLSAqKk5vZGUuanMqKiA+PSAxOO+8iOS7heaehOW7uuWJjeerr+aXtumcgOimge+8iQotICoq5pON5L2c57O757ufKirvvJpXaW5kb3dz77yI5Li76KaB5pSv5oyB77yJ77yMTGludXgvbWFjT1Mg5Y+v6L+Q6KGM5L2G5pyq5YWF5YiG5rWL6K+VCgojIyMg5q2l6aqkCgpgYGBiYXNoCiMgMS4g5YWL6ZqG5LuT5bqTCmdpdCBjbG9uZSBodHRwczovL2dpdGh1Yi5jb20vU2VyZW5kaXBpdHkxMDMvTW9ja01hdGUuZ2l0CmNkIE1vY2tNYXRlCgojIDIuIOWIm+W7uuiZmuaLn+eOr+Wig+W5tuWuieijhSBQeXRob24g5L6d6LWWCnB5dGhvbiAtbSB2ZW52IHZlbnYKIyBXaW5kb3dzCnZlbnZcU2NyaXB0c1xhY3RpdmF0ZQojIExpbnV4L21hY09TCiMgc291cmNlIHZlbnYvYmluL2FjdGl2YXRlCgpwaXAgaW5zdGFsbCAtciByZXF1aXJlbWVudHMudHh0CgojIDMuIOaehOW7uuWJjeerrwpjZCBmcm9udGVuZApucG0gaW5zdGFsbApucG0gcnVuIGJ1aWxkCmNkIC4uCgojIDQuIOmFjee9rgpjcCBjb25maWcuZXhhbXBsZS5qc29uIGNvbmZpZy5qc29uCiMg57yW6L6RIGNvbmZpZy5qc29u77yM5aGr5YWl5L2g55qEIERlZXBTZWVrIEFQSSBLZXkKYGBgCgojIyDkvb/nlKjmlrnms5UKCiMjIyDlkK/liqjlupTnlKgKCmBgYGJhc2gKcHl0aG9uIHJ1bi5weQpgYGAKCuW6lOeUqOWQr+WKqOWQjuS8muaJk+W8gOahjOmdoueql+WPo++8jOW3puS+p+WvvOiIquagj+aPkOS+m+S7peS4i+mhtemdou+8mgoKfCDpobXpnaIgfCDlip/og70gfAp8LS0tLS0tfC0tLS0tLXwKfCAqKuaooeaLn+mdouivlSoqIHwg5byA5aeL5LiA5Zy6IEFJIOmpseWKqOeahOaooeaLn+mdouivle+8jOWMheWQq+aPkOmXruOAgei/vemXruOAgeivhOS8sOWFqOa1geeoiyB8CnwgKipSQUcg5a+56K+dKiogfCDln7rkuo7nn6Xor4blupPnmoTpl67nrZTlr7nor53vvIzpmo/ml7bmn6XpmIXnn6Xor4bngrkgfAp8ICoq55+l6K+G5bqTKiogfCDmtY/op4jlt7LliqDovb3nmoTnn6Xor4bmlofku7bvvIzmn6XnnIvntKLlvJXnirbmgIEgfAp8ICoq5Y6G5Y+y6K6w5b2VKiogfCDmn6XnnIvov4flvoDpnaLor5XorrDlvZXvvIzmlK/mjIHot6jot6/lvoTmsYfmgLsgfAp8ICoq5oiQ5pys57uf6K6hKiogfCDmn6XnnIsgVG9rZW4g5raI6ICX5ZKM6LS555So57uf6K6h77yI5pelL+WRqC/mnIjvvIkgfAp8ICoq6K6+572uKiogfCDphY3nva4gTExNIOS+m+W6lOWVhuOAgeajgOe0ouaooeW8j+OAgeefpeivhuW6k+i3r+W+hOetiSB8CnwgKirlhbPkuo4qKiB8IOeJiOacrOS/oeaBr+S4jueOr+Wig+ajgOa1iyB8CgojIyMg6YWN572u6K+05piOCgrnvJbovpEgYGNvbmZpZy5qc29uYCDov5vooYzphY3nva7vvJoKCmBgYGpzb25jCnsKICAia25vd2xlZGdlX2Jhc2VfcGF0aCI6ICIvcGF0aC90by95b3VyL2tub3dsZWRnZS1iYXNlIiwgIC8vIE1hcmtkb3duIOefpeivhuaWh+S7tuebruW9lQogICJpbnRlcnZpZXdzX3BhdGgiOiAiL3BhdGgvdG8veW91ci9pbnRlcnZpZXdzIiwgICAgICAgICAgLy8g6Z2i6K+V6K6w5b2V5L+d5a2Y55uu5b2VCiAgInByb3ZpZGVycyI6IFsKICAgIHsKICAgICAgImlkIjogImRlZmF1bHQiLAogICAgICAibmFtZSI6ICJEZWVwU2VlayIsCiAgICAgICJhcGlfa2V5IjogInNrLXh4eHgiLCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyDkvaDnmoQgQVBJIEtleQogICAgICAiYmFzZV91cmwiOiAiaHR0cHM6Ly9hcGkuZGVlcHNlZWsuY29tIiwKICAgICAgIm1vZGVsIjogImRlZXBzZWVrLWNoYXQiLAogICAgICAiZW5hYmxlZCI6IHRydWUKICAgIH0KICBdLAogICJhY3RpdmVfcHJvdmlkZXJfaWQiOiAiZGVmYXVsdCIsCiAgInJhZ19tb2RlIjogInRmaWRmIiwgICAgICAgICAgIC8vICJ0ZmlkZiLvvIjnprvnur/vvInmiJYgImVtYmVkZGluZyLvvIjpnIDphY3nva4gZW1iZWRkaW5nX2Fwae+8iQogICJtYXhfZm9sbG93X3VwcyI6IDIsICAgICAgICAgICAvLyDmr4/popjmnIDlpKfov73pl67mrKHmlbAKICAiY29udGV4dF93aW5kb3ciOiAzLCAgICAgICAgICAgLy8g5a+56K+d5LiK5LiL5paH56qX5Y+j5aSn5bCPCiAgInRvcF9rIjogNSwgICAgICAgICAgICAgICAgICAgIC8vIFJBRyDmo4DntKLov5Tlm57mlbDph48KICAidGhlbWUiOiAibGlnaHQiICAgICAgICAgICAgICAgLy8gImxpZ2h0IiAvICJkYXJrIiAvICJzeXN0ZW0iCn0KYGBgCgojIyMg55+l6K+G5bqT5paH5Lu25qC85byPCgrnn6Xor4blupPkvb/nlKggTWFya2Rvd24g5paH5Lu277yM5pSv5oyBIFlBTUwgZnJvbnRtYXR0ZXLvvJoKCmBgYG1hcmtkb3duCi0tLQp0aXRsZTogIlJlYWN0IEhvb2tzIOWOn+eQhiIKdGFnczogWyJSZWFjdCIsICLliY3nq68iLCAiSG9va3MiXQpkaWZmaWN1bHR5OiAi5Lit57qnIgotLS0KCiMgUmVhY3QgSG9va3Mg5Y6f55CGCgpIb29rcyDmmK8gUmVhY3QgMTYuOCDlvJXlhaXnmoTnibnmgKfvvIzlhYHorrjlnKjlh73mlbDnu4Tku7bkuK3kvb/nlKjnirbmgIHlkoznlJ/lkb3lkajmnJ8uLi4KYGBgCgojIyDlvIDlj5EKCiMjIyDpobnnm67nu5PmnoQKCmBgYApNb2NrTWF0ZS8K4pSc4pSA4pSAIHJ1bi5weSAgICAgICAgICAgICAgICAgICAgICAjIOW6lOeUqOWFpeWPowrilJzilIDilIAgY29uZmlnLmV4YW1wbGUuanNvbiAgICAgICAgICMg6YWN572u5qih5p2/CuKUnOKUgOKUgCByZXF1aXJlbWVudHMudHh0ICAgICAgICAgICAgIyBQeXRob24g5L6d6LWWCuKUnOKUgOKUgCBweXByb2plY3QudG9tbCAgICAgICAgICAgICAgIyDpobnnm67lhYPmlbDmja4K4pSc4pSA4pSAIGludGVydmlldy1hc3Npc3RhbnQuc3BlYyAgICAjIFB5SW5zdGFsbGVyIOaJk+WMhemFjee9rgrilIIK4pSc4pSA4pSAIHNyYy8gICAgICAgICAgICAgICAgICAgICAgICAjIFB5dGhvbiDlkI7nq68K4pSCICAg4pSc4pSA4pSAIGFwcC5weSAgICAgICAgICAgICAgICAgICMgICBQeVF0NiDnqpflj6PnrqHnkIYK4pSCICAg4pSc4pSA4pSAIGJyaWRnZS5weSAgICAgICAgICAgICAgICMgICBRV2ViQ2hhbm5lbCDliY3lkI7nq6/moaXmjqUK4pSCICAg4pSc4pSA4pSAIGNvbmZpZy5weSAgICAgICAgICAgICAgICMgICDphY3nva7nrqHnkIYK4pSCICAg4pSc4pSA4pSAIHZlcnNpb24ucHkgICAgICAgICAgICAgICMgICDniYjmnKzlj7cK4pSCICAg4pSc4pSA4pSAIGNvcmUvICAgICAgICAgICAgICAgICAgICMgICDmoLjlv4PpgLvovpEK4pSCICAg4pSCICAg4pSc4pSA4pSAIGFnZW50LnB5ICAgICAgICAgICAgIyAgICAg6Z2i6K+VIEFnZW50IOeKtuaAgeacugrilIIgICDilIIgICDilJzilIDilIAgcmFnLnB5ICAgICAgICAgICAgICAjICAgICBSQUcg5qOA57Si566h57q/CuKUgiAgIOKUgiAgIOKUnOKUgOKUgCB2ZWN0b3Jfc3RvcmUucHkgICAgICMgICAgIOWQkemHj+WtmOWCqO+8iFRGLUlERiAvIEVtYmVkZGluZ++8iQrilIIgICDilIIgICDilJzilIDilIAgY29zdF90cmFja2VyLnB5ICAgICAjICAgICBUb2tlbiDmiJDmnKzov73ouKoK4pSCICAg4pSCICAg4pSU4pSA4pSAIHByb21wdHMucHkgICAgICAgICAgIyAgICAg5o+Q56S66K+N5qih5p2/CuKUgiAgIOKUnOKUgOKUgCBrbm93bGVkZ2UvICAgICAgICAgICAgICAjICAg55+l6K+G5bqT566h55CGCuKUgiAgIOKUgiAgIOKUnOKUgOKUgCBsb2FkZXIucHkgICAgICAgICAgICMgICAgIE1hcmtkb3duIOWKoOi9veWZqArilIIgICDilIIgICDilJzilIDilIAgaW5kZXhlci5weSAgICAgICAgICAjICAgICDmlofku7blj5jmm7Tnm5HlkKwK4pSCICAg4pSCICAg4pSc4pSA4pSAIG1vZGVscy5weSAgICAgICAgICAgIyAgICAg5pWw5o2u5qih5Z6LCuKUgiAgIOKUgiAgIOKUlOKUgOKUgCBxdWVzdGlvbl9nZW4ucHkgICAgICMgICAgIOmdouivlemimOeUn+aIkArilIIgICDilJTilIDilIAgb2JzaWRpYW4vICAgICAgICAgICAgICAgIyAgIOmdouivleiusOW9leW9kuahowrilIIgICAgICAg4pSU4pSA4pSAIGFyY2hpdmUucHkgICAgICAgICAgIyAgICAg5b2S5qGj5LiO5a+85Ye6CuKUggrilJzilIDilIAgZnJvbnRlbmQvICAgICAgICAgICAgICAgICAgICMgVnVlIDMg5YmN56uvCuKUgiAgIOKUnOKUgOKUgCBzcmMvCuKUgiAgIOKUgiAgIOKUnOKUgOKUgCBBcHAudnVlICAgICAgICAgICAgICMgICDmoLnnu4Tku7YK4pSCICAg4pSCICAg4pSc4pSA4pSAIHZpZXdzLyAgICAgICAgICAgICAgIyAgIDcg5Liq6aG16Z2i57uE5Lu2CuKUgiAgIOKUgiAgIOKUnOKUgOKUgCBzdG9yZXMvICAgICAgICAgICAgICMgICBQaW5pYSDnirbmgIHnrqHnkIYK4pSCICAg4pSCICAg4pSc4pSA4pSAIHV0aWxzL2JyaWRnZS50cyAgICAgIyAgIFFXZWJDaGFubmVsIOWJjeerr+WwgeijhQrilIIgICDilIIgICDilJTilIDilIAgcm91dGVyLyAgICAgICAgICAgICAjICAg6Lev55Sx6YWN572uCuKUgiAgIOKUlOKUgOKUgCBwYWNrYWdlLmpzb24K4pSCCuKUnOKUgOKUgCBkYXRhLyAgICAgICAgICAgICAgICAgICAgICAgIyDov5DooYzml7bmlbDmja4K4pSCICAg4pSc4pSA4pSAIHF1ZXN0aW9ucy8gICAgICAgICAgICAgICMgICDpooTnva7pnaLor5XpopjvvIgxMzArIOmBk++8iQrilIIgICDilJTilIDilIAgaW50ZXJ2aWV3cy8gICAgICAgICAgICAgIyAgIOmdouivleiusOW9leWtmOahowrilIIK4pSU4pSA4pSAIHRlc3RzLyAgICAgICAgICAgICAgICAgICAgICAjIOa1i+ivlQpgYGAKCiMjIyDlvIDlj5HmqKHlvI8KCmBgYGJhc2gKIyDnu4jnq68gMe+8muWQr+WKqOWJjeerr+W8gOWPkeacjeWKoeWZqO+8iOeDreabtOaWsO+8iQpjZCBmcm9udGVuZApucG0gcnVuIGRldgoKIyDnu4jnq68gMu+8muWQr+WKqCBQeXRob24g5ZCO56uvCnB5dGhvbiBydW4ucHkKYGBgCgrlvIDlj5HmqKHlvI/kuIvvvIxRV2ViRW5naW5lVmlldyDkvJrliqDovb0gYGh0dHA6Ly9sb2NhbGhvc3Q6NTE3M2DvvIhWaXRlIOm7mOiupOerr+WPo++8ie+8jOaUr+aMgeWJjeerr+eDreabtOaWsOOAggoKIyMjIOi/kOihjOa1i+ivlQoKYGBgYmFzaApweXRob24gLW0gcHl0ZXN0IHRlc3RzLyAtdgpgYGAKCiMjIyDmiZPljIXlj5HluIMKCmBgYGJhc2gKIyDnoa7kv53liY3nq6/lt7LmnoTlu7oKY2QgZnJvbnRlbmQgJiYgbnBtIHJ1biBidWlsZCAmJiBjZCAuLgoKIyBQeUluc3RhbGxlciDmiZPljIUKcHlpbnN0YWxsZXIgLS1jbGVhbiBpbnRlcnZpZXctYXNzaXN0YW50LnNwZWMKCiMg5Lqn54mp5ZyoIGRpc3QvQUnpnaLor5XliqnmiYsvIOebruW9leS4iwpgYGAKCiMjIOmihOe9rumdouivlemimAoK6aG555uu5YaF572uIDEzMCsg6YGT6Z2i6K+V6aKY77yM6KaG55uW5Lul5LiL5pa55ZCR77yaCgp8IOWIhuexuyB8IOaVsOmHjyB8IOekuuS+iyB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBBSSAvIExMTSB8IDM1IHwgVHJhbnNmb3JtZXIg5p625p6E44CBUkFHIOWOn+eQhuOAgUZpbmUtdHVuaW5nIOaWueazlSB8CnwgUHl0aG9uIHwgMzUgfCBHSUwg5py65Yi244CB6KOF6aWw5Zmo44CB5byC5q2l57yW56iLIHwKfCBBbGdvcml0aG0gfCAxOCB8IOWKqOaAgeinhOWIkuOAgeWbvueul+azleOAgeWkjeadguW6puWIhuaekCB8CnwgRGF0YWJhc2UgfCAxOCB8IOe0ouW8leWOn+eQhuOAgeS6i+WKoemalOemu+OAgVNRTCDkvJjljJYgfAp8IE5ldHdvcmsgfCAxMiB8IFRDUC9VRFDjgIFIVFRQL0hUVFBT44CBRE5TIOino+aekCB8CnwgT3BlcmF0aW5nIFN5c3RlbSB8IDEyIHwg6L+b56iLL+e6v+eoi+OAgeWGheWtmOeuoeeQhuOAgeaWh+S7tuezu+e7nyB8CgojIyDlvIDmupDorrjlj68KCltNSVQgTGljZW5zZV0oTElDRU5TRSkK
+# MockMate
+
+> 基于 RAG + Agent 多轮对话的 AI 面试模拟系统
+
+MockMate 是一个桌面端面试辅助工具，通过 AI 驱动的模拟面试帮助你高效备考。它结合检索增强生成（RAG）与多轮对话 Agent，模拟真实面试场景中的提问、追问、评估全流程，并提供知识库管理、面试归档、成本统计等功能。
+
+## 核心功能
+
+### 模拟面试
+
+- **多轮对话面试**：Agent 状态机驱动完整的面试流程（开场 → 提问 → 追问 → 评估 → 结束）
+- **智能追问**：根据你的回答质量自动生成跟进问题，模拟真实面试官的深挖行为
+- **即时评估**：每轮回答后给出评分和改进建议
+- **自动归档**：面试结束后自动保存记录，支持导出为 Markdown / HTML / PDF / DOCX
+
+### 知识检索 (RAG)
+
+- **双模式检索**：支持 TF-IDF（离线默认）和外部 Embedding API 两种向量检索方式
+- **知识库管理**：加载 Markdown 知识文件，自动解析 YAML frontmatter 元数据
+- **文件监听**：知识库文件变更时自动重建索引，无需手动刷新
+- **上下文注入**：检索到的知识片段自动注入 LLM 提示词，让面试问答更精准
+
+### 其他功能
+
+- **RAG 对话**：独立于模拟面试的知识问答模式，随时查阅知识点
+- **成本追踪**：按日/周/月统计 LLM Token 消耗与费用
+- **多供应商**：支持配置多个 LLM 供应商，灵活切换
+- **主题切换**：浅色/深色/跟随系统三种主题模式
+
+## 技术栈
+
+| 层级 | 技术 | 说明 |
+|------|------|------|
+| 桌面壳 | PyQt6 + QWebEngine | 窗口容器、系统托盘 |
+| 前端 | Vue 3 + TypeScript + Element Plus + Pinia + ECharts | 单页应用 |
+| 通信 | QWebChannel | Python ↔ JavaScript 双向调用 |
+| LLM | DeepSeek API（OpenAI 兼容协议） | 面试问答、内容生成 |
+| 检索 | TF-IDF (scikit-learn) / 外部 Embedding API | 向量检索 |
+| 打包 | PyInstaller | Windows 单目录 EXE |
+
+## 安装
+
+### 环境要求
+
+- **Python** >= 3.11
+- **Node.js** >= 18（仅构建前端时需要）
+- **操作系统**：Windows（主要支持），Linux/macOS 可运行但未充分测试
+
+### 步骤
+
+```bash
+# 1. 克隆仓库
+git clone https://github.com/Serendipity103/MockMate.git
+cd MockMate
+
+# 2. 创建虚拟环境并安装 Python 依赖
+python -m venv venv
+# Windows
+venv\Scripts\activate
+# Linux/macOS
+# source venv/bin/activate
+
+pip install -r requirements.txt
+
+# 3. 构建前端
+cd frontend
+npm install
+npm run build
+cd ..
+
+# 4. 配置
+cp config.example.json config.json
+# 编辑 config.json，填入你的 DeepSeek API Key
+```
+
+## 使用方法
+
+### 启动应用
+
+```bash
+python run.py
+```
+
+应用启动后会打开桌面窗口，左侧导航栏提供以下页面：
+
+| 页面 | 功能 |
+|------|------|
+| **模拟面试** | 开始一场 AI 驱动的模拟面试，包含提问、追问、评估全流程 |
+| **RAG 对话** | 基于知识库的问答对话，随时查阅知识点 |
+| **知识库** | 浏览已加载的知识文件，查看索引状态 |
+| **历史记录** | 查看过往面试记录，支持跨路径汇总 |
+| **成本统计** | 查看 Token 消耗和费用统计（日/周/月） |
+| **设置** | 配置 LLM 供应商、检索模式、知识库路径等 |
+| **关于** | 版本信息与环境检测 |
+
+### 配置说明
+
+编辑 `config.json` 进行配置：
+
+```jsonc
+{
+  "knowledge_base_path": "/path/to/your/knowledge-base",  // Markdown 知识文件目录
+  "interviews_path": "/path/to/your/interviews",          // 面试记录保存目录
+  "providers": [
+    {
+      "id": "default",
+      "name": "DeepSeek",
+      "api_key": "sk-xxxx",                               // 你的 API Key
+      "base_url": "https://api.deepseek.com",
+      "model": "deepseek-chat",
+      "enabled": true
+    }
+  ],
+  "active_provider_id": "default",
+  "rag_mode": "tfidf",           // "tfidf"（离线）或 "embedding"（需配置 embedding_api）
+  "max_follow_ups": 2,           // 每题最大追问次数
+  "context_window": 3,           // 对话上下文窗口大小
+  "top_k": 5,                    // RAG 检索返回数量
+  "theme": "light"               // "light" / "dark" / "system"
+}
+```
+
+### 知识库文件格式
+
+知识库使用 Markdown 文件，支持 YAML frontmatter：
+
+```markdown
+---
+title: "React Hooks 原理"
+tags: ["React", "前端", "Hooks"]
+difficulty: "中级"
+---
+
+# React Hooks 原理
+
+Hooks 是 React 16.8 引入的特性，允许在函数组件中使用状态和生命周期...
+```
+
+## 开发
+
+### 项目结构
+
+```
+MockMate/
+├── run.py                      # 应用入口
+├── config.example.json         # 配置模板
+├── requirements.txt            # Python 依赖
+├── pyproject.toml              # 项目元数据
+├── interview-assistant.spec    # PyInstaller 打包配置
+│
+├── src/                        # Python 后端
+│   ├── app.py                  #   PyQt6 窗口管理
+│   ├── bridge.py               #   QWebChannel 前后端桥接
+│   ├── config.py               #   配置管理
+│   ├── version.py              #   版本号
+│   ├── core/                   #   核心逻辑
+│   │   ├── agent.py            #     面试 Agent 状态机
+│   │   ├── rag.py              #     RAG 检索管线
+│   │   ├── vector_store.py     #     向量存储（TF-IDF / Embedding）
+│   │   ├── cost_tracker.py     #     Token 成本追踪
+│   │   └── prompts.py          #     提示词模板
+│   ├── knowledge/              #   知识库管理
+│   │   ├── loader.py           #     Markdown 加载器
+│   │   ├── indexer.py          #     文件变更监听
+│   │   ├── models.py           #     数据模型
+│   │   └── question_gen.py     #     面试题生成
+│   └── obsidian/               #   面试记录归档
+│       └── archive.py          #     归档与导出
+│
+├── frontend/                   # Vue 3 前端
+│   ├── src/
+│   │   ├── App.vue             #   根组件
+│   │   ├── views/              #   7 个页面组件
+│   │   ├── stores/             #   Pinia 状态管理
+│   │   ├── utils/bridge.ts     #   QWebChannel 前端封装
+│   │   └── router/             #   路由配置
+│   └── package.json
+│
+├── data/                       # 运行时数据
+│   ├── questions/              #   预置面试题（130+ 道）
+│   └── interviews/             #   面试记录存档
+│
+└── tests/                      # 测试
+```
+
+### 开发模式
+
+```bash
+# 终端 1：启动前端开发服务器（热更新）
+cd frontend
+npm run dev
+
+# 终端 2：启动 Python 后端
+python run.py
+```
+
+开发模式下，QWebEngineView 会加载 `http://localhost:5173`（Vite 默认端口），支持前端热更新。
+
+### 运行测试
+
+```bash
+python -m pytest tests/ -v
+```
+
+### 打包发布
+
+```bash
+# 确保前端已构建
+cd frontend && npm run build && cd ..
+
+# PyInstaller 打包
+pyinstaller --clean interview-assistant.spec
+
+# 产物在 dist/AI面试助手/ 目录下
+```
+
+## 预置面试题
+
+项目内置 130+ 道面试题，覆盖以下方向：
+
+| 分类 | 数量 | 示例 |
+|------|------|------|
+| AI / LLM | 35 | Transformer 架构、RAG 原理、Fine-tuning 方法 |
+| Python | 35 | GIL 机制、装饰器、异步编程 |
+| Algorithm | 18 | 动态规划、图算法、复杂度分析 |
+| Database | 18 | 索引原理、事务隔离、SQL 优化 |
+| Network | 12 | TCP/UDP、HTTP/HTTPS、DNS 解析 |
+| Operating System | 12 | 进程/线程、内存管理、文件系统 |
+
+## 开源许可
+
+[MIT License](LICENSE)

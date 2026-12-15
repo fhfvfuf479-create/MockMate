@@ -1,1 +1,605 @@
-IiIiQWdlbnQg5aSa6L2u5a+56K+d5byV5pOO77yI5qih5ouf6Z2i6K+V54q25oCB5py677yJCgrnirbmgIHmnLrvvJrlh7rpopgoUVVFU1RJT04pIOKGkiDor4TliKQoSlVER0UpIOKGkiDmraPnoa4o5LiL5LiA6aKYKSAvIOS4jei2syhGT0xMT1dfVVApIC8g6ZSZ6K+vKENPUlJFQ1QpCiIiIgoKZnJvbSBlbnVtIGltcG9ydCBFbnVtLCBhdXRvCmZyb20gZGF0YWNsYXNzZXMgaW1wb3J0IGRhdGFjbGFzcywgZmllbGQKaW1wb3J0IGxvZ2dpbmcKZnJvbSB0eXBpbmcgaW1wb3J0IExpc3QsIE9wdGlvbmFsLCBEaWN0LCBBbnkKZnJvbSBkYXRldGltZSBpbXBvcnQgZGF0ZXRpbWUKCmZyb20gLnByb21wdHMgaW1wb3J0ICgKICAgIFNZU1RFTV9ST0xFX0lOVEVSVklFV0VSLAogICAgUVVFU1RJT05fUFJPTVBULAogICAgSlVER0VfUFJPTVBULAogICAgRk9MTE9XX1VQX1BST01QVCwKICAgIENPUlJFQ1RfUFJPTVBULAogICAgU0NPUklOR19QUk9NUFQsCikKZnJvbSAuY29zdF90cmFja2VyIGltcG9ydCBDb3N0VHJhY2tlcgoKbG9nID0gbG9nZ2luZy5nZXRMb2dnZXIoX19uYW1lX18pCgoKY2xhc3MgQWdlbnRTdGF0ZShFbnVtKToKICAgICIiIkFnZW50IOeKtuaAgeaemuS4viIiIgoKICAgIElETEUgPSBhdXRvKCkgICMg56m66ZeyCiAgICBRVUVTVElPTiA9IGF1dG8oKSAgIyDlh7rpopgKICAgIEpVREdFID0gYXV0bygpICAjIOivhOWIpAogICAgRk9MTE9XX1VQID0gYXV0bygpICAjIOi/vemXrgogICAgQ09SUkVDVCA9IGF1dG8oKSAgIyDnuqDplJkKICAgIFNDT1JJTkcgPSBhdXRvKCkgICMg6K+E5YiGCiAgICBGSU5JU0hFRCA9IGF1dG8oKSAgIyDnu5PmnZ8KCgpAZGF0YWNsYXNzCmNsYXNzIEludGVydmlld1JlY29yZDoKICAgICIiIuWNlemimOmdouivleiusOW9lSIiIgoKICAgIHF1ZXN0aW9uX251bWJlcjogaW50CiAgICBxdWVzdGlvbjogc3RyCiAgICBhbnN3ZXI6IHN0ciA9ICIiCiAgICBqdWRnZV9yZXN1bHQ6IHN0ciA9ICIiICAjIOato+ehriAvIOS4jei2syAvIOmUmeivrwogICAganVkZ2VfcmVhc29uOiBzdHIgPSAiIgogICAgZm9sbG93X3VwczogTGlzdFtEaWN0W3N0ciwgc3RyXV0gPSBmaWVsZChkZWZhdWx0X2ZhY3Rvcnk9bGlzdCkKICAgIGNvcnJlY3Rpb246IHN0ciA9ICIiCiAgICBmaW5hbF9yZXN1bHQ6IHN0ciA9ICIiICAjIOacgOe7iOivhOWIpOe7k+aenAogICAgY29tcGxldGlvbl93ZWlnaHQ6IGZsb2F0ID0gMS4wICAjIOWujOaIkOW6puadg+mHjQoKCkBkYXRhY2xhc3MKY2xhc3MgSW50ZXJ2aWV3Q29uZmlnOgogICAgIiIi6Z2i6K+V6YWN572uIiIiCgogICAgZGlyZWN0aW9uOiBzdHIgPSAi57u85ZCIIgogICAgZGlmZmljdWx0eTogc3RyID0gIuS4rSIKICAgIHRvdGFsX3F1ZXN0aW9uczogaW50ID0gMTAKICAgIG1heF9mb2xsb3dfdXBzOiBpbnQgPSAyCiAgICBjb250ZXh0X3dpbmRvdzogaW50ID0gMwogICAgc2tpcF9pbnRybzogYm9vbCA9IEZhbHNlICAjIOaYr+WQpui3s+i/h+iHquaIkeS7i+e7jemimOebrgogICAgcXVlc3Rpb25zOiBMaXN0W3N0cl0gPSBmaWVsZChkZWZhdWx0X2ZhY3Rvcnk9bGlzdCkgICMg5Y+v6YCJ77ya6aKE6K6+6aKY55uu5YiX6KGoCgoKY2xhc3MgSW50ZXJ2aWV3QWdlbnQ6CiAgICAiIiJBSSDpnaLor5XlrpggQWdlbnQiIiIKCiAgICBkZWYgX19pbml0X18oCiAgICAgICAgc2VsZiwKICAgICAgICBjb25maWc6IEludGVydmlld0NvbmZpZywKICAgICAgICBsbG1fY2FsbDogY2FsbGFibGUsCiAgICAgICAgY29zdF90cmFja2VyOiBDb3N0VHJhY2tlciwKICAgICAgICBxdWVzdGlvbl9zb3VyY2U6IE9wdGlvbmFsW2NhbGxhYmxlXSA9IE5vbmUsCiAgICApIC0+IE5vbmU6CiAgICAgICAgIiIiCiAgICAgICAgQXJnczoKICAgICAgICAgICAgY29uZmlnOiDpnaLor5XphY3nva4KICAgICAgICAgICAgbGxtX2NhbGw6IExMTSDosIPnlKjlh73mlbAgKG1lc3NhZ2VzKSAtPiAocmVzcG9uc2UsIHVzYWdlX2RpY3QpCiAgICAgICAgICAgIGNvc3RfdHJhY2tlcjog5oiQ5pys6L+96Liq5ZmoCiAgICAgICAgICAgIHF1ZXN0aW9uX3NvdXJjZTog6aKY55uu5p2l5rqQ5Ye95pWwIChkaXJlY3Rpb24sIGNvdW50KSAtPiBMaXN0W3N0cl0KICAgICAgICAiIiIKICAgICAgICBzZWxmLmNvbmZpZyA9IGNvbmZpZwogICAgICAgIHNlbGYuX2xsbV9jYWxsID0gbGxtX2NhbGwKICAgICAgICBzZWxmLl9jb3N0X3RyYWNrZXIgPSBjb3N0X3RyYWNrZXIKICAgICAgICBzZWxmLl9xdWVzdGlvbl9zb3VyY2UgPSBxdWVzdGlvbl9zb3VyY2UKCiAgICAgICAgIyDnirbmgIEKICAgICAgICBzZWxmLnN0YXRlID0gQWdlbnRTdGF0ZS5JRExFCiAgICAgICAgc2VsZi5yZWNvcmRzOiBMaXN0W0ludGVydmlld1JlY29yZF0gPSBbXQogICAgICAgIHNlbGYuY3VycmVudF9yZWNvcmQ6IE9wdGlvbmFsW0ludGVydmlld1JlY29yZF0gPSBOb25lCiAgICAgICAgc2VsZi5jdXJyZW50X2luZGV4OiBpbnQgPSAwCiAgICAgICAgc2VsZi5mb2xsb3dfdXBfY291bnQ6IGludCA9IDAKICAgICAgICBzZWxmLnNlc3Npb25faWQ6IHN0ciA9IGRhdGV0aW1lLm5vdygpLnN0cmZ0aW1lKCIlWSVtJWQlSCVNJVMiKQoKICAgICAgICAjIOWvueivneS4iuS4i+aWh++8iDMg6L2u5ruR5Yqo56qX5Y+j77yM5LuF55So5LqO6Z2i6K+V6L+b6KGM5Lit77yJCiAgICAgICAgc2VsZi5fY29udGV4dDogTGlzdFtEaWN0W3N0ciwgc3RyXV0gPSBbXQoKICAgIGRlZiBzdGFydChzZWxmKSAtPiBzdHI6CiAgICAgICAgIiIi5ZCv5Yqo6Z2i6K+V77yM55Sf5oiQ56ys5LiA6YGT6aKYCgogICAgICAgIFJldHVybnM6CiAgICAgICAgICAgIEFJIOmdouivleWumOW8gOWcuueZvSArIOesrOS4gOmBk+mimAogICAgICAgICIiIgogICAgICAgIHNlbGYuc3RhdGUgPSBBZ2VudFN0YXRlLlFVRVNUSU9OCiAgICAgICAgIyDojrflj5bpooTnva7popjnm67miJbnlJ/miJAKICAgICAgICBpZiBzZWxmLmNvbmZpZy5xdWVzdGlvbnM6CiAgICAgICAgICAgIHNlbGYuX2NhY2hlZF9xdWVzdGlvbnMgPSBsaXN0KHNlbGYuY29uZmlnLnF1ZXN0aW9ucykKICAgICAgICBlbGlmIHNlbGYuX3F1ZXN0aW9uX3NvdXJjZToKICAgICAgICAgICAgc2VsZi5fY2FjaGVkX3F1ZXN0aW9ucyA9IHNlbGYuX3F1ZXN0aW9uX3NvdXJjZSgKICAgICAgICAgICAgICAgIHNlbGYuY29uZmlnLmRpcmVjdGlvbiwgc2VsZi5jb25maWcudG90YWxfcXVlc3Rpb25zCiAgICAgICAgICAgICkKICAgICAgICBlbHNlOgogICAgICAgICAgICBzZWxmLl9jYWNoZWRfcXVlc3Rpb25zID0gc2VsZi5fZ2VuZXJhdGVfZGVmYXVsdF9xdWVzdGlvbnMoKQoKICAgICAgICAjIOi3s+i/h+iHquaIkeS7i+e7je+8muS7jumimOebruWIl+ihqOS4reenu+mZpO+8jOWHj+WwkeaAu+mimOaVsAogICAgICAgIGlmIHNlbGYuY29uZmlnLnNraXBfaW50cm8gYW5kIHNlbGYuX2NhY2hlZF9xdWVzdGlvbnM6CiAgICAgICAgICAgIGZpbHRlcmVkID0gW3EgZm9yIHEgaW4gc2VsZi5fY2FjaGVkX3F1ZXN0aW9ucyBpZiAi6Ieq5oiR5LuL57uNIiBub3QgaW4gcV0KICAgICAgICAgICAgaWYgbGVuKGZpbHRlcmVkKSA8IGxlbihzZWxmLl9jYWNoZWRfcXVlc3Rpb25zKToKICAgICAgICAgICAgICAgIHNlbGYuX2NhY2hlZF9xdWVzdGlvbnMgPSBmaWx0ZXJlZAogICAgICAgICAgICAgICAgc2VsZi5jb25maWcudG90YWxfcXVlc3Rpb25zID0gbWF4KDEsIGxlbihmaWx0ZXJlZCkpCiAgICAgICAgICAgICAgICBsb2cuaW5mbygi5bey6Lez6L+H6Ieq5oiR5LuL57uN77yM5a6e6ZmF6aKY55uu5pWwOiAlZCIsIHNlbGYuY29uZmlnLnRvdGFsX3F1ZXN0aW9ucykKCiAgICAgICAgZ3JlZXRpbmcgPSBmIuS9oOWlve+8geaIkeaYr0FJ6Z2i6K+V5a6Y77yM5o6l5LiL5p2l5a+55L2g6L+b6KGMe3NlbGYuY29uZmlnLmRpcmVjdGlvbn3mlrnlkJHnmoTmqKHmi5/pnaLor5XjgILlhbF7c2VsZi5jb25maWcudG90YWxfcXVlc3Rpb25zfemBk+mimO+8jOmavuW6pntzZWxmLmNvbmZpZy5kaWZmaWN1bHR5feOAguWHhuWkh+WlveS6huWQl++8n+aIkeS7rOW8gOWni+WQp++8gSIKICAgICAgICBxdWVzdGlvbiA9IHNlbGYuX2dldF9uZXh0X3F1ZXN0aW9uKCkKCiAgICAgICAgc2VsZi5fYWRkX2NvbnRleHQoImFzc2lzdGFudCIsIGdyZWV0aW5nKQogICAgICAgIHJldHVybiBmIntncmVldGluZ31cblxue3F1ZXN0aW9ufSIKCiAgICBkZWYgYW5zd2VyKHNlbGYsIHVzZXJfYW5zd2VyOiBzdHIpIC0+IHN0cjoKICAgICAgICAiIiLnlKjmiLflm57nrZTlkI4gQWdlbnQg55qE5ZON5bqUCgogICAgICAgIEFyZ3M6CiAgICAgICAgICAgIHVzZXJfYW5zd2VyOiDnlKjmiLfnmoTlm57nrZTlhoXlrrkKCiAgICAgICAgUmV0dXJuczoKICAgICAgICAgICAgQUkg6Z2i6K+V5a6Y55qE5ZON5bqUCiAgICAgICAgIiIiCiAgICAgICAgaWYgc2VsZi5zdGF0ZSA9PSBBZ2VudFN0YXRlLkZJTklTSEVEOgogICAgICAgICAgICByZXR1cm4gIumdouivleW3sue7j+e7k+adn+S6huOAgiIKCiAgICAgICAgc2VsZi5fYWRkX2NvbnRleHQoInVzZXIiLCB1c2VyX2Fuc3dlcikKCiAgICAgICAgaWYgc2VsZi5jdXJyZW50X3JlY29yZCBpcyBOb25lOgogICAgICAgICAgICByZXR1cm4gc2VsZi5faGFuZGxlX3F1ZXN0aW9uX3BoYXNlKHVzZXJfYW5zd2VyKQoKICAgICAgICAjIOiusOW9leeUqOaIt+WbnuetlAogICAgICAgIHNlbGYuY3VycmVudF9yZWNvcmQuYW5zd2VyID0gdXNlcl9hbnN3ZXIKCiAgICAgICAgaWYgc2VsZi5zdGF0ZSA9PSBBZ2VudFN0YXRlLkZPTExPV19VUDoKICAgICAgICAgICAgIyDov73pl67lkI7nmoTlm57nrZTvvIzph43mlrDor4TliKQKICAgICAgICAgICAgc2VsZi5mb2xsb3dfdXBfY291bnQgKz0gMQogICAgICAgICAgICBzZWxmLmN1cnJlbnRfcmVjb3JkLmZvbGxvd191cHMuYXBwZW5kKAogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgICJxdWVzdGlvbiI6IHNlbGYuX2xhc3RfZm9sbG93X3VwX3F1ZXN0aW9uLAogICAgICAgICAgICAgICAgICAgICJhbnN3ZXIiOiB1c2VyX2Fuc3dlciwKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgKQogICAgICAgICAgICByZXR1cm4gc2VsZi5fanVkZ2VfYW5zd2VyKCkKICAgICAgICBlbHNlOgogICAgICAgICAgICAjIOato+W4uOWHuumimOWQjueahOWbnuetlAogICAgICAgICAgICByZXR1cm4gc2VsZi5fanVkZ2VfYW5zd2VyKCkKCiAgICBkZWYgX2hhbmRsZV9xdWVzdGlvbl9waGFzZShzZWxmLCB1c2VyX2Fuc3dlcjogc3RyKSAtPiBzdHI6CiAgICAgICAgIiIi5aSE55CG54m55q6K54q25oCB5LiL55qE5Zue562U77yI5aaC5byA5Zy65ZCO55qE6aaW5qyh5Zue562U77yJIiIiCiAgICAgICAgcmV0dXJuIHNlbGYuX2dldF9uZXh0X3F1ZXN0aW9uKCkKCiAgICBkZWYgX2p1ZGdlX2Fuc3dlcihzZWxmKSAtPiBzdHI6CiAgICAgICAgIiIi6K+E5Yik55So5oi35Zue562UIiIiCiAgICAgICAgc2VsZi5zdGF0ZSA9IEFnZW50U3RhdGUuSlVER0UKCiAgICAgICAgbWVzc2FnZXMgPSBzZWxmLl9idWlsZF9qdWRnZV9tZXNzYWdlcygpCiAgICAgICAgcmVzcG9uc2UsIHVzYWdlID0gc2VsZi5fbGxtX2NhbGwobWVzc2FnZXMpCiAgICAgICAgc2VsZi5fcmVjb3JkX2Nvc3QoImludGVydmlld19qdWRnZSIsIHVzYWdlKQoKICAgICAgICAjIOino+aekOivhOWIpOe7k+aenAogICAgICAgIGp1ZGdlX3Jlc3VsdCwganVkZ2VfcmVhc29uID0gc2VsZi5fcGFyc2VfanVkZ2VfcmVzdWx0KHJlc3BvbnNlKQogICAgICAgIHNlbGYuY3VycmVudF9yZWNvcmQuanVkZ2VfcmVzdWx0ID0ganVkZ2VfcmVzdWx0CiAgICAgICAgc2VsZi5jdXJyZW50X3JlY29yZC5qdWRnZV9yZWFzb24gPSBqdWRnZV9yZWFzb24KICAgICAgICBzZWxmLl9hZGRfY29udGV4dCgiYXNzaXN0YW50IiwgcmVzcG9uc2UpCgogICAgICAgIGlmIGp1ZGdlX3Jlc3VsdCA9PSAi5q2j56GuIjoKICAgICAgICAgICAgcmV0dXJuIHNlbGYuX2hhbmRsZV9jb3JyZWN0KCkKICAgICAgICBlbGlmIGp1ZGdlX3Jlc3VsdCA9PSAi5LiN6LazIjoKICAgICAgICAgICAgcmV0dXJuIHNlbGYuX2hhbmRsZV9pbnN1ZmZpY2llbnQoanVkZ2VfcmVhc29uKQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIHJldHVybiBzZWxmLl9oYW5kbGVfd3JvbmcoanVkZ2VfcmVhc29uKQoKICAgIGRlZiBfaGFuZGxlX2NvcnJlY3Qoc2VsZikgLT4gc3RyOgogICAgICAgICIiIuWkhOeQhuWbnuetlOato+ehriDihpIg6L+b5YWl5LiL5LiA6aKYIiIiCiAgICAgICAgc2VsZi5jdXJyZW50X3JlY29yZC5maW5hbF9yZXN1bHQgPSAi5q2j56GuIgogICAgICAgIHNlbGYuY3VycmVudF9yZWNvcmQuY29tcGxldGlvbl93ZWlnaHQgPSAxLjAKCiAgICAgICAgc2VsZi5jdXJyZW50X2luZGV4ICs9IDEKICAgICAgICBpZiBzZWxmLmN1cnJlbnRfaW5kZXggPj0gc2VsZi5jb25maWcudG90YWxfcXVlc3Rpb25zOgogICAgICAgICAgICByZXR1cm4gc2VsZi5fZmluaXNoX2ludGVydmlldygpCgogICAgICAgIHJld2FyZCA9IGYi5b6I5aW977yB5Zue562U5q2j56Gu44CCIgogICAgICAgIHNlbGYuX2FkZF9jb250ZXh0KCJhc3Npc3RhbnQiLCByZXdhcmQpCiAgICAgICAgbmV4dF9xID0gc2VsZi5fZ2V0X25leHRfcXVlc3Rpb24oKQogICAgICAgIHJldHVybiBmIntyZXdhcmR9XG5cbntuZXh0X3F9IgoKICAgIGRlZiBfaGFuZGxlX2luc3VmZmljaWVudChzZWxmLCByZWFzb246IHN0cikgLT4gc3RyOgogICAgICAgICIiIuWkhOeQhuWbnuetlOS4jei2syDihpIg6L+b5YWl6L+96Zeu77yI5oiW6L2s5Li657qg6ZSZ77yJIiIiCiAgICAgICAgaWYgc2VsZi5mb2xsb3dfdXBfY291bnQgPj0gc2VsZi5jb25maWcubWF4X2ZvbGxvd191cHM6CiAgICAgICAgICAgICMg6L+96Zeu6L6+5LiK6ZmQ77yM6L2s5Li657qg6ZSZCiAgICAgICAgICAgIHNlbGYuY3VycmVudF9yZWNvcmQuZmluYWxfcmVzdWx0ID0gIuWbnuetlOS4jei2s+S4lOacque6oOatoyIKICAgICAgICAgICAgc2VsZi5jdXJyZW50X3JlY29yZC5jb21wbGV0aW9uX3dlaWdodCA9IDAuNQogICAgICAgICAgICByZXR1cm4gc2VsZi5fY29ycmVjdF9hbnN3ZXIocmVhc29uLCBpc19pbnN1ZmZpY2llbnQ9VHJ1ZSkKCiAgICAgICAgIyDov5vlhaXov73pl64KICAgICAgICBzZWxmLnN0YXRlID0gQWdlbnRTdGF0ZS5GT0xMT1dfVVAKICAgICAgICBzZWxmLmZvbGxvd191cF9jb3VudCArPSAxCgogICAgICAgIG1lc3NhZ2VzID0gc2VsZi5fYnVpbGRfZm9sbG93X3VwX21lc3NhZ2VzKHJlYXNvbikKICAgICAgICByZXNwb25zZSwgdXNhZ2UgPSBzZWxmLl9sbG1fY2FsbChtZXNzYWdlcykKICAgICAgICBzZWxmLl9yZWNvcmRfY29zdCgiaW50ZXJ2aWV3X3F1ZXN0aW9uIiwgdXNhZ2UpCiAgICAgICAgc2VsZi5fbGFzdF9mb2xsb3dfdXBfcXVlc3Rpb24gPSByZXNwb25zZQogICAgICAgIHNlbGYuX2FkZF9jb250ZXh0KCJhc3Npc3RhbnQiLCByZXNwb25zZSkKCiAgICAgICAgcmV0dXJuIHJlc3BvbnNlCgogICAgZGVmIF9oYW5kbGVfd3Jvbmcoc2VsZiwgcmVhc29uOiBzdHIpIC0+IHN0cjoKICAgICAgICAiIiLlpITnkIblm57nrZTplJnor68g4oaSIOe6oOmUmSIiIgogICAgICAgIHNlbGYuY3VycmVudF9yZWNvcmQuZmluYWxfcmVzdWx0ID0gIumUmeivryIKICAgICAgICBzZWxmLmN1cnJlbnRfcmVjb3JkLmNvbXBsZXRpb25fd2VpZ2h0ID0gMS4wCiAgICAgICAgcmV0dXJuIHNlbGYuX2NvcnJlY3RfYW5zd2VyKHJlYXNvbiwgaXNfaW5zdWZmaWNpZW50PUZhbHNlKQoKICAgIGRlZiBfY29ycmVjdF9hbnN3ZXIoCiAgICAgICAgc2VsZiwgcmVhc29uOiBzdHIsIGlzX2luc3VmZmljaWVudDogYm9vbCA9IEZhbHNlCiAgICApIC0+IHN0cjoKICAgICAgICAiIiLnuqDplJkg4oaSIOi/m+WFpeS4i+S4gOmimCIiIgogICAgICAgIHNlbGYuc3RhdGUgPSBBZ2VudFN0YXRlLkNPUlJFQ1QKCiAgICAgICAgbWVzc2FnZXMgPSBzZWxmLl9idWlsZF9jb3JyZWN0X21lc3NhZ2VzKHJlYXNvbikKICAgICAgICByZXNwb25zZSwgdXNhZ2UgPSBzZWxmLl9sbG1fY2FsbChtZXNzYWdlcykKICAgICAgICBzZWxmLl9yZWNvcmRfY29zdCgiaW50ZXJ2aWV3X3F1ZXN0aW9uIiwgdXNhZ2UpCiAgICAgICAgc2VsZi5jdXJyZW50X3JlY29yZC5jb3JyZWN0aW9uID0gcmVzcG9uc2UKICAgICAgICBzZWxmLl9hZGRfY29udGV4dCgiYXNzaXN0YW50IiwgcmVzcG9uc2UpCgogICAgICAgIHNlbGYuZm9sbG93X3VwX2NvdW50ID0gMCAgIyDph43nva7ov73pl67orqHmlbAKICAgICAgICBzZWxmLmN1cnJlbnRfaW5kZXggKz0gMQoKICAgICAgICBpZiBzZWxmLmN1cnJlbnRfaW5kZXggPj0gc2VsZi5jb25maWcudG90YWxfcXVlc3Rpb25zOgogICAgICAgICAgICByZXN1bHQgPSBzZWxmLl9maW5pc2hfaW50ZXJ2aWV3KCkKICAgICAgICAgICAgcmV0dXJuIGYie3Jlc3BvbnNlfVxuXG57cmVzdWx0fSIKCiAgICAgICAgbmV4dF9xID0gc2VsZi5fZ2V0X25leHRfcXVlc3Rpb24oKQogICAgICAgIHJldHVybiBmIntyZXNwb25zZX1cblxue25leHRfcX0iCgogICAgZGVmIF9nZXRfbmV4dF9xdWVzdGlvbihzZWxmKSAtPiBzdHI6CiAgICAgICAgIiIi6I635Y+W5LiL5LiA6YGT6Z2i6K+V6aKYIiIiCiAgICAgICAgc2VsZi5zdGF0ZSA9IEFnZW50U3RhdGUuUVVFU1RJT04KICAgICAgICBzZWxmLmZvbGxvd191cF9jb3VudCA9IDAKCiAgICAgICAgaWR4ID0gc2VsZi5jdXJyZW50X2luZGV4CiAgICAgICAgaWYgaWR4IDwgbGVuKHNlbGYuX2NhY2hlZF9xdWVzdGlvbnMpOgogICAgICAgICAgICBxdWVzdGlvbiA9IHNlbGYuX2NhY2hlZF9xdWVzdGlvbnNbaWR4XQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIHF1ZXN0aW9uID0gZiLor7fnroDov7DkvaDlr7l7c2VsZi5jb25maWcuZGlyZWN0aW9ufeaWueWQkeeahOeQhuino+OAgiIKICAgICAgICAgICAgIyDkvb/nlKggTExNIOeUn+aIkOmimOebrgogICAgICAgICAgICBtZXNzYWdlcyA9IHNlbGYuX2J1aWxkX3F1ZXN0aW9uX21lc3NhZ2VzKCkKICAgICAgICAgICAgcmVzcG9uc2UsIHVzYWdlID0gc2VsZi5fbGxtX2NhbGwobWVzc2FnZXMpCiAgICAgICAgICAgIHNlbGYuX3JlY29yZF9jb3N0KCJpbnRlcnZpZXdfcXVlc3Rpb24iLCB1c2FnZSkKICAgICAgICAgICAgcXVlc3Rpb24gPSByZXNwb25zZQoKICAgICAgICBzZWxmLmN1cnJlbnRfcmVjb3JkID0gSW50ZXJ2aWV3UmVjb3JkKAogICAgICAgICAgICBxdWVzdGlvbl9udW1iZXI9aWR4ICsgMSwgcXVlc3Rpb249cXVlc3Rpb24KICAgICAgICApCiAgICAgICAgc2VsZi5yZWNvcmRzLmFwcGVuZChzZWxmLmN1cnJlbnRfcmVjb3JkKQoKICAgICAgICBzZWxmLl9hZGRfY29udGV4dCgiYXNzaXN0YW50IiwgcXVlc3Rpb24pCiAgICAgICAgZm9ybWF0dGVkID0gZiLnrKx7aWR4ICsgMX3popjvvJp7cXVlc3Rpb259IgogICAgICAgIHJldHVybiBmb3JtYXR0ZWQKCiAgICBkZWYgX2ZpbmlzaF9pbnRlcnZpZXcoc2VsZikgLT4gc3RyOgogICAgICAgICIiIue7k+adn+mdouivleW5tuivhOWIhiIiIgogICAgICAgIHNlbGYuc3RhdGUgPSBBZ2VudFN0YXRlLlNDT1JJTkcKCiAgICAgICAgIyDkvb/nlKjlrozmlbTpnaLor5XorrDlvZXor4TliIbvvIjkuI3lj5fmu5Hliqjnqpflj6PpmZDliLbvvIkKICAgICAgICBtZXNzYWdlcyA9IHNlbGYuX2J1aWxkX3Njb3JpbmdfbWVzc2FnZXMoKQogICAgICAgIHJlc3BvbnNlLCB1c2FnZSA9IHNlbGYuX2xsbV9jYWxsKG1lc3NhZ2VzKQogICAgICAgIHNlbGYuX3JlY29yZF9jb3N0KCJpbnRlcnZpZXdfc2NvcmUiLCB1c2FnZSkKCiAgICAgICAgc2VsZi5zdGF0ZSA9IEFnZW50U3RhdGUuRklOSVNIRUQKCiAgICAgICAgIyDop6PmnpDor4TliIYKICAgICAgICBzY29yZV9kYXRhID0gc2VsZi5fcGFyc2Vfc2NvcmluZ19yZXN1bHQocmVzcG9uc2UpCiAgICAgICAgc2NvcmVfZGF0YVsiY29tcGxldGlvbl9yYXRlIl0gPSBzZWxmLl9jYWxjdWxhdGVfY29tcGxldGlvbl9yYXRlKCkKICAgICAgICBzY29yZV9kYXRhWyJyYXdfcmVzcG9uc2UiXSA9IHJlc3BvbnNlCgogICAgICAgIHNlbGYuX3Njb3JlX3Jlc3VsdCA9IHNjb3JlX2RhdGEKICAgICAgICByZXR1cm4gcmVzcG9uc2UKCiAgICBkZWYgc2F2ZV9taWR3YXkoc2VsZikgLT4gZGljdDoKICAgICAgICAiIiLkv53lrZjlvZPliY3ov5vluqbvvIjkuK3pgJTpgIDlh7rvvIkKCiAgICAgICAgUmV0dXJuczoKICAgICAgICAgICAg5YyF5ZCr5b2T5YmN6K+E5YiG44CB5a6M5oiQ546H5ZKM6K6w5b2V55qE5a2X5YW4CiAgICAgICAgIiIiCiAgICAgICAgIyDlpITnkIblvZPliY3ov5vooYzkuK3nmoTpopjnm64KICAgICAgICBpZiBzZWxmLmN1cnJlbnRfcmVjb3JkIGFuZCBub3Qgc2VsZi5jdXJyZW50X3JlY29yZC5maW5hbF9yZXN1bHQ6CiAgICAgICAgICAgIGlmIHNlbGYuY3VycmVudF9yZWNvcmQuYW5zd2VyOgogICAgICAgICAgICAgICAgIyDlt7Llm57nrZTkvYbmnKrlrozmiJDov73pl64v6K+E5YikCiAgICAgICAgICAgICAgICBzZWxmLmN1cnJlbnRfcmVjb3JkLmZpbmFsX3Jlc3VsdCA9ICLlm57nrZTkuI3otrPkuJTmnKrnuqDmraMiCiAgICAgICAgICAgICAgICBzZWxmLmN1cnJlbnRfcmVjb3JkLmNvbXBsZXRpb25fd2VpZ2h0ID0gMC41CiAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICAjIOWwmuacquWbnuetlAogICAgICAgICAgICAgICAgc2VsZi5jdXJyZW50X3JlY29yZC5maW5hbF9yZXN1bHQgPSAi5pyq5L2c562UIgogICAgICAgICAgICAgICAgc2VsZi5jdXJyZW50X3JlY29yZC5jb21wbGV0aW9uX3dlaWdodCA9IDAKCiAgICAgICAgc2VsZi5zdGF0ZSA9IEFnZW50U3RhdGUuRklOSVNIRUQKCiAgICAgICAgY29tcGxldGlvbl9yYXRlID0gc2VsZi5fY2FsY3VsYXRlX2NvbXBsZXRpb25fcmF0ZSgpCiAgICAgICAgcGFydGlhbF9zY29yZSA9IHNlbGYuX2NhbGN1bGF0ZV9wYXJ0aWFsX3Njb3JlKCkKICAgICAgICByZXR1cm4gewogICAgICAgICAgICAic2Vzc2lvbl9pZCI6IHNlbGYuc2Vzc2lvbl9pZCwKICAgICAgICAgICAgImRpcmVjdGlvbiI6IHNlbGYuY29uZmlnLmRpcmVjdGlvbiwKICAgICAgICAgICAgImRpZmZpY3VsdHkiOiBzZWxmLmNvbmZpZy5kaWZmaWN1bHR5LAogICAgICAgICAgICAidG90YWxfcXVlc3Rpb25zIjogc2VsZi5jb25maWcudG90YWxfcXVlc3Rpb25zLAogICAgICAgICAgICAicmVjb3JkcyI6IFsKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAicXVlc3Rpb25fbnVtYmVyIjogci5xdWVzdGlvbl9udW1iZXIsCiAgICAgICAgICAgICAgICAgICAgInF1ZXN0aW9uIjogci5xdWVzdGlvbiwKICAgICAgICAgICAgICAgICAgICAiYW5zd2VyIjogci5hbnN3ZXIsCiAgICAgICAgICAgICAgICAgICAgImp1ZGdlX3Jlc3VsdCI6IHIuanVkZ2VfcmVzdWx0LAogICAgICAgICAgICAgICAgICAgICJmaW5hbF9yZXN1bHQiOiByLmZpbmFsX3Jlc3VsdCwKICAgICAgICAgICAgICAgICAgICAiY29tcGxldGlvbl93ZWlnaHQiOiByLmNvbXBsZXRpb25fd2VpZ2h0LAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgZm9yIHIgaW4gc2VsZi5yZWNvcmRzCiAgICAgICAgICAgIF0sCiAgICAgICAgICAgICJjb21wbGV0aW9uX3JhdGUiOiBjb21wbGV0aW9uX3JhdGUsCiAgICAgICAgICAgICJwYXJ0aWFsX3Njb3JlIjogcGFydGlhbF9zY29yZSwKICAgICAgICAgICAgInNhdmVkX21pZHdheSI6IFRydWUsCiAgICAgICAgfQoKICAgIGRlZiBfY2FsY3VsYXRlX2NvbXBsZXRpb25fcmF0ZShzZWxmKSAtPiBmbG9hdDoKICAgICAgICAiIiLorqHnrpflrozmiJDnjociIiIKICAgICAgICBpZiBzZWxmLmNvbmZpZy50b3RhbF9xdWVzdGlvbnMgPT0gMDoKICAgICAgICAgICAgcmV0dXJuIDEwMC4wCiAgICAgICAgdG90YWxfd2VpZ2h0ID0gc3VtKHIuY29tcGxldGlvbl93ZWlnaHQgZm9yIHIgaW4gc2VsZi5yZWNvcmRzKQogICAgICAgICMg5pyq5Ye655qE6aKY6K6h5Li6IDAKICAgICAgICByZXR1cm4gcm91bmQodG90YWxfd2VpZ2h0IC8gc2VsZi5jb25maWcudG90YWxfcXVlc3Rpb25zICogMTAwLCAxKQoKICAgICMgPT09PT09PT09PT09PT09PT09PT09PT09CiAgICAjIFByb21wdCDmnoTlu7rmlrnms5UKICAgICMgPT09PT09PT09PT09PT09PT09PT09PT09CgogICAgZGVmIF9idWlsZF9yb2xlX3RleHQoc2VsZikgLT4gc3RyOgogICAgICAgIHJldHVybiBTWVNURU1fUk9MRV9JTlRFUlZJRVdFUi5mb3JtYXQoCiAgICAgICAgICAgIGRpcmVjdGlvbj1zZWxmLmNvbmZpZy5kaXJlY3Rpb24sCiAgICAgICAgICAgIGRpZmZpY3VsdHk9c2VsZi5jb25maWcuZGlmZmljdWx0eSwKICAgICAgICAgICAgdG90YWxfcXVlc3Rpb25zPXNlbGYuY29uZmlnLnRvdGFsX3F1ZXN0aW9ucywKICAgICAgICAgICAgY3VycmVudF9pbmRleD1zZWxmLmN1cnJlbnRfaW5kZXggKyAxLAogICAgICAgICAgICBtYXhfZm9sbG93X3Vwcz1zZWxmLmNvbmZpZy5tYXhfZm9sbG93X3VwcywKICAgICAgICApCgogICAgZGVmIF9idWlsZF9xdWVzdGlvbl9tZXNzYWdlcyhzZWxmKSAtPiBsaXN0OgogICAgICAgIGFza2VkID0gW3IucXVlc3Rpb24gZm9yIHIgaW4gc2VsZi5yZWNvcmRzXQogICAgICAgIHByb21wdCA9IFFVRVNUSU9OX1BST01QVC5mb3JtYXQoCiAgICAgICAgICAgIHJvbGU9c2VsZi5fYnVpbGRfcm9sZV90ZXh0KCksCiAgICAgICAgICAgIGNvbnRleHQ9c2VsZi5fZ2V0X2NvbnRleHRfdGV4dCgpLAogICAgICAgICAgICBhc2tlZF9xdWVzdGlvbnM9IlxuIi5qb2luKGYiLSB7cX0iIGZvciBxIGluIGFza2VkKSwKICAgICAgICApCiAgICAgICAgcmV0dXJuIFt7InJvbGUiOiAidXNlciIsICJjb250ZW50IjogcHJvbXB0fV0KCiAgICBkZWYgX2J1aWxkX2p1ZGdlX21lc3NhZ2VzKHNlbGYpIC0+IGxpc3Q6CiAgICAgICAgcHJvbXB0ID0gSlVER0VfUFJPTVBULmZvcm1hdCgKICAgICAgICAgICAgcm9sZT1zZWxmLl9idWlsZF9yb2xlX3RleHQoKSwKICAgICAgICAgICAgcXVlc3Rpb249c2VsZi5jdXJyZW50X3JlY29yZC5xdWVzdGlvbiwKICAgICAgICAgICAgYW5zd2VyPXNlbGYuY3VycmVudF9yZWNvcmQuYW5zd2VyLAogICAgICAgICAgICBmb2xsb3dfdXBfY291bnQ9c2VsZi5mb2xsb3dfdXBfY291bnQsCiAgICAgICAgICAgIG1heF9mb2xsb3dfdXBzPXNlbGYuY29uZmlnLm1heF9mb2xsb3dfdXBzLAogICAgICAgICkKICAgICAgICByZXR1cm4gW3sicm9sZSI6ICJ1c2VyIiwgImNvbnRlbnQiOiBwcm9tcHR9XQoKICAgIGRlZiBfYnVpbGRfZm9sbG93X3VwX21lc3NhZ2VzKHNlbGYsIHJlYXNvbjogc3RyKSAtPiBsaXN0OgogICAgICAgIHByb21wdCA9IEZPTExPV19VUF9QUk9NUFQuZm9ybWF0KAogICAgICAgICAgICByb2xlPXNlbGYuX2J1aWxkX3JvbGVfdGV4dCgpLAogICAgICAgICAgICBxdWVzdGlvbj1zZWxmLmN1cnJlbnRfcmVjb3JkLnF1ZXN0aW9uLAogICAgICAgICAgICBhbnN3ZXI9c2VsZi5jdXJyZW50X3JlY29yZC5hbnN3ZXIsCiAgICAgICAgICAgIGp1ZGdlX3JlYXNvbj1yZWFzb24sCiAgICAgICAgICAgIGZvbGxvd191cF9jb3VudD1zZWxmLmZvbGxvd191cF9jb3VudCwKICAgICAgICAgICAgbWF4X2ZvbGxvd191cHM9c2VsZi5jb25maWcubWF4X2ZvbGxvd191cHMsCiAgICAgICAgKQogICAgICAgIHJldHVybiBbeyJyb2xlIjogInVzZXIiLCAiY29udGVudCI6IHByb21wdH1dCgogICAgZGVmIF9idWlsZF9jb3JyZWN0X21lc3NhZ2VzKHNlbGYsIHJlYXNvbjogc3RyKSAtPiBsaXN0OgogICAgICAgIHByb21wdCA9IENPUlJFQ1RfUFJPTVBULmZvcm1hdCgKICAgICAgICAgICAgcm9sZT1zZWxmLl9idWlsZF9yb2xlX3RleHQoKSwKICAgICAgICAgICAgcXVlc3Rpb249c2VsZi5jdXJyZW50X3JlY29yZC5xdWVzdGlvbiwKICAgICAgICAgICAgYW5zd2VyPXNlbGYuY3VycmVudF9yZWNvcmQuYW5zd2VyLAogICAgICAgICAgICBqdWRnZV9yZWFzb249cmVhc29uLAogICAgICAgICkKICAgICAgICByZXR1cm4gW3sicm9sZSI6ICJ1c2VyIiwgImNvbnRlbnQiOiBwcm9tcHR9XQoKICAgIGRlZiBfYnVpbGRfc2NvcmluZ19tZXNzYWdlcyhzZWxmKSAtPiBsaXN0OgogICAgICAgICIiIuaehOW7uuivhOWIhiBQcm9tcHTvvIjkvKDlhaXlrozmlbTpnaLor5XorrDlvZXvvIkiIiIKICAgICAgICB0cmFuc2NyaXB0X3BhcnRzID0gW10KICAgICAgICBmb3IgciBpbiBzZWxmLnJlY29yZHM6CiAgICAgICAgICAgIHRyYW5zY3JpcHRfcGFydHMuYXBwZW5kKGYiLS0tIOesrHtyLnF1ZXN0aW9uX251bWJlcn3popggLS0tIikKICAgICAgICAgICAgdHJhbnNjcmlwdF9wYXJ0cy5hcHBlbmQoZiLpopjnm67vvJp7ci5xdWVzdGlvbn0iKQogICAgICAgICAgICB0cmFuc2NyaXB0X3BhcnRzLmFwcGVuZChmIuWbnuetlO+8mntyLmFuc3dlcn0iKQogICAgICAgICAgICBpZiByLmp1ZGdlX3Jlc3VsdDoKICAgICAgICAgICAgICAgIHRyYW5zY3JpcHRfcGFydHMuYXBwZW5kKGYi6K+E5Yik77yae3IuanVkZ2VfcmVzdWx0fSAtIHtyLmp1ZGdlX3JlYXNvbn0iKQogICAgICAgICAgICBmb3IgZnUgaW4gci5mb2xsb3dfdXBzOgogICAgICAgICAgICAgICAgdHJhbnNjcmlwdF9wYXJ0cy5hcHBlbmQoZiLov73pl67vvJp7ZnVbJ3F1ZXN0aW9uJ119IikKICAgICAgICAgICAgICAgIHRyYW5zY3JpcHRfcGFydHMuYXBwZW5kKGYi6L+96Zeu5Zue562U77yae2Z1WydhbnN3ZXInXX0iKQogICAgICAgICAgICBpZiByLmNvcnJlY3Rpb246CiAgICAgICAgICAgICAgICB0cmFuc2NyaXB0X3BhcnRzLmFwcGVuZChmIue6oOmUme+8mntyLmNvcnJlY3Rpb259IikKICAgICAgICAgICAgdHJhbnNjcmlwdF9wYXJ0cy5hcHBlbmQoIiIpCgogICAgICAgIHByb21wdCA9IFNDT1JJTkdfUFJPTVBULmZvcm1hdCgKICAgICAgICAgICAgZGlyZWN0aW9uPXNlbGYuY29uZmlnLmRpcmVjdGlvbiwKICAgICAgICAgICAgZGlmZmljdWx0eT1zZWxmLmNvbmZpZy5kaWZmaWN1bHR5LAogICAgICAgICAgICB0b3RhbF9xdWVzdGlvbnM9c2VsZi5jb25maWcudG90YWxfcXVlc3Rpb25zLAogICAgICAgICAgICBpbnRlcnZpZXdfdHJhbnNjcmlwdD0iXG4iLmpvaW4odHJhbnNjcmlwdF9wYXJ0cyksCiAgICAgICAgKQogICAgICAgIHJldHVybiBbeyJyb2xlIjogInVzZXIiLCAiY29udGVudCI6IHByb21wdH1dCgogICAgIyA9PT09PT09PT09PT09PT09PT09PT09PT0KICAgICMg6L6F5Yqp5pa55rOVCiAgICAjID09PT09PT09PT09PT09PT09PT09PT09PQoKICAgIGRlZiBfYWRkX2NvbnRleHQoc2VsZiwgcm9sZTogc3RyLCBjb250ZW50OiBzdHIpIC0+IE5vbmU6CiAgICAgICAgIiIi5re75Yqg5LiK5LiL5paH5raI5oGv77yI57u05oqk5ruR5Yqo56qX5Y+j77yJIiIiCiAgICAgICAgc2VsZi5fY29udGV4dC5hcHBlbmQoeyJyb2xlIjogcm9sZSwgImNvbnRlbnQiOiBjb250ZW50fSkKICAgICAgICAjIOS/neaMgea7keWKqOeql+WPo++8iOavj+S4qiBRJkEg5Zue5ZCIID0gdXNlciArIGFzc2lzdGFudCDkuKTmnaHmtojmga/vvIkKICAgICAgICBtYXhfbWVzc2FnZXMgPSBzZWxmLmNvbmZpZy5jb250ZXh0X3dpbmRvdyAqIDIKICAgICAgICBpZiBsZW4oc2VsZi5fY29udGV4dCkgPiBtYXhfbWVzc2FnZXM6CiAgICAgICAgICAgIHNlbGYuX2NvbnRleHQgPSBzZWxmLl9jb250ZXh0Wy1tYXhfbWVzc2FnZXM6XQoKICAgIGRlZiBfZ2V0X2NvbnRleHRfdGV4dChzZWxmKSAtPiBzdHI6CiAgICAgICAgIiIi6I635Y+W5LiK5LiL5paH5paH5pysIiIiCiAgICAgICAgaWYgbm90IHNlbGYuX2NvbnRleHQ6CiAgICAgICAgICAgIHJldHVybiAi77yI6L+Z5piv6Z2i6K+V55qE5byA5aeL77yM5rKh5pyJ5Y6G5Y+y5LiK5LiL5paH77yJIgogICAgICAgIHJldHVybiAiXG4iLmpvaW4oCiAgICAgICAgICAgIGYiW3ttWydyb2xlJ119XSB7bVsnY29udGVudCddWzoyMDBdfSIgZm9yIG0gaW4gc2VsZi5fY29udGV4dFstNjpdCiAgICAgICAgKQoKICAgIGRlZiBfcGFyc2VfanVkZ2VfcmVzdWx0KHNlbGYsIHJlc3BvbnNlOiBzdHIpIC0+IHR1cGxlOgogICAgICAgICIiIuino+aekOivhOWIpOe7k+aenO+8iOS4peagvOato+WImSArIOWkmuetlueVpemZjee6p++8iSIiIgogICAgICAgIGltcG9ydCByZQoKICAgICAgICB0ZXh0ID0gcmVzcG9uc2Ugb3IgIiIKICAgICAgICByZXN1bHQgPSAi5LiN6LazIiAgIyDpu5jorqTkv53lrojkuLoi5LiN6LazIu+8jOmBv+WFjeWvueaooeeziuWbnuetlOWIpCLmraPnoa4iCiAgICAgICAgcmVhc29uID0gIiIKCiAgICAgICAgIyDnrZbnlaUgMe+8mueyvuehruWMuemFjSBg6K+E5Yik77yaW+ato+ehrnzkuI3otrN86ZSZ6K+vXWAg5oiWIGDor4TliKQ6IC4uLmAg6L+Z5LiA6KGM77yI5YWB6K64ICoqIOWKoOeyl+OAgeWPr+WQq+aLrOWPt+ivtOaYju+8iQogICAgICAgIG0gPSByZS5zZWFyY2gociLor4TliKRccypb77yaOl1ccypcKipccyoo5q2j56GufOS4jei2s3zplJnor68pXCoqIiwgdGV4dCkKICAgICAgICBpZiBtOgogICAgICAgICAgICBsYWJlbCA9IG0uZ3JvdXAoMSkuc3RyaXAoKQogICAgICAgICAgICBpZiBsYWJlbCBpbiAoIuato+ehriIsICLkuI3otrMiLCAi6ZSZ6K+vIik6CiAgICAgICAgICAgICAgICByZXN1bHQgPSBsYWJlbAogICAgICAgICAgICAjIOaKveWPluivpeihjOeahOWJqeS9meaWh+Wtl+S9nOS4uueQhueUsQogICAgICAgICAgICBsaW5lX2VuZCA9IHRleHQuZmluZCgiXG4iLCBtLmVuZCgpKQogICAgICAgICAgICB0YWlsID0gdGV4dFttLmVuZCgpOmxpbmVfZW5kIGlmIGxpbmVfZW5kICE9IC0xIGVsc2UgbGVuKHRleHQpXS5zdHJpcCgi77yaOiAqKlxuICIpCiAgICAgICAgICAgICMg5Y675o6J5Y+v6IO955qEIGDnkIbnlLHvvJp4eHhgIOWtkOautQogICAgICAgICAgICBzdWIgPSByZS5zZWFyY2gociLnkIbnlLFccypb77yaOl1ccyooLispJCIsIHRhaWwpCiAgICAgICAgICAgIGlmIHN1YjoKICAgICAgICAgICAgICAgIHJlYXNvbiA9IHN1Yi5ncm91cCgxKS5zdHJpcCgiICoqIikKICAgICAgICAgICAgZWxpZiB0YWlsIGFuZCB0YWlsIG5vdCBpbiAoIuato+ehriIsICLkuI3otrMiLCAi6ZSZ6K+vIik6CiAgICAgICAgICAgICAgICByZWFzb24gPSB0YWlsCgogICAgICAgICMg562W55WlIDLvvJrmnKrljLnphY3liLDmoIflh4booYwg4oCU4oCUIOaJq+aPj+WFqOaWh+Wtl+auteaPkOWPluagh+etvu+8iOW4puaLrOWPt+mBv+WFjeivr+S8pO+8iQogICAgICAgIGlmIHJlc3VsdCA9PSAi5LiN6LazIjoKICAgICAgICAgICAgZm9yIGt3IGluICgi6ZSZ6K+vIiwgIuS4jeato+ehriIsICLnrZTplJkiLCAi6ZSZ6K+v4p2MIik6CiAgICAgICAgICAgICAgICBpZiByZS5zZWFyY2gocmYiWyhcW+OAkF1ccyp7a3d9XHMqWylcXeOAkV0iLCB0ZXh0KSBvciBrdyBpbiB0ZXh0WzoyMDBdOgogICAgICAgICAgICAgICAgICAgIHJlc3VsdCA9ICLplJnor68iCiAgICAgICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgIGlmIHJlLnNlYXJjaChyIlsoXFvjgJBdXHMq5LiN6LazXHMqWylcXeOAkV0iLCB0ZXh0KSBvciByZS5zZWFyY2gociLlm57nrZTkuI3otrN85Zue562U5LiN5aSffOmDqOWIhuato+ehriIsIHRleHQpOgogICAgICAgICAgICAgICAgICAgIHJlc3VsdCA9ICLkuI3otrMiCgogICAgICAgICMg562W55WlIDPvvJrmir3lj5Yi55CG55SxIuautQogICAgICAgIGlmIG5vdCByZWFzb246CiAgICAgICAgICAgIG0yID0gcmUuc2VhcmNoKHIi55CG55SxXHMqW++8mjpdXHMqKC4rPykoPzpcbnwkKSIsIHRleHQpCiAgICAgICAgICAgIGlmIG0yOgogICAgICAgICAgICAgICAgcmVhc29uID0gbTIuZ3JvdXAoMSkuc3RyaXAoIiAqKiIpCgogICAgICAgICMg5YWc5bqV77ya5Lul6K+E5Yik5ZCO56ys5LiA5q616Z2e56m65YaF5a655YGa55CG55SxCiAgICAgICAgaWYgbm90IHJlYXNvbjoKICAgICAgICAgICAgZm9yIGxpbmUgaW4gdGV4dC5zcGxpdCgiXG4iKToKICAgICAgICAgICAgICAgIGxpbmUgPSBsaW5lLnN0cmlwKCIgKipcbiIpCiAgICAgICAgICAgICAgICBpZiBsaW5lIGFuZCBub3QgbGluZS5zdGFydHN3aXRoKCLor4TliKQiKSBhbmQgbGVuKGxpbmUpID4gNDoKICAgICAgICAgICAgICAgICAgICByZWFzb24gPSBsaW5lCiAgICAgICAgICAgICAgICAgICAgYnJlYWsKCiAgICAgICAgcmV0dXJuIHJlc3VsdCwgcmVhc29uIG9yIHRleHRbOjEwMF0gb3IgIuivhOWIpOW3suWujOaIkCIKCiAgICBkZWYgX3BhcnNlX3Njb3JpbmdfcmVzdWx0KHNlbGYsIHJlc3BvbnNlOiBzdHIpIC0+IGRpY3Q6CiAgICAgICAgIiIi6Kej5p6Q6K+E5YiG57uT5p6cIiIiCiAgICAgICAgc2NvcmUgPSB7InRvdGFsIjogMH0KICAgICAgICBmb3IgbGluZSBpbiByZXNwb25zZS5zcGxpdCgiXG4iKToKICAgICAgICAgICAgbGluZSA9IGxpbmUuc3RyaXAoKQogICAgICAgICAgICBpZiAi5oC75YiGIiBpbiBsaW5lOgogICAgICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgICAgICMg5o+Q5Y+W5pWw5a2XCiAgICAgICAgICAgICAgICAgICAgaW1wb3J0IHJlCiAgICAgICAgICAgICAgICAgICAgbnVtcyA9IHJlLmZpbmRhbGwociJcZCsiLCBsaW5lKQogICAgICAgICAgICAgICAgICAgIGlmIG51bXM6CiAgICAgICAgICAgICAgICAgICAgICAgIHNjb3JlWyJ0b3RhbCJdID0gaW50KG51bXNbMF0pCiAgICAgICAgICAgICAgICBleGNlcHQgVmFsdWVFcnJvcjoKICAgICAgICAgICAgICAgICAgICBwYXNzCiAgICAgICAgcmV0dXJuIHNjb3JlCgogICAgZGVmIF9yZWNvcmRfY29zdChzZWxmLCByZWNvcmRfdHlwZTogc3RyLCB1c2FnZTogZGljdCkgLT4gTm9uZToKICAgICAgICAiIiLorrDlvZXmiJDmnKwiIiIKICAgICAgICBpZiBzZWxmLl9jb3N0X3RyYWNrZXIgaXMgbm90IE5vbmUgYW5kIHVzYWdlLmdldCgicHJvbXB0X3Rva2VucyIsIDApID4gMDoKICAgICAgICAgICAgc2VsZi5fY29zdF90cmFja2VyLnJlY29yZCgKICAgICAgICAgICAgICAgIHJlY29yZF90eXBlLAogICAgICAgICAgICAgICAgdXNhZ2UuZ2V0KCJwcm9tcHRfdG9rZW5zIiwgMCksCiAgICAgICAgICAgICAgICB1c2FnZS5nZXQoImNvbXBsZXRpb25fdG9rZW5zIiwgMCksCiAgICAgICAgICAgICkKCiAgICBkZWYgX2dlbmVyYXRlX2RlZmF1bHRfcXVlc3Rpb25zKHNlbGYpIC0+IExpc3Rbc3RyXToKICAgICAgICAiIiLnlJ/miJDpu5jorqTpopjnm67liJfooagiIiIKICAgICAgICByZXR1cm4gWwogICAgICAgICAgICAi6K+35YGa5LiA5LiL6Ieq5oiR5LuL57uNIiwKICAgICAgICAgICAgIuivt+ino+mHiuS4gOS4i+S7gOS5iOaYr1JBR++8iOajgOe0ouWinuW8uueUn+aIkO+8ie+8nyIsCiAgICAgICAgICAgICJQeXRob27kuK3nmoToo4XppbDlmajmmK/ku4DkuYjvvJ/mnInku4DkuYjkvZznlKjvvJ8iLAogICAgICAgICAgICAi6K+36Kej6YeKVENQ5LiJ5qyh5o+h5omL55qE6L+H56iLIiwKICAgICAgICAgICAgIuS7gOS5iOaYr+e0ouW8le+8n+S4uuS7gOS5iOe0ouW8leiDveaPkOmrmOafpeivoumAn+W6pu+8nyIsCiAgICAgICAgICAgICLor7fop6Pph4rov5vnqIvlkoznur/nqIvnmoTljLrliKsiLAogICAgICAgICAgICAi6K+355SoUHl0aG9u5YaZ5LiA5Liq5b+r6YCf5o6S5bqP566X5rOVIiwKICAgICAgICAgICAgIuS7gOS5iOaYr0FQSSBSYXRlIExpbWl0aW5n77yf5aaC5L2V5a6e546w77yfIiwKICAgICAgICAgICAgIuivt+iwiOiwiOS9oOWvuUFJR0PnmoTnkIbop6MiLAogICAgICAgICAgICAi5L2g5Zyo6aG555uu5Lit6YGH5Yiw55qE5pyA5aSn5oyR5oiY5piv5LuA5LmI77yf5aaC5L2V6Kej5Yaz55qE77yfIiwKICAgICAgICBdWzogc2VsZi5jb25maWcudG90YWxfcXVlc3Rpb25zXQoKICAgIGRlZiBfY2FsY3VsYXRlX3BhcnRpYWxfc2NvcmUoc2VsZikgLT4gaW50OgogICAgICAgICIiIuWfuuS6juW3suWujOaIkOmimOebruiuoeeul+mDqOWIhuW+l+WIhu+8iOS4remAlOmAgOWHuueUqO+8iQoKICAgICAgICDop4TliJnvvJoKICAgICAgICAtIOato+ehriDihpIgMTAwJSDliIblgLwKICAgICAgICAtIOWbnuetlOS4jei2syDihpIgNTAlIOWIhuWAvCAgCiAgICAgICAgLSDplJnor68v5pyq5L2c562UIOKGkiAwJSDliIblgLwKICAgICAgICDmr4/popjliIblgLwgPSAxMDAgLyB0b3RhbF9xdWVzdGlvbnMKICAgICAgICAiIiIKICAgICAgICBpZiBzZWxmLmNvbmZpZy50b3RhbF9xdWVzdGlvbnMgPT0gMDoKICAgICAgICAgICAgcmV0dXJuIDAKICAgICAgICBwZXJfcXVlc3Rpb24gPSAxMDAgLyBzZWxmLmNvbmZpZy50b3RhbF9xdWVzdGlvbnMKICAgICAgICB0b3RhbCA9IDAuMAogICAgICAgIGZvciByIGluIHNlbGYucmVjb3JkczoKICAgICAgICAgICAgaWYgci5maW5hbF9yZXN1bHQgPT0gIuato+ehriI6CiAgICAgICAgICAgICAgICB0b3RhbCArPSBwZXJfcXVlc3Rpb24KICAgICAgICAgICAgZWxpZiByLmZpbmFsX3Jlc3VsdCBhbmQgIuS4jei2syIgaW4gci5maW5hbF9yZXN1bHQ6CiAgICAgICAgICAgICAgICB0b3RhbCArPSBwZXJfcXVlc3Rpb24gKiAwLjUKICAgICAgICAgICAgIyDplJnor6/jgIHmnKrkvZznrZQg4oaSIDAKICAgICAgICByZXR1cm4gcm91bmQodG90YWwpCgogICAgZGVmIGdldF9hcmNoaXZlX2RhdGEoc2VsZiwgc2F2ZWRfbWlkd2F5OiBib29sID0gRmFsc2UsIHBhcnRpYWxfc2NvcmU6IGludCA9IDApIC0+IGRpY3Q6CiAgICAgICAgIiIi6I635Y+W55So5LqO5b2S5qGj55qE5a6M5pW05Lya6K+d5pWw5o2uCgogICAgICAgIEFyZ3M6CiAgICAgICAgICAgIHNhdmVkX21pZHdheTog5piv5ZCm5Li65Lit6YCU5L+d5a2YCiAgICAgICAgICAgIHBhcnRpYWxfc2NvcmU6IOS4remAlOS/neWtmOaXtueahOmDqOWIhuW+l+WIhgoKICAgICAgICBSZXR1cm5zOgogICAgICAgICAgICBhcmNoaXZlX2RhdGEg5a2X5YW477yM5YyF5ZCrIHNlc3Npb27jgIFzY29yZeOAgWNvbXBsZXRpb25fcmF0ZeOAgXRyYW5zY3JpcHQKICAgICAgICAiIiIKICAgICAgICByZWNvcmRzX2RhdGEgPSBbCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICJxdWVzdGlvbl9udW1iZXIiOiByLnF1ZXN0aW9uX251bWJlciwKICAgICAgICAgICAgICAgICJxdWVzdGlvbiI6IHIucXVlc3Rpb24sCiAgICAgICAgICAgICAgICAiYW5zd2VyIjogci5hbnN3ZXIsCiAgICAgICAgICAgICAgICAianVkZ2VfcmVzdWx0Ijogci5qdWRnZV9yZXN1bHQsCiAgICAgICAgICAgICAgICAianVkZ2VfcmVhc29uIjogci5qdWRnZV9yZWFzb24sCiAgICAgICAgICAgICAgICAiZmluYWxfcmVzdWx0Ijogci5maW5hbF9yZXN1bHQsCiAgICAgICAgICAgICAgICAiY29tcGxldGlvbl93ZWlnaHQiOiByLmNvbXBsZXRpb25fd2VpZ2h0LAogICAgICAgICAgICB9CiAgICAgICAgICAgIGZvciByIGluIHNlbGYucmVjb3JkcwogICAgICAgIF0KCiAgICAgICAgc2Vzc2lvbiA9IHsKICAgICAgICAgICAgImRpcmVjdGlvbiI6IHNlbGYuY29uZmlnLmRpcmVjdGlvbiwKICAgICAgICAgICAgImRpZmZpY3VsdHkiOiBzZWxmLmNvbmZpZy5kaWZmaWN1bHR5LAogICAgICAgICAgICAidG90YWxfcXVlc3Rpb25zIjogc2VsZi5jb25maWcudG90YWxfcXVlc3Rpb25zLAogICAgICAgICAgICAicmVjb3JkcyI6IHJlY29yZHNfZGF0YSwKICAgICAgICAgICAgInNhdmVkX21pZHdheSI6IHNhdmVkX21pZHdheSwKICAgICAgICB9CgogICAgICAgIHRyYW5zY3JpcHQgPSAiIgogICAgICAgIGlmIGhhc2F0dHIoc2VsZiwgIl9zY29yZV9yZXN1bHQiKSBhbmQgc2VsZi5fc2NvcmVfcmVzdWx0OgogICAgICAgICAgICB0cmFuc2NyaXB0ID0gc2VsZi5fc2NvcmVfcmVzdWx0LmdldCgicmF3X3Jlc3BvbnNlIiwgIiIpCgogICAgICAgIHNjb3JlX3ZhbCA9IHBhcnRpYWxfc2NvcmUgaWYgc2F2ZWRfbWlkd2F5IGVsc2Ugc2VsZi5zY29yZSBvciAwCiAgICAgICAgcmV0dXJuIHsKICAgICAgICAgICAgInNlc3Npb24iOiBzZXNzaW9uLAogICAgICAgICAgICAic2NvcmUiOiBzY29yZV92YWwsCiAgICAgICAgICAgICJjb21wbGV0aW9uX3JhdGUiOiBzZWxmLmNvbXBsZXRpb25fcmF0ZSwKICAgICAgICAgICAgInRyYW5zY3JpcHQiOiB0cmFuc2NyaXB0LAogICAgICAgICAgICAic2F2ZWRfbWlkd2F5Ijogc2F2ZWRfbWlkd2F5LAogICAgICAgIH0KCiAgICBAcHJvcGVydHkKICAgIGRlZiBzY29yZShzZWxmKSAtPiBPcHRpb25hbFtpbnRdOgogICAgICAgICIiIuiOt+WPluivhOWIhu+8iOmdouivlee7k+adn+WQjuWPr+eUqO+8iSIiIgogICAgICAgIGlmIGhhc2F0dHIoc2VsZiwgIl9zY29yZV9yZXN1bHQiKToKICAgICAgICAgICAgcmV0dXJuIHNlbGYuX3Njb3JlX3Jlc3VsdC5nZXQoInRvdGFsIikKICAgICAgICByZXR1cm4gTm9uZQoKICAgIEBwcm9wZXJ0eQogICAgZGVmIGNvbXBsZXRpb25fcmF0ZShzZWxmKSAtPiBmbG9hdDoKICAgICAgICAiIiLojrflj5blrozmiJDnjociIiIKICAgICAgICByZXR1cm4gc2VsZi5fY2FsY3VsYXRlX2NvbXBsZXRpb25fcmF0ZSgpCg==
+"""Agent 多轮对话引擎（模拟面试状态机）
+
+状态机：出题(QUESTION) → 评判(JUDGE) → 正确(下一题) / 不足(FOLLOW_UP) / 错误(CORRECT)
+"""
+
+from enum import Enum, auto
+from dataclasses import dataclass, field
+import logging
+from typing import List, Optional, Dict, Any
+from datetime import datetime
+
+from .prompts import (
+    SYSTEM_ROLE_INTERVIEWER,
+    QUESTION_PROMPT,
+    JUDGE_PROMPT,
+    FOLLOW_UP_PROMPT,
+    CORRECT_PROMPT,
+    SCORING_PROMPT,
+)
+from .cost_tracker import CostTracker
+
+log = logging.getLogger(__name__)
+
+
+class AgentState(Enum):
+    """Agent 状态枚举"""
+
+    IDLE = auto()  # 空闲
+    QUESTION = auto()  # 出题
+    JUDGE = auto()  # 评判
+    FOLLOW_UP = auto()  # 追问
+    CORRECT = auto()  # 纠错
+    SCORING = auto()  # 评分
+    FINISHED = auto()  # 结束
+
+
+@dataclass
+class InterviewRecord:
+    """单题面试记录"""
+
+    question_number: int
+    question: str
+    answer: str = ""
+    judge_result: str = ""  # 正确 / 不足 / 错误
+    judge_reason: str = ""
+    follow_ups: List[Dict[str, str]] = field(default_factory=list)
+    correction: str = ""
+    final_result: str = ""  # 最终评判结果
+    completion_weight: float = 1.0  # 完成度权重
+
+
+@dataclass
+class InterviewConfig:
+    """面试配置"""
+
+    direction: str = "综合"
+    difficulty: str = "中"
+    total_questions: int = 10
+    max_follow_ups: int = 2
+    context_window: int = 3
+    skip_intro: bool = False  # 是否跳过自我介绍题目
+    questions: List[str] = field(default_factory=list)  # 可选：预设题目列表
+
+
+class InterviewAgent:
+    """AI 面试官 Agent"""
+
+    def __init__(
+        self,
+        config: InterviewConfig,
+        llm_call: callable,
+        cost_tracker: CostTracker,
+        question_source: Optional[callable] = None,
+    ) -> None:
+        """
+        Args:
+            config: 面试配置
+            llm_call: LLM 调用函数 (messages) -> (response, usage_dict)
+            cost_tracker: 成本追踪器
+            question_source: 题目来源函数 (direction, count) -> List[str]
+        """
+        self.config = config
+        self._llm_call = llm_call
+        self._cost_tracker = cost_tracker
+        self._question_source = question_source
+
+        # 状态
+        self.state = AgentState.IDLE
+        self.records: List[InterviewRecord] = []
+        self.current_record: Optional[InterviewRecord] = None
+        self.current_index: int = 0
+        self.follow_up_count: int = 0
+        self.session_id: str = datetime.now().strftime("%Y%m%d%H%M%S")
+
+        # 对话上下文（3 轮滑动窗口，仅用于面试进行中）
+        self._context: List[Dict[str, str]] = []
+
+    def start(self) -> str:
+        """启动面试，生成第一道题
+
+        Returns:
+            AI 面试官开场白 + 第一道题
+        """
+        self.state = AgentState.QUESTION
+        # 获取预置题目或生成
+        if self.config.questions:
+            self._cached_questions = list(self.config.questions)
+        elif self._question_source:
+            self._cached_questions = self._question_source(
+                self.config.direction, self.config.total_questions
+            )
+        else:
+            self._cached_questions = self._generate_default_questions()
+
+        # 跳过自我介绍：从题目列表中移除，减少总题数
+        if self.config.skip_intro and self._cached_questions:
+            filtered = [q for q in self._cached_questions if "自我介绍" not in q]
+            if len(filtered) < len(self._cached_questions):
+                self._cached_questions = filtered
+                self.config.total_questions = max(1, len(filtered))
+                log.info("已跳过自我介绍，实际题目数: %d", self.config.total_questions)
+
+        greeting = f"你好！我是AI面试官，接下来对你进行{self.config.direction}方向的模拟面试。共{self.config.total_questions}道题，难度{self.config.difficulty}。准备好了吗？我们开始吧！"
+        question = self._get_next_question()
+
+        self._add_context("assistant", greeting)
+        return f"{greeting}\n\n{question}"
+
+    def answer(self, user_answer: str) -> str:
+        """用户回答后 Agent 的响应
+
+        Args:
+            user_answer: 用户的回答内容
+
+        Returns:
+            AI 面试官的响应
+        """
+        if self.state == AgentState.FINISHED:
+            return "面试已经结束了。"
+
+        self._add_context("user", user_answer)
+
+        if self.current_record is None:
+            return self._handle_question_phase(user_answer)
+
+        # 记录用户回答
+        self.current_record.answer = user_answer
+
+        if self.state == AgentState.FOLLOW_UP:
+            # 追问后的回答，重新评判
+            self.follow_up_count += 1
+            self.current_record.follow_ups.append(
+                {
+                    "question": self._last_follow_up_question,
+                    "answer": user_answer,
+                }
+            )
+            return self._judge_answer()
+        else:
+            # 正常出题后的回答
+            return self._judge_answer()
+
+    def _handle_question_phase(self, user_answer: str) -> str:
+        """处理特殊状态下的回答（如开场后的首次回答）"""
+        return self._get_next_question()
+
+    def _judge_answer(self) -> str:
+        """评判用户回答"""
+        self.state = AgentState.JUDGE
+
+        messages = self._build_judge_messages()
+        response, usage = self._llm_call(messages)
+        self._record_cost("interview_judge", usage)
+
+        # 解析评判结果
+        judge_result, judge_reason = self._parse_judge_result(response)
+        self.current_record.judge_result = judge_result
+        self.current_record.judge_reason = judge_reason
+        self._add_context("assistant", response)
+
+        if judge_result == "正确":
+            return self._handle_correct()
+        elif judge_result == "不足":
+            return self._handle_insufficient(judge_reason)
+        else:
+            return self._handle_wrong(judge_reason)
+
+    def _handle_correct(self) -> str:
+        """处理回答正确 → 进入下一题"""
+        self.current_record.final_result = "正确"
+        self.current_record.completion_weight = 1.0
+
+        self.current_index += 1
+        if self.current_index >= self.config.total_questions:
+            return self._finish_interview()
+
+        reward = f"很好！回答正确。"
+        self._add_context("assistant", reward)
+        next_q = self._get_next_question()
+        return f"{reward}\n\n{next_q}"
+
+    def _handle_insufficient(self, reason: str) -> str:
+        """处理回答不足 → 进入追问（或转为纠错）"""
+        if self.follow_up_count >= self.config.max_follow_ups:
+            # 追问达上限，转为纠错
+            self.current_record.final_result = "回答不足且未纠正"
+            self.current_record.completion_weight = 0.5
+            return self._correct_answer(reason, is_insufficient=True)
+
+        # 进入追问
+        self.state = AgentState.FOLLOW_UP
+        self.follow_up_count += 1
+
+        messages = self._build_follow_up_messages(reason)
+        response, usage = self._llm_call(messages)
+        self._record_cost("interview_question", usage)
+        self._last_follow_up_question = response
+        self._add_context("assistant", response)
+
+        return response
+
+    def _handle_wrong(self, reason: str) -> str:
+        """处理回答错误 → 纠错"""
+        self.current_record.final_result = "错误"
+        self.current_record.completion_weight = 1.0
+        return self._correct_answer(reason, is_insufficient=False)
+
+    def _correct_answer(
+        self, reason: str, is_insufficient: bool = False
+    ) -> str:
+        """纠错 → 进入下一题"""
+        self.state = AgentState.CORRECT
+
+        messages = self._build_correct_messages(reason)
+        response, usage = self._llm_call(messages)
+        self._record_cost("interview_question", usage)
+        self.current_record.correction = response
+        self._add_context("assistant", response)
+
+        self.follow_up_count = 0  # 重置追问计数
+        self.current_index += 1
+
+        if self.current_index >= self.config.total_questions:
+            result = self._finish_interview()
+            return f"{response}\n\n{result}"
+
+        next_q = self._get_next_question()
+        return f"{response}\n\n{next_q}"
+
+    def _get_next_question(self) -> str:
+        """获取下一道面试题"""
+        self.state = AgentState.QUESTION
+        self.follow_up_count = 0
+
+        idx = self.current_index
+        if idx < len(self._cached_questions):
+            question = self._cached_questions[idx]
+        else:
+            question = f"请简述你对{self.config.direction}方向的理解。"
+            # 使用 LLM 生成题目
+            messages = self._build_question_messages()
+            response, usage = self._llm_call(messages)
+            self._record_cost("interview_question", usage)
+            question = response
+
+        self.current_record = InterviewRecord(
+            question_number=idx + 1, question=question
+        )
+        self.records.append(self.current_record)
+
+        self._add_context("assistant", question)
+        formatted = f"第{idx + 1}题：{question}"
+        return formatted
+
+    def _finish_interview(self) -> str:
+        """结束面试并评分"""
+        self.state = AgentState.SCORING
+
+        # 使用完整面试记录评分（不受滑动窗口限制）
+        messages = self._build_scoring_messages()
+        response, usage = self._llm_call(messages)
+        self._record_cost("interview_score", usage)
+
+        self.state = AgentState.FINISHED
+
+        # 解析评分
+        score_data = self._parse_scoring_result(response)
+        score_data["completion_rate"] = self._calculate_completion_rate()
+        score_data["raw_response"] = response
+
+        self._score_result = score_data
+        return response
+
+    def save_midway(self) -> dict:
+        """保存当前进度（中途退出）
+
+        Returns:
+            包含当前评分、完成率和记录的字典
+        """
+        # 处理当前进行中的题目
+        if self.current_record and not self.current_record.final_result:
+            if self.current_record.answer:
+                # 已回答但未完成追问/评判
+                self.current_record.final_result = "回答不足且未纠正"
+                self.current_record.completion_weight = 0.5
+            else:
+                # 尚未回答
+                self.current_record.final_result = "未作答"
+                self.current_record.completion_weight = 0
+
+        self.state = AgentState.FINISHED
+
+        completion_rate = self._calculate_completion_rate()
+        partial_score = self._calculate_partial_score()
+        return {
+            "session_id": self.session_id,
+            "direction": self.config.direction,
+            "difficulty": self.config.difficulty,
+            "total_questions": self.config.total_questions,
+            "records": [
+                {
+                    "question_number": r.question_number,
+                    "question": r.question,
+                    "answer": r.answer,
+                    "judge_result": r.judge_result,
+                    "final_result": r.final_result,
+                    "completion_weight": r.completion_weight,
+                }
+                for r in self.records
+            ],
+            "completion_rate": completion_rate,
+            "partial_score": partial_score,
+            "saved_midway": True,
+        }
+
+    def _calculate_completion_rate(self) -> float:
+        """计算完成率"""
+        if self.config.total_questions == 0:
+            return 100.0
+        total_weight = sum(r.completion_weight for r in self.records)
+        # 未出的题计为 0
+        return round(total_weight / self.config.total_questions * 100, 1)
+
+    # ========================
+    # Prompt 构建方法
+    # ========================
+
+    def _build_role_text(self) -> str:
+        return SYSTEM_ROLE_INTERVIEWER.format(
+            direction=self.config.direction,
+            difficulty=self.config.difficulty,
+            total_questions=self.config.total_questions,
+            current_index=self.current_index + 1,
+            max_follow_ups=self.config.max_follow_ups,
+        )
+
+    def _build_question_messages(self) -> list:
+        asked = [r.question for r in self.records]
+        prompt = QUESTION_PROMPT.format(
+            role=self._build_role_text(),
+            context=self._get_context_text(),
+            asked_questions="\n".join(f"- {q}" for q in asked),
+        )
+        return [{"role": "user", "content": prompt}]
+
+    def _build_judge_messages(self) -> list:
+        prompt = JUDGE_PROMPT.format(
+            role=self._build_role_text(),
+            question=self.current_record.question,
+            answer=self.current_record.answer,
+            follow_up_count=self.follow_up_count,
+            max_follow_ups=self.config.max_follow_ups,
+        )
+        return [{"role": "user", "content": prompt}]
+
+    def _build_follow_up_messages(self, reason: str) -> list:
+        prompt = FOLLOW_UP_PROMPT.format(
+            role=self._build_role_text(),
+            question=self.current_record.question,
+            answer=self.current_record.answer,
+            judge_reason=reason,
+            follow_up_count=self.follow_up_count,
+            max_follow_ups=self.config.max_follow_ups,
+        )
+        return [{"role": "user", "content": prompt}]
+
+    def _build_correct_messages(self, reason: str) -> list:
+        prompt = CORRECT_PROMPT.format(
+            role=self._build_role_text(),
+            question=self.current_record.question,
+            answer=self.current_record.answer,
+            judge_reason=reason,
+        )
+        return [{"role": "user", "content": prompt}]
+
+    def _build_scoring_messages(self) -> list:
+        """构建评分 Prompt（传入完整面试记录）"""
+        transcript_parts = []
+        for r in self.records:
+            transcript_parts.append(f"--- 第{r.question_number}题 ---")
+            transcript_parts.append(f"题目：{r.question}")
+            transcript_parts.append(f"回答：{r.answer}")
+            if r.judge_result:
+                transcript_parts.append(f"评判：{r.judge_result} - {r.judge_reason}")
+            for fu in r.follow_ups:
+                transcript_parts.append(f"追问：{fu['question']}")
+                transcript_parts.append(f"追问回答：{fu['answer']}")
+            if r.correction:
+                transcript_parts.append(f"纠错：{r.correction}")
+            transcript_parts.append("")
+
+        prompt = SCORING_PROMPT.format(
+            direction=self.config.direction,
+            difficulty=self.config.difficulty,
+            total_questions=self.config.total_questions,
+            interview_transcript="\n".join(transcript_parts),
+        )
+        return [{"role": "user", "content": prompt}]
+
+    # ========================
+    # 辅助方法
+    # ========================
+
+    def _add_context(self, role: str, content: str) -> None:
+        """添加上下文消息（维护滑动窗口）"""
+        self._context.append({"role": role, "content": content})
+        # 保持滑动窗口（每个 Q&A 回合 = user + assistant 两条消息）
+        max_messages = self.config.context_window * 2
+        if len(self._context) > max_messages:
+            self._context = self._context[-max_messages:]
+
+    def _get_context_text(self) -> str:
+        """获取上下文文本"""
+        if not self._context:
+            return "（这是面试的开始，没有历史上下文）"
+        return "\n".join(
+            f"[{m['role']}] {m['content'][:200]}" for m in self._context[-6:]
+        )
+
+    def _parse_judge_result(self, response: str) -> tuple:
+        """解析评判结果（严格正则 + 多策略降级）"""
+        import re
+
+        text = response or ""
+        result = "不足"  # 默认保守为"不足"，避免对模糊回答判"正确"
+        reason = ""
+
+        # 策略 1：精确匹配 `评判：[正确|不足|错误]` 或 `评判: ...` 这一行（允许 ** 加粗、可含括号说明）
+        m = re.search(r"评判\s*[：:]\s*\**\s*(正确|不足|错误)\**", text)
+        if m:
+            label = m.group(1).strip()
+            if label in ("正确", "不足", "错误"):
+                result = label
+            # 抽取该行的剩余文字作为理由
+            line_end = text.find("\n", m.end())
+            tail = text[m.end():line_end if line_end != -1 else len(text)].strip("：: **\n ")
+            # 去掉可能的 `理由：xxx` 子段
+            sub = re.search(r"理由\s*[：:]\s*(.+)$", tail)
+            if sub:
+                reason = sub.group(1).strip(" **")
+            elif tail and tail not in ("正确", "不足", "错误"):
+                reason = tail
+
+        # 策略 2：未匹配到标准行 —— 扫描全文字段提取标签（带括号避免误伤）
+        if result == "不足":
+            for kw in ("错误", "不正确", "答错", "错误❌"):
+                if re.search(rf"[(\[【]\s*{kw}\s*[)\]】]", text) or kw in text[:200]:
+                    result = "错误"
+                    break
+            else:
+                if re.search(r"[(\[【]\s*不足\s*[)\]】]", text) or re.search(r"回答不足|回答不够|部分正确", text):
+                    result = "不足"
+
+        # 策略 3：抽取"理由"段
+        if not reason:
+            m2 = re.search(r"理由\s*[：:]\s*(.+?)(?:\n|$)", text)
+            if m2:
+                reason = m2.group(1).strip(" **")
+
+        # 兜底：以评判后第一段非空内容做理由
+        if not reason:
+            for line in text.split("\n"):
+                line = line.strip(" **\n")
+                if line and not line.startswith("评判") and len(line) > 4:
+                    reason = line
+                    break
+
+        return result, reason or text[:100] or "评判已完成"
+
+    def _parse_scoring_result(self, response: str) -> dict:
+        """解析评分结果"""
+        score = {"total": 0}
+        for line in response.split("\n"):
+            line = line.strip()
+            if "总分" in line:
+                try:
+                    # 提取数字
+                    import re
+                    nums = re.findall(r"\d+", line)
+                    if nums:
+                        score["total"] = int(nums[0])
+                except ValueError:
+                    pass
+        return score
+
+    def _record_cost(self, record_type: str, usage: dict) -> None:
+        """记录成本"""
+        if self._cost_tracker is not None and usage.get("prompt_tokens", 0) > 0:
+            self._cost_tracker.record(
+                record_type,
+                usage.get("prompt_tokens", 0),
+                usage.get("completion_tokens", 0),
+            )
+
+    def _generate_default_questions(self) -> List[str]:
+        """生成默认题目列表"""
+        return [
+            "请做一下自我介绍",
+            "请解释一下什么是RAG（检索增强生成）？",
+            "Python中的装饰器是什么？有什么作用？",
+            "请解释TCP三次握手的过程",
+            "什么是索引？为什么索引能提高查询速度？",
+            "请解释进程和线程的区别",
+            "请用Python写一个快速排序算法",
+            "什么是API Rate Limiting？如何实现？",
+            "请谈谈你对AIGC的理解",
+            "你在项目中遇到的最大挑战是什么？如何解决的？",
+        ][: self.config.total_questions]
+
+    def _calculate_partial_score(self) -> int:
+        """基于已完成题目计算部分得分（中途退出用）
+
+        规则：
+        - 正确 → 100% 分值
+        - 回答不足 → 50% 分值  
+        - 错误/未作答 → 0% 分值
+        每题分值 = 100 / total_questions
+        """
+        if self.config.total_questions == 0:
+            return 0
+        per_question = 100 / self.config.total_questions
+        total = 0.0
+        for r in self.records:
+            if r.final_result == "正确":
+                total += per_question
+            elif r.final_result and "不足" in r.final_result:
+                total += per_question * 0.5
+            # 错误、未作答 → 0
+        return round(total)
+
+    def get_archive_data(self, saved_midway: bool = False, partial_score: int = 0) -> dict:
+        """获取用于归档的完整会话数据
+
+        Args:
+            saved_midway: 是否为中途保存
+            partial_score: 中途保存时的部分得分
+
+        Returns:
+            archive_data 字典，包含 session、score、completion_rate、transcript
+        """
+        records_data = [
+            {
+                "question_number": r.question_number,
+                "question": r.question,
+                "answer": r.answer,
+                "judge_result": r.judge_result,
+                "judge_reason": r.judge_reason,
+                "final_result": r.final_result,
+                "completion_weight": r.completion_weight,
+            }
+            for r in self.records
+        ]
+
+        session = {
+            "direction": self.config.direction,
+            "difficulty": self.config.difficulty,
+            "total_questions": self.config.total_questions,
+            "records": records_data,
+            "saved_midway": saved_midway,
+        }
+
+        transcript = ""
+        if hasattr(self, "_score_result") and self._score_result:
+            transcript = self._score_result.get("raw_response", "")
+
+        score_val = partial_score if saved_midway else self.score or 0
+        return {
+            "session": session,
+            "score": score_val,
+            "completion_rate": self.completion_rate,
+            "transcript": transcript,
+            "saved_midway": saved_midway,
+        }
+
+    @property
+    def score(self) -> Optional[int]:
+        """获取评分（面试结束后可用）"""
+        if hasattr(self, "_score_result"):
+            return self._score_result.get("total")
+        return None
+
+    @property
+    def completion_rate(self) -> float:
+        """获取完成率"""
+        return self._calculate_completion_rate()

@@ -1,1 +1,38 @@
-LS0tCmNhdGVnb3J5OiDmlbDmja7lupMKdGFnczogW+S6i+WKoSwg6ZqU56a757qn5YirLCDlubblj5HmjqfliLZdCmRpZmZpY3VsdHk6IOS4rQotLS0KCiMjIE15U1FMIOeahOS6i+WKoemalOemu+e6p+WIq+acieWTquS6m++8n+WIhuWIq+ino+WGs+S6huWTquS6m+W5tuWPkemXrumimO+8nwoK6K+35YiX5Ye6IE15U1FMIOWbm+enjeS6i+WKoemalOemu+e6p+WIq++8jOW5tuivtOaYjuavj+enjee6p+WIq+S4i+WPr+iDveWHuueOsOeahOW5tuWPkemXrumimO+8iOiEj+ivu+OAgeS4jeWPr+mHjeWkjeivu+OAgeW5u+ivu++8ie+8jOS7peWPiiBJbm5vREIg6buY6K6k5L2/55So55qE5piv5ZOq5Liq6ZqU56a757qn5Yir77yM5Li65LuA5LmI44CCCgojIyMg5Y+C6ICD562U5qGICgoqKuWbm+enjemalOemu+e6p+WIq++8iOmalOemu+aAp+mAkuWinu+8ie+8mioqCgp8IOmalOemu+e6p+WIqyB8IOiEj+ivuyB8IOS4jeWPr+mHjeWkjeivuyB8IOW5u+ivuyB8CnwtLS0tLS0tLS18LS0tLS0tfC0tLS0tLS0tLS0tfC0tLS0tLXwKfCBSRUFEIFVOQ09NTUlUVEVE77yI6K+75pyq5o+Q5Lqk77yJIHwg5Y+v6IO9IHwg5Y+v6IO9IHwg5Y+v6IO9IHwKfCBSRUFEIENPTU1JVFRFRO+8iOivu+W3suaPkOS6pO+8iSB8IOS4jeS8miB8IOWPr+iDvSB8IOWPr+iDvSB8CnwgUkVQRUFUQUJMRSBSRUFE77yI5Y+v6YeN5aSN6K+777yJIHwg5LiN5LyaIHwg5LiN5LyaIHwg5Y+v6IO977yISW5ub0RCIOmAmui/hyBOZXh0LUtleSBMb2NrIOWfuuacrOino+WGs++8iSB8CnwgU0VSSUFMSVpBQkxF77yI5Liy6KGM5YyW77yJIHwg5LiN5LyaIHwg5LiN5LyaIHwg5LiN5LyaIHwKCioq5LiJ56eN5bm25Y+R6Zeu6aKY6Kej6YeK77yaKioKCi0gKirohI/or7vvvIhEaXJ0eSBSZWFk77yJKirvvJrkuovliqEgQSDor7vlj5bkuobkuovliqEgQiDlsJrmnKrmj5DkuqTnmoTkv67mlLnmlbDmja7vvIzlpoLmnpzkuovliqEgQiDlm57mu5rvvIzkuovliqEgQSDor7vlj5bnmoTmlbDmja7lsLHmmK/ml6DmlYjnmoTjgIzohI/mlbDmja7jgI3jgIJSRUFEIENPTU1JVFRFRCDlj4rku6XkuIrnuqfliKvpgJrov4cgTVZDQyDmnLrliLbpgb/lhY3kuobohI/or7vjgIIKCi0gKirkuI3lj6/ph43lpI3or7vvvIhOb24tUmVwZWF0YWJsZSBSZWFk77yJKirvvJrkuovliqEgQSDlhoXkuKTmrKHor7vlj5blkIzkuIDooYzmlbDmja7vvIzkuK3pl7TkuovliqEgQiDkv67mlLnkuobor6XooYzmlbDmja7lubbmj5DkuqTvvIzlr7zoh7TkuovliqEgQSDkuKTmrKHor7vlj5bnu5PmnpzkuI3kuIDoh7TjgIJSRVBFQVRBQkxFIFJFQUQg6YCa6L+H5Zyo5LqL5Yqh5byA5aeL5pe25bu656uL5LiA6Ie05oCn5b+r54Wn5p2l6Kej5Yaz44CCCgotICoq5bm76K+777yIUGhhbnRvbSBSZWFk77yJKirvvJrkuovliqEgQSDlhoXkuKTmrKHmn6Xor6LlkIzkuIDkuKrojIPlm7TnmoTmlbDmja7vvIzkuK3pl7TkuovliqEgQiDlnKjov5nkuKrojIPlm7TlhoXmj5LlhaXkuobmlrDmlbDmja7lubbmj5DkuqTvvIzlr7zoh7TkuovliqEgQSDnrKzkuozmrKHmn6Xor6Llh7rnjrDkuobjgIzlubvlvbHjgI3ooYzjgIJJbm5vREIg55qEIFJFUEVBVEFCTEUgUkVBRCDpgJrov4cgTmV4dC1LZXkgTG9ja++8iOmXtOmamemUgSArIOihjOmUge+8ieWfuuacrOino+WGs+S6huW5u+ivu+mXrumimOOAggoKSW5ub0RCIOm7mOiupOS9v+eUqCBSRVBFQVRBQkxFIFJFQUTvvIzmmK/lm6DkuLrlroPpgJrov4cgTVZDQyDlkowgTmV4dC1LZXkgTG9jayDlnKjmj5DkvpvovoPpq5jpmpTnprvmgKfnmoTlkIzml7bkv53mjIHkuoboia/lpb3nmoTlubblj5HmgKfog73vvIzkuJTlnKggQmlubG9nIOS4uiBTVEFURU1FTlQg5qC85byP5pe26ZyA6KaBIFJSIOe6p+WIq+adpeS/neivgeS4u+S7juaVsOaNruS4gOiHtOaAp+OAggoKIyMjIOiAg+afpeimgeeCuQoKLSDlm5vnp43pmpTnprvnuqfliKvnmoTlkI3np7DlkozlrprkuYkKLSDohI/or7vjgIHkuI3lj6/ph43lpI3or7vjgIHlubvor7vnmoTljLrliKsKLSBNVkNDIOS4jumalOemu+e6p+WIq+eahOWunueOsOWFs+ezuwotIElubm9EQiBOZXh0LUtleSBMb2NrIOino+WGs+W5u+ivuwotIEJpbmxvZyDmoLzlvI/kuI7pmpTnprvnuqfliKvnmoTphY3lkIgK
+---
+category: 数据库
+tags: [事务, 隔离级别, 并发控制]
+difficulty: 中
+---
+
+## MySQL 的事务隔离级别有哪些？分别解决了哪些并发问题？
+
+请列出 MySQL 四种事务隔离级别，并说明每种级别下可能出现的并发问题（脏读、不可重复读、幻读），以及 InnoDB 默认使用的是哪个隔离级别，为什么。
+
+### 参考答案
+
+**四种隔离级别（隔离性递增）：**
+
+| 隔离级别 | 脏读 | 不可重复读 | 幻读 |
+|---------|------|-----------|------|
+| READ UNCOMMITTED（读未提交） | 可能 | 可能 | 可能 |
+| READ COMMITTED（读已提交） | 不会 | 可能 | 可能 |
+| REPEATABLE READ（可重复读） | 不会 | 不会 | 可能（InnoDB 通过 Next-Key Lock 基本解决） |
+| SERIALIZABLE（串行化） | 不会 | 不会 | 不会 |
+
+**三种并发问题解释：**
+
+- **脏读（Dirty Read）**：事务 A 读取了事务 B 尚未提交的修改数据，如果事务 B 回滚，事务 A 读取的数据就是无效的「脏数据」。READ COMMITTED 及以上级别通过 MVCC 机制避免了脏读。
+
+- **不可重复读（Non-Repeatable Read）**：事务 A 内两次读取同一行数据，中间事务 B 修改了该行数据并提交，导致事务 A 两次读取结果不一致。REPEATABLE READ 通过在事务开始时建立一致性快照来解决。
+
+- **幻读（Phantom Read）**：事务 A 内两次查询同一个范围的数据，中间事务 B 在这个范围内插入了新数据并提交，导致事务 A 第二次查询出现了「幻影」行。InnoDB 的 REPEATABLE READ 通过 Next-Key Lock（间隙锁 + 行锁）基本解决了幻读问题。
+
+InnoDB 默认使用 REPEATABLE READ，是因为它通过 MVCC 和 Next-Key Lock 在提供较高隔离性的同时保持了良好的并发性能，且在 Binlog 为 STATEMENT 格式时需要 RR 级别来保证主从数据一致性。
+
+### 考查要点
+
+- 四种隔离级别的名称和定义
+- 脏读、不可重复读、幻读的区别
+- MVCC 与隔离级别的实现关系
+- InnoDB Next-Key Lock 解决幻读
+- Binlog 格式与隔离级别的配合

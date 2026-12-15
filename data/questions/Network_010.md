@@ -1,1 +1,47 @@
-LS0tCmNhdGVnb3J5OiDorqHnrpfmnLrnvZHnu5wKdGFnczogW0NETiwg5YaF5a655YiG5Y+R572R57ucLCDovrnnvJjorqHnrpcsIOe8k+WtmCwg5oCn6IO95LyY5YyWXQpkaWZmaWN1bHR5OiDkuK0KLS0tCgojIyDku4DkuYjmmK8gQ0RO77yI5YaF5a655YiG5Y+R572R57uc77yJ77yf6K+36Kej6YeK5YW25qC45b+D5Y6f55CG44CB6LCD5bqm562W55Wl5ZKM57yT5a2Y5py65Yi2CgpDRE4g5piv546w5LujIFdlYiDmgKfog73kvJjljJbnmoTlhbPplK7mioDmnK/vvIzpgJrov4fovrnnvJjoioLngrnlsLHov5HmnI3liqHnlKjmiLfvvIzpmY3kvY7lu7bov5/jgIHmj5Dpq5jlj6/nlKjmgKfjgILor7for6bov7AgQ0ROIOeahOW3peS9nOa1geeoi+OAgUdTTELvvIjlhajlsYDotJ/ovb3lnYfooaHvvInnmoTosIPluqbnrZbnlaXjgIFDRE4g57yT5a2Y55qE5Zue5rqQ5py65Yi277yM5Lul5Y+KIENETiDlnKjpnZnmgIHotYTmupDlkozliqjmgIHlhoXlrrnliqDpgJ/kuK3nmoTkuI3lkIzlpITnkIbmlrnlvI/jgIIKCiMjIyDlj4LogIPnrZTmoYgKCioqQ0ROIOaguOW/g+WOn+eQhioq77yaCgpDRE4g5bCG5rqQ56uZ5YaF5a655o+Q5YmN5o6o6YCB5Yiw5oiW5oyJ6ZyA5ouJ5Y+W5Yiw5YiG5biD5Zyo5YWo5Zu9L+WFqOeQg+eahOi+uee8mOiKgueCueS4iuOAguW9k+eUqOaIt+ivt+axgui1hOa6kOaXtu+8jOmAmui/hyBETlMg5pm66IO96Kej5p6Q5oiWIEhUVFAg6YeN5a6a5ZCR5bCG6K+35rGC5byV5a+85Yiw56a755So5oi35pyA6L+R55qE6L6557yY6IqC54K577yaCgoxLiAqKueUqOaIt+ivt+axgioqIGB3d3cuZXhhbXBsZS5jb20vaW1hZ2UuanBnYAoyLiAqKkROUyDmmbrog73op6PmnpDvvIhHU0xC77yJKirvvJrmnYPlqIEgRE5TIOagueaNrueUqOaItyBMb2NhbCBETlMg55qEIElQIOWcsOWdgOWIpOaWreeUqOaIt+WcsOeQhuS9jee9ruWSjOi/kOiQpeWVhu+8jOi/lOWbnuacgOi/keeahCBDRE4g6L6557yY6IqC54K5IElQ44CCCjMuICoq6L6557yY6IqC54K55aSE55CGKirvvJoKICAgLSAqKue8k+WtmOWRveS4rSoq77ya55u05o6l6L+U5Zue57yT5a2Y5YaF5a6544CCCiAgIC0gKirnvJPlrZjmnKrlkb3kuK0qKu+8muWQkea6kOermeWbnua6kOaLieWPlu+8jOe8k+WtmOWIsOacrOWcsOWQjui/lOWbnue7meeUqOaIt+OAggoKKipHU0xCIOiwg+W6puetlueVpSoq77yaCi0gKirlnLDnkIbkvY3nva7lsLHov5EqKu+8muaMieeUqOaItyBJUCDov5Tlm57mnIDov5HnmoTovrnnvJjoioLngrnjgIIKLSAqKui/kOiQpeWVhuS8mOWMlioq77ya5oyJ55So5oi36L+Q6JCl5ZWG77yI55S15L+hL+iBlOmAmi/np7vliqjvvInov5Tlm57lkIznvZHoioLngrnvvIzpgb/lhY3ot6jnvZHlu7bov5/jgIIKLSAqKui0n+i9veWdh+ihoSoq77ya6L6557yY6IqC54K56LSf6L296L+H6auY5pe277yM6LCD5bqm5Yiw55u46YK75L2O6LSf6L296IqC54K544CCCi0gKirlgaXlurfmo4Dmn6UqKu+8muiHquWKqOWJlOmZpOaVhemanOiKgueCueOAggotICoq5oiQ5pys5LyY5YyWKirvvJrnu7zlkIjogIPomZHluKblrr3miJDmnKzlkozorr/pl67lu7bov5/jgIIKCioqQ0ROIOe8k+WtmOacuuWItioq77yaCi0gKirmjqjpgIHmlrnlvI/vvIhQdXNo77yJKirvvJrmupDnq5nkuLvliqjlsIblhoXlrrnkuIrkvKDliLAgQ0RO77yM6YCC5ZCI5aSn5paH5Lu25YiG5Y+R44CB6aKE54Ot55qE5Zu+54mHL+inhumikeOAggotICoq5ouJ5Y+W5pa55byP77yIUHVsbO+8iSoq77ya55So5oi36aaW5qyh6K+35rGC6Kem5Y+R5Zue5rqQ5ouJ5Y+W77yM5ZCO57ut6K+35rGC5ZG95Lit57yT5a2Y44CC6YCC5ZCI5aSn6YOo5YiG5Zy65pmv44CCCi0gKirnvJPlrZjml7bpl7QqKu+8mumAmui/hyBIVFRQIOWTjeW6lOWktCBgQ2FjaGUtQ29udHJvbDogbWF4LWFnZWAg5oiWIGBFeHBpcmVzYCDmjqfliLbjgIIKLSAqKue8k+WtmOWIt+aWsOS4jumihOeDrSoq77ya5rqQ56uZ5pu05paw5YaF5a655ZCO5Li75Yqo5Yi35pawIENETiDnvJPlrZjvvIhQdXJnZe+8ie+8jOaIluWcqOWPkeW4g+WJjemihOeDreWFs+mUrui1hOa6kOOAggotICoq5YiG5bGC57yT5a2YKirvvJpMMe+8iOi+uee8mOiKgueCue+8ieKGkiBMMu+8iOWMuuWfn+iKgueCue+8ieKGkiDmupDnq5nvvIzpgJDlsYLlm57mupDlh4/lsJHmupDnq5nljovlipvjgIIKCioq6Z2Z5oCBIHZzIOWKqOaAgeWKoOmAnyoq77yaCi0gKirpnZnmgIHotYTmupDliqDpgJ8qKu+8iOWbvueJh+OAgUNTU+OAgUpT44CB6KeG6aKR77yJ77yaQ0ROIOiKgueCueebtOaOpee8k+WtmOWGheWuue+8jOWRveS4reeOh+mrmOOAggotICoq5Yqo5oCB5YaF5a655Yqg6YCfKirvvIhBUEkg5ZON5bqU44CB5Liq5oCn5YyW6aG16Z2i77yJ77yaQ0ROIOS4jeWBmuWujOaVtOe8k+WtmO+8jOiAjOaYr+S8mOWMluWbnua6kOmTvui3r++8iOaZuuiDvei3r+eUseOAgeWNj+iuruS8mOWMluOAgemTvui3r+WkjeeUqO+8ie+8jOWHj+WwkeS8oOi+k+W7tui/n+OAggoKIyMjIOiAg+afpeimgeeCuQoKLSBETlMg6LCD5bqm77yIQ05BTUUg5oyH5ZCRIENETiDln5/lkI3vvInnmoTlrozmlbTpk77ot68KLSDlm57mupDnrZbnlaXlkoznvJPlrZjlkb3kuK3njofnmoTkvJjljJYKLSDnvJPlrZjliLfmlrDvvIhQdXJnZe+8ieS4jumihOeDre+8iFByZWhlYXTvvInnmoTljLrliKsKLSBDRE4g57yT5a2Y6ZSu77yIQ2FjaGUgS2V577yJ55qE57uE5oiQ77yM5aaC5L2V6L+H5ruk5peg5YWz5Y+C5pWwCi0g6L6557yY6K6h566X55qE5ryU6L+b6LaL5Yq/77yIRWRnZSBDb21wdXRpbmcgLyBDRE4gb24gRWRnZe+8iQo=
+---
+category: 计算机网络
+tags: [CDN, 内容分发网络, 边缘计算, 缓存, 性能优化]
+difficulty: 中
+---
+
+## 什么是 CDN（内容分发网络）？请解释其核心原理、调度策略和缓存机制
+
+CDN 是现代 Web 性能优化的关键技术，通过边缘节点就近服务用户，降低延迟、提高可用性。请详述 CDN 的工作流程、GSLB（全局负载均衡）的调度策略、CDN 缓存的回源机制，以及 CDN 在静态资源和动态内容加速中的不同处理方式。
+
+### 参考答案
+
+**CDN 核心原理**：
+
+CDN 将源站内容提前推送到或按需拉取到分布在全国/全球的边缘节点上。当用户请求资源时，通过 DNS 智能解析或 HTTP 重定向将请求引导到离用户最近的边缘节点：
+
+1. **用户请求** `www.example.com/image.jpg`
+2. **DNS 智能解析（GSLB）**：权威 DNS 根据用户 Local DNS 的 IP 地址判断用户地理位置和运营商，返回最近的 CDN 边缘节点 IP。
+3. **边缘节点处理**：
+   - **缓存命中**：直接返回缓存内容。
+   - **缓存未命中**：向源站回源拉取，缓存到本地后返回给用户。
+
+**GSLB 调度策略**：
+- **地理位置就近**：按用户 IP 返回最近的边缘节点。
+- **运营商优化**：按用户运营商（电信/联通/移动）返回同网节点，避免跨网延迟。
+- **负载均衡**：边缘节点负载过高时，调度到相邻低负载节点。
+- **健康检查**：自动剔除故障节点。
+- **成本优化**：综合考虑带宽成本和访问延迟。
+
+**CDN 缓存机制**：
+- **推送方式（Push）**：源站主动将内容上传到 CDN，适合大文件分发、预热的图片/视频。
+- **拉取方式（Pull）**：用户首次请求触发回源拉取，后续请求命中缓存。适合大部分场景。
+- **缓存时间**：通过 HTTP 响应头 `Cache-Control: max-age` 或 `Expires` 控制。
+- **缓存刷新与预热**：源站更新内容后主动刷新 CDN 缓存（Purge），或在发布前预热关键资源。
+- **分层缓存**：L1（边缘节点）→ L2（区域节点）→ 源站，逐层回源减少源站压力。
+
+**静态 vs 动态加速**：
+- **静态资源加速**（图片、CSS、JS、视频）：CDN 节点直接缓存内容，命中率高。
+- **动态内容加速**（API 响应、个性化页面）：CDN 不做完整缓存，而是优化回源链路（智能路由、协议优化、链路复用），减少传输延迟。
+
+### 考查要点
+
+- DNS 调度（CNAME 指向 CDN 域名）的完整链路
+- 回源策略和缓存命中率的优化
+- 缓存刷新（Purge）与预热（Preheat）的区别
+- CDN 缓存键（Cache Key）的组成，如何过滤无关参数
+- 边缘计算的演进趋势（Edge Computing / CDN on Edge）

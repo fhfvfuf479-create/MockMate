@@ -1,1 +1,57 @@
-LS0tCmNhdGVnb3J5OiBQeXRob24KdGFnczogW01STywg5pa55rOV6Kej5p6Q6aG65bqPLCBDM+e6v+aAp+WMliwg5aSa6YeN57un5om/XQpkaWZmaWN1bHR5OiDkuK0KLS0tCgojIyDku4DkuYjmmK9NUk/vvJ9DM+e6v+aAp+WMlueul+azleaYr+WmguS9leW3peS9nOeahO+8nwoK5ZyoUHl0aG9u5aSa6YeN57un5om/5Lit77yMTVJP77yITWV0aG9kIFJlc29sdXRpb24gT3JkZXLvvInlhrPlrprkuobmlrnms5Xmn6Xmib7nmoTpobrluo/jgILor7fop6Pph4pNUk/nmoTmpoLlv7XjgIFDM+e6v+aAp+WMlueul+azleeahOWOn+eQhu+8jOS7peWPiuS4uuS7gOS5iFB5dGhvbumAieaLqei/meS4queul+azleOAggoKIyMjIOWPguiAg+etlOahiAoKTVJP77yI5pa55rOV6Kej5p6Q6aG65bqP77yJ5Yaz5a6a5LqG5Zyo5aSa6YeN57un5om/5Lit77yM5b2T5aSa5Liq54i257G75pyJ5ZCM5ZCN5pa55rOV5pe277yMUHl0aG9u5p+l5om+5pa55rOV55qE6aG65bqP44CCUHl0aG9uIDIuM+W8gOWni+mHh+eUqEMz57q/5oCn5YyW566X5rOV5p2l56Gu5a6aTVJP77yM6Kej5Yaz5LqG5pen566X5rOV77yI5rex5bqm5LyY5YWI5pCc57Si77yJ5Zyo6I+x5b2i57un5om/5Lit5Lqn55Sf55qE5LiN5LiA6Ie06Zeu6aKY44CCCgrnkIbop6NNUk/nmoTph43opoHmgKflnKjkuo7vvJrlroPkuI3ku4XlhrPlrprkuobmlrnms5Xmn6Xmib7pobrluo/vvIzov5jlvbHlk43kuoYgYHN1cGVyKClgIOeahOiwg+eUqOmTvuOAgmBzdXBlcigpYCDlrp7pmYXkuIrkuI3mmK/nroDljZXlnLDosIPnlKgi54i257G7IuaWueazle+8jOiAjOaYr+aMieeFp01ST+mhuuW6j+iwg+eUqCLkuIvkuIDkuKoi57G755qE5pa55rOV44CCCgpDM+e6v+aAp+WMlueul+azleeahOaguOW/g+WOn+WImeaYr+S/neivgeS4ieS4que6puadn++8muesrOS4gO+8jOWtkOexu+WcqOeItuexu+S5i+WJjeiiq+ajgOafpe+8iOWtkOexu+S8mOWFiO+8ieOAguesrOS6jO+8jOWmguaenEHlnKhC5LmL5YmN6KKr5YiX5Li654i257G777yM6YKj5LmIQeWcqE1ST+S4reS5n+W6lOWcqELkuYvliY3vvIjlo7DmmI7pobrluo/kv53mjIHvvInjgILnrKzkuInvvIzljZXosIPmgKfigJTigJTlpoLmnpzkuIDkuKrnsbvlnKjlrZDnsbvnmoRNUk/kuK3lhYjkuo7lj6bkuIDkuKrnsbvvvIzpgqPkuYjlnKjniLbnsbvnmoRNUk/kuK3kuZ/lupTlpoLmraTjgIIKCkMz57q/5oCn5YyW55qE6K6h566X5YWs5byP5Li677yaYExbQ10gPSBDICsgbWVyZ2UoTFtCMV0sIExbQjJdLCAuLi4sIFtCMSwgQjIsIC4uLl0pYO+8jOWFtuS4rSBgK2Ag6KGo56S65YiX6KGo5ou85o6l77yMYG1lcmdlYCDmk43kvZzmjInnhafku6XkuIvop4TliJnov5vooYzvvJrlj5bnrKzkuIDkuKrliJfooajnmoTlpLTpg6jvvIzlpoLmnpzlroPkuI3lnKjku7vkvZXlhbbku5bliJfooajnmoTlsL7pg6jvvIjpmaTlpLTpg6jlpJbnmoTkvY3nva7vvInvvIzliJnlsIblhbbliqDlhaXnu5Pmnpzlubbku47miYDmnInliJfooajkuK3np7vpmaTvvJvlkKbliJnmo4Dmn6XkuIvkuIDkuKrliJfooajnmoTlpLTpg6jjgIIKCmBgYHB5dGhvbgpjbGFzcyBBOgogICAgZGVmIG1ldGhvZChzZWxmKToKICAgICAgICBwcmludCgiQSIpCgpjbGFzcyBCKEEpOgogICAgZGVmIG1ldGhvZChzZWxmKToKICAgICAgICBwcmludCgiQiIpCgpjbGFzcyBDKEEpOgogICAgZGVmIG1ldGhvZChzZWxmKToKICAgICAgICBwcmludCgiQyIpCgpjbGFzcyBEKEIsIEMpOgogICAgcGFzcwoKIyDmn6XnnIsgTVJPCnByaW50KEQuX19tcm9fXykKIyAoPGNsYXNzICdEJz4sIDxjbGFzcyAnQic+LCA8Y2xhc3MgJ0MnPiwgPGNsYXNzICdBJz4sIDxjbGFzcyAnb2JqZWN0Jz4pCgpkID0gRCgpCmQubWV0aG9kKCkgICMgQiAo5Zug5Li6QuWcqEPkuYvliY0pCmBgYAoK6I+x5b2i57un5om/77yIRGlhbW9uZCBJbmhlcml0YW5jZe+8ieaYr0Mz57q/5oCn5YyW5pyA5YW45Z6L55qE5bqU55So5Zy65pmv44CC57G7ROe7p+aJv0LlkoxD77yMQuWSjEPpg73nu6fmib9B44CC5pen566X5rOV77yIUHl0aG9uIDIuMuS5i+WJjeeahOa3seW6puS8mOWFiO+8ieS8muWFiOiuv+mXrkLjgIHlho3orr/pl65B77yM54S25ZCO6K6/6ZeuQ++8jOWvvOiHtEHlnKhD5LmL5YmN6KKr6K6/6Zeu4oCU4oCU5aaC5p6cQ+mHjeWGmeS6hkHnmoTmlrnms5XvvIxC6LCD55Soc3VwZXLml7blj6/og73ot7Pov4dD55qE5pa55rOV44CCQzPnrpfms5Xkv53or4HkuoZB5ZyoQuWSjEPkuYvlkI7ooqvorr/pl67vvIzmiYDmnInkuK3pl7TnsbvnmoTmlrnms5Xpg73og73ooqvmraPnoa7osIPnlKjjgIIKCmBzdXBlcigpYCDlnKjlpJrph43nu6fmib/kuK3nmoTooYzkuLrln7rkuo5NUk/jgILlvZPlnKhE55qE5a6e5L6L5LiK6LCD55SoIGBzdXBlcigpLm1ldGhvZCgpYCDml7bvvIzlroPkvJrmib7liLBNUk/kuK1E5LmL5ZCO55qE5LiL5LiA5Liq57G777yIQu+8ie+8m0LkuK3nmoQgYHN1cGVyKCkubWV0aG9kKClgIOS8mue7p+e7reayv01ST+aJvuWIsEPvvIzogIzkuI3mmK/mib7liLBC55qE54i257G7Qe+8iOWmguaenOayoeaciUPnmoTor53vvInjgILov5nlsLHmmK8i5ZCI5L2c5byP5aSa57un5om/Iu+8iGNvb3BlcmF0aXZlIG11bHRpcGxlIGluaGVyaXRhbmNl77yJ55qE5Z+656GA4oCU4oCU5q+P5Liq57G76YCa6L+HIGBzdXBlcigpYCDlsIbosIPnlKjkvKDpgJLnu5lNUk/kuK3nmoTkuIvkuIDkuKrnsbvvvIznoa7kv53miYDmnInnsbvpg73mnInmnLrkvJrlpITnkIbmlrnms5XosIPnlKjjgIIKCuWmguaenEMz566X5rOV5peg5rOV55Sf5oiQ5LiA6Ie055qE57q/5oCn5YyW77yI5L6L5aaC5Yay56qB55qE57un5om/6aG65bqP77yJ77yMUHl0aG9u5Lya5oqb5Ye6IGBUeXBlRXJyb3I6IENhbm5vdCBjcmVhdGUgYSBjb25zaXN0ZW50IG1ldGhvZCByZXNvbHV0aW9uYCDplJnor6/vvIzov5nooajnpLrlpJrph43nu6fmib/lhbPns7vlrZjlnKjnn5vnm77vvIzml6Dms5Xmu6HotrPljZXosIPmgKfnuqbmnZ/jgIIKCiMjIyDogIPmn6XopoHngrkKCi0gTVJP5Yaz5a6a5aSa6YeN57un5om/5Lit55qE5pa55rOV5p+l5om+6aG65bqPCi0gQzPnur/mgKfljJbnmoTkuInlpKfnuqbmnZ/vvIjlrZDnsbvkvJjlhYjjgIHlo7DmmI7pobrluo/jgIHljZXosIPmgKfvvIkKLSDoj7HlvaLnu6fmib/kuK1DM+ino+WGs+aXp+eul+azleS4jeS4gOiHtOmXrumimOeahOaWueW8jwotIGBzdXBlcigpYCDln7rkuo5NUk/nmoQi5LiL5LiA5Liq57G7IuiAjOmdniLniLbnsbsi55qE6LCD55So5py65Yi2Ci0gYF9fbXJvX19gIOWxnuaAp+WSjCBgVHlwZUVycm9yYCDlvILluLjnmoTliKTmlq0K
+---
+category: Python
+tags: [MRO, 方法解析顺序, C3线性化, 多重继承]
+difficulty: 中
+---
+
+## 什么是MRO？C3线性化算法是如何工作的？
+
+在Python多重继承中，MRO（Method Resolution Order）决定了方法查找的顺序。请解释MRO的概念、C3线性化算法的原理，以及为什么Python选择这个算法。
+
+### 参考答案
+
+MRO（方法解析顺序）决定了在多重继承中，当多个父类有同名方法时，Python查找方法的顺序。Python 2.3开始采用C3线性化算法来确定MRO，解决了旧算法（深度优先搜索）在菱形继承中产生的不一致问题。
+
+理解MRO的重要性在于：它不仅决定了方法查找顺序，还影响了 `super()` 的调用链。`super()` 实际上不是简单地调用"父类"方法，而是按照MRO顺序调用"下一个"类的方法。
+
+C3线性化算法的核心原则是保证三个约束：第一，子类在父类之前被检查（子类优先）。第二，如果A在B之前被列为父类，那么A在MRO中也应在B之前（声明顺序保持）。第三，单调性——如果一个类在子类的MRO中先于另一个类，那么在父类的MRO中也应如此。
+
+C3线性化的计算公式为：`L[C] = C + merge(L[B1], L[B2], ..., [B1, B2, ...])`，其中 `+` 表示列表拼接，`merge` 操作按照以下规则进行：取第一个列表的头部，如果它不在任何其他列表的尾部（除头部外的位置），则将其加入结果并从所有列表中移除；否则检查下一个列表的头部。
+
+```python
+class A:
+    def method(self):
+        print("A")
+
+class B(A):
+    def method(self):
+        print("B")
+
+class C(A):
+    def method(self):
+        print("C")
+
+class D(B, C):
+    pass
+
+# 查看 MRO
+print(D.__mro__)
+# (<class 'D'>, <class 'B'>, <class 'C'>, <class 'A'>, <class 'object'>)
+
+d = D()
+d.method()  # B (因为B在C之前)
+```
+
+菱形继承（Diamond Inheritance）是C3线性化最典型的应用场景。类D继承B和C，B和C都继承A。旧算法（Python 2.2之前的深度优先）会先访问B、再访问A，然后访问C，导致A在C之前被访问——如果C重写了A的方法，B调用super时可能跳过C的方法。C3算法保证了A在B和C之后被访问，所有中间类的方法都能被正确调用。
+
+`super()` 在多重继承中的行为基于MRO。当在D的实例上调用 `super().method()` 时，它会找到MRO中D之后的下一个类（B）；B中的 `super().method()` 会继续沿MRO找到C，而不是找到B的父类A（如果没有C的话）。这就是"合作式多继承"（cooperative multiple inheritance）的基础——每个类通过 `super()` 将调用传递给MRO中的下一个类，确保所有类都有机会处理方法调用。
+
+如果C3算法无法生成一致的线性化（例如冲突的继承顺序），Python会抛出 `TypeError: Cannot create a consistent method resolution` 错误，这表示多重继承关系存在矛盾，无法满足单调性约束。
+
+### 考查要点
+
+- MRO决定多重继承中的方法查找顺序
+- C3线性化的三大约束（子类优先、声明顺序、单调性）
+- 菱形继承中C3解决旧算法不一致问题的方式
+- `super()` 基于MRO的"下一个类"而非"父类"的调用机制
+- `__mro__` 属性和 `TypeError` 异常的判断

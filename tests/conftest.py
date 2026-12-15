@@ -1,1 +1,13 @@
-IiIicHl0ZXN0IGZpeHR1cmVzIOWFseS6q+mFjee9riIiIgoKaW1wb3J0IHB5dGVzdAppbXBvcnQgdGVtcGZpbGUKaW1wb3J0IHNodXRpbAoKCkBweXRlc3QuZml4dHVyZQpkZWYgdGVtcF9kYXRhX2RpcigpOgogICAgIiIi5Li05pe25pWw5o2u55uu5b2V77yM5rWL6K+V57uT5p2f5ZCO6Ieq5Yqo5riF55CGIiIiCiAgICB0bXAgPSB0ZW1wZmlsZS5ta2R0ZW1wKCkKICAgIHlpZWxkIHRtcAogICAgc2h1dGlsLnJtdHJlZSh0bXAsIGlnbm9yZV9lcnJvcnM9VHJ1ZSkK
+"""pytest fixtures 共享配置"""
+
+import pytest
+import tempfile
+import shutil
+
+
+@pytest.fixture
+def temp_data_dir():
+    """临时数据目录，测试结束后自动清理"""
+    tmp = tempfile.mkdtemp()
+    yield tmp
+    shutil.rmtree(tmp, ignore_errors=True)

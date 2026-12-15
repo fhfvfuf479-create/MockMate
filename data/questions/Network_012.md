@@ -1,1 +1,57 @@
-LS0tCmNhdGVnb3J5OiDorqHnrpfmnLrnvZHnu5wKdGFnczogW1JFU1QsIEFQSeiuvuiuoSwgSFRUUCwg5o6l5Y+j6KeE6IyDXQpkaWZmaWN1bHR5OiDkuK0KLS0tCgojIyDku4DkuYjmmK8gUkVTVGZ1bCBBUEnvvJ/or7fnu5PlkIggUmljaGFyZHNvbiDmiJDnhp/luqbmqKHlnovvvIzor7TmmI7orr7orqHkuIDkuKrlpb3nmoQgUkVTVCBBUEkg5bqU6YG15b6q5ZOq5Lqb5Y6f5YiZCgpSRVNU77yIUmVwcmVzZW50YXRpb25hbCBTdGF0ZSBUcmFuc2Zlcu+8ieaYr+ebruWJjeacgOS4u+a1geeahCBBUEkg6K6+6K6h6aOO5qC844CC6K+35LuO6LWE5rqQ5a+85ZCR44CB5peg54q25oCB44CB57uf5LiA5o6l5Y+j562J5qC45b+D5Y6f5YiZ5Ye65Y+R77yM57uT5ZCIIFJpY2hhcmRzb24gTWF0dXJpdHkgTW9kZWwg55qE5Zub5Liq5bGC57qn77yM6K+05piOIFJFU1RmdWwgQVBJIOeahOiuvuiuoeimgeeCue+8jOW5tue7meWHuuWunumZheeahCBVUkwg6K6+6K6h44CBSFRUUCDmlrnms5Xkvb/nlKjjgIHnirbmgIHnoIHpgInmi6nlkozniYjmnKznrqHnkIbnmoTmnIDkvbPlrp7ot7XjgIIKCiMjIyDlj4LogIPnrZTmoYgKCioqUkVTVCDmoLjlv4Pljp/liJkqKu+8mgoKMS4gKirotYTmupDlr7zlkJHvvIhSZXNvdXJjZS1PcmllbnRlZO+8iSoq77ya5LiA5YiH55qG6LWE5rqQ77yM55SoIFVSTCDllK/kuIDmoIfor4bjgILkvovlpoIgYC91c2Vycy8xMjNgIOihqOekuiBJRCDkuLogMTIzIOeahOeUqOaIt+OAggoyLiAqKue7n+S4gOaOpeWPo++8iFVuaWZvcm0gSW50ZXJmYWNl77yJKirvvJrkvb/nlKjmoIflh4YgSFRUUCDmlrnms5Xmk43kvZzotYTmupDigJTigJRHRVTvvIjmn6Xor6LvvInjgIFQT1NU77yI5Yib5bu677yJ44CBUFVU77yI5YWo6YeP5pu05paw77yJ44CBUEFUQ0jvvIjpg6jliIbmm7TmlrDvvInjgIFERUxFVEXvvIjliKDpmaTvvInjgIIKMy4gKirml6DnirbmgIHvvIhTdGF0ZWxlc3PvvIkqKu+8muavj+S4quivt+axguWMheWQq+aJgOacieW/heimgeS/oeaBr++8jOacjeWKoeWZqOS4jeS/neWtmOWuouaIt+err+S8muivneeKtuaAgeOAguiupOivgeS/oeaBr+mAmui/hyBBdXRob3JpemF0aW9uIOWktOS8oOmAku+8iOWmgiBKV1QgVG9rZW7vvInjgIIKNC4gKirooajnjrDlsYLnirbmgIHovazmjaIqKu+8muWuouaIt+err+mAmui/h+i1hOa6kOeahOihqOeOsO+8iEpTT04vWE1M77yJ5p2l5pS55Y+Y5pyN5Yqh5Zmo54q25oCB44CCCjUuICoqSEFURU9BUyoq77yISHlwZXJtZWRpYSBhcyB0aGUgRW5naW5lIG9mIEFwcGxpY2F0aW9uIFN0YXRl77yJ77ya5ZON5bqU5Lit5YyF5ZCr5Y+v55So55qE5LiL5LiA5q2l5pON5L2c6ZO+5o6l77yM5L2/IEFQSSDlhbfmnInoh6rmj4/ov7DmgKfjgIIKCioqUmljaGFyZHNvbiDmiJDnhp/luqbmqKHlnovvvIhSaWNoYXJkc29uIE1hdHVyaXR5IE1vZGVs77yJKirvvJoKCnwg5bGC57qnIHwg5ZCN56ewIHwg5o+P6L+wIHwg56S65L6LIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBMMCB8IOS9v+eUqCBIVFRQIOS9nOS4uuS8oOi+kyB8IOaJgOacieivt+axguWPkeWIsOWQjOS4gCBVUkzvvIznlKggU09BUC9SUEMgfCBQT1NUIGAvYXBpYCArIFhNTCBib2R5IHwKfCBMMSB8IOi1hOa6kOWIkuWIhiB8IOS4jeWQjOi1hOa6kOeUqOS4jeWQjCBVUkwgfCBgL3VzZXJzYCwgYC9vcmRlcnNgIHwKfCBMMiB8IEhUVFAg5Yqo6K+NIHwg5L2/55So5q2j56Gu5pa55rOVICsg54q25oCB56CBIHwgYEdFVCAvdXNlcnMvMWAsIGBERUxFVEUgL3VzZXJzLzFgLCDov5Tlm54gMjAxLzQwNCDnrYkgfAp8IEwzIHwgSEFURU9BUyB8IOWTjeW6lOWQq+i2heWqkuS9k+mTvuaOpSB8IGB7ImxpbmtzIjogW3sicmVsIjoic2VsZiIsICJocmVmIjoiL3VzZXJzLzEifV19YCB8CgrlpKflpJrmlbDnlJ/kuqfnjq/looPnmoQgUkVTVCBBUEkg6L6+5YiwIEwyIOe6p+WIq+OAgkwz77yISEFURU9BU++8ieWcqOS8oOe7nyBKU09OIEFQSSDkuK3kvb/nlKjovoPlsJHvvIzkvYblnKggSEFM44CBSlNPTi1MRCDnrYnmoLzlvI/kuK3mnInlupTnlKjjgIIKCioqUkVTVCBBUEkg6K6+6K6h5pyA5L2z5a6e6Le1KirvvJoKCi0gKipVUkwg5ZG95ZCNKirvvJrkvb/nlKjlkI3or43lpI3mlbDvvIhgL3VzZXJzYCDogIzpnZ4gYC9nZXRVc2Vyc2DvvInvvIzlsYLnuqfooajovr7lhbPns7vvvIhgL3VzZXJzLzEyMy9vcmRlcnNg77yJ44CCCi0gKirov4fmu6TkuI7liIbpobUqKu+8muS9v+eUqOafpeivouWPguaVsCBgR0VUIC91c2Vycz9wYWdlPTImcGVyX3BhZ2U9MjAmc29ydD1jcmVhdGVkX2F0YOOAggotICoq54q25oCB56CBKirvvJrnsr7noa7mmKDlsITor63kuYnvvIgyMDEg5Yib5bu65oiQ5Yqf44CBMjA0IOWIoOmZpOaIkOWKn+OAgTQwMCDlj4LmlbDplJnor6/jgIE0MDEg5pyq6K6k6K+B44CBNDAzIOaXoOadg+mZkOOAgTQwNCDotYTmupDkuI3lrZjlnKjjgIE0MDkg6LWE5rqQ5Yay56qB77yJ44CCCi0gKirniYjmnKznrqHnkIYqKu+8muS4ieenjeS4u+a1geaWueW8j+KAlOKAlFVSTCDot6/lvoTvvIhgL3YxL3VzZXJzYO+8ieOAgeivt+axguWktO+8iGBBY2NlcHQ6IGFwcGxpY2F0aW9uL3ZuZC5hcGkudjEranNvbmDvvInjgIHmn6Xor6Llj4LmlbDvvIhgL3VzZXJzP3ZlcnNpb249MWDvvInjgILmjqjojZAgVVJMIOi3r+W+hOaWueW8j++8jOeugOWNleebtOinguOAggotICoq6ZSZ6K+v5ZON5bqU5qC85byPKirvvJrnu5/kuIDplJnor6/kvZPnu5PmnoTvvIzljIXlkKvplJnor6/noIHjgIHmtojmga/jgIHor6bnu4bkv6Hmga/vvJoKICBgYGBqc29uCiAgewogICAgImVycm9yIjogewogICAgICAiY29kZSI6ICJJTlZBTElEX1BBUkFNRVRFUiIsCiAgICAgICJtZXNzYWdlIjogImVtYWlsIOagvOW8j+S4jeato+ehriIsCiAgICAgICJkZXRhaWxzIjogW3siZmllbGQiOiAiZW1haWwiLCAicmVhc29uIjogImludmFsaWRfZm9ybWF0In1dCiAgICB9CiAgfQogIGBgYAotICoq5a6J5YWoKirvvJrlhajnq5kgSFRUUFPjgIHouqvku73orqTor4EgSldUL09BdXRoIDIuMOOAgemZkOa1ge+8iFJhdGUgTGltaXRpbmfvvInjgIHovpPlhaXmoKHpqozjgIIKCiMjIyDogIPmn6XopoHngrkKCi0gUkVTVCDnmoTlha3lpKfnuqbmnZ/vvIjlrqLmiLfnq68t5pyN5Yqh5Zmo44CB5peg54q25oCB44CB5Y+v57yT5a2Y44CB57uf5LiA5o6l5Y+j44CB5YiG5bGC57O757uf44CB5oyJ6ZyA5Luj56CB77yJCi0gUmljaGFyZHNvbiDmiJDnhp/luqbmqKHlnovnmoTlm5vkuKrlsYLnuqcKLSBSRVNUZnVsIFVSTCDorr7orqHnmoTlkb3lkI3op4TojIMKLSBSRVNUIOS4jiBHcmFwaFFM44CBZ1JQQyDnmoTlr7nmr5TlkozpgILnlKjlnLrmma8KLSBBUEkg54mI5pys566h55CG55qE562W55Wl6YCJ5oupCi0g57uf5LiA6ZSZ6K+v5ZON5bqU5qC85byP55qE6K6+6K6hCg==
+---
+category: 计算机网络
+tags: [REST, API设计, HTTP, 接口规范]
+difficulty: 中
+---
+
+## 什么是 RESTful API？请结合 Richardson 成熟度模型，说明设计一个好的 REST API 应遵循哪些原则
+
+REST（Representational State Transfer）是目前最主流的 API 设计风格。请从资源导向、无状态、统一接口等核心原则出发，结合 Richardson Maturity Model 的四个层级，说明 RESTful API 的设计要点，并给出实际的 URL 设计、HTTP 方法使用、状态码选择和版本管理的最佳实践。
+
+### 参考答案
+
+**REST 核心原则**：
+
+1. **资源导向（Resource-Oriented）**：一切皆资源，用 URL 唯一标识。例如 `/users/123` 表示 ID 为 123 的用户。
+2. **统一接口（Uniform Interface）**：使用标准 HTTP 方法操作资源——GET（查询）、POST（创建）、PUT（全量更新）、PATCH（部分更新）、DELETE（删除）。
+3. **无状态（Stateless）**：每个请求包含所有必要信息，服务器不保存客户端会话状态。认证信息通过 Authorization 头传递（如 JWT Token）。
+4. **表现层状态转换**：客户端通过资源的表现（JSON/XML）来改变服务器状态。
+5. **HATEOAS**（Hypermedia as the Engine of Application State）：响应中包含可用的下一步操作链接，使 API 具有自描述性。
+
+**Richardson 成熟度模型（Richardson Maturity Model）**：
+
+| 层级 | 名称 | 描述 | 示例 |
+|------|------|------|------|
+| L0 | 使用 HTTP 作为传输 | 所有请求发到同一 URL，用 SOAP/RPC | POST `/api` + XML body |
+| L1 | 资源划分 | 不同资源用不同 URL | `/users`, `/orders` |
+| L2 | HTTP 动词 | 使用正确方法 + 状态码 | `GET /users/1`, `DELETE /users/1`, 返回 201/404 等 |
+| L3 | HATEOAS | 响应含超媒体链接 | `{"links": [{"rel":"self", "href":"/users/1"}]}` |
+
+大多数生产环境的 REST API 达到 L2 级别。L3（HATEOAS）在传统 JSON API 中使用较少，但在 HAL、JSON-LD 等格式中有应用。
+
+**REST API 设计最佳实践**：
+
+- **URL 命名**：使用名词复数（`/users` 而非 `/getUsers`），层级表达关系（`/users/123/orders`）。
+- **过滤与分页**：使用查询参数 `GET /users?page=2&per_page=20&sort=created_at`。
+- **状态码**：精确映射语义（201 创建成功、204 删除成功、400 参数错误、401 未认证、403 无权限、404 资源不存在、409 资源冲突）。
+- **版本管理**：三种主流方式——URL 路径（`/v1/users`）、请求头（`Accept: application/vnd.api.v1+json`）、查询参数（`/users?version=1`）。推荐 URL 路径方式，简单直观。
+- **错误响应格式**：统一错误体结构，包含错误码、消息、详细信息：
+  ```json
+  {
+    "error": {
+      "code": "INVALID_PARAMETER",
+      "message": "email 格式不正确",
+      "details": [{"field": "email", "reason": "invalid_format"}]
+    }
+  }
+  ```
+- **安全**：全站 HTTPS、身份认证 JWT/OAuth 2.0、限流（Rate Limiting）、输入校验。
+
+### 考查要点
+
+- REST 的六大约束（客户端-服务器、无状态、可缓存、统一接口、分层系统、按需代码）
+- Richardson 成熟度模型的四个层级
+- RESTful URL 设计的命名规范
+- REST 与 GraphQL、gRPC 的对比和适用场景
+- API 版本管理的策略选择
+- 统一错误响应格式的设计

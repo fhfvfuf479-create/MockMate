@@ -1,1 +1,46 @@
-LS0tCmNhdGVnb3J5OiBQeXRob24KdGFnczogW+a3seaLt+i0nSwg5rWF5ou36LSdLCBjb3B55qih5Z2XXQpkaWZmaWN1bHR5OiDmmJMKLS0tCgojIyBQeXRob27kuK3mt7Hmi7fotJ3lkozmtYXmi7fotJ3mnInku4DkuYjljLrliKvvvJ/lpoLkvZXlrp7njrDvvJ8KCuWcqFB5dGhvbuS4re+8jOWvueixoeeahOWkjeWItuWIhuS4uua1heaLt+i0ne+8iHNoYWxsb3cgY29wee+8ieWSjOa3seaLt+i0ne+8iGRlZXAgY29wee+8ieOAguivt+ivtOaYjuS4pOiAheeahOWMuuWIq++8jOW5tue7meWHuuS7o+eggeekuuS+i+OAggoKIyMjIOWPguiAg+etlOahiAoK5rWF5ou36LSd5ZKM5rex5ou36LSd5pivUHl0aG9u5Lit5aSE55CG5a+56LGh5aSN5Yi255qE5Lik56eN5pa55byP77yM5a6D5Lus5Zyo5aSE55CG5bWM5aWX57uT5p6E5pe25pyJ5pys6LSo5Yy65Yir44CCCgrmtYXmi7fotJ3kvJrliJvlu7rkuIDkuKrmlrDlr7nosaHvvIzkvYbmlrDlr7nosaHkuK3nmoTlhYPntKDku43nhLbmmK/ljp/lr7nosaHkuK3lhYPntKDnmoTlvJXnlKjjgILkuZ/lsLHmmK/or7TvvIzmtYXmi7fotJ3lj6rlpI3liLbkuobmnIDlpJblsYLlrrnlmajvvIzlhoXpg6jltYzlpZfnmoTlr7nosaHkuI3kvJrooqvpgJLlvZLlpI3liLbjgILlrp7njrDmtYXmi7fotJ3nmoTmlrnlvI/mnInlpJrnp43vvJrkvb/nlKggYGNvcHkuY29weSgpYCDlh73mlbDjgIHliJfooajnmoQgYGxzdFs6XWAg5YiH54mH44CB5YiX6KGo55qEIGBsaXN0KClgIOaehOmAoOWHveaVsOOAgeWtl+WFuOeahCBgZGljdC5jb3B5KClgIOaWueazleetieOAggoK5rex5ou36LSd5Lya6YCS5b2S5Zyw5aSN5Yi25a+56LGh5Y+K5YW25omA5pyJ5bWM5aWX5a2Q5a+56LGh77yM55Sf5oiQ5LiA5Liq5a6M5YWo54us56uL55qE5paw5a+56LGh44CC5rex5ou36LSd6YCa6L+HIGBjb3B5LmRlZXBjb3B5KClgIOWHveaVsOWunueOsOOAgua3seaLt+i0neWQjueahOWvueixoeS4juWOn+WvueixoeWujOWFqOeLrOeri++8jOS/ruaUueWFtuS4reS7u+S9leS4gOS4qumDveS4jeS8muW9seWTjeWPpuS4gOS4quOAggoKYGBgcHl0aG9uCmltcG9ydCBjb3B5CgpvcmlnaW5hbCA9IFtbMSwgMl0sIFszLCA0XV0KCiMg5rWF5ou36LSdCnNoYWxsb3cgPSBjb3B5LmNvcHkob3JpZ2luYWwpCnNoYWxsb3dbMF1bMF0gPSAnWCcKcHJpbnQob3JpZ2luYWwpICAjIFtbJ1gnLCAyXSwgWzMsIDRdXSAgLS0g5Y6f5a+56LGh5Lmf6KKr5L+u5pS55LqG77yBCgojIOa3seaLt+i0nQpvcmlnaW5hbDIgPSBbWzEsIDJdLCBbMywgNF1dCmRlZXAgPSBjb3B5LmRlZXBjb3B5KG9yaWdpbmFsMikKZGVlcFswXVswXSA9ICdZJwpwcmludChvcmlnaW5hbDIpICAjIFtbMSwgMl0sIFszLCA0XV0gIC0tIOWOn+WvueixoeS4jeWPl+W9seWTjQpgYGAKCua3seaLt+i0neeahOWunueOsOWOn+eQhuaYr+mAkuW9kumBjeWOhuWvueixoeeahOaJgOacieWxnuaAp+WSjOWFg+e0oO+8jOWvueavj+S4quWtkOWvueixoeS5n+i/m+ihjOa3seaLt+i0neOAgmBkZWVwY29weWAg5YaF6YOo57u05oqk5LqG5LiA5LiqIGBtZW1vYCDlrZflhbjmnaXlpITnkIblvqrnjq/lvJXnlKjvvIzpgb/lhY3ml6DpmZDpgJLlvZLjgILpnIDopoHms6jmhI/nmoTmmK/vvIzmt7Hmi7fotJ3nmoTmgKfog73lvIDplIDmr5TmtYXmi7fotJ3lpKfvvIznibnliKvmmK/lr7nkuo7ltYzlpZflsYLnuqfmt7HnmoTlr7nosaHjgILmraTlpJbvvIzoh6rlrprkuYnnsbvlj6/ku6XpgJrov4flrp7njrAgYF9fZGVlcGNvcHlfX2Ag5ZKMIGBfX2NvcHlfX2Ag5pa55rOV5p2l6Ieq5a6a5LmJ5ou36LSd6KGM5Li644CCCgrlnKjlrp7pmYXlvIDlj5HkuK3vvIzlvZPlpITnkIbnmoTmmK/kuI3lj6/lj5jlhYPntKDnmoTkuIDnu7Tnu5PmnoTml7bvvIzmtYXmi7fotJ3lsLHotrPlpJ/kuobvvJvlvZPlpITnkIbltYzlpZflj6/lj5jlr7nosaHvvIjlpoLkuoznu7TliJfooajjgIHltYzlpZflrZflhbjvvInkuJTpnIDopoHlrozlhajni6znq4vml7bvvIzlupTkvb/nlKjmt7Hmi7fotJ3jgIIKCiMjIyDogIPmn6XopoHngrkKCi0g5rWF5ou36LSd5Y+q5aSN5Yi25aSW5bGC5a655Zmo77yM5YaF5bGC5YWD57Sg5LuN5Li65byV55SoCi0g5rex5ou36LSd6YCS5b2S5aSN5Yi25omA5pyJ5bGC57qn77yM55Sf5oiQ5a6M5YWo54us56uL55qE5a+56LGhCi0gYGNvcHkuY29weSgpYCDkuI4gYGNvcHkuZGVlcGNvcHkoKWAg55qE5L2/55So5pa55rOVCi0g5rWF5ou36LSd55qE5aSa56eN5a6e546w5pa55byP77yI5YiH54mH44CB5p6E6YCg5Ye95pWw44CBY29weeaWueazle+8iQotIOW+queOr+W8leeUqOeahOWkhOeQhuacuuWItu+8iG1lbW/lrZflhbjvvIkK
+---
+category: Python
+tags: [深拷贝, 浅拷贝, copy模块]
+difficulty: 易
+---
+
+## Python中深拷贝和浅拷贝有什么区别？如何实现？
+
+在Python中，对象的复制分为浅拷贝（shallow copy）和深拷贝（deep copy）。请说明两者的区别，并给出代码示例。
+
+### 参考答案
+
+浅拷贝和深拷贝是Python中处理对象复制的两种方式，它们在处理嵌套结构时有本质区别。
+
+浅拷贝会创建一个新对象，但新对象中的元素仍然是原对象中元素的引用。也就是说，浅拷贝只复制了最外层容器，内部嵌套的对象不会被递归复制。实现浅拷贝的方式有多种：使用 `copy.copy()` 函数、列表的 `lst[:]` 切片、列表的 `list()` 构造函数、字典的 `dict.copy()` 方法等。
+
+深拷贝会递归地复制对象及其所有嵌套子对象，生成一个完全独立的新对象。深拷贝通过 `copy.deepcopy()` 函数实现。深拷贝后的对象与原对象完全独立，修改其中任何一个都不会影响另一个。
+
+```python
+import copy
+
+original = [[1, 2], [3, 4]]
+
+# 浅拷贝
+shallow = copy.copy(original)
+shallow[0][0] = 'X'
+print(original)  # [['X', 2], [3, 4]]  -- 原对象也被修改了！
+
+# 深拷贝
+original2 = [[1, 2], [3, 4]]
+deep = copy.deepcopy(original2)
+deep[0][0] = 'Y'
+print(original2)  # [[1, 2], [3, 4]]  -- 原对象不受影响
+```
+
+深拷贝的实现原理是递归遍历对象的所有属性和元素，对每个子对象也进行深拷贝。`deepcopy` 内部维护了一个 `memo` 字典来处理循环引用，避免无限递归。需要注意的是，深拷贝的性能开销比浅拷贝大，特别是对于嵌套层级深的对象。此外，自定义类可以通过实现 `__deepcopy__` 和 `__copy__` 方法来自定义拷贝行为。
+
+在实际开发中，当处理的是不可变元素的一维结构时，浅拷贝就足够了；当处理嵌套可变对象（如二维列表、嵌套字典）且需要完全独立时，应使用深拷贝。
+
+### 考查要点
+
+- 浅拷贝只复制外层容器，内层元素仍为引用
+- 深拷贝递归复制所有层级，生成完全独立的对象
+- `copy.copy()` 与 `copy.deepcopy()` 的使用方法
+- 浅拷贝的多种实现方式（切片、构造函数、copy方法）
+- 循环引用的处理机制（memo字典）

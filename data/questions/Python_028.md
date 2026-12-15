@@ -1,1 +1,95 @@
-LS0tCmNhdGVnb3J5OiBQeXRob24KdGFnczogW2l0ZXJ0b29scywg6L+t5Luj5ZmoLCDlh73mlbDlvI/nvJbnqItdCmRpZmZpY3VsdHk6IOaYkwotLS0KCiMjIGl0ZXJ0b29sc+aooeWdl+S4reacieWTquS6m+W4uOeUqOeahOWHveaVsO+8n+ivt+S4vuS+i+ivtOaYjgoKYGl0ZXJ0b29sc2Ag5pivUHl0aG9u5qCH5YeG5bqT5Lit55So5LqO5aSE55CG6L+t5Luj5Zmo55qE5qih5Z2X44CC6K+35YiX5Li+5bm26K+05piO5pyA5bi455So55qE5Yeg5Liq5Ye95pWw5Y+K5YW25L2/55So5Zy65pmv44CCCgojIyMg5Y+C6ICD562U5qGICgpgaXRlcnRvb2xzYCDmmK9QeXRob27moIflh4blupPkuK3lpITnkIbov63ku6Plmajlkozlh73mlbDlvI/nvJbnqIvnmoTmoLjlv4PmqKHlnZfvvIzmj5Dkvpvkuobpq5jmlYjjgIHlhoXlrZjlj4vlpb3nmoTov63ku6PlmajmnoTlu7rlt6XlhbfjgILov5nkupvlh73mlbDov5Tlm57ov63ku6PlmajvvIzmlK/mjIHmg7DmgKfmsYLlgLzvvIzpgILlkIjlpITnkIblpKfmlbDmja7pm4bnlJroh7Pml6DpmZDluo/liJfjgIIKCuacgOW4uOeUqOeahOWHveaVsOWPr+S7peWIhuS4uuS7peS4i+WHoOexu++8mgoKKirml6DpmZDov63ku6PlmajvvJoqKgoKLSBgY291bnQoc3RhcnQ9MCwgc3RlcD0xKWDvvJrku45zdGFydOW8gOWni++8jOavj+asoeWKoHN0ZXDnmoTml6Dnqbfluo/liJfjgILluLjnlKjkuo7nlJ/miJDntKLlvJXmiJbphY3lkIggYHppcGAg5L2/55So44CCCi0gYGN5Y2xlKGl0ZXJhYmxlKWDvvJrlvqrnjq/ph43lpI3luo/liJfjgILluLjnlKjkuo7ova7or6LosIPluqbmiJbml6DpmZDlvqrnjq/jgIIKLSBgcmVwZWF0KGVsZW0sIHRpbWVzPU5vbmUpYO+8mumHjeWkjeeUn+aIkOWQjOS4gOWFg+e0oOOAguW4uOeUqOS6juS4uiBgbWFwYC9gemlwYCDmj5DkvpvluLjph4/lj4LmlbDjgIIKCmBgYHB5dGhvbgpmcm9tIGl0ZXJ0b29scyBpbXBvcnQgY291bnQsIGN5Y2xlLCByZXBlYXQKCiMg5Li65YiX6KGo5YWD57Sg55Sf5oiQ57Si5byVCmZvciBpLCBpdGVtIGluIHppcChjb3VudCgpLCBbJ2EnLCAnYicsICdjJ10pOgogICAgcHJpbnQoaSwgaXRlbSkgICMgMCBhLCAxIGIsIDIgYwpgYGAKCioq5pyJ6ZmQ6L+t5Luj5Zmo77yaKioKCi0gYGNoYWluKCppdGVyYWJsZXMpYO+8muWwhuWkmuS4qui/reS7o+WZqOi/nuaOpeS4uuS4gOS4quOAguabv+S7o+WIl+ihqOaLvOaOpe+8jOmBv+WFjeWIm+W7uuS4remXtOWIl+ihqOOAggotIGBpc2xpY2UoaXRlcmFibGUsIHN0YXJ0LCBzdG9wLCBzdGVwKWDvvJrlr7nov63ku6PlmajlgZrliIfniYfvvIzmqKHmi5/liJfooajnmoTliIfniYfmk43kvZzkvYbpgILnlKjkuo7ku7vmhI/ov63ku6PlmajjgIIKLSBgY29tcHJlc3MoZGF0YSwgc2VsZWN0b3JzKWDvvJrmoLnmja7pgInmi6nlmajliJfooajov4fmu6TmlbDmja7jgIIKCmBgYHB5dGhvbgpmcm9tIGl0ZXJ0b29scyBpbXBvcnQgY2hhaW4sIGlzbGljZQoKIyDov57mjqXlpJrkuKrov63ku6PlmagKZm9yIGl0ZW0gaW4gY2hhaW4oWzEsIDJdLCBbMywgNF0sIFs1XSk6CiAgICBwcmludChpdGVtKSAgIyAxLCAyLCAzLCA0LCA1CgojIOWvueeUn+aIkOWZqOWBmuWIh+eJhwpnZW4gPSAoeCoqMiBmb3IgeCBpbiByYW5nZSgxMDApKQpwcmludChsaXN0KGlzbGljZShnZW4sIDUsIDEwKSkpICAjIFsyNSwgMzYsIDQ5LCA2NCwgODFdCmBgYAoKKirmjpLliJfnu4TlkIjvvJoqKgoKLSBgcHJvZHVjdCgqaXRlcmFibGVzLCByZXBlYXQ9MSlg77ya56yb5Y2h5bCU56ev44CCCi0gYHBlcm11dGF0aW9ucyhpdGVyYWJsZSwgcilg77ya5o6S5YiX44CCCi0gYGNvbWJpbmF0aW9ucyhpdGVyYWJsZSwgcilg77ya57uE5ZCI44CCCi0gYGNvbWJpbmF0aW9uc193aXRoX3JlcGxhY2VtZW50KGl0ZXJhYmxlLCByKWDvvJrlj6/ph43lpI3nu4TlkIjjgIIKCmBgYHB5dGhvbgpmcm9tIGl0ZXJ0b29scyBpbXBvcnQgcHJvZHVjdCwgcGVybXV0YXRpb25zLCBjb21iaW5hdGlvbnMKCiMg56yb5Y2h5bCU56evCnByaW50KGxpc3QocHJvZHVjdCgnQUInLCAnMTInKSkpICAjIFsoJ0EnLCcxJyksKCdBJywnMicpLCgnQicsJzEnKSwoJ0InLCcyJyldCgojIOaOkuWIlwpwcmludChsaXN0KHBlcm11dGF0aW9ucygnQUJDJywgMikpKSAgIyBbKCdBJywnQicpLCgnQScsJ0MnKSwoJ0InLCdBJyksLi4uXQoKIyDnu4TlkIgKcHJpbnQobGlzdChjb21iaW5hdGlvbnMoJ0FCQycsIDIpKSkgICMgWygnQScsJ0InKSwoJ0EnLCdDJyksKCdCJywnQycpXQpgYGAKCioq5YiG57uE5LiO57Sv56ev77yaKioKCi0gYGdyb3VwYnkoaXRlcmFibGUsIGtleT1Ob25lKWDvvJrmjIlrZXnlh73mlbDlr7nov57nu63nm7jlkIzlhYPntKDliIbnu4TjgILpnIDopoHms6jmhI/nmoTmmK8gYGdyb3VwYnlgIOWPquWvuSoq6L+e57ut55u45ZCMKirnmoTlhYPntKDliIbnu4TvvIzlpoLmnpzmlbDmja7mnKrmjpLluo/vvIzlupTlhYjmjIlrZXnmjpLluo/lho3liIbnu4TjgIIKLSBgYWNjdW11bGF0ZShpdGVyYWJsZSwgZnVuYylg77ya57Sv56ev6L+Q566X77yI5aaC5YmN57yA5ZKM44CB57Sv56ev5pyA5aSn5YC877yJ44CCCgpgYGBweXRob24KZnJvbSBpdGVydG9vbHMgaW1wb3J0IGdyb3VwYnksIGFjY3VtdWxhdGUKCmRhdGEgPSBbKCdBJywgMSksICgnQScsIDIpLCAoJ0InLCAzKSwgKCdBJywgNCldCmRhdGFfc29ydGVkID0gc29ydGVkKGRhdGEsIGtleT1sYW1iZGEgeDogeFswXSkKZm9yIGtleSwgZ3JvdXAgaW4gZ3JvdXBieShkYXRhX3NvcnRlZCwga2V5PWxhbWJkYSB4OiB4WzBdKToKICAgIHByaW50KGtleSwgbGlzdChncm91cCkpCiMgQSBbKCdBJywgMSksICgnQScsIDIpLCAoJ0EnLCA0KV0KIyBCIFsoJ0InLCAzKV0KCnByaW50KGxpc3QoYWNjdW11bGF0ZShbMSwgMiwgMywgNF0pKSkgICMgWzEsIDMsIDYsIDEwXSAo5YmN57yA5ZKMKQpgYGAKCmBpdGVydG9vbHNgIOeahOaguOW/g+S7t+WAvOWcqOS6juWGheWtmOaViOeOh+KAlOKAlOaJgOacieWHveaVsOi/lOWbnui/reS7o+WZqOiAjOmdnuWIl+ihqO+8jOWkhOeQhuWkp+aVsOaNrumbhuaXtuS4jeS8muS4gOasoeaAp+WKoOi9veWIsOWGheWtmOOAguWug+S4juWHveaVsOW8j+e8lueoi+iMg+W8j++8iG1hcOOAgWZpbHRlcuOAgXJlZHVjZe+8iemFjeWQiOS9v+eUqOmdnuW4uOW8uuWkp+OAggoKIyMjIOiAg+afpeimgeeCuQoKLSDml6DpmZDov63ku6PlmajvvIhgY291bnRg44CBYGN5Y2xlYOOAgWByZXBlYXRg77yJ55qE5L2/55So5Zy65pmvCi0gYGNoYWluYCDov57mjqXov63ku6PlmajkuI4gYGlzbGljZWAg6L+t5Luj5Zmo5YiH54mHCi0g5o6S5YiX57uE5ZCI5Ye95pWw77yIYHByb2R1Y3Rg44CBYHBlcm11dGF0aW9uc2DjgIFgY29tYmluYXRpb25zYO+8iQotIGBncm91cGJ5YCDlj6rlr7nov57nu63nm7jlkIzlhYPntKDliIbnu4TnmoTnibnmgKcKLSBgYWNjdW11bGF0ZWAg57Sv56ev6L+Q566X55qE5bqU55SoCg==
+---
+category: Python
+tags: [itertools, 迭代器, 函数式编程]
+difficulty: 易
+---
+
+## itertools模块中有哪些常用的函数？请举例说明
+
+`itertools` 是Python标准库中用于处理迭代器的模块。请列举并说明最常用的几个函数及其使用场景。
+
+### 参考答案
+
+`itertools` 是Python标准库中处理迭代器和函数式编程的核心模块，提供了高效、内存友好的迭代器构建工具。这些函数返回迭代器，支持惰性求值，适合处理大数据集甚至无限序列。
+
+最常用的函数可以分为以下几类：
+
+**无限迭代器：**
+
+- `count(start=0, step=1)`：从start开始，每次加step的无穷序列。常用于生成索引或配合 `zip` 使用。
+- `cycle(iterable)`：循环重复序列。常用于轮询调度或无限循环。
+- `repeat(elem, times=None)`：重复生成同一元素。常用于为 `map`/`zip` 提供常量参数。
+
+```python
+from itertools import count, cycle, repeat
+
+# 为列表元素生成索引
+for i, item in zip(count(), ['a', 'b', 'c']):
+    print(i, item)  # 0 a, 1 b, 2 c
+```
+
+**有限迭代器：**
+
+- `chain(*iterables)`：将多个迭代器连接为一个。替代列表拼接，避免创建中间列表。
+- `islice(iterable, start, stop, step)`：对迭代器做切片，模拟列表的切片操作但适用于任意迭代器。
+- `compress(data, selectors)`：根据选择器列表过滤数据。
+
+```python
+from itertools import chain, islice
+
+# 连接多个迭代器
+for item in chain([1, 2], [3, 4], [5]):
+    print(item)  # 1, 2, 3, 4, 5
+
+# 对生成器做切片
+gen = (x**2 for x in range(100))
+print(list(islice(gen, 5, 10)))  # [25, 36, 49, 64, 81]
+```
+
+**排列组合：**
+
+- `product(*iterables, repeat=1)`：笛卡尔积。
+- `permutations(iterable, r)`：排列。
+- `combinations(iterable, r)`：组合。
+- `combinations_with_replacement(iterable, r)`：可重复组合。
+
+```python
+from itertools import product, permutations, combinations
+
+# 笛卡尔积
+print(list(product('AB', '12')))  # [('A','1'),('A','2'),('B','1'),('B','2')]
+
+# 排列
+print(list(permutations('ABC', 2)))  # [('A','B'),('A','C'),('B','A'),...]
+
+# 组合
+print(list(combinations('ABC', 2)))  # [('A','B'),('A','C'),('B','C')]
+```
+
+**分组与累积：**
+
+- `groupby(iterable, key=None)`：按key函数对连续相同元素分组。需要注意的是 `groupby` 只对**连续相同**的元素分组，如果数据未排序，应先按key排序再分组。
+- `accumulate(iterable, func)`：累积运算（如前缀和、累积最大值）。
+
+```python
+from itertools import groupby, accumulate
+
+data = [('A', 1), ('A', 2), ('B', 3), ('A', 4)]
+data_sorted = sorted(data, key=lambda x: x[0])
+for key, group in groupby(data_sorted, key=lambda x: x[0]):
+    print(key, list(group))
+# A [('A', 1), ('A', 2), ('A', 4)]
+# B [('B', 3)]
+
+print(list(accumulate([1, 2, 3, 4])))  # [1, 3, 6, 10] (前缀和)
+```
+
+`itertools` 的核心价值在于内存效率——所有函数返回迭代器而非列表，处理大数据集时不会一次性加载到内存。它与函数式编程范式（map、filter、reduce）配合使用非常强大。
+
+### 考查要点
+
+- 无限迭代器（`count`、`cycle`、`repeat`）的使用场景
+- `chain` 连接迭代器与 `islice` 迭代器切片
+- 排列组合函数（`product`、`permutations`、`combinations`）
+- `groupby` 只对连续相同元素分组的特性
+- `accumulate` 累积运算的应用

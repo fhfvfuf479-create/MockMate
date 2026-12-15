@@ -1,1 +1,133 @@
-IiIi5oiQ5pys6L+96Liq5Y2V5YWD5rWL6K+VIiIiCgppbXBvcnQgcHl0ZXN0CmltcG9ydCBvcwppbXBvcnQgc3lzCmltcG9ydCBqc29uCmltcG9ydCB0ZW1wZmlsZQppbXBvcnQgc2h1dGlsCgpzeXMucGF0aC5pbnNlcnQoMCwgb3MucGF0aC5qb2luKG9zLnBhdGguZGlybmFtZShfX2ZpbGVfXyksICIuLiIsICJzcmMiKSkKCmZyb20gY29yZS5jb3N0X3RyYWNrZXIgaW1wb3J0IENvc3RUcmFja2VyCgoKQHB5dGVzdC5maXh0dXJlCmRlZiB0ZW1wX2RhdGFfZGlyKCk6CiAgICAiIiLkuLTml7bmlbDmja7nm67lvZUiIiIKICAgIHRtcCA9IHRlbXBmaWxlLm1rZHRlbXAoKQogICAgeWllbGQgdG1wCiAgICBzaHV0aWwucm10cmVlKHRtcCwgaWdub3JlX2Vycm9ycz1UcnVlKQoKCmNsYXNzIFRlc3RDb3N0VHJhY2tlcjoKICAgICIiIkNvc3RUcmFja2VyIOWNleWFg+a1i+ivlSIiIgoKICAgIGRlZiB0ZXN0X2luaXQoc2VsZiwgdGVtcF9kYXRhX2Rpcik6CiAgICAgICAgdHJhY2tlciA9IENvc3RUcmFja2VyKGRhdGFfZGlyPXRlbXBfZGF0YV9kaXIpCiAgICAgICAgc3RhdHMgPSB0cmFja2VyLmdldF9hbGxfc3RhdHMoKQogICAgICAgIGFzc2VydCBzdGF0c1sidG90YWxfY2FsbHMiXSA9PSAwCiAgICAgICAgYXNzZXJ0IHN0YXRzWyJ0b3RhbF9jb3N0Il0gPT0gMAoKICAgIGRlZiB0ZXN0X3JlY29yZF9zaW5nbGUoc2VsZiwgdGVtcF9kYXRhX2Rpcik6CiAgICAgICAgdHJhY2tlciA9IENvc3RUcmFja2VyKGRhdGFfZGlyPXRlbXBfZGF0YV9kaXIpCiAgICAgICAgcmVjb3JkID0gdHJhY2tlci5yZWNvcmQoCiAgICAgICAgICAgICJyYWdfcXVlcnkiLAogICAgICAgICAgICBwcm9tcHRfdG9rZW5zPTEwMDAsCiAgICAgICAgICAgIGNvbXBsZXRpb25fdG9rZW5zPTUwMCwKICAgICAgICApCiAgICAgICAgYXNzZXJ0IHJlY29yZFsidHlwZSJdID09ICJyYWdfcXVlcnkiCiAgICAgICAgYXNzZXJ0IHJlY29yZFsicHJvbXB0X3Rva2VucyJdID09IDEwMDAKICAgICAgICBhc3NlcnQgcmVjb3JkWyJjb21wbGV0aW9uX3Rva2VucyJdID09IDUwMAogICAgICAgIGFzc2VydCByZWNvcmRbInRvdGFsX3Rva2VucyJdID09IDE1MDAKICAgICAgICBhc3NlcnQgcmVjb3JkWyJjb3N0X3l1YW4iXSA+IDAKCiAgICBkZWYgdGVzdF9yZWNvcmRfbXVsdGlwbGUoc2VsZiwgdGVtcF9kYXRhX2Rpcik6CiAgICAgICAgdHJhY2tlciA9IENvc3RUcmFja2VyKGRhdGFfZGlyPXRlbXBfZGF0YV9kaXIpCiAgICAgICAgZm9yIGkgaW4gcmFuZ2UoMTApOgogICAgICAgICAgICB0cmFja2VyLnJlY29yZCgKICAgICAgICAgICAgICAgICJyYWdfcXVlcnkiLAogICAgICAgICAgICAgICAgcHJvbXB0X3Rva2Vucz0xMDAsCiAgICAgICAgICAgICAgICBjb21wbGV0aW9uX3Rva2Vucz0xMDAsCiAgICAgICAgICAgICkKCiAgICAgICAgc3RhdHMgPSB0cmFja2VyLmdldF9hbGxfc3RhdHMoKQogICAgICAgIGFzc2VydCBzdGF0c1sidG90YWxfY2FsbHMiXSA9PSAxMAogICAgICAgIGFzc2VydCBzdGF0c1sidG90YWxfY29zdCJdID4gMAoKICAgIGRlZiB0ZXN0X2dldF90b2RheV9zdGF0cyhzZWxmLCB0ZW1wX2RhdGFfZGlyKToKICAgICAgICB0cmFja2VyID0gQ29zdFRyYWNrZXIoZGF0YV9kaXI9dGVtcF9kYXRhX2RpcikKICAgICAgICB0cmFja2VyLnJlY29yZCgicmFnX3F1ZXJ5IiwgNTAwLCAzMDApCiAgICAgICAgdHJhY2tlci5yZWNvcmQoInJhZ19xdWVyeSIsIDIwMCwgMTAwKQoKICAgICAgICB0b2RheSA9IHRyYWNrZXIuZ2V0X3RvZGF5X3N0YXRzKCkKICAgICAgICBhc3NlcnQgdG9kYXlbInRvdGFsX2NhbGxzIl0gPT0gMgogICAgICAgIGFzc2VydCB0b2RheVsidG90YWxfY29zdCJdID4gMAoKICAgIGRlZiB0ZXN0X2Nvc3RfY2FsY3VsYXRpb24oc2VsZiwgdGVtcF9kYXRhX2Rpcik6CiAgICAgICAgIiIi5rWL6K+V6LS555So6K6h566X5q2j56Gu5oCnIiIiCiAgICAgICAgdHJhY2tlciA9IENvc3RUcmFja2VyKGRhdGFfZGlyPXRlbXBfZGF0YV9kaXIpCgogICAgICAgICMgRGVlcFNlZWs6IHByb21wdCDCpTAuMDAxL+WNg1Rva2VuLCBjb21wbGV0aW9uIMKlMC4wMDIv5Y2DVG9rZW4KICAgICAgICByZWNvcmQgPSB0cmFja2VyLnJlY29yZCgicmFnX3F1ZXJ5IiwgMTAwMCwgMTAwMCwgbW9kZWw9ImRlZXBzZWVrLWNoYXQiKQogICAgICAgICMgcHJvbXB0OiAxMDAwLzEwMDAgKiAwLjAwMSA9IDAuMDAxCiAgICAgICAgIyBjb21wbGV0aW9uOiAxMDAwLzEwMDAgKiAwLjAwMiA9IDAuMDAyCiAgICAgICAgIyB0b3RhbDogMC4wMDMKICAgICAgICBleHBlY3RlZF9jb3N0ID0gMC4wMDEgKyAwLjAwMgogICAgICAgIGFzc2VydCBhYnMocmVjb3JkWyJjb3N0X3l1YW4iXSAtIGV4cGVjdGVkX2Nvc3QpIDwgMC4wMDAxCgogICAgZGVmIHRlc3RfZGFpbHlfYnJlYWtkb3duKHNlbGYsIHRlbXBfZGF0YV9kaXIpOgogICAgICAgIHRyYWNrZXIgPSBDb3N0VHJhY2tlcihkYXRhX2Rpcj10ZW1wX2RhdGFfZGlyKQogICAgICAgIGZvciBfIGluIHJhbmdlKDUpOgogICAgICAgICAgICB0cmFja2VyLnJlY29yZCgicmFnX3F1ZXJ5IiwgMTAwLCAxMDApCgogICAgICAgIGRhaWx5ID0gdHJhY2tlci5nZXRfZGFpbHlfYnJlYWtkb3duKGRheXM9MzApCiAgICAgICAgYXNzZXJ0IGxlbihkYWlseSkgPj0gMSBpZiBkYWlseSBlbHNlIFRydWUKICAgICAgICAjIOS7iuaXpeW6lOivpeiHs+WwkeacieS4gOadoeiusOW9lQoKICAgIGRlZiB0ZXN0X2F2Z19jb3N0KHNlbGYsIHRlbXBfZGF0YV9kaXIpOgogICAgICAgIHRyYWNrZXIgPSBDb3N0VHJhY2tlcihkYXRhX2Rpcj10ZW1wX2RhdGFfZGlyKQogICAgICAgIHRyYWNrZXIucmVjb3JkKCJyYWdfcXVlcnkiLCAxMDAwLCA1MDApCiAgICAgICAgdHJhY2tlci5yZWNvcmQoInJhZ19xdWVyeSIsIDEwMDAsIDUwMCkKCiAgICAgICAgc3RhdHMgPSB0cmFja2VyLmdldF9hbGxfc3RhdHMoKQogICAgICAgIGFzc2VydCBzdGF0c1siYXZnX2Nvc3RfcGVyX2NhbGwiXSA+IDAKICAgICAgICBhc3NlcnQgc3RhdHNbInRvdGFsX2Nvc3QiXSA9PSBzdGF0c1siYXZnX2Nvc3RfcGVyX2NhbGwiXSAqIDIKCiAgICBkZWYgdGVzdF9wZXJzaXN0ZW5jZShzZWxmLCB0ZW1wX2RhdGFfZGlyKToKICAgICAgICAiIiLmtYvor5XmlbDmja7mjIHkuYXljJYiIiIKICAgICAgICB0cmFja2VyMSA9IENvc3RUcmFja2VyKGRhdGFfZGlyPXRlbXBfZGF0YV9kaXIpCiAgICAgICAgdHJhY2tlcjEucmVjb3JkKCJyYWdfcXVlcnkiLCAxMDAsIDEwMCkKICAgICAgICBkZWwgdHJhY2tlcjEKCiAgICAgICAgIyDph43mlrDliqDovb0KICAgICAgICB0cmFja2VyMiA9IENvc3RUcmFja2VyKGRhdGFfZGlyPXRlbXBfZGF0YV9kaXIpCiAgICAgICAgc3RhdHMgPSB0cmFja2VyMi5nZXRfYWxsX3N0YXRzKCkKICAgICAgICBhc3NlcnQgc3RhdHNbInRvdGFsX2NhbGxzIl0gPT0gMQoKICAgIGRlZiB0ZXN0X2RpZmZlcmVudF9yZWNvcmRfdHlwZXMoc2VsZiwgdGVtcF9kYXRhX2Rpcik6CiAgICAgICAgdHJhY2tlciA9IENvc3RUcmFja2VyKGRhdGFfZGlyPXRlbXBfZGF0YV9kaXIpCiAgICAgICAgZm9yIHJ0eXBlIGluIFsKICAgICAgICAgICAgInJhZ19xdWVyeSIsCiAgICAgICAgICAgICJpbnRlcnZpZXdfcXVlc3Rpb24iLAogICAgICAgICAgICAiaW50ZXJ2aWV3X2p1ZGdlIiwKICAgICAgICAgICAgImludGVydmlld19zY29yZSIsCiAgICAgICAgXToKICAgICAgICAgICAgdHJhY2tlci5yZWNvcmQocnR5cGUsIDEwMCwgMTAwKQoKICAgICAgICBzdGF0cyA9IHRyYWNrZXIuZ2V0X2FsbF9zdGF0cygpCiAgICAgICAgYXNzZXJ0IHN0YXRzWyJ0b3RhbF9jYWxscyJdID09IDQKCiAgICBkZWYgdGVzdF9ub19yZWNvcmRzX3N0YXRzKHNlbGYsIHRlbXBfZGF0YV9kaXIpOgogICAgICAgICIiIuepuuiusOW9leeahOe7n+iuoSIiIgogICAgICAgIHRyYWNrZXIgPSBDb3N0VHJhY2tlcihkYXRhX2Rpcj10ZW1wX2RhdGFfZGlyKQogICAgICAgIHRvZGF5ID0gdHJhY2tlci5nZXRfdG9kYXlfc3RhdHMoKQogICAgICAgIHdlZWsgPSB0cmFja2VyLmdldF93ZWVrX3N0YXRzKCkKICAgICAgICBhbGxfc3RhdHMgPSB0cmFja2VyLmdldF9hbGxfc3RhdHMoKQogICAgICAgIGRhaWx5ID0gdHJhY2tlci5nZXRfZGFpbHlfYnJlYWtkb3duKCkKCiAgICAgICAgYXNzZXJ0IHRvZGF5WyJ0b3RhbF9jYWxscyJdID09IDAKICAgICAgICBhc3NlcnQgdG9kYXlbInRvdGFsX2Nvc3QiXSA9PSAwCiAgICAgICAgYXNzZXJ0IHdlZWtbInRvdGFsX2NhbGxzIl0gPT0gMAogICAgICAgIGFzc2VydCBhbGxfc3RhdHNbInRvdGFsX2NhbGxzIl0gPT0gMAogICAgICAgIGFzc2VydCBhbGxfc3RhdHNbImF2Z19jb3N0X3Blcl9jYWxsIl0gPT0gMAo=
+"""成本追踪单元测试"""
+
+import pytest
+import os
+import sys
+import json
+import tempfile
+import shutil
+
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
+
+from core.cost_tracker import CostTracker
+
+
+@pytest.fixture
+def temp_data_dir():
+    """临时数据目录"""
+    tmp = tempfile.mkdtemp()
+    yield tmp
+    shutil.rmtree(tmp, ignore_errors=True)
+
+
+class TestCostTracker:
+    """CostTracker 单元测试"""
+
+    def test_init(self, temp_data_dir):
+        tracker = CostTracker(data_dir=temp_data_dir)
+        stats = tracker.get_all_stats()
+        assert stats["total_calls"] == 0
+        assert stats["total_cost"] == 0
+
+    def test_record_single(self, temp_data_dir):
+        tracker = CostTracker(data_dir=temp_data_dir)
+        record = tracker.record(
+            "rag_query",
+            prompt_tokens=1000,
+            completion_tokens=500,
+        )
+        assert record["type"] == "rag_query"
+        assert record["prompt_tokens"] == 1000
+        assert record["completion_tokens"] == 500
+        assert record["total_tokens"] == 1500
+        assert record["cost_yuan"] > 0
+
+    def test_record_multiple(self, temp_data_dir):
+        tracker = CostTracker(data_dir=temp_data_dir)
+        for i in range(10):
+            tracker.record(
+                "rag_query",
+                prompt_tokens=100,
+                completion_tokens=100,
+            )
+
+        stats = tracker.get_all_stats()
+        assert stats["total_calls"] == 10
+        assert stats["total_cost"] > 0
+
+    def test_get_today_stats(self, temp_data_dir):
+        tracker = CostTracker(data_dir=temp_data_dir)
+        tracker.record("rag_query", 500, 300)
+        tracker.record("rag_query", 200, 100)
+
+        today = tracker.get_today_stats()
+        assert today["total_calls"] == 2
+        assert today["total_cost"] > 0
+
+    def test_cost_calculation(self, temp_data_dir):
+        """测试费用计算正确性"""
+        tracker = CostTracker(data_dir=temp_data_dir)
+
+        # DeepSeek: prompt ¥0.001/千Token, completion ¥0.002/千Token
+        record = tracker.record("rag_query", 1000, 1000, model="deepseek-chat")
+        # prompt: 1000/1000 * 0.001 = 0.001
+        # completion: 1000/1000 * 0.002 = 0.002
+        # total: 0.003
+        expected_cost = 0.001 + 0.002
+        assert abs(record["cost_yuan"] - expected_cost) < 0.0001
+
+    def test_daily_breakdown(self, temp_data_dir):
+        tracker = CostTracker(data_dir=temp_data_dir)
+        for _ in range(5):
+            tracker.record("rag_query", 100, 100)
+
+        daily = tracker.get_daily_breakdown(days=30)
+        assert len(daily) >= 1 if daily else True
+        # 今日应该至少有一条记录
+
+    def test_avg_cost(self, temp_data_dir):
+        tracker = CostTracker(data_dir=temp_data_dir)
+        tracker.record("rag_query", 1000, 500)
+        tracker.record("rag_query", 1000, 500)
+
+        stats = tracker.get_all_stats()
+        assert stats["avg_cost_per_call"] > 0
+        assert stats["total_cost"] == stats["avg_cost_per_call"] * 2
+
+    def test_persistence(self, temp_data_dir):
+        """测试数据持久化"""
+        tracker1 = CostTracker(data_dir=temp_data_dir)
+        tracker1.record("rag_query", 100, 100)
+        del tracker1
+
+        # 重新加载
+        tracker2 = CostTracker(data_dir=temp_data_dir)
+        stats = tracker2.get_all_stats()
+        assert stats["total_calls"] == 1
+
+    def test_different_record_types(self, temp_data_dir):
+        tracker = CostTracker(data_dir=temp_data_dir)
+        for rtype in [
+            "rag_query",
+            "interview_question",
+            "interview_judge",
+            "interview_score",
+        ]:
+            tracker.record(rtype, 100, 100)
+
+        stats = tracker.get_all_stats()
+        assert stats["total_calls"] == 4
+
+    def test_no_records_stats(self, temp_data_dir):
+        """空记录的统计"""
+        tracker = CostTracker(data_dir=temp_data_dir)
+        today = tracker.get_today_stats()
+        week = tracker.get_week_stats()
+        all_stats = tracker.get_all_stats()
+        daily = tracker.get_daily_breakdown()
+
+        assert today["total_calls"] == 0
+        assert today["total_cost"] == 0
+        assert week["total_calls"] == 0
+        assert all_stats["total_calls"] == 0
+        assert all_stats["avg_cost_per_call"] == 0

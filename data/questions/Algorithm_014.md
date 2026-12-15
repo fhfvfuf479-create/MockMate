@@ -1,1 +1,88 @@
-LS0tCmNhdGVnb3J5OiDnrpfms5UKdGFnczogW+S6jOWPieaQnOe0ouagkSwgQlNULCDmkJzntKIsIOaPkuWFpSwg5Yig6ZmkLCDpqozor4FdCmRpZmZpY3VsdHk6IOS4rQotLS0KCiMjIOS6jOWPieaQnOe0ouagkeaTjeS9nO+8iEJTVCBPcGVyYXRpb25z77yJCgrlrp7njrDkuozlj4nmkJzntKLmoJHvvIhCU1TvvInnmoTku6XkuIvmoLjlv4Pmk43kvZzvvJoKMS4g5pCc57Si5oyH5a6a5YC877ya6L+U5Zue5a+55bqU6IqC54K5CjIuIOaPkuWFpeaWsOiKgueCue+8iOS/neaMgSBCU1Qg5oCn6LSo77yJCjMuIOWIoOmZpOaMh+WumuiKgueCue+8iOWkhOeQhuS4ieenjeaDheWGte+8muWPtuWtkOiKgueCueOAgeWNleWtkOiKgueCueOAgeWPjOWtkOiKgueCue+8iQo0LiDpqozor4HkuIDmo7Xkuozlj4nmoJHmmK/lkKbkuLrmnInmlYjnmoQgQlNUCgoqKui/m+mYtioq77ya5a6e546wIEJTVCDkuK3nrKwgSyDlsI/nmoTlhYPntKDmn6Xmib7jgIHliY3pqbHlkozlkI7nu6foioLngrnmn6Xmib7jgIIKCioq56S65L6LKirvvJoKYGBgCkJTVDoKICAgIDUKICAgLyBcCiAgMyAgIDYKIC8gXCAgIFwKMiAgIDQgICA3Cgrmj5LlhaUgMSDlkI46ICAgICAgICDliKDpmaQgMyDlkI46CiAgICA1ICAgICAgICAgICAgICAgIDUKICAgLyBcICAgICAgICAgICAgICAvIFwKICAzICAgNiAgICAgICAgICAgIDQgICA2CiAvIFwgICBcICAgICAgICAgIC8gICAgIFwKMiAgIDQgICA3ICAgICAgICAyICAgICAgIDcKLyAgICAgICAgICAgICAgLwoxICAgICAgICAgICAgICAxCmBgYAoKIyMjIOWPguiAg+etlOahiAoKQlNUIOeahOaguOW/g+aAp+i0qO+8muW3puWtkOagkeaJgOacieiKgueCueWAvCA8IOagueiKgueCueWAvCA8IOWPs+WtkOagkeaJgOacieiKgueCueWAvOOAgui/meS4gOaAp+i0qOS9v+W+l+aQnOe0ouWSjOaPkuWFpeaTjeS9nOmdnuW4uOebtOinguKAlOKAlOavj+asoeavlOi+g+WQjuWPqumcgOi/m+WFpeS4gOS4quWtkOagke+8jOW5s+Wdh+aXtumXtOWkjeadguW6piBPKGxvZyBuKe+8jOacgOWdj++8iOmAgOWMluS4uumTvuihqO+8iU8obinjgIIKCuaQnOe0ouWSjOaPkuWFpeeahOmAkuW9kuWunueOsOeugOa0ge+8jOi/reS7o+WunueOsOWPr+mBv+WFjeagiOW8gOmUgOOAguWIoOmZpOaTjeS9nOaYryBCU1Qg5Lit5pyA5aSN5p2C55qE5pON5L2c77yM5YiG5LiJ56eN5oOF5Ya177yaCi0g5Y+25a2Q6IqC54K577ya55u05o6l5Yig6ZmkCi0g5Y2V5a2Q6IqC54K577ya55So5a2Q6IqC54K55pu/5o2iCi0g5Y+M5a2Q6IqC54K577ya55So5ZCO57un6IqC54K577yI5Y+z5a2Q5qCR5pyA5bCP5YC877yJ5oiW5YmN6amx6IqC54K577yI5bem5a2Q5qCR5pyA5aSn5YC877yJ5pu/5o2i77yM54S25ZCO5Yig6Zmk5ZCO57unL+WJjempsQoK6aqM6K+BIEJTVCDnmoTlhbPplK7pmbfpmLHvvJrkuI3og73ku4Xmr5TovoPoioLngrnkuI7lhbbnm7TmjqXlrZDoioLngrnvvIzpnIDopoHnu7TmiqTkuIDkuKrlkIjms5XojIPlm7TvvIhtaW4sIG1heO+8ieOAguesrCBLIOWwj+WFg+e0oOWPr+WIqeeUqOS4reW6j+mBjeWOhuacieW6j+eahOaAp+i0qOKAlOKAlOS4reW6j+mBjeWOhuWIsOesrCBLIOS4quiuv+mXrueahOiKgueCueWNs+S4uuaJgOaxguOAguafpeaJvuWJjempseWSjOWQjue7p++8muS4reW6j+mBjeWOhuS4reeahOWJjeS4gOS4quWSjOWQjuS4gOS4quiKgueCue+8jOaIluWIqeeUqCBCU1Qg57uT5p6E5oCn6LSo5p+l5om+44CCCgpgYGBqYXZhCi8vIOmqjOivgSBCU1QKcHVibGljIGJvb2xlYW4gaXNWYWxpZEJTVChUcmVlTm9kZSByb290KSB7CiAgICByZXR1cm4gaXNWYWxpZEJTVChyb290LCBMb25nLk1JTl9WQUxVRSwgTG9uZy5NQVhfVkFMVUUpOwp9Cgpwcml2YXRlIGJvb2xlYW4gaXNWYWxpZEJTVChUcmVlTm9kZSBub2RlLCBsb25nIG1pbiwgbG9uZyBtYXgpIHsKICAgIGlmIChub2RlID09IG51bGwpIHJldHVybiB0cnVlOwogICAgaWYgKG5vZGUudmFsIDw9IG1pbiB8fCBub2RlLnZhbCA+PSBtYXgpIHJldHVybiBmYWxzZTsKICAgIHJldHVybiBpc1ZhbGlkQlNUKG5vZGUubGVmdCwgbWluLCBub2RlLnZhbCkgCiAgICAgICAgJiYgaXNWYWxpZEJTVChub2RlLnJpZ2h0LCBub2RlLnZhbCwgbWF4KTsKfQoKLy8g5Yig6Zmk6IqC54K5CnB1YmxpYyBUcmVlTm9kZSBkZWxldGVOb2RlKFRyZWVOb2RlIHJvb3QsIGludCBrZXkpIHsKICAgIGlmIChyb290ID09IG51bGwpIHJldHVybiBudWxsOwogICAgaWYgKGtleSA8IHJvb3QudmFsKSB7CiAgICAgICAgcm9vdC5sZWZ0ID0gZGVsZXRlTm9kZShyb290LmxlZnQsIGtleSk7CiAgICB9IGVsc2UgaWYgKGtleSA+IHJvb3QudmFsKSB7CiAgICAgICAgcm9vdC5yaWdodCA9IGRlbGV0ZU5vZGUocm9vdC5yaWdodCwga2V5KTsKICAgIH0gZWxzZSB7CiAgICAgICAgLy8g5om+5Yiw55uu5qCH6IqC54K5CiAgICAgICAgaWYgKHJvb3QubGVmdCA9PSBudWxsKSByZXR1cm4gcm9vdC5yaWdodDsKICAgICAgICBpZiAocm9vdC5yaWdodCA9PSBudWxsKSByZXR1cm4gcm9vdC5sZWZ0OwogICAgICAgIC8vIOWPjOWtkOiKgueCue+8muaJvuWQjue7pwogICAgICAgIFRyZWVOb2RlIHN1Y2Nlc3NvciA9IHJvb3QucmlnaHQ7CiAgICAgICAgd2hpbGUgKHN1Y2Nlc3Nvci5sZWZ0ICE9IG51bGwpIHN1Y2Nlc3NvciA9IHN1Y2Nlc3Nvci5sZWZ0OwogICAgICAgIHJvb3QudmFsID0gc3VjY2Vzc29yLnZhbDsKICAgICAgICByb290LnJpZ2h0ID0gZGVsZXRlTm9kZShyb290LnJpZ2h0LCBzdWNjZXNzb3IudmFsKTsKICAgIH0KICAgIHJldHVybiByb290Owp9CmBgYAoKIyMjIOiAg+afpeimgeeCuQoKLSBCU1Qg55qE5oCn6LSo77ya5Lit5bqP6YGN5Y6G5b6X5Yiw5pyJ5bqP5bqP5YiXCi0g5pCc57Si5ZKM5o+S5YWl55qE6YCS5b2SL+i/reS7o+WunueOsO+8jOW5s+WdhyBPKGxvZyBuKSDnmoTlpI3mnYLluqbmnaHku7YKLSDliKDpmaTmk43kvZzkuInnp43mg4XlhrXnmoTlrozmlbTlpITnkIbvvIzlsKTlhbbmmK/lj4zlrZDoioLngrnml7bnmoTlkI7nu6fmm7/mjaLnrZbnlaUKLSDpqozor4EgQlNUIOaXtuS9v+eUqOS4iuS4i+eVjO+8iG1pbiwgbWF477yJ6ICM6Z2e5LuF5q+U6L6D55u05o6l5a2Q6IqC54K5Ci0gQlNUIOmAgOWMluS4uumTvuihqOeahOWcuuaZr+WPiuino+WGs+aWueazle+8iOW8leWFpeW5s+ihoeacuuWItu+8iQotIOesrCBLIOWwj+WFg+e0oOeahOS4pOenjeino+azle+8muS4reW6j+mBjeWOhuiuoeaVsOOAgeiKgueCuee7tOaKpOWtkOagkeWkp+Wwjwo=
+---
+category: 算法
+tags: [二叉搜索树, BST, 搜索, 插入, 删除, 验证]
+difficulty: 中
+---
+
+## 二叉搜索树操作（BST Operations）
+
+实现二叉搜索树（BST）的以下核心操作：
+1. 搜索指定值：返回对应节点
+2. 插入新节点（保持 BST 性质）
+3. 删除指定节点（处理三种情况：叶子节点、单子节点、双子节点）
+4. 验证一棵二叉树是否为有效的 BST
+
+**进阶**：实现 BST 中第 K 小的元素查找、前驱和后继节点查找。
+
+**示例**：
+```
+BST:
+    5
+   / \
+  3   6
+ / \   \
+2   4   7
+
+插入 1 后:        删除 3 后:
+    5                5
+   / \              / \
+  3   6            4   6
+ / \   \          /     \
+2   4   7        2       7
+/              /
+1              1
+```
+
+### 参考答案
+
+BST 的核心性质：左子树所有节点值 < 根节点值 < 右子树所有节点值。这一性质使得搜索和插入操作非常直观——每次比较后只需进入一个子树，平均时间复杂度 O(log n)，最坏（退化为链表）O(n)。
+
+搜索和插入的递归实现简洁，迭代实现可避免栈开销。删除操作是 BST 中最复杂的操作，分三种情况：
+- 叶子节点：直接删除
+- 单子节点：用子节点替换
+- 双子节点：用后继节点（右子树最小值）或前驱节点（左子树最大值）替换，然后删除后继/前驱
+
+验证 BST 的关键陷阱：不能仅比较节点与其直接子节点，需要维护一个合法范围（min, max）。第 K 小元素可利用中序遍历有序的性质——中序遍历到第 K 个访问的节点即为所求。查找前驱和后继：中序遍历中的前一个和后一个节点，或利用 BST 结构性质查找。
+
+```java
+// 验证 BST
+public boolean isValidBST(TreeNode root) {
+    return isValidBST(root, Long.MIN_VALUE, Long.MAX_VALUE);
+}
+
+private boolean isValidBST(TreeNode node, long min, long max) {
+    if (node == null) return true;
+    if (node.val <= min || node.val >= max) return false;
+    return isValidBST(node.left, min, node.val) 
+        && isValidBST(node.right, node.val, max);
+}
+
+// 删除节点
+public TreeNode deleteNode(TreeNode root, int key) {
+    if (root == null) return null;
+    if (key < root.val) {
+        root.left = deleteNode(root.left, key);
+    } else if (key > root.val) {
+        root.right = deleteNode(root.right, key);
+    } else {
+        // 找到目标节点
+        if (root.left == null) return root.right;
+        if (root.right == null) return root.left;
+        // 双子节点：找后继
+        TreeNode successor = root.right;
+        while (successor.left != null) successor = successor.left;
+        root.val = successor.val;
+        root.right = deleteNode(root.right, successor.val);
+    }
+    return root;
+}
+```
+
+### 考查要点
+
+- BST 的性质：中序遍历得到有序序列
+- 搜索和插入的递归/迭代实现，平均 O(log n) 的复杂度条件
+- 删除操作三种情况的完整处理，尤其是双子节点时的后继替换策略
+- 验证 BST 时使用上下界（min, max）而非仅比较直接子节点
+- BST 退化为链表的场景及解决方法（引入平衡机制）
+- 第 K 小元素的两种解法：中序遍历计数、节点维护子树大小

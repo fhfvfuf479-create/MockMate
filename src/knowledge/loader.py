@@ -1,1 +1,180 @@
-IiIi55+l6K+G5bqT5Yqg6L295ZmoCgrku44gS25vd2xlZGdlIEJhc2Ug55uu5b2V5ZKMIGRhdGEvcXVlc3Rpb25zLyDnm67lvZXliqDovb3nn6Xor4bmnaHnm67jgIIKIiIiCgppbXBvcnQgb3MKaW1wb3J0IHJlCmltcG9ydCB5YW1sCmZyb20gdHlwaW5nIGltcG9ydCBMaXN0LCBPcHRpb25hbAoKZnJvbSAubW9kZWxzIGltcG9ydCBLbm93bGVkZ2VJdGVtCgoKZGVmIF9wYXJzZV9mcm9udG1hdHRlcih0ZXh0OiBzdHIpIC0+IHR1cGxlOgogICAgIiIi6Kej5p6QIE1hcmtkb3duIOeahCBZQU1MIGZyb250bWF0dGVyCgogICAgUmV0dXJuczoKICAgICAgICAoZnJvbnRtYXR0ZXJfZGljdCwgY29udGVudF93aXRob3V0X2Zyb250bWF0dGVyKQogICAgIiIiCiAgICBmbV9tYXRjaCA9IHJlLm1hdGNoKHIiXi0tLVxzKlxuKC4qPylcbi0tLVxzKlxuIiwgdGV4dCwgcmUuRE9UQUxMKQogICAgaWYgbm90IGZtX21hdGNoOgogICAgICAgIHJldHVybiB7fSwgdGV4dAoKICAgIHRyeToKICAgICAgICBmbSA9IHlhbWwuc2FmZV9sb2FkKGZtX21hdGNoLmdyb3VwKDEpKSBvciB7fQogICAgZXhjZXB0IHlhbWwuWUFNTEVycm9yOgogICAgICAgIGZtID0ge30KCiAgICBjb250ZW50ID0gdGV4dFtmbV9tYXRjaC5lbmQoKTpdCiAgICByZXR1cm4gZm0sIGNvbnRlbnQKCgpkZWYgX2V4dHJhY3RfdGl0bGUoY29udGVudDogc3RyKSAtPiBzdHI6CiAgICAiIiLku44gY29udGVudCDkuK3mj5Dlj5bmoIfpopjvvIjnrKzkuIDkuKogIyMg5qCH6aKY77yJIiIiCiAgICBtYXRjaCA9IHJlLnNlYXJjaChyIl4jI1xzKyguKykiLCBjb250ZW50LCByZS5NVUxUSUxJTkUpCiAgICBpZiBtYXRjaDoKICAgICAgICByZXR1cm4gbWF0Y2guZ3JvdXAoMSkuc3RyaXAoKQogICAgIyDlj5bnrKzkuIDooYzpnZ7nqbrmloflrZfkvZzkuLrmoIfpopgKICAgIGZvciBsaW5lIGluIGNvbnRlbnQuc3RyaXAoKS5zcGxpdCgiXG4iKToKICAgICAgICBsaW5lID0gbGluZS5zdHJpcCgpCiAgICAgICAgaWYgbGluZSBhbmQgbm90IGxpbmUuc3RhcnRzd2l0aCgiIyIpOgogICAgICAgICAgICByZXR1cm4gbGluZVs6NTBdCiAgICByZXR1cm4gIuaXoOagh+mimCIKCgpkZWYgbG9hZF9rbm93bGVkZ2VfYmFzZSgKICAgIGtub3dsZWRnZV9iYXNlX3BhdGg6IHN0ciwKKSAtPiBMaXN0W0tub3dsZWRnZUl0ZW1dOgogICAgIiIi5Yqg6L2955+l6K+G5bqT55uu5b2V5Lit55qE5omA5pyJIC5tZCDmlofku7bvvIjlkKvlrZDnm67lvZXvvIkKCiAgICBBcmdzOgogICAgICAgIGtub3dsZWRnZV9iYXNlX3BhdGg6IOefpeivhuW6k+aguei3r+W+hAoKICAgIFJldHVybnM6CiAgICAgICAg55+l6K+G5p2h55uu5YiX6KGoCiAgICAiIiIKICAgIGlmIG5vdCBrbm93bGVkZ2VfYmFzZV9wYXRoIG9yIG5vdCBvcy5wYXRoLmV4aXN0cyhrbm93bGVkZ2VfYmFzZV9wYXRoKToKICAgICAgICByZXR1cm4gW10KCiAgICBpdGVtcyA9IFtdCiAgICBmb3Igcm9vdCwgZGlycywgZmlsZXMgaW4gb3Mud2Fsayhrbm93bGVkZ2VfYmFzZV9wYXRoKToKICAgICAgICBmb3IgZmlsZW5hbWUgaW4gZmlsZXM6CiAgICAgICAgICAgIGlmIG5vdCBmaWxlbmFtZS5lbmRzd2l0aCgiLm1kIik6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBmaWxlX3BhdGggPSBvcy5wYXRoLmpvaW4ocm9vdCwgZmlsZW5hbWUpCiAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgIGl0ZW0gPSBfcGFyc2VfbWFya2Rvd25fZmlsZShmaWxlX3BhdGgsIGtub3dsZWRnZV9iYXNlX3BhdGgpCiAgICAgICAgICAgICAgICBpZiBpdGVtOgogICAgICAgICAgICAgICAgICAgIGl0ZW1zLmFwcGVuZChpdGVtKQogICAgICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICAgICAgY29udGludWUKCiAgICByZXR1cm4gaXRlbXMKCgpkZWYgbG9hZF9xdWVzdGlvbl9iYW5rKHF1ZXN0aW9uc19kaXI6IHN0cikgLT4gTGlzdFtLbm93bGVkZ2VJdGVtXToKICAgICIiIuWKoOi9vemimOW6k+ebruW9leS4reeahOmihOWItumdouivlemimAoKICAgIEFyZ3M6CiAgICAgICAgcXVlc3Rpb25zX2Rpcjog6aKY5bqT55uu5b2V6Lev5b6ECgogICAgUmV0dXJuczoKICAgICAgICDnn6Xor4bmnaHnm67liJfooagKICAgICIiIgogICAgaWYgbm90IHF1ZXN0aW9uc19kaXIgb3Igbm90IG9zLnBhdGguZXhpc3RzKHF1ZXN0aW9uc19kaXIpOgogICAgICAgIHJldHVybiBbXQoKICAgIGl0ZW1zID0gW10KICAgIGZvciBmaWxlbmFtZSBpbiBzb3J0ZWQob3MubGlzdGRpcihxdWVzdGlvbnNfZGlyKSk6CiAgICAgICAgaWYgbm90IGZpbGVuYW1lLmVuZHN3aXRoKCIubWQiKToKICAgICAgICAgICAgY29udGludWUKICAgICAgICBmaWxlX3BhdGggPSBvcy5wYXRoLmpvaW4ocXVlc3Rpb25zX2RpciwgZmlsZW5hbWUpCiAgICAgICAgdHJ5OgogICAgICAgICAgICBpdGVtID0gX3BhcnNlX21hcmtkb3duX2ZpbGUoZmlsZV9wYXRoLCBxdWVzdGlvbnNfZGlyKQogICAgICAgICAgICBpZiBpdGVtOgogICAgICAgICAgICAgICAgaXRlbS5zb3VyY2UgPSAi6aKY5bqTIgogICAgICAgICAgICAgICAgaXRlbXMuYXBwZW5kKGl0ZW0pCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICAgICAgY29udGludWUKCiAgICByZXR1cm4gaXRlbXMKCgpkZWYgX3BhcnNlX21hcmtkb3duX2ZpbGUoCiAgICBmaWxlX3BhdGg6IHN0ciwgYmFzZV9wYXRoOiBzdHIKKSAtPiBPcHRpb25hbFtLbm93bGVkZ2VJdGVtXToKICAgICIiIuino+aekOWNleS4qiBNYXJrZG93biDmlofku7bkuLrnn6Xor4bmnaHnm64iIiIKICAgIHdpdGggb3BlbihmaWxlX3BhdGgsICJyIiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgICAgICB0ZXh0ID0gZi5yZWFkKCkKCiAgICBmbSwgY29udGVudCA9IF9wYXJzZV9mcm9udG1hdHRlcih0ZXh0KQogICAgdGl0bGUgPSBfZXh0cmFjdF90aXRsZShjb250ZW50KQoKICAgICMg56Gu5a6a5p2l5rqQCiAgICByZWxfcGF0aCA9IG9zLnBhdGgucmVscGF0aChmaWxlX3BhdGgsIGJhc2VfcGF0aCkKICAgIHNvdXJjZSA9ICLnn6Xor4blupMiCiAgICBpZiAicXVpbGwiIGluIHJlbF9wYXRoLmxvd2VyKCk6CiAgICAgICAgc291cmNlID0gIlF1aWxsIEtCIgoKICAgIGl0ZW0gPSBLbm93bGVkZ2VJdGVtKAogICAgICAgIGlkPXJlbF9wYXRoLnJlcGxhY2UoIlxcIiwgIi8iKSwKICAgICAgICB0aXRsZT10aXRsZSwKICAgICAgICBjb250ZW50PWNvbnRlbnQuc3RyaXAoKSwKICAgICAgICBjYXRlZ29yeT1mbS5nZXQoImNhdGVnb3J5IiwgIiIpLAogICAgICAgIHRhZ3M9Zm0uZ2V0KCJ0YWdzIiwgW10pLAogICAgICAgIGRpZmZpY3VsdHk9Zm0uZ2V0KCJkaWZmaWN1bHR5IiwgIuS4rSIpLAogICAgICAgIHNvdXJjZT1zb3VyY2UsCiAgICAgICAgZmlsZV9wYXRoPWZpbGVfcGF0aCwKICAgICAgICBjcmVhdGVkX2F0PV9nZXRfZmlsZV90aW1lKGZpbGVfcGF0aCwgImNyZWF0ZWQiKSwKICAgICAgICB1cGRhdGVkX2F0PV9nZXRfZmlsZV90aW1lKGZpbGVfcGF0aCwgIm1vZGlmaWVkIiksCiAgICApCiAgICByZXR1cm4gaXRlbQoKCmRlZiBfZ2V0X2ZpbGVfdGltZShmaWxlX3BhdGg6IHN0ciwgbW9kZTogc3RyID0gIm1vZGlmaWVkIikgLT4gc3RyOgogICAgIiIi6I635Y+W5paH5Lu25pe26Ze0IiIiCiAgICB0cnk6CiAgICAgICAgaW1wb3J0IHRpbWUKCiAgICAgICAgaWYgbW9kZSA9PSAiY3JlYXRlZCI6CiAgICAgICAgICAgIHRpbWVzdGFtcCA9IG9zLnBhdGguZ2V0Y3RpbWUoZmlsZV9wYXRoKQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIHRpbWVzdGFtcCA9IG9zLnBhdGguZ2V0bXRpbWUoZmlsZV9wYXRoKQogICAgICAgIHJldHVybiB0aW1lLnN0cmZ0aW1lKCIlWS0lbS0lZCAlSDolTTolUyIsIHRpbWUubG9jYWx0aW1lKHRpbWVzdGFtcCkpCiAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgIHJldHVybiAiIgoKCmRlZiBsb2FkX2FsbF9rbm93bGVkZ2UoCiAgICBrbm93bGVkZ2VfYmFzZV9wYXRoOiBzdHIsIHF1ZXN0aW9uc19kaXI6IHN0cgopIC0+IExpc3RbS25vd2xlZGdlSXRlbV06CiAgICAiIiLliqDovb3miYDmnInnn6Xor4bmupDvvIjnn6Xor4blupMgKyDpopjlupPvvIkKCiAgICBBcmdzOgogICAgICAgIGtub3dsZWRnZV9iYXNlX3BhdGg6IOefpeivhuW6k+aguei3r+W+hAogICAgICAgIHF1ZXN0aW9uc19kaXI6IOmimOW6k+ebruW9lei3r+W+hAoKICAgIFJldHVybnM6CiAgICAgICAg5ZCI5bm25Y676YeN5ZCO55qE55+l6K+G5p2h55uu5YiX6KGoCiAgICAiIiIKICAgIGtiX2l0ZW1zID0gbG9hZF9rbm93bGVkZ2VfYmFzZShrbm93bGVkZ2VfYmFzZV9wYXRoKQogICAgcWJfaXRlbXMgPSBsb2FkX3F1ZXN0aW9uX2JhbmsocXVlc3Rpb25zX2RpcikKCiAgICAjIOS7peWtl+mdouWOu+mHjeS4uuS4u++8jOS/neeVmeWQjOefpeivhueCueWOu+mHje+8iOS/neeVmeebuOS8vOW6puabtOmrmOeahOadoeebru+8iQogICAgYWxsX2l0ZW1zID0gW10KICAgIHNlZW5fdGl0bGVzID0gc2V0KCkKICAgIGZvciBpdGVtIGluIGtiX2l0ZW1zICsgcWJfaXRlbXM6CiAgICAgICAgaWYgaXRlbS50aXRsZSBub3QgaW4gc2Vlbl90aXRsZXM6CiAgICAgICAgICAgIHNlZW5fdGl0bGVzLmFkZChpdGVtLnRpdGxlKQogICAgICAgICAgICBhbGxfaXRlbXMuYXBwZW5kKGl0ZW0pCiAgICAgICAgIyDlpoLmnpzmoIfpopjph43lpI3vvIzkv53nlZnlt7LmnInlhoXlrrnmm7Tplb/nmoQKICAgICAgICBlbHNlOgogICAgICAgICAgICBmb3IgZXhpc3RpbmcgaW4gYWxsX2l0ZW1zOgogICAgICAgICAgICAgICAgaWYgZXhpc3RpbmcudGl0bGUgPT0gaXRlbS50aXRsZToKICAgICAgICAgICAgICAgICAgICBpZiBsZW4oaXRlbS5jb250ZW50KSA+IGxlbihleGlzdGluZy5jb250ZW50KToKICAgICAgICAgICAgICAgICAgICAgICAgYWxsX2l0ZW1zLnJlbW92ZShleGlzdGluZykKICAgICAgICAgICAgICAgICAgICAgICAgYWxsX2l0ZW1zLmFwcGVuZChpdGVtKQogICAgICAgICAgICAgICAgICAgIGJyZWFrCgogICAgcmV0dXJuIGFsbF9pdGVtcwo=
+"""知识库加载器
+
+从 Knowledge Base 目录和 data/questions/ 目录加载知识条目。
+"""
+
+import os
+import re
+import yaml
+from typing import List, Optional
+
+from .models import KnowledgeItem
+
+
+def _parse_frontmatter(text: str) -> tuple:
+    """解析 Markdown 的 YAML frontmatter
+
+    Returns:
+        (frontmatter_dict, content_without_frontmatter)
+    """
+    fm_match = re.match(r"^---\s*\n(.*?)\n---\s*\n", text, re.DOTALL)
+    if not fm_match:
+        return {}, text
+
+    try:
+        fm = yaml.safe_load(fm_match.group(1)) or {}
+    except yaml.YAMLError:
+        fm = {}
+
+    content = text[fm_match.end():]
+    return fm, content
+
+
+def _extract_title(content: str) -> str:
+    """从 content 中提取标题（第一个 ## 标题）"""
+    match = re.search(r"^##\s+(.+)", content, re.MULTILINE)
+    if match:
+        return match.group(1).strip()
+    # 取第一行非空文字作为标题
+    for line in content.strip().split("\n"):
+        line = line.strip()
+        if line and not line.startswith("#"):
+            return line[:50]
+    return "无标题"
+
+
+def load_knowledge_base(
+    knowledge_base_path: str,
+) -> List[KnowledgeItem]:
+    """加载知识库目录中的所有 .md 文件（含子目录）
+
+    Args:
+        knowledge_base_path: 知识库根路径
+
+    Returns:
+        知识条目列表
+    """
+    if not knowledge_base_path or not os.path.exists(knowledge_base_path):
+        return []
+
+    items = []
+    for root, dirs, files in os.walk(knowledge_base_path):
+        for filename in files:
+            if not filename.endswith(".md"):
+                continue
+            file_path = os.path.join(root, filename)
+            try:
+                item = _parse_markdown_file(file_path, knowledge_base_path)
+                if item:
+                    items.append(item)
+            except Exception:
+                continue
+
+    return items
+
+
+def load_question_bank(questions_dir: str) -> List[KnowledgeItem]:
+    """加载题库目录中的预制面试题
+
+    Args:
+        questions_dir: 题库目录路径
+
+    Returns:
+        知识条目列表
+    """
+    if not questions_dir or not os.path.exists(questions_dir):
+        return []
+
+    items = []
+    for filename in sorted(os.listdir(questions_dir)):
+        if not filename.endswith(".md"):
+            continue
+        file_path = os.path.join(questions_dir, filename)
+        try:
+            item = _parse_markdown_file(file_path, questions_dir)
+            if item:
+                item.source = "题库"
+                items.append(item)
+        except Exception:
+            continue
+
+    return items
+
+
+def _parse_markdown_file(
+    file_path: str, base_path: str
+) -> Optional[KnowledgeItem]:
+    """解析单个 Markdown 文件为知识条目"""
+    with open(file_path, "r", encoding="utf-8") as f:
+        text = f.read()
+
+    fm, content = _parse_frontmatter(text)
+    title = _extract_title(content)
+
+    # 确定来源
+    rel_path = os.path.relpath(file_path, base_path)
+    source = "知识库"
+    if "quill" in rel_path.lower():
+        source = "Quill KB"
+
+    item = KnowledgeItem(
+        id=rel_path.replace("\\", "/"),
+        title=title,
+        content=content.strip(),
+        category=fm.get("category", ""),
+        tags=fm.get("tags", []),
+        difficulty=fm.get("difficulty", "中"),
+        source=source,
+        file_path=file_path,
+        created_at=_get_file_time(file_path, "created"),
+        updated_at=_get_file_time(file_path, "modified"),
+    )
+    return item
+
+
+def _get_file_time(file_path: str, mode: str = "modified") -> str:
+    """获取文件时间"""
+    try:
+        import time
+
+        if mode == "created":
+            timestamp = os.path.getctime(file_path)
+        else:
+            timestamp = os.path.getmtime(file_path)
+        return time.strftime("%Y-%m-%d %H:%M:%S", time.localtime(timestamp))
+    except Exception:
+        return ""
+
+
+def load_all_knowledge(
+    knowledge_base_path: str, questions_dir: str
+) -> List[KnowledgeItem]:
+    """加载所有知识源（知识库 + 题库）
+
+    Args:
+        knowledge_base_path: 知识库根路径
+        questions_dir: 题库目录路径
+
+    Returns:
+        合并去重后的知识条目列表
+    """
+    kb_items = load_knowledge_base(knowledge_base_path)
+    qb_items = load_question_bank(questions_dir)
+
+    # 以字面去重为主，保留同知识点去重（保留相似度更高的条目）
+    all_items = []
+    seen_titles = set()
+    for item in kb_items + qb_items:
+        if item.title not in seen_titles:
+            seen_titles.add(item.title)
+            all_items.append(item)
+        # 如果标题重复，保留已有内容更长的
+        else:
+            for existing in all_items:
+                if existing.title == item.title:
+                    if len(item.content) > len(existing.content):
+                        all_items.remove(existing)
+                        all_items.append(item)
+                    break
+
+    return all_items

@@ -1,1 +1,321 @@
-PHRlbXBsYXRlPgogIDxkaXYgY2xhc3M9ImFwcC1jb250YWluZXIiIDpkYXRhLXRoZW1lPSJ0aGVtZSI+CiAgICA8IS0tIOS+p+i+ueagjyAtLT4KICAgIDxhc2lkZSBjbGFzcz0ic2lkZWJhciI+CiAgICAgIDxkaXYgY2xhc3M9InNpZGViYXItaGVhZGVyIj4KICAgICAgICA8aDIgY2xhc3M9ImFwcC10aXRsZSI+CiAgICAgICAgICA8ZWwtaWNvbj48SGVhZHNldCAvPjwvZWwtaWNvbj4KICAgICAgICAgIEFJIOmdouivleWKqeaJiwogICAgICAgIDwvaDI+CiAgICAgIDwvZGl2PgoKICAgICAgPG5hdiBjbGFzcz0ic2lkZWJhci1uYXYiPgogICAgICAgIDxyb3V0ZXItbGluawogICAgICAgICAgdi1mb3I9Iml0ZW0gaW4gbmF2SXRlbXMiCiAgICAgICAgICA6a2V5PSJpdGVtLnBhdGgiCiAgICAgICAgICA6dG89Iml0ZW0ucGF0aCIKICAgICAgICAgIGNsYXNzPSJuYXYtaXRlbSIKICAgICAgICAgIDpjbGFzcz0ieyBhY3RpdmU6IGlzQWN0aXZlKGl0ZW0ucGF0aCkgfSIKICAgICAgICA+CiAgICAgICAgICA8ZWwtaWNvbj48Y29tcG9uZW50IDppcz0iaXRlbS5pY29uIiAvPjwvZWwtaWNvbj4KICAgICAgICAgIDxzcGFuPnt7IGl0ZW0ubGFiZWwgfX08L3NwYW4+CiAgICAgICAgPC9yb3V0ZXItbGluaz4KICAgICAgPC9uYXY+CgogICAgICA8ZGl2IGNsYXNzPSJzaWRlYmFyLWZvb3RlciI+CiAgICAgICAgPGRpdiBjbGFzcz0iY29ubmVjdGlvbi1zdGF0dXMiIDpjbGFzcz0ieyBjb25uZWN0ZWQ6IHN0b3JlLmNvbm5lY3RlZCB9Ij4KICAgICAgICAgIDxzcGFuIGNsYXNzPSJzdGF0dXMtZG90LWlubGluZSI+PC9zcGFuPgogICAgICAgICAge3sgc3RvcmUuY29ubmVjdGVkID8gJ+WQjuerr+W3sui/nuaOpScgOiAn5ZCO56uv5pyq6L+e5o6lJyB9fQogICAgICAgIDwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9InZlcnNpb24tdGV4dCI+dnt7IHN0b3JlLnZlcnNpb24gfHwgJzEuMC4wJyB9fTwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9ImNvcHlyaWdodC10ZXh0Ij4mY29weTsgMjAyNiBBSSDpnaLor5XliqnmiYs8L2Rpdj4KICAgICAgPC9kaXY+CiAgICA8L2FzaWRlPgoKICAgIDwhLS0g5Li75YaF5a655Yy6IC0tPgogICAgPG1haW4gY2xhc3M9Im1haW4tY29udGVudCI+CiAgICAgIDxUaXRsZUJhciAvPgogICAgICA8ZGl2IGNsYXNzPSJjb250ZW50LWJvZHkiPgogICAgICAgIDxyb3V0ZXItdmlldyAvPgogICAgICA8L2Rpdj4KICAgIDwvbWFpbj4KCiAgICA8IS0tIOWFqOWxgOmAgOWHuuehruiupOW8ueeqlyDigJQg5LiO5YmN56uvIEVsZW1lbnQgUGx1cyDpo47moLznu5/kuIAgLS0+CiAgICA8ZWwtZGlhbG9nCiAgICAgIHYtbW9kZWw9InN0b3JlLmV4aXRDb25maXJtVmlzaWJsZSIKICAgICAgOnRpdGxlPSJoYXNBY3RpdmVJbnRlcnZpZXcgPyAn6YCA5Ye656Gu6K6kJyA6ICfpgIDlh7rlupTnlKgnIgogICAgICB3aWR0aD0iNDQwcHgiCiAgICAgIDpjbG9zZS1vbi1jbGljay1tb2RhbD0iZmFsc2UiCiAgICAgIDpzaG93LWNsb3NlPSJ0cnVlIgogICAgICA6YmVmb3JlLWNsb3NlPSJiZWZvcmVFeGl0Q2xvc2UiCiAgICA+CiAgICAgIDxkaXYgY2xhc3M9ImV4aXQtZGlhbG9nLWJvZHkiPgogICAgICAgIDx0ZW1wbGF0ZSB2LWlmPSJoYXNBY3RpdmVJbnRlcnZpZXciPgogICAgICAgICAgPHAgc3R5bGU9ImxpbmUtaGVpZ2h0OiAxLjY7IG1hcmdpbjogMDsiPgogICAgICAgICAgICDpnaLor5XmraPlnKjov5vooYzkuK3vvIzpgIDlh7rmlrnlvI/lj6/ku7vpgInlhbbkuIDvvJoKICAgICAgICAgIDwvcD4KICAgICAgICAgIDx1bCBzdHlsZT0ibGluZS1oZWlnaHQ6IDEuNjsgbWFyZ2luOiA4cHggMCAwOyBwYWRkaW5nLWxlZnQ6IDIwcHg7IGNvbG9yOiAjNjA2MjY2OyI+CiAgICAgICAgICAgIDxsaT4KICAgICAgICAgICAgICA8Yj7kv53lrZjov5vluqblubbpgIDlh7o8L2I+IOKAlOKAlCDkv53nlZnlt7LlrozmiJDpopjnm67orrDlvZXjgIHlrozmiJDluqblkozpg6jliIblvpfliIbvvIzkuIvmrKHlj6/nu6fnu63jgIIKICAgICAgICAgICAgPC9saT4KICAgICAgICAgICAgPGxpPgogICAgICAgICAgICAgIDxiPuS4jeS/neWtmOW5tumAgOWHujwvYj4g4oCU4oCUIOS4ouW8g+W9k+WJjemdouivleaJgOaciei/m+W6pu+8jOS4i+asoemHjeaWsOW8gOWni+OAggogICAgICAgICAgICA8L2xpPgogICAgICAgICAgPC91bD4KICAgICAgICA8L3RlbXBsYXRlPgogICAgICAgIDx0ZW1wbGF0ZSB2LWVsc2U+CiAgICAgICAgICA8cCBzdHlsZT0ibGluZS1oZWlnaHQ6IDEuNjsgbWFyZ2luOiAwOyI+CiAgICAgICAgICAgIOehruWumuimgemAgOWHuiBBSSDpnaLor5XliqnmiYvlkJfvvJ8KICAgICAgICAgIDwvcD4KICAgICAgICA8L3RlbXBsYXRlPgogICAgICA8L2Rpdj4KICAgICAgPHRlbXBsYXRlICNmb290ZXI+CiAgICAgICAgPGVsLWJ1dHRvbiBAY2xpY2s9Im9uRXhpdENhbmNlbCI+5Y+W5raIPC9lbC1idXR0b24+CiAgICAgICAgPHRlbXBsYXRlIHYtaWY9Imhhc0FjdGl2ZUludGVydmlldyI+CiAgICAgICAgICA8ZWwtYnV0dG9uCiAgICAgICAgICAgIHR5cGU9ImRhbmdlciIKICAgICAgICAgICAgcGxhaW4KICAgICAgICAgICAgOmxvYWRpbmc9ImV4aXRBY3Rpb24gPT09ICdkaXNjYXJkJyIKICAgICAgICAgICAgQGNsaWNrPSJvbkV4aXREaXNjYXJkIgogICAgICAgICAgPgogICAgICAgICAgICDkuI3kv53lrZjlubbpgIDlh7oKICAgICAgICAgIDwvZWwtYnV0dG9uPgogICAgICAgICAgPGVsLWJ1dHRvbgogICAgICAgICAgICB0eXBlPSJwcmltYXJ5IgogICAgICAgICAgICA6bG9hZGluZz0iZXhpdEFjdGlvbiA9PT0gJ3NhdmUnIgogICAgICAgICAgICBAY2xpY2s9Im9uRXhpdFNhdmUiCiAgICAgICAgICA+CiAgICAgICAgICAgIOS/neWtmOi/m+W6puW5tumAgOWHugogICAgICAgICAgPC9lbC1idXR0b24+CiAgICAgICAgPC90ZW1wbGF0ZT4KICAgICAgICA8ZWwtYnV0dG9uCiAgICAgICAgICB2LWVsc2UKICAgICAgICAgIHR5cGU9InByaW1hcnkiCiAgICAgICAgICA6bG9hZGluZz0iZXhpdEFjdGlvbiA9PT0gJ3F1aXQnIgogICAgICAgICAgQGNsaWNrPSJvbkV4aXRRdWl0IgogICAgICAgID4KICAgICAgICAgIOehruWumumAgOWHugogICAgICAgIDwvZWwtYnV0dG9uPgogICAgICA8L3RlbXBsYXRlPgogICAgPC9lbC1kaWFsb2c+CiAgPC9kaXY+CjwvdGVtcGxhdGU+Cgo8c2NyaXB0IHNldHVwIGxhbmc9InRzIj4KaW1wb3J0IHsgY29tcHV0ZWQsIG9uTW91bnRlZCwgcmVmIH0gZnJvbSAndnVlJwppbXBvcnQgeyB1c2VSb3V0ZSwgdXNlUm91dGVyIH0gZnJvbSAndnVlLXJvdXRlcicKaW1wb3J0IHsKICBIZWFkc2V0LCBDaGF0RG90Um91bmQsIFZpZGVvQ2FtZXJhLAogIENvbGxlY3Rpb24sIENsb2NrLCBEYXRhQW5hbHlzaXMsIFNldHRpbmcsIEluZm9GaWxsZWQKfSBmcm9tICdAZWxlbWVudC1wbHVzL2ljb25zLXZ1ZScKaW1wb3J0IHsgRWxNZXNzYWdlIH0gZnJvbSAnZWxlbWVudC1wbHVzJwppbXBvcnQgeyB1c2VBcHBTdG9yZSB9IGZyb20gJ0Avc3RvcmVzJwppbXBvcnQgeyBkaXNjYXJkSW50ZXJ2aWV3LCBzYXZlTWlkd2F5IH0gZnJvbSAnQC91dGlscy9icmlkZ2UnCmltcG9ydCBUaXRsZUJhciBmcm9tICdAL2NvbXBvbmVudHMvVGl0bGVCYXIudnVlJwoKY29uc3Qgcm91dGUgPSB1c2VSb3V0ZSgpCmNvbnN0IHJvdXRlciA9IHVzZVJvdXRlcigpCmNvbnN0IHN0b3JlID0gdXNlQXBwU3RvcmUoKQoKY29uc3QgdGhlbWUgPSBjb21wdXRlZCgoKSA9PiBzdG9yZS5jb25maWcudGhlbWUgfHwgJ2xpZ2h0JykKCmNvbnN0IG5hdkl0ZW1zID0gWwogIHsgcGF0aDogJy8nLCBsYWJlbDogJ1JBRyDpl67nrZQnLCBpY29uOiAnQ2hhdERvdFJvdW5kJyB9LAogIHsgcGF0aDogJy9pbnRlcnZpZXcnLCBsYWJlbDogJ+aooeaLn+mdouivlScsIGljb246ICdWaWRlb0NhbWVyYScgfSwKICB7IHBhdGg6ICcva25vd2xlZGdlJywgbGFiZWw6ICfnn6Xor4blupMnLCBpY29uOiAnQ29sbGVjdGlvbicgfSwKICB7IHBhdGg6ICcvaGlzdG9yeScsIGxhYmVsOiAn5Y6G5Y+y6K6w5b2VJywgaWNvbjogJ0Nsb2NrJyB9LAogIHsgcGF0aDogJy9zdGF0cycsIGxhYmVsOiAn5oiQ5pys57uf6K6hJywgaWNvbjogJ0RhdGFBbmFseXNpcycgfSwKICB7IHBhdGg6ICcvc2V0dGluZ3MnLCBsYWJlbDogJ+iuvue9ricsIGljb246ICdTZXR0aW5nJyB9LAogIHsgcGF0aDogJy9hYm91dCcsIGxhYmVsOiAn5YWz5LqOJywgaWNvbjogJ0luZm9GaWxsZWQnIH0sCl0KCmZ1bmN0aW9uIGlzQWN0aXZlKHBhdGg6IHN0cmluZykgewogIGlmIChwYXRoID09PSAnLycpIHJldHVybiByb3V0ZS5wYXRoID09PSAnLycKICByZXR1cm4gcm91dGUucGF0aC5zdGFydHNXaXRoKHBhdGgpCn0KCi8vIOKUgOKUgCDlhajlsYDpgIDlh7rnoa7orqQg4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACmNvbnN0IGV4aXRBY3Rpb24gPSByZWY8J3NhdmUnIHwgJ2Rpc2NhcmQnIHwgJ3F1aXQnIHwgbnVsbD4obnVsbCkKY29uc3QgaGFzQWN0aXZlSW50ZXJ2aWV3ID0gY29tcHV0ZWQoKCkgPT4gewogIC8vIOWPquimgeS4jeWkhOS6jiBJRExFIOeKtuaAgemDveiupOS4uuaYryLpnaLor5Xov5vooYzkuK0iCiAgcmV0dXJuIHN0b3JlLmludGVydmlld0FjdGl2ZSAmJiBzdG9yZS5pbnRlcnZpZXdTdGF0ZSAhPT0gJ0lETEUnCn0pCgpmdW5jdGlvbiBiZWZvcmVFeGl0Q2xvc2UoZG9uZTogKCkgPT4gdm9pZCkgewogIGlmIChleGl0QWN0aW9uLnZhbHVlKSB7CiAgICBkb25lKCkKICB9IGVsc2UgewogICAgLy8g6aG26YOoIMOXIOetieWQjOS6jueCuSLlj5bmtogiCiAgICBleGl0QWN0aW9uLnZhbHVlID0gbnVsbAogICAgZG9uZSgpCiAgfQp9CgpmdW5jdGlvbiBvbkV4aXRDYW5jZWwoKSB7CiAgZXhpdEFjdGlvbi52YWx1ZSA9IG51bGwKICBzdG9yZS5leGl0Q29uZmlybVZpc2libGUgPSBmYWxzZQp9CgpmdW5jdGlvbiBvbkV4aXRTYXZlKCkgewogIGV4aXRBY3Rpb24udmFsdWUgPSAnc2F2ZScKICBjb25zdCBzYXZpbmdUaXAgPSBFbE1lc3NhZ2UoewogICAgdHlwZTogJ2luZm8nLAogICAgbWVzc2FnZTogJ+ato+WcqOS/neWtmOmdouivleiusOW9leKApicsCiAgICBkdXJhdGlvbjogMCwKICB9KQogIHNhdmVNaWR3YXkoKQogIC8vIOmdouivleS4remAlOmAgOWHujog562J5b6F5ZCO56uv5a6M5oiQ5L+d5a2Y5ZCO5Zue5Yiw5Li76aG1LOS4jemAgOWHuui9r+S7tgogIHBvbGxBbmRHb0hvbWUoKCkgPT4gc3RvcmUuaW50ZXJ2aWV3U3RhdGUgPT09ICdGSU5JU0hFRCcgfHwgIXN0b3JlLmludGVydmlld0FjdGl2ZSwgKCkgPT4gewogICAgc2F2aW5nVGlwLmNsb3NlKCkKICAgIEVsTWVzc2FnZS5zdWNjZXNzKCfpnaLor5XorrDlvZXlt7Lkv53lrZjvvIzmraPlnKjov5Tlm57kuLvpobXigKYnKQogIH0pCn0KCmZ1bmN0aW9uIG9uRXhpdERpc2NhcmQoKSB7CiAgZXhpdEFjdGlvbi52YWx1ZSA9ICdkaXNjYXJkJwogIGRpc2NhcmRJbnRlcnZpZXcoKQogIC8vIOmdouivleS4remAlOmAgOWHujog562J5b6F5ZCO56uv5riF56m65ZCO5Zue5Yiw5Li76aG1LOS4jemAgOWHuui9r+S7tgogIHBvbGxBbmRHb0hvbWUoKCkgPT4gc3RvcmUuaW50ZXJ2aWV3U3RhdGUgPT09ICdGSU5JU0hFRCcgfHwgIXN0b3JlLmludGVydmlld0FjdGl2ZSkKfQoKZnVuY3Rpb24gb25FeGl0UXVpdCgpIHsKICAvLyDpnZ7pnaLor5XlnLrmma86IOebtOaOpemAgOWHuuaVtOS4quW6lOeUqAogIGV4aXRBY3Rpb24udmFsdWUgPSAncXVpdCcKICBzdG9yZS5leGl0Q29uZmlybVZpc2libGUgPSBmYWxzZQogIHN0b3JlLnF1aXRBcHAoKQp9CgpmdW5jdGlvbiBwb2xsQW5kR29Ib21lKHByZWRpY2F0ZTogKCkgPT4gYm9vbGVhbiwgb25Eb25lPzogKCkgPT4gdm9pZCkgewogIGNvbnN0IHN0YXJ0ID0gRGF0ZS5ub3coKQogIGNvbnN0IGlkID0gc2V0SW50ZXJ2YWwoKCkgPT4gewogICAgaWYgKHByZWRpY2F0ZSgpIHx8IERhdGUubm93KCkgLSBzdGFydCA+IDQwMDApIHsKICAgICAgY2xlYXJJbnRlcnZhbChpZCkKICAgICAgZXhpdEFjdGlvbi52YWx1ZSA9IG51bGwKICAgICAgc3RvcmUuZXhpdENvbmZpcm1WaXNpYmxlID0gZmFsc2UKICAgICAgc3RvcmUucmVzZXRJbnRlcnZpZXcoKQogICAgICByb3V0ZXIucHVzaCgnLycpCiAgICAgIG9uRG9uZT8uKCkKICAgIH0KICB9LCAyMDApCn0KCm9uTW91bnRlZCgoKSA9PiB7CiAgaW1wb3J0KCdAL3V0aWxzL2JyaWRnZScpLnRoZW4obSA9PiBtLmluaXRCYWNrZW5kKCkpCn0pCjwvc2NyaXB0PgoKPHN0eWxlIHNjb3BlZD4KLmFwcC1jb250YWluZXIgewogIGRpc3BsYXk6IGZsZXg7CiAgaGVpZ2h0OiAxMDB2aDsKICBiYWNrZ3JvdW5kOiB2YXIoLS1iZy1jb2xvcik7CiAgYm9yZGVyLXJhZGl1czogOHB4OwogIG92ZXJmbG93OiBoaWRkZW47Cn0KCi5zaWRlYmFyIHsKICB3aWR0aDogdmFyKC0tc2lkZWJhci13aWR0aCk7CiAgbWluLXdpZHRoOiB2YXIoLS1zaWRlYmFyLXdpZHRoKTsKICBiYWNrZ3JvdW5kOiB2YXIoLS1zaWRlYmFyLWJnKTsKICBib3JkZXItcmlnaHQ6IDFweCBzb2xpZCB2YXIoLS1ib3JkZXItY29sb3IpOwogIGRpc3BsYXk6IGZsZXg7CiAgZmxleC1kaXJlY3Rpb246IGNvbHVtbjsKICBwYWRkaW5nOiAxNnB4IDA7Cn0KCi5zaWRlYmFyLWhlYWRlciB7CiAgcGFkZGluZzogMCAyMHB4IDIwcHg7CiAgYm9yZGVyLWJvdHRvbTogMXB4IHNvbGlkIHZhcigtLWJvcmRlci1jb2xvcik7Cn0KCi5hcHAtdGl0bGUgewogIGZvbnQtc2l6ZTogMThweDsKICBmb250LXdlaWdodDogNzAwOwogIGNvbG9yOiB2YXIoLS10ZXh0LXByaW1hcnkpOwogIGRpc3BsYXk6IGZsZXg7CiAgYWxpZ24taXRlbXM6IGNlbnRlcjsKICBnYXA6IDhweDsKfQoKLnNpZGViYXItbmF2IHsKICBmbGV4OiAxOwogIHBhZGRpbmc6IDEycHggOHB4OwogIGRpc3BsYXk6IGZsZXg7CiAgZmxleC1kaXJlY3Rpb246IGNvbHVtbjsKICBnYXA6IDJweDsKfQoKLm5hdi1pdGVtIHsKICBkaXNwbGF5OiBmbGV4OwogIGFsaWduLWl0ZW1zOiBjZW50ZXI7CiAgZ2FwOiAxMHB4OwogIHBhZGRpbmc6IDEwcHggMTZweDsKICBib3JkZXItcmFkaXVzOiA4cHg7CiAgY29sb3I6IHZhcigtLXRleHQtcmVndWxhcik7CiAgdGV4dC1kZWNvcmF0aW9uOiBub25lOwogIGZvbnQtc2l6ZTogMTRweDsKICB0cmFuc2l0aW9uOiBhbGwgMC4yczsKfQoKLm5hdi1pdGVtOmhvdmVyIHsKICBiYWNrZ3JvdW5kOiByZ2JhKDY0LCAxNTgsIDI1NSwgMC4wOCk7CiAgY29sb3I6IHZhcigtLXByaW1hcnktY29sb3IpOwp9CgoubmF2LWl0ZW0uYWN0aXZlIHsKICBiYWNrZ3JvdW5kOiByZ2JhKDY0LCAxNTgsIDI1NSwgMC4xMik7CiAgY29sb3I6IHZhcigtLXByaW1hcnktY29sb3IpOwogIGZvbnQtd2VpZ2h0OiA2MDA7Cn0KCi5zaWRlYmFyLWZvb3RlciB7CiAgcGFkZGluZzogMTZweCAyMHB4IDA7CiAgYm9yZGVyLXRvcDogMXB4IHNvbGlkIHZhcigtLWJvcmRlci1jb2xvcik7Cn0KCi5jb25uZWN0aW9uLXN0YXR1cyB7CiAgZm9udC1zaXplOiAxMnB4OwogIGNvbG9yOiB2YXIoLS10ZXh0LXNlY29uZGFyeSk7CiAgZGlzcGxheTogZmxleDsKICBhbGlnbi1pdGVtczogY2VudGVyOwogIGdhcDogNnB4Owp9Cgouc3RhdHVzLWRvdC1pbmxpbmUgewogIHdpZHRoOiA4cHg7CiAgaGVpZ2h0OiA4cHg7CiAgYm9yZGVyLXJhZGl1czogNTAlOwogIGJhY2tncm91bmQ6IHZhcigtLWRhbmdlci1jb2xvcik7Cn0KCi5jb25uZWN0aW9uLXN0YXR1cy5jb25uZWN0ZWQgLnN0YXR1cy1kb3QtaW5saW5lIHsKICBiYWNrZ3JvdW5kOiB2YXIoLS1zdWNjZXNzLWNvbG9yKTsKfQoKLm1haW4tY29udGVudCB7CiAgZmxleDogMTsKICBtaW4td2lkdGg6IDA7CiAgZGlzcGxheTogZmxleDsKICBmbGV4LWRpcmVjdGlvbjogY29sdW1uOwogIG92ZXJmbG93OiBoaWRkZW47Cn0KCi5jb250ZW50LWJvZHkgewogIGZsZXg6IDE7CiAgbWluLWhlaWdodDogMDsKICBvdmVyZmxvdzogaGlkZGVuOwp9CgoudmVyc2lvbi10ZXh0IHsKICBmb250LXNpemU6IDExcHg7CiAgY29sb3I6IHZhcigtLXRleHQtc2Vjb25kYXJ5KTsKICBtYXJnaW4tdG9wOiA0cHg7Cn0KCi5jb3B5cmlnaHQtdGV4dCB7CiAgZm9udC1zaXplOiAxMHB4OwogIGNvbG9yOiB2YXIoLS10ZXh0LXNlY29uZGFyeSk7CiAgb3BhY2l0eTogMC43OwogIG1hcmdpbi10b3A6IDRweDsKfQo8L3N0eWxlPgo=
+<template>
+  <div class="app-container" :data-theme="theme">
+    <!-- 侧边栏 -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h2 class="app-title">
+          <el-icon><Headset /></el-icon>
+          AI 面试助手
+        </h2>
+      </div>
+
+      <nav class="sidebar-nav">
+        <router-link
+          v-for="item in navItems"
+          :key="item.path"
+          :to="item.path"
+          class="nav-item"
+          :class="{ active: isActive(item.path) }"
+        >
+          <el-icon><component :is="item.icon" /></el-icon>
+          <span>{{ item.label }}</span>
+        </router-link>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="connection-status" :class="{ connected: store.connected }">
+          <span class="status-dot-inline"></span>
+          {{ store.connected ? '后端已连接' : '后端未连接' }}
+        </div>
+        <div class="version-text">v{{ store.version || '1.0.0' }}</div>
+        <div class="copyright-text">&copy; 2026 AI 面试助手</div>
+      </div>
+    </aside>
+
+    <!-- 主内容区 -->
+    <main class="main-content">
+      <TitleBar />
+      <div class="content-body">
+        <router-view />
+      </div>
+    </main>
+
+    <!-- 全局退出确认弹窗 — 与前端 Element Plus 风格统一 -->
+    <el-dialog
+      v-model="store.exitConfirmVisible"
+      :title="hasActiveInterview ? '退出确认' : '退出应用'"
+      width="440px"
+      :close-on-click-modal="false"
+      :show-close="true"
+      :before-close="beforeExitClose"
+    >
+      <div class="exit-dialog-body">
+        <template v-if="hasActiveInterview">
+          <p style="line-height: 1.6; margin: 0;">
+            面试正在进行中，退出方式可任选其一：
+          </p>
+          <ul style="line-height: 1.6; margin: 8px 0 0; padding-left: 20px; color: #606266;">
+            <li>
+              <b>保存进度并退出</b> —— 保留已完成题目记录、完成度和部分得分，下次可继续。
+            </li>
+            <li>
+              <b>不保存并退出</b> —— 丢弃当前面试所有进度，下次重新开始。
+            </li>
+          </ul>
+        </template>
+        <template v-else>
+          <p style="line-height: 1.6; margin: 0;">
+            确定要退出 AI 面试助手吗？
+          </p>
+        </template>
+      </div>
+      <template #footer>
+        <el-button @click="onExitCancel">取消</el-button>
+        <template v-if="hasActiveInterview">
+          <el-button
+            type="danger"
+            plain
+            :loading="exitAction === 'discard'"
+            @click="onExitDiscard"
+          >
+            不保存并退出
+          </el-button>
+          <el-button
+            type="primary"
+            :loading="exitAction === 'save'"
+            @click="onExitSave"
+          >
+            保存进度并退出
+          </el-button>
+        </template>
+        <el-button
+          v-else
+          type="primary"
+          :loading="exitAction === 'quit'"
+          @click="onExitQuit"
+        >
+          确定退出
+        </el-button>
+      </template>
+    </el-dialog>
+  </div>
+</template>
+
+<script setup lang="ts">
+import { computed, onMounted, ref } from 'vue'
+import { useRoute, useRouter } from 'vue-router'
+import {
+  Headset, ChatDotRound, VideoCamera,
+  Collection, Clock, DataAnalysis, Setting, InfoFilled
+} from '@element-plus/icons-vue'
+import { ElMessage } from 'element-plus'
+import { useAppStore } from '@/stores'
+import { discardInterview, saveMidway } from '@/utils/bridge'
+import TitleBar from '@/components/TitleBar.vue'
+
+const route = useRoute()
+const router = useRouter()
+const store = useAppStore()
+
+const theme = computed(() => store.config.theme || 'light')
+
+const navItems = [
+  { path: '/', label: 'RAG 问答', icon: 'ChatDotRound' },
+  { path: '/interview', label: '模拟面试', icon: 'VideoCamera' },
+  { path: '/knowledge', label: '知识库', icon: 'Collection' },
+  { path: '/history', label: '历史记录', icon: 'Clock' },
+  { path: '/stats', label: '成本统计', icon: 'DataAnalysis' },
+  { path: '/settings', label: '设置', icon: 'Setting' },
+  { path: '/about', label: '关于', icon: 'InfoFilled' },
+]
+
+function isActive(path: string) {
+  if (path === '/') return route.path === '/'
+  return route.path.startsWith(path)
+}
+
+// ── 全局退出确认 ──────────────────────────────────────────────
+const exitAction = ref<'save' | 'discard' | 'quit' | null>(null)
+const hasActiveInterview = computed(() => {
+  // 只要不处于 IDLE 状态都认为是"面试进行中"
+  return store.interviewActive && store.interviewState !== 'IDLE'
+})
+
+function beforeExitClose(done: () => void) {
+  if (exitAction.value) {
+    done()
+  } else {
+    // 顶部 × 等同于点"取消"
+    exitAction.value = null
+    done()
+  }
+}
+
+function onExitCancel() {
+  exitAction.value = null
+  store.exitConfirmVisible = false
+}
+
+function onExitSave() {
+  exitAction.value = 'save'
+  const savingTip = ElMessage({
+    type: 'info',
+    message: '正在保存面试记录…',
+    duration: 0,
+  })
+  saveMidway()
+  // 面试中途退出: 等待后端完成保存后回到主页,不退出软件
+  pollAndGoHome(() => store.interviewState === 'FINISHED' || !store.interviewActive, () => {
+    savingTip.close()
+    ElMessage.success('面试记录已保存，正在返回主页…')
+  })
+}
+
+function onExitDiscard() {
+  exitAction.value = 'discard'
+  discardInterview()
+  // 面试中途退出: 等待后端清空后回到主页,不退出软件
+  pollAndGoHome(() => store.interviewState === 'FINISHED' || !store.interviewActive)
+}
+
+function onExitQuit() {
+  // 非面试场景: 直接退出整个应用
+  exitAction.value = 'quit'
+  store.exitConfirmVisible = false
+  store.quitApp()
+}
+
+function pollAndGoHome(predicate: () => boolean, onDone?: () => void) {
+  const start = Date.now()
+  const id = setInterval(() => {
+    if (predicate() || Date.now() - start > 4000) {
+      clearInterval(id)
+      exitAction.value = null
+      store.exitConfirmVisible = false
+      store.resetInterview()
+      router.push('/')
+      onDone?.()
+    }
+  }, 200)
+}
+
+onMounted(() => {
+  import('@/utils/bridge').then(m => m.initBackend())
+})
+</script>
+
+<style scoped>
+.app-container {
+  display: flex;
+  height: 100vh;
+  background: var(--bg-color);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.sidebar {
+  width: var(--sidebar-width);
+  min-width: var(--sidebar-width);
+  background: var(--sidebar-bg);
+  border-right: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  padding: 16px 0;
+}
+
+.sidebar-header {
+  padding: 0 20px 20px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.app-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sidebar-nav {
+  flex: 1;
+  padding: 12px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  color: var(--text-regular);
+  text-decoration: none;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.nav-item:hover {
+  background: rgba(64, 158, 255, 0.08);
+  color: var(--primary-color);
+}
+
+.nav-item.active {
+  background: rgba(64, 158, 255, 0.12);
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+.sidebar-footer {
+  padding: 16px 20px 0;
+  border-top: 1px solid var(--border-color);
+}
+
+.connection-status {
+  font-size: 12px;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.status-dot-inline {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--danger-color);
+}
+
+.connection-status.connected .status-dot-inline {
+  background: var(--success-color);
+}
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.content-body {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.version-text {
+  font-size: 11px;
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+
+.copyright-text {
+  font-size: 10px;
+  color: var(--text-secondary);
+  opacity: 0.7;
+  margin-top: 4px;
+}
+</style>

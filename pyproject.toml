@@ -1,1 +1,37 @@
-W3Byb2plY3RdCm5hbWUgPSAiaW50ZXJ2aWV3LWFzc2lzdGFudCIKdmVyc2lvbiA9ICIxLjAuMCIKZGVzY3JpcHRpb24gPSAiQUkg6Z2i6K+V5Yqp5omLIC0gUkFHICsgQWdlbnQg5aSa6L2u5a+56K+d57O757ufIgphdXRob3JzID0gWwogICAgeyBuYW1lID0gIkFJIEludGVydmlldyBBc3Npc3RhbnQgQ29udHJpYnV0b3JzIiB9Cl0KcmVhZG1lID0gIlJFQURNRS5tZCIKcmVxdWlyZXMtcHl0aG9uID0gIj49My4xMSIKbGljZW5zZSA9IHsgdGV4dCA9ICJNSVQiIH0Ka2V5d29yZHMgPSBbImFpIiwgImludGVydmlldyIsICJyYWciLCAiYWdlbnQiLCAibGxtIiwgImRlZXBzZWVrIl0KCmRlcGVuZGVuY2llcyA9IFsKICAgICJQeVF0Nj49Ni42LjAiLAogICAgIlB5UXQ2LVdlYkVuZ2luZT49Ni42LjAiLAogICAgInJlcXVlc3RzPj0yLjMxLjAiLAogICAgIm51bXB5Pj0xLjI2LjAiLAogICAgInNjaWtpdC1sZWFybj49MS4zLjAiLAogICAgInB5eWFtbD49Ni4wIiwKXQoKW3Byb2plY3Qub3B0aW9uYWwtZGVwZW5kZW5jaWVzXQpkZXYgPSBbCiAgICAicHl0ZXN0Pj04LjAiLAogICAgInB5dGVzdC1jb3Y+PTUuMCIsCl0KCltidWlsZC1zeXN0ZW1dCnJlcXVpcmVzID0gWyJzZXR1cHRvb2xzPj02OC4wIl0KYnVpbGQtYmFja2VuZCA9ICJzZXR1cHRvb2xzLmJ1aWxkX21ldGEiCgpbdG9vbC5zZXR1cHRvb2xzXQpwYWNrYWdlLWRpciA9IHsgIiIgPSAic3JjIiB9CgpbdG9vbC5weXRlc3QuaW5pX29wdGlvbnNdCnRlc3RwYXRocyA9IFsidGVzdHMiXQpweXRob25fZmlsZXMgPSBbInRlc3RfKi5weSJdCg==
+[project]
+name = "interview-assistant"
+version = "1.0.0"
+description = "AI 面试助手 - RAG + Agent 多轮对话系统"
+authors = [
+    { name = "AI Interview Assistant Contributors" }
+]
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+keywords = ["ai", "interview", "rag", "agent", "llm", "deepseek"]
+
+dependencies = [
+    "PyQt6>=6.6.0",
+    "PyQt6-WebEngine>=6.6.0",
+    "requests>=2.31.0",
+    "numpy>=1.26.0",
+    "scikit-learn>=1.3.0",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=5.0",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]

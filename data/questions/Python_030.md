@@ -1,1 +1,97 @@
-LS0tCmNhdGVnb3J5OiBQeXRob24KdGFnczogW2Z1bmN0b29scywgbHJ1X2NhY2hlLCDlgY/lh73mlbAsIOWHveaVsOW8j+e8lueoi10KZGlmZmljdWx0eTog5LitCi0tLQoKIyMgZnVuY3Rvb2xz5qih5Z2X5Lit5pyJ5ZOq5Lqb5bi455So5Yqf6IO977yf6K+36YeN54K56K+05piObHJ1X2NhY2hl5ZKMcGFydGlhbAoKYGZ1bmN0b29sc2Ag5qih5Z2X5o+Q5L6b5LqG6auY6Zi25Ye95pWw5ZKM5Y+v6LCD55So5a+56LGh55qE5bel5YW344CC6K+36YeN54K56K+05piOIGBscnVfY2FjaGVg44CBYHBhcnRpYWxg44CBYHdyYXBzYCDlkowgYHJlZHVjZWAg55qE5L2/55So44CCCgojIyMg5Y+C6ICD562U5qGICgpgZnVuY3Rvb2xzYCDmmK9QeXRob27moIflh4blupPkuK3lpITnkIblh73mlbDlvI/nvJbnqIvlkozpq5jpmLblh73mlbDnmoTmoLjlv4PmqKHlnZfvvIzmj5DkvpvkuobnvJPlrZjjgIHlgY/lh73mlbDjgIHoo4XppbDlmajovoXliqnjgIHop4TnuqbnrYnlt6XlhbfjgIIKCioqbHJ1X2NhY2hl77yaKiogTFJV77yITGVhc3QgUmVjZW50bHkgVXNlZO+8iee8k+WtmOijhemlsOWZqO+8jOiHquWKqOe8k+WtmOWHveaVsOiwg+eUqOe7k+aenOOAguW9k+ebuOWQjOWPguaVsOeahOWHveaVsOiiq+Wkmuasoeiwg+eUqOaXtu+8jOebtOaOpei/lOWbnue8k+WtmOe7k+aenOiAjOmdnumHjeaWsOiuoeeul+OAgmBtYXhzaXplYCDlj4LmlbDmjIflrprnvJPlrZjlpKflsI/vvIjlu7rorq7kuLoy55qE5bmC77yJ77yMYHR5cGVkYCDlj4LmlbDljLrliIbkuI3lkIznsbvlnovlj4LmlbDnmoTnvJPlrZjjgIIKCmBgYHB5dGhvbgpmcm9tIGZ1bmN0b29scyBpbXBvcnQgbHJ1X2NhY2hlCmltcG9ydCB0aW1lCgpAbHJ1X2NhY2hlKG1heHNpemU9MTI4KQpkZWYgZXhwZW5zaXZlX2NvbXB1dGF0aW9uKG4pOgogICAgdGltZS5zbGVlcCgxKSAgIyDmqKHmi5/ogJfml7borqHnrpcKICAgIHJldHVybiBuICoqIDIKCnByaW50KGV4cGVuc2l2ZV9jb21wdXRhdGlvbig0KSkgICMgMTYgKOiAl+aXtjHnp5IpCnByaW50KGV4cGVuc2l2ZV9jb21wdXRhdGlvbig0KSkgICMgMTYgKOeerOmXtOi/lOWbnu+8jOWRveS4ree8k+WtmCkKcHJpbnQoZXhwZW5zaXZlX2NvbXB1dGF0aW9uLmNhY2hlX2luZm8oKSkKIyBDYWNoZUluZm8oaGl0cz0xLCBtaXNzZXM9MSwgbWF4c2l6ZT0xMjgsIGN1cnJzaXplPTEpCgpleHBlbnNpdmVfY29tcHV0YXRpb24uY2FjaGVfY2xlYXIoKSAgIyDmuIXnqbrnvJPlrZgKYGBgCgrpnIDopoHms6jmhI8gYGxydV9jYWNoZWAg55qE57yT5a2Y6ZSu5Z+65LqO5Ye95pWw5Y+C5pWw77yM5Y+C5pWw5b+F6aG75piv5Y+v5ZOI5biM55qE44CC5a+55LqO5Y+v5Y+Y5Y+C5pWw77yI5aaC5YiX6KGo77yJ5Lya5oqb5Ye6IGBUeXBlRXJyb3Jg44CC5ZyoUHl0aG9uIDMuOSvvvIzkuZ/lj6/ku6Xkvb/nlKggYGZ1bmN0b29scy5jYWNoZWAg5L2c5Li6IGBscnVfY2FjaGUobWF4c2l6ZT1Ob25lKWAg55qE566A5YaZ77yI5peg5aSn5bCP6ZmQ5Yi277yJ44CCCgpgbHJ1X2NhY2hlYCDlupXlsYLkvb/nlKjlrZflhbjlkozlj4zlkJHpk77ooajlrp7njrDjgILlrZflhbjlrZjlgqjlj4LmlbDliLDnvJPlrZjmnaHnm67nmoTmmKDlsITvvIhPKDEp5p+l5om+77yJ77yM5Y+M5ZCR6ZO+6KGo57u05oqkTFJV6aG65bqP77yITygxKeenu+WKqOiKgueCue+8ieOAguW9k+e8k+WtmOa7oeaXtu+8jOmTvuihqOWktOmDqO+8iOacgOS5heacquS9v+eUqO+8ieeahOadoeebruiiq+a3mOaxsOOAggoKKipwYXJ0aWFs77yaKiog5YGP5Ye95pWw77yM5Zu65a6a5Ye95pWw55qE6YOo5YiG5Y+C5pWw55Sf5oiQ5paw5Ye95pWw44CC6YCC55So5LqO566A5YyW6LCD55So44CB6YCC6YWN546w5pyJ5Ye95pWw5Yiw5paw5o6l5Y+j44CCCgpgYGBweXRob24KZnJvbSBmdW5jdG9vbHMgaW1wb3J0IHBhcnRpYWwKCiMg5Zu65a6aIGJhc2Ug5Y+C5pWwCmludDIgPSBwYXJ0aWFsKGludCwgYmFzZT0yKQpwcmludChpbnQyKCcxMDEwJykpICAjIDEwICjkuozov5vliLbovazljYHov5vliLYpCgojIOWunumZheW6lOeUqO+8mueugOWMluWbnuiwgwpmcm9tIGNvbGxlY3Rpb25zIGltcG9ydCBkZWZhdWx0ZGljdAoKIyDnlKggcGFydGlhbCDliJvlu7rluKbliJ3lp4vlgLznmoQgZGVmYXVsdGRpY3QKZCA9IGRlZmF1bHRkaWN0KHBhcnRpYWwobGlzdCkpCmBgYAoKKip3cmFwc++8mioqIOijhemlsOWZqOi+heWKqeWHveaVsO+8jOWwhuWOn+WHveaVsOeahOWFg+S/oeaBr++8iGBfX25hbWVfX2DjgIFgX19kb2NfX2DjgIFgX19tb2R1bGVfX2DjgIFgX193cmFwcGVkX19gIOetie+8ieWkjeWItuWIsOWMheijheWHveaVsOOAguWcqOe8luWGmeijhemlsOWZqOaXtuaYr+agh+WHhuWunui3te+8jOehruS/neiiq+ijhemlsOWHveaVsOeahOWPjeWwhOS/oeaBr+S4jeS4ouWkseOAggoKYGBgcHl0aG9uCmZyb20gZnVuY3Rvb2xzIGltcG9ydCB3cmFwcwoKZGVmIG15X2RlY29yYXRvcihmdW5jKToKICAgIEB3cmFwcyhmdW5jKSAgIyDkuI3liqDov5nooYzvvIx3cmFwcGVyLl9fbmFtZV9fIOS8muWPmOaIkCAnd3JhcHBlcicKICAgIGRlZiB3cmFwcGVyKCphcmdzLCAqKmt3YXJncyk6CiAgICAgICAgcmV0dXJuIGZ1bmMoKmFyZ3MsICoqa3dhcmdzKQogICAgcmV0dXJuIHdyYXBwZXIKCkBteV9kZWNvcmF0b3IKZGVmIGdyZWV0KG5hbWUpOgogICAgIiIi5omT5oub5ZG85Ye95pWwIiIiCiAgICByZXR1cm4gZiJIZWxsbywge25hbWV9IgoKcHJpbnQoZ3JlZXQuX19uYW1lX18pICAjICdncmVldCcgKOiAjOmdniAnd3JhcHBlcicpCnByaW50KGdyZWV0Ll9fZG9jX18pICAgIyAn5omT5oub5ZG85Ye95pWwJwpgYGAKCioqcmVkdWNl77yaKiog5bCG5LqM5YWD5Ye95pWw57Sv56ev5bqU55So5Yiw5bqP5YiX5YWD57Sg5LiK77yM5bCG5bqP5YiXIuinhOe6piLkuLrljZXkuKrlgLzjgIJQeXRob24gM+S4rSBgcmVkdWNlYCDku47lhoXnva7lh73mlbDnp7vliLDkuoYgYGZ1bmN0b29sc2Ag5qih5Z2X44CCCgpgYGBweXRob24KZnJvbSBmdW5jdG9vbHMgaW1wb3J0IHJlZHVjZQoKIyDorqHnrpfpmLbkuZgKZmFjdG9yaWFsID0gcmVkdWNlKGxhbWJkYSBhLCBiOiBhICogYiwgcmFuZ2UoMSwgNikpCnByaW50KGZhY3RvcmlhbCkgICMgMTIwCgojIOetieS7t+eahOW+queOr+WunueOsApyZXN1bHQgPSAxCmZvciBuIGluIHJhbmdlKDEsIDYpOgogICAgcmVzdWx0ICo9IG4KYGBgCgpgcmVkdWNlYCDnmoTlj6/or7vmgKfpgJrluLjkuI3lpoLmmL7lvI/lvqrnjq/vvIzlnKjnroDljZXlnLrmma/kuK3mjqjojZDkvb/nlKjlvqrnjq/miJblhoXnva7lh73mlbDvvIjlpoIgYHN1bWDjgIFgbWluYOOAgWBtYXhg77yJ44CCYHJlZHVjZWAg6YCC5ZCI5Ye95pWw5byP57yW56iL6aOO5qC85oiW6ZyA6KaB5bCG5aSa5q2l57Sv56ev5pON5L2c5oq96LGh5Li65Y2V5q2l55qE5Zy65pmv44CCCgojIyMg6ICD5p+l6KaB54K5CgotIGBscnVfY2FjaGVgIOe8k+WtmOijhemlsOWZqOeahOS9v+eUqOOAgWBjYWNoZV9pbmZvYCDlkowgYGNhY2hlX2NsZWFyYCDmlrnms5UKLSBgbHJ1X2NhY2hlYCDlupXlsYLlrZflhbgr5Y+M5ZCR6ZO+6KGo55qETygxKSBMUlXlrp7njrAKLSBgcGFydGlhbGAg5YGP5Ye95pWw5Zu65a6a5Y+C5pWw55Sf5oiQ5paw5Ye95pWw55qE5bqU55SoCi0gYHdyYXBzYCDlnKjoo4XppbDlmajkuK3kv53mjIHljp/lh73mlbDlhYPkv6Hmga/nmoTlv4XopoHmgKcKLSBgcmVkdWNlYCDntK/np6/op4TnuqbnmoTnlKjms5XkuI7lj6/or7vmgKfogIPph48K
+---
+category: Python
+tags: [functools, lru_cache, 偏函数, 函数式编程]
+difficulty: 中
+---
+
+## functools模块中有哪些常用功能？请重点说明lru_cache和partial
+
+`functools` 模块提供了高阶函数和可调用对象的工具。请重点说明 `lru_cache`、`partial`、`wraps` 和 `reduce` 的使用。
+
+### 参考答案
+
+`functools` 是Python标准库中处理函数式编程和高阶函数的核心模块，提供了缓存、偏函数、装饰器辅助、规约等工具。
+
+**lru_cache：** LRU（Least Recently Used）缓存装饰器，自动缓存函数调用结果。当相同参数的函数被多次调用时，直接返回缓存结果而非重新计算。`maxsize` 参数指定缓存大小（建议为2的幂），`typed` 参数区分不同类型参数的缓存。
+
+```python
+from functools import lru_cache
+import time
+
+@lru_cache(maxsize=128)
+def expensive_computation(n):
+    time.sleep(1)  # 模拟耗时计算
+    return n ** 2
+
+print(expensive_computation(4))  # 16 (耗时1秒)
+print(expensive_computation(4))  # 16 (瞬间返回，命中缓存)
+print(expensive_computation.cache_info())
+# CacheInfo(hits=1, misses=1, maxsize=128, currsize=1)
+
+expensive_computation.cache_clear()  # 清空缓存
+```
+
+需要注意 `lru_cache` 的缓存键基于函数参数，参数必须是可哈希的。对于可变参数（如列表）会抛出 `TypeError`。在Python 3.9+，也可以使用 `functools.cache` 作为 `lru_cache(maxsize=None)` 的简写（无大小限制）。
+
+`lru_cache` 底层使用字典和双向链表实现。字典存储参数到缓存条目的映射（O(1)查找），双向链表维护LRU顺序（O(1)移动节点）。当缓存满时，链表头部（最久未使用）的条目被淘汰。
+
+**partial：** 偏函数，固定函数的部分参数生成新函数。适用于简化调用、适配现有函数到新接口。
+
+```python
+from functools import partial
+
+# 固定 base 参数
+int2 = partial(int, base=2)
+print(int2('1010'))  # 10 (二进制转十进制)
+
+# 实际应用：简化回调
+from collections import defaultdict
+
+# 用 partial 创建带初始值的 defaultdict
+d = defaultdict(partial(list))
+```
+
+**wraps：** 装饰器辅助函数，将原函数的元信息（`__name__`、`__doc__`、`__module__`、`__wrapped__` 等）复制到包装函数。在编写装饰器时是标准实践，确保被装饰函数的反射信息不丢失。
+
+```python
+from functools import wraps
+
+def my_decorator(func):
+    @wraps(func)  # 不加这行，wrapper.__name__ 会变成 'wrapper'
+    def wrapper(*args, **kwargs):
+        return func(*args, **kwargs)
+    return wrapper
+
+@my_decorator
+def greet(name):
+    """打招呼函数"""
+    return f"Hello, {name}"
+
+print(greet.__name__)  # 'greet' (而非 'wrapper')
+print(greet.__doc__)   # '打招呼函数'
+```
+
+**reduce：** 将二元函数累积应用到序列元素上，将序列"规约"为单个值。Python 3中 `reduce` 从内置函数移到了 `functools` 模块。
+
+```python
+from functools import reduce
+
+# 计算阶乘
+factorial = reduce(lambda a, b: a * b, range(1, 6))
+print(factorial)  # 120
+
+# 等价的循环实现
+result = 1
+for n in range(1, 6):
+    result *= n
+```
+
+`reduce` 的可读性通常不如显式循环，在简单场景中推荐使用循环或内置函数（如 `sum`、`min`、`max`）。`reduce` 适合函数式编程风格或需要将多步累积操作抽象为单步的场景。
+
+### 考查要点
+
+- `lru_cache` 缓存装饰器的使用、`cache_info` 和 `cache_clear` 方法
+- `lru_cache` 底层字典+双向链表的O(1) LRU实现
+- `partial` 偏函数固定参数生成新函数的应用
+- `wraps` 在装饰器中保持原函数元信息的必要性
+- `reduce` 累积规约的用法与可读性考量

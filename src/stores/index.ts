@@ -1,1 +1,173 @@
-aW1wb3J0IHsgcmVmLCByZWFjdGl2ZSB9IGZyb20gJ3Z1ZScKaW1wb3J0IHsgZGVmaW5lU3RvcmUgfSBmcm9tICdwaW5pYScKCmV4cG9ydCBjb25zdCB1c2VBcHBTdG9yZSA9IGRlZmluZVN0b3JlKCdhcHAnLCAoKSA9PiB7CiAgLy8g5ZCO56uv6L+e5o6l54q25oCBCiAgY29uc3QgY29ubmVjdGVkID0gcmVmKGZhbHNlKQogIGNvbnN0IGJhY2tlbmRSZWFkeSA9IHJlZihmYWxzZSkKCiAgLy8g5YWo5bGA54q25oCBCiAgY29uc3QgY29uZmlnID0gcmVhY3RpdmU8UmVjb3JkPHN0cmluZywgYW55Pj4oe30pCiAgY29uc3QgdmVyc2lvbiA9IHJlZignJykKCiAgLy8gUkFHIOafpeivoueKtuaAgQogIGNvbnN0IHJhZ0xvYWRpbmcgPSByZWYoZmFsc2UpCiAgY29uc3QgcmFnRXJyb3IgPSByZWYoJycpCiAgY29uc3QgcmFnUmVzdWx0ID0gcmVhY3RpdmUoewogICAgYW5zd2VyOiAnJywKICAgIHNvdXJjZXM6IFtdIGFzIGFueVtdLAogICAgY29zdDogeyBwcm9tcHRfdG9rZW5zOiAwLCBjb21wbGV0aW9uX3Rva2VuczogMCwgdG90YWxfdG9rZW5zOiAwLCB5dWFuOiAwIH0sCiAgfSkKCiAgLy8g6Z2i6K+V54q25oCBCiAgY29uc3QgaW50ZXJ2aWV3QWN0aXZlID0gcmVmKGZhbHNlKQogIGNvbnN0IGludGVydmlld1N0YXRlID0gcmVmKCdJRExFJykKICBjb25zdCBpbnRlcnZpZXdNZXNzYWdlcyA9IHJlYWN0aXZlPGFueVtdPihbXSkKICBjb25zdCBpbnRlcnZpZXdTY29yZSA9IHJlZigwKQogIGNvbnN0IGludGVydmlld0NvbXBsZXRpb25SYXRlID0gcmVmKDApCiAgLy8g5pyA6L+R5LiA5qyh5b2S5qGj5Lqn54mp55qE57ud5a+56Lev5b6E77yI55So5LqO5by5IuW3suS/neWtmOWIsC4uLiLpgJrnn6XvvIkKICBjb25zdCBsYXN0QXJjaGl2ZWRQYXRoID0gcmVmKCcnKQogIGNvbnN0IGxhc3RBcmNoaXZlZERpciA9IHJlZignJykKICBmdW5jdGlvbiBzZXRBcmNoaXZlZFBhdGgocGF0aDogc3RyaW5nLCBkaXI6IHN0cmluZykgewogICAgbGFzdEFyY2hpdmVkUGF0aC52YWx1ZSA9IHBhdGgKICAgIGxhc3RBcmNoaXZlZERpci52YWx1ZSA9IGRpcgogIH0KCiAgLy8g55+l6K+G5bqT57uf6K6hCiAgY29uc3Qga25vd2xlZGdlU3RhdHMgPSByZWFjdGl2ZSh7CiAgICB0b3RhbDogMCwKICAgIGNhdGVnb3JpZXM6IHt9IGFzIFJlY29yZDxzdHJpbmcsIG51bWJlcj4sCiAgICBsYXN0X3VwZGF0ZWQ6ICcnLAogIH0pCgogIC8vIOaIkOacrOe7n+iuoQogIGNvbnN0IGNvc3RTdGF0cyA9IHJlYWN0aXZlKHsKICAgIHRvZGF5OiB7fSBhcyBhbnksCiAgICB3ZWVrOiB7fSBhcyBhbnksCiAgICBhbGw6IHt9IGFzIGFueSwKICAgIGRhaWx5OiBbXSBhcyBhbnlbXSwKICB9KQoKICAvLyDpnaLor5Xljoblj7IKICBjb25zdCBpbnRlcnZpZXdIaXN0b3J5ID0gcmVmPGFueVtdPihbXSkKCiAgLy8g5YWo5bGA6YCA5Ye656Gu6K6k5by556qXCiAgY29uc3QgZXhpdENvbmZpcm1WaXNpYmxlID0gcmVmKGZhbHNlKQoKICAvLyDmlrnms5UKICBmdW5jdGlvbiBzZXRDb25uZWN0ZWQodmFsdWU6IGJvb2xlYW4pIHsKICAgIGNvbm5lY3RlZC52YWx1ZSA9IHZhbHVlCiAgfQoKICBmdW5jdGlvbiBzZXRCYWNrZW5kUmVhZHkodmFsdWU6IGJvb2xlYW4pIHsKICAgIGJhY2tlbmRSZWFkeS52YWx1ZSA9IHZhbHVlCiAgfQoKICBmdW5jdGlvbiBzZXRDb25maWcoZGF0YTogYW55KSB7CiAgICBPYmplY3QuYXNzaWduKGNvbmZpZywgZGF0YSkKICB9CgogIGZ1bmN0aW9uIHNldEludGVydmlld01lc3NhZ2VzKG1lc3NhZ2VzOiBhbnlbXSkgewogICAgaW50ZXJ2aWV3TWVzc2FnZXMubGVuZ3RoID0gMAogICAgaW50ZXJ2aWV3TWVzc2FnZXMucHVzaCguLi5tZXNzYWdlcykKICB9CgogIGZ1bmN0aW9uIGFkZEludGVydmlld01lc3NhZ2UobXNnOiBhbnkpIHsKICAgIGludGVydmlld01lc3NhZ2VzLnB1c2gobXNnKQogIH0KCiAgZnVuY3Rpb24gcmVzZXRJbnRlcnZpZXcoKSB7CiAgICBpbnRlcnZpZXdBY3RpdmUudmFsdWUgPSBmYWxzZQogICAgaW50ZXJ2aWV3U3RhdGUudmFsdWUgPSAnSURMRScKICAgIGludGVydmlld01lc3NhZ2VzLmxlbmd0aCA9IDAKICAgIGludGVydmlld1Njb3JlLnZhbHVlID0gMAogICAgaW50ZXJ2aWV3Q29tcGxldGlvblJhdGUudmFsdWUgPSAwCiAgICAvLyDms6jmhI/vvJpsYXN0QXJjaGl2ZWRQYXRoIOaYr+WOhuWPsuW9kuaho+iusOW9lSDigJTigJQg55Sx5LiL5qyhIGFyY2hpdmVfZG9uZSDopobnm5bljbPlj6/vvIzov5nph4zkv53nlZkKICB9CgogIC8vIOKUgOKUgCDnqpflj6PmjqfliLYg4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACgogIGZ1bmN0aW9uIG1pbmltaXplV2luZG93KCkgewogICAgY29uc3Qgd2luID0gd2luZG93IGFzIGFueQogICAgaWYgKHdpbi5xdCAmJiB3aW4uYmFja2VuZE9iaikgewogICAgICB3aW4uYmFja2VuZE9iai53aW5kb3dfbWluaW1pemUoKQogICAgfQogIH0KCiAgZnVuY3Rpb24gbWF4aW1pemVXaW5kb3coKSB7CiAgICBjb25zdCB3aW4gPSB3aW5kb3cgYXMgYW55CiAgICBpZiAod2luLnF0ICYmIHdpbi5iYWNrZW5kT2JqKSB7CiAgICAgIHdpbi5iYWNrZW5kT2JqLndpbmRvd19tYXhpbWl6ZSgpCiAgICB9CiAgfQoKICBmdW5jdGlvbiBjbG9zZVdpbmRvdygpIHsKICAgIGNvbnN0IHdpbiA9IHdpbmRvdyBhcyBhbnkKICAgIGlmICh3aW4ucXQgJiYgd2luLmJhY2tlbmRPYmopIHsKICAgICAgd2luLmJhY2tlbmRPYmoud2luZG93X2Nsb3NlKCkKICAgIH0KICB9CgogIC8qKiDmiZPlvIDlhajlsYDpgIDlh7rnoa7orqTlvLnnqpfvvIjku7vkvZXpobXpnaLngrkgWCDpg73otbDov5nph4zvvIkgKi8KICBmdW5jdGlvbiBzaG93RXhpdENvbmZpcm0oKSB7CiAgICBleGl0Q29uZmlybVZpc2libGUudmFsdWUgPSB0cnVlCiAgfQoKICAvKiog55u05o6l6YCA5Ye65bqU55So77yM5LiN5YaN5by556qX77yI55So5LqO5YWo5bGA5by556qX5Lit5bey56Gu6K6k5ZCO55qE5YWc5bqV77yJICovCiAgZnVuY3Rpb24gcXVpdEFwcCgpIHsKICAgIGNvbnN0IHdpbiA9IHdpbmRvdyBhcyBhbnkKICAgIGlmICh3aW4ucXQgJiYgd2luLmJhY2tlbmRPYmopIHsKICAgICAgd2luLmJhY2tlbmRPYmoud2luZG93X2Nsb3NlKCkKICAgIH0gZWxzZSB7CiAgICAgIHdpbmRvdy5jbG9zZSgpCiAgICB9CiAgfQoKICAvKiog6YCA5Ye66Z2i6K+V5Zue5Yiw5Li76aG177yM5LiN6YCA5Ye65pW05Liq6L2v5Lu2ICovCiAgZnVuY3Rpb24gZXhpdEludGVydmlldygpIHsKICAgIGV4aXRDb25maXJtVmlzaWJsZS52YWx1ZSA9IGZhbHNlCiAgICByZXNldEludGVydmlldygpCiAgfQoKICBmdW5jdGlvbiBzdGFydFdpbmRvd0RyYWcoKSB7CiAgICBjb25zdCB3aW4gPSB3aW5kb3cgYXMgYW55CiAgICBpZiAod2luLnF0ICYmIHdpbi5iYWNrZW5kT2JqKSB7CiAgICAgIHdpbi5iYWNrZW5kT2JqLndpbmRvd19zdGFydF9kcmFnKCkKICAgIH0KICB9CgogIHJldHVybiB7CiAgICBjb25uZWN0ZWQsCiAgICBiYWNrZW5kUmVhZHksCiAgICBjb25maWcsCiAgICB2ZXJzaW9uLAogICAgcmFnTG9hZGluZywKICAgIHJhZ0Vycm9yLAogICAgcmFnUmVzdWx0LAogICAgaW50ZXJ2aWV3QWN0aXZlLAogICAgaW50ZXJ2aWV3U3RhdGUsCiAgICBpbnRlcnZpZXdNZXNzYWdlcywKICAgIGludGVydmlld1Njb3JlLAogICAgaW50ZXJ2aWV3Q29tcGxldGlvblJhdGUsCiAgICBrbm93bGVkZ2VTdGF0cywKICAgIGNvc3RTdGF0cywKICAgIGludGVydmlld0hpc3RvcnksCiAgICBzZXRDb25uZWN0ZWQsCiAgICBzZXRCYWNrZW5kUmVhZHksCiAgICBzZXRDb25maWcsCiAgICBzZXRJbnRlcnZpZXdNZXNzYWdlcywKICAgIGFkZEludGVydmlld01lc3NhZ2UsCiAgICByZXNldEludGVydmlldywKICAgIG1pbmltaXplV2luZG93LAogICAgbWF4aW1pemVXaW5kb3csCiAgICBjbG9zZVdpbmRvdywKICAgIHNob3dFeGl0Q29uZmlybSwKICAgIHF1aXRBcHAsCiAgICBleGl0SW50ZXJ2aWV3LAogICAgZXhpdENvbmZpcm1WaXNpYmxlLAogICAgc3RhcnRXaW5kb3dEcmFnLAogICAgbGFzdEFyY2hpdmVkUGF0aCwKICAgIGxhc3RBcmNoaXZlZERpciwKICAgIHNldEFyY2hpdmVkUGF0aCwKICB9Cn0pCg==
+import { ref, reactive } from 'vue'
+import { defineStore } from 'pinia'
+
+export const useAppStore = defineStore('app', () => {
+  // 后端连接状态
+  const connected = ref(false)
+  const backendReady = ref(false)
+
+  // 全局状态
+  const config = reactive<Record<string, any>>({})
+  const version = ref('')
+
+  // RAG 查询状态
+  const ragLoading = ref(false)
+  const ragError = ref('')
+  const ragResult = reactive({
+    answer: '',
+    sources: [] as any[],
+    cost: { prompt_tokens: 0, completion_tokens: 0, total_tokens: 0, yuan: 0 },
+  })
+
+  // 面试状态
+  const interviewActive = ref(false)
+  const interviewState = ref('IDLE')
+  const interviewMessages = reactive<any[]>([])
+  const interviewScore = ref(0)
+  const interviewCompletionRate = ref(0)
+  // 最近一次归档产物的绝对路径（用于弹"已保存到..."通知）
+  const lastArchivedPath = ref('')
+  const lastArchivedDir = ref('')
+  function setArchivedPath(path: string, dir: string) {
+    lastArchivedPath.value = path
+    lastArchivedDir.value = dir
+  }
+
+  // 知识库统计
+  const knowledgeStats = reactive({
+    total: 0,
+    categories: {} as Record<string, number>,
+    last_updated: '',
+  })
+
+  // 成本统计
+  const costStats = reactive({
+    today: {} as any,
+    week: {} as any,
+    all: {} as any,
+    daily: [] as any[],
+  })
+
+  // 面试历史
+  const interviewHistory = ref<any[]>([])
+
+  // 全局退出确认弹窗
+  const exitConfirmVisible = ref(false)
+
+  // 方法
+  function setConnected(value: boolean) {
+    connected.value = value
+  }
+
+  function setBackendReady(value: boolean) {
+    backendReady.value = value
+  }
+
+  function setConfig(data: any) {
+    Object.assign(config, data)
+  }
+
+  function setInterviewMessages(messages: any[]) {
+    interviewMessages.length = 0
+    interviewMessages.push(...messages)
+  }
+
+  function addInterviewMessage(msg: any) {
+    interviewMessages.push(msg)
+  }
+
+  function resetInterview() {
+    interviewActive.value = false
+    interviewState.value = 'IDLE'
+    interviewMessages.length = 0
+    interviewScore.value = 0
+    interviewCompletionRate.value = 0
+    // 注意：lastArchivedPath 是历史归档记录 —— 由下次 archive_done 覆盖即可，这里保留
+  }
+
+  // ── 窗口控制 ──────────────────────────────────────────────────
+
+  function minimizeWindow() {
+    const win = window as any
+    if (win.qt && win.backendObj) {
+      win.backendObj.window_minimize()
+    }
+  }
+
+  function maximizeWindow() {
+    const win = window as any
+    if (win.qt && win.backendObj) {
+      win.backendObj.window_maximize()
+    }
+  }
+
+  function closeWindow() {
+    const win = window as any
+    if (win.qt && win.backendObj) {
+      win.backendObj.window_close()
+    }
+  }
+
+  /** 打开全局退出确认弹窗（任何页面点 X 都走这里） */
+  function showExitConfirm() {
+    exitConfirmVisible.value = true
+  }
+
+  /** 直接退出应用，不再弹窗（用于全局弹窗中已确认后的兜底） */
+  function quitApp() {
+    const win = window as any
+    if (win.qt && win.backendObj) {
+      win.backendObj.window_close()
+    } else {
+      window.close()
+    }
+  }
+
+  /** 退出面试回到主页，不退出整个软件 */
+  function exitInterview() {
+    exitConfirmVisible.value = false
+    resetInterview()
+  }
+
+  function startWindowDrag() {
+    const win = window as any
+    if (win.qt && win.backendObj) {
+      win.backendObj.window_start_drag()
+    }
+  }
+
+  return {
+    connected,
+    backendReady,
+    config,
+    version,
+    ragLoading,
+    ragError,
+    ragResult,
+    interviewActive,
+    interviewState,
+    interviewMessages,
+    interviewScore,
+    interviewCompletionRate,
+    knowledgeStats,
+    costStats,
+    interviewHistory,
+    setConnected,
+    setBackendReady,
+    setConfig,
+    setInterviewMessages,
+    addInterviewMessage,
+    resetInterview,
+    minimizeWindow,
+    maximizeWindow,
+    closeWindow,
+    showExitConfirm,
+    quitApp,
+    exitInterview,
+    exitConfirmVisible,
+    startWindowDrag,
+    lastArchivedPath,
+    lastArchivedDir,
+    setArchivedPath,
+  }
+})

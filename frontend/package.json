@@ -1,1 +1,30 @@
-ewogICJuYW1lIjogImludGVydmlldy1hc3Npc3RhbnQtZnJvbnRlbmQiLAogICJwcml2YXRlIjogdHJ1ZSwKICAidmVyc2lvbiI6ICIxLjAuMCIsCiAgInR5cGUiOiAibW9kdWxlIiwKICAic2NyaXB0cyI6IHsKICAgICJkZXYiOiAidml0ZSIsCiAgICAiYnVpbGQiOiAidnVlLXRzYyAmJiB2aXRlIGJ1aWxkIiwKICAgICJwcmV2aWV3IjogInZpdGUgcHJldmlldyIKICB9LAogICJkZXBlbmRlbmNpZXMiOiB7CiAgICAidnVlIjogIl4zLjQuMCIsCiAgICAidnVlLXJvdXRlciI6ICJeNC4zLjAiLAogICAgInBpbmlhIjogIl4yLjEuMCIsCiAgICAiZWxlbWVudC1wbHVzIjogIl4yLjcuMCIsCiAgICAiQGVsZW1lbnQtcGx1cy9pY29ucy12dWUiOiAiXjIuMy4wIiwKICAgICJheGlvcyI6ICJeMS43LjAiLAogICAgImVjaGFydHMiOiAiXjUuNS4wIiwKICAgICJtYXJrZWQiOiAiXjEyLjAuMCIKICB9LAogICJkZXZEZXBlbmRlbmNpZXMiOiB7CiAgICAiQHZpdGVqcy9wbHVnaW4tdnVlIjogIl41LjAuMCIsCiAgICAidHlwZXNjcmlwdCI6ICJeNS40LjAiLAogICAgInZpdGUiOiAiXjUuNC4wIiwKICAgICJ2dWUtdHNjIjogIl4yLjAuMCIsCiAgICAiQHR5cGVzL25vZGUiOiAiXjIwLjAuMCIsCiAgICAidW5wbHVnaW4tYXV0by1pbXBvcnQiOiAiXjAuMTcuMCIsCiAgICAidW5wbHVnaW4tdnVlLWNvbXBvbmVudHMiOiAiXjAuMjYuMCIKICB9Cn0K
+{
+  "name": "interview-assistant-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.4.0",
+    "vue-router": "^4.3.0",
+    "pinia": "^2.1.0",
+    "element-plus": "^2.7.0",
+    "@element-plus/icons-vue": "^2.3.0",
+    "axios": "^1.7.0",
+    "echarts": "^5.5.0",
+    "marked": "^12.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "typescript": "^5.4.0",
+    "vite": "^5.4.0",
+    "vue-tsc": "^2.0.0",
+    "@types/node": "^20.0.0",
+    "unplugin-auto-import": "^0.17.0",
+    "unplugin-vue-components": "^0.26.0"
+  }
+}

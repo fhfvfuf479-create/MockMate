@@ -1,1 +1,340 @@
-PHRlbXBsYXRlPgogIDxkaXYgY2xhc3M9ImNoYXQtdmlldyI+CiAgICA8ZGl2IGNsYXNzPSJjaGF0LWhlYWRlciBjYXJkLXdyYXBwZXIiPgogICAgICA8aDI+CiAgICAgICAgPGVsLWljb24+PENoYXREb3RSb3VuZCAvPjwvZWwtaWNvbj4KICAgICAgICBSQUcg55+l6K+G5bqT6Zeu562UCiAgICAgIDwvaDI+CiAgICAgIDxzcGFuIGNsYXNzPSJjaGF0LXN1YnRpdGxlIj7ln7rkuo7popjlupMr55+l6K+G5bqT5Y+M5rqQ5qOA57Si77yMQUkg5aKe5by65Zue562UPC9zcGFuPgogICAgPC9kaXY+CgogICAgPGRpdiBjbGFzcz0iY2hhdC1ib2R5Ij4KICAgICAgPCEtLSDlr7nor53mtojmga8gLS0+CiAgICAgIDxkaXYgY2xhc3M9ImNoYXQtbWVzc2FnZXMiIHJlZj0ibWVzc2FnZXNDb250YWluZXIiPgogICAgICAgIDxkaXYgdi1pZj0ibWVzc2FnZXMubGVuZ3RoID09PSAwIiBjbGFzcz0iZW1wdHktc3RhdGUiPgogICAgICAgICAgPGVsLWljb24gOnNpemU9IjQ4Ij48Q2hhdERvdFJvdW5kIC8+PC9lbC1pY29uPgogICAgICAgICAgPHA+6L6T5YWl5L2g55qE6Zeu6aKY77yMQUkg5bCG5LuO55+l6K+G5bqT5Lit5qOA57Si55u45YWz5L+h5oGv5bm257uZ5Ye65aKe5by65Zue562UPC9wPgogICAgICAgICAgPGRpdiBjbGFzcz0icXVpY2stcXVlc3Rpb25zIj4KICAgICAgICAgICAgPGVsLXRhZwogICAgICAgICAgICAgIHYtZm9yPSJxIGluIHF1aWNrUXVlc3Rpb25zIgogICAgICAgICAgICAgIDprZXk9InEiCiAgICAgICAgICAgICAgY2xhc3M9InF1aWNrLXRhZyIKICAgICAgICAgICAgICBAY2xpY2s9InNlbmRNZXNzYWdlKHEpIgogICAgICAgICAgICA+e3sgcSB9fTwvZWwtdGFnPgogICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9kaXY+CgogICAgICAgIDxkaXYKICAgICAgICAgIHYtZm9yPSIobXNnLCBpZHgpIGluIG1lc3NhZ2VzIgogICAgICAgICAgOmtleT0iaWR4IgogICAgICAgICAgY2xhc3M9Im1lc3NhZ2Utd3JhcHBlciIKICAgICAgICA+CiAgICAgICAgICA8ZGl2CiAgICAgICAgICAgIGNsYXNzPSJtZXNzYWdlLWJ1YmJsZSIKICAgICAgICAgICAgOmNsYXNzPSJtc2cucm9sZSA9PT0gJ3VzZXInID8gJ21lc3NhZ2UtdXNlcicgOiAnbWVzc2FnZS1haSciCiAgICAgICAgICA+CiAgICAgICAgICAgIDxkaXYgY2xhc3M9Im1lc3NhZ2UtY29udGVudCIgdi1odG1sPSJyZW5kZXJNYXJrZG93bihtc2cuY29udGVudCkiPjwvZGl2PgogICAgICAgICAgICA8ZGl2IGNsYXNzPSJtZXNzYWdlLXRpbWUiPnt7IGZvcm1hdFRpbWUobXNnLnRpbWUpIH19PC9kaXY+CiAgICAgICAgICA8L2Rpdj4KCiAgICAgICAgICA8IS0tIOW8leeUqOadpea6kCAtLT4KICAgICAgICAgIDxkaXYgdi1pZj0ibXNnLnNvdXJjZXMgJiYgbXNnLnNvdXJjZXMubGVuZ3RoID4gMCIgY2xhc3M9InNvdXJjZXMtcGFuZWwiPgogICAgICAgICAgICA8ZGl2IGNsYXNzPSJzb3VyY2VzLXRpdGxlIj7wn5OaIOW8leeUqOadpea6kDwvZGl2PgogICAgICAgICAgICA8ZGl2IHYtZm9yPSJzcmMgaW4gbXNnLnNvdXJjZXMiIDprZXk9InNyYy5kb2NfaWQiIGNsYXNzPSJzb3VyY2UtaXRlbSI+CiAgICAgICAgICAgICAgPGRpdiBjbGFzcz0ic291cmNlLWlkIj57eyBzcmMuZG9jX2lkIH19PC9kaXY+CiAgICAgICAgICAgICAgPGRpdiBjbGFzcz0ic291cmNlLXNjb3JlIj7nm7jkvLzluqY6IHt7IChzcmMuc2NvcmUgKiAxMDApLnRvRml4ZWQoMCkgfX0lPC9kaXY+CiAgICAgICAgICAgICAgPGRpdiBjbGFzcz0ic291cmNlLXByZXZpZXciPnt7IHNyYy5wcmV2aWV3IH19PC9kaXY+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9kaXY+CgogICAgICAgIDwhLS0g5Yqg6L295LitIC0tPgogICAgICAgIDxkaXYgdi1pZj0ic3RvcmUucmFnTG9hZGluZyIgY2xhc3M9Im1lc3NhZ2Utd3JhcHBlciI+CiAgICAgICAgICA8ZGl2IGNsYXNzPSJtZXNzYWdlLWJ1YmJsZSBtZXNzYWdlLWFpIj4KICAgICAgICAgICAgPGVsLWljb24gY2xhc3M9ImlzLWxvYWRpbmciPjxMb2FkaW5nIC8+PC9lbC1pY29uPgogICAgICAgICAgICDmraPlnKjmo4DntKLnn6Xor4blupMuLi4KICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvZGl2PgogICAgICA8L2Rpdj4KCiAgICAgIDwhLS0g6L6T5YWl5Yy6IC0tPgogICAgICA8ZGl2IGNsYXNzPSJjaGF0LWlucHV0LWFyZWEiPgogICAgICAgIDxlbC1pbnB1dAogICAgICAgICAgdi1tb2RlbD0iaW5wdXRUZXh0IgogICAgICAgICAgdHlwZT0idGV4dGFyZWEiCiAgICAgICAgICA6cm93cz0iMyIKICAgICAgICAgIHBsYWNlaG9sZGVyPSLovpPlhaXkvaDnmoTpl67popjvvIzlpoLvvJpQeXRob27kuK3oo4XppbDlmajnmoTljp/nkIbmmK/ku4DkuYjvvJ8iCiAgICAgICAgICBAa2V5ZG93bi5lbnRlcj0iaGFuZGxlRW50ZXJLZXkiCiAgICAgICAgICByZXNpemU9Im5vbmUiCiAgICAgICAgLz4KICAgICAgICA8ZGl2IGNsYXNzPSJpbnB1dC1hY3Rpb25zIj4KICAgICAgICAgIDxkaXYgY2xhc3M9ImlucHV0LWhpbnQiPgogICAgICAgICAgICA8ZWwtaWNvbj48SW5mb0ZpbGxlZCAvPjwvZWwtaWNvbj4KICAgICAgICAgICAgUkFHIOajgOe0ouaooeW8jzoge3sgc3RvcmUuY29uZmlnLnJhZ19tb2RlID09PSAndGZpZGYnID8gJ1RGLUlERu+8iOm7mOiupO+8iScgOiAnRW1iZWRkaW5nIEFQSScgfX0KICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPGVsLWJ1dHRvbgogICAgICAgICAgICB0eXBlPSJwcmltYXJ5IgogICAgICAgICAgICA6bG9hZGluZz0ic3RvcmUucmFnTG9hZGluZyIKICAgICAgICAgICAgOmRpc2FibGVkPSIhaW5wdXRUZXh0LnRyaW0oKSIKICAgICAgICAgICAgQGNsaWNrPSJzZW5kTWVzc2FnZShpbnB1dFRleHQpIgogICAgICAgICAgPgogICAgICAgICAgICDlj5HpgIEgPGVsLWljb24+PFByb21vdGlvbiAvPjwvZWwtaWNvbj4KICAgICAgICAgIDwvZWwtYnV0dG9uPgogICAgICAgIDwvZGl2PgogICAgICA8L2Rpdj4KICAgIDwvZGl2PgogIDwvZGl2Pgo8L3RlbXBsYXRlPgoKPHNjcmlwdCBzZXR1cCBsYW5nPSJ0cyI+CmltcG9ydCB7IHJlZiwgbmV4dFRpY2ssIG9uTW91bnRlZCB9IGZyb20gJ3Z1ZScKaW1wb3J0IHsgQ2hhdERvdFJvdW5kLCBMb2FkaW5nLCBQcm9tb3Rpb24sIEluZm9GaWxsZWQgfSBmcm9tICdAZWxlbWVudC1wbHVzL2ljb25zLXZ1ZScKaW1wb3J0IHsgdXNlQXBwU3RvcmUgfSBmcm9tICdAL3N0b3JlcycKaW1wb3J0IHsgcmFnUXVlcnkgfSBmcm9tICdAL3V0aWxzL2JyaWRnZScKCmNvbnN0IHN0b3JlID0gdXNlQXBwU3RvcmUoKQpjb25zdCBpbnB1dFRleHQgPSByZWYoJycpCmNvbnN0IG1lc3NhZ2VzQ29udGFpbmVyID0gcmVmPEhUTUxFbGVtZW50PigpCgppbnRlcmZhY2UgTWVzc2FnZSB7CiAgcm9sZTogJ3VzZXInIHwgJ2FpJwogIGNvbnRlbnQ6IHN0cmluZwogIHRpbWU6IHN0cmluZwogIHNvdXJjZXM/OiBhbnlbXQp9Cgpjb25zdCBtZXNzYWdlcyA9IHJlZjxNZXNzYWdlW10+KFtdKQoKY29uc3QgcXVpY2tRdWVzdGlvbnMgPSBbCiAgJ1JBRyDmo4DntKLlop7lvLrnlJ/miJDnmoTljp/nkIbmmK/ku4DkuYjvvJ8nLAogICdQeXRob24g6KOF6aWw5Zmo55qE5a6e546w5Y6f55CGJywKICAn6L+b56iL5ZKM57q/56iL55qE5Yy65YirJywKICAn5LuA5LmI5pivIFRGLUlERu+8nycsCl0KCmZ1bmN0aW9uIGhhbmRsZUVudGVyS2V5KGU6IEtleWJvYXJkRXZlbnQpIHsKICBpZiAoZS5rZXkgPT09ICdFbnRlcicgJiYgIWUuc2hpZnRLZXkpIHsKICAgIGUucHJldmVudERlZmF1bHQoKQogICAgc2VuZE1lc3NhZ2UoaW5wdXRUZXh0LnZhbHVlKQogIH0KICAvLyBTaGlmdCtFbnRlciDihpIg6K6p6buY6K6k6KGM5Li677yI5o2i6KGM77yJ6YCa6L+HCn0KCmZ1bmN0aW9uIHNlbmRNZXNzYWdlKHRleHQ6IHN0cmluZykgewogIGlmICghdGV4dC50cmltKCkgfHwgc3RvcmUucmFnTG9hZGluZykgcmV0dXJuCgogIGNvbnN0IHF1ZXJ5ID0gdGV4dC50cmltKCkKICBpbnB1dFRleHQudmFsdWUgPSAnJwoKICAvLyDmt7vliqDnlKjmiLfmtojmga8KICBtZXNzYWdlcy52YWx1ZS5wdXNoKHsKICAgIHJvbGU6ICd1c2VyJywKICAgIGNvbnRlbnQ6IHF1ZXJ5LAogICAgdGltZTogbmV3IERhdGUoKS50b0lTT1N0cmluZygpLAogIH0pCgogIC8vIOiwg+eUqCBSQUcKICByYWdRdWVyeShxdWVyeSkKCiAgLy8g55uR5ZCs57uT5p6c77yI566A5Y2V6L2u6K+i5pa55byP77yJCiAgY29uc3QgY2hlY2tJbnRlcnZhbCA9IHNldEludGVydmFsKCgpID0+IHsKICAgIGlmICghc3RvcmUucmFnTG9hZGluZykgewogICAgICBjbGVhckludGVydmFsKGNoZWNrSW50ZXJ2YWwpCiAgICAgIGNvbnN0IHNvdXJjZXMgPSBbLi4uc3RvcmUucmFnUmVzdWx0LnNvdXJjZXNdCiAgICAgIG1lc3NhZ2VzLnZhbHVlLnB1c2goewogICAgICAgIHJvbGU6ICdhaScsCiAgICAgICAgY29udGVudDogc3RvcmUucmFnUmVzdWx0LmFuc3dlciB8fCAn5oqx5q2J77yM5p+l6K+i5aSx6LSlJywKICAgICAgICB0aW1lOiBuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCksCiAgICAgICAgc291cmNlcywKICAgICAgfSkKICAgICAgc2Nyb2xsVG9Cb3R0b20oKQogICAgfQogIH0sIDIwMCkKCiAgc2Nyb2xsVG9Cb3R0b20oKQp9CgpmdW5jdGlvbiBzY3JvbGxUb0JvdHRvbSgpIHsKICBuZXh0VGljaygoKSA9PiB7CiAgICBpZiAobWVzc2FnZXNDb250YWluZXIudmFsdWUpIHsKICAgICAgbWVzc2FnZXNDb250YWluZXIudmFsdWUuc2Nyb2xsVG9wID0gbWVzc2FnZXNDb250YWluZXIudmFsdWUuc2Nyb2xsSGVpZ2h0CiAgICB9CiAgfSkKfQoKZnVuY3Rpb24gZm9ybWF0VGltZSh0aW1lOiBzdHJpbmcpIHsKICB0cnkgewogICAgcmV0dXJuIG5ldyBEYXRlKHRpbWUpLnRvTG9jYWxlVGltZVN0cmluZygnemgtQ04nLCB7CiAgICAgIGhvdXI6ICcyLWRpZ2l0JywKICAgICAgbWludXRlOiAnMi1kaWdpdCcsCiAgICB9KQogIH0gY2F0Y2ggewogICAgcmV0dXJuICcnCiAgfQp9CgpmdW5jdGlvbiByZW5kZXJNYXJrZG93bih0ZXh0OiBzdHJpbmcpIHsKICAvLyDnroDljZXnmoQgTWFya2Rvd24g5riy5p+T77yI57KX5L2T44CB5Luj56CB44CB5o2i6KGM77yJCiAgcmV0dXJuIHRleHQKICAgIC5yZXBsYWNlKC9cKlwqKC4qPylcKlwqL2csICc8c3Ryb25nPiQxPC9zdHJvbmc+JykKICAgIC5yZXBsYWNlKC9gKFteYF0rKWAvZywgJzxjb2RlIHN0eWxlPSJiYWNrZ3JvdW5kOiNmMGYwZjA7cGFkZGluZzoycHggNnB4O2JvcmRlci1yYWRpdXM6NHB4OyI+JDE8L2NvZGU+JykKICAgIC5yZXBsYWNlKC9cbi9nLCAnPGJyPicpCn0KPC9zY3JpcHQ+Cgo8c3R5bGUgc2NvcGVkPgouY2hhdC12aWV3IHsKICBkaXNwbGF5OiBmbGV4OwogIGZsZXgtZGlyZWN0aW9uOiBjb2x1bW47CiAgaGVpZ2h0OiAxMDAlOwogIGFsaWduLWl0ZW1zOiBjZW50ZXI7Cn0KCi5jaGF0LWhlYWRlciB7CiAgd2lkdGg6IGNhbGMoMTAwJSAtIDMycHgpOwogIG1heC13aWR0aDogNzIwcHg7CiAgbWFyZ2luOiAxNnB4IGF1dG8gMCBhdXRvOwogIGRpc3BsYXk6IGZsZXg7CiAgYWxpZ24taXRlbXM6IGNlbnRlcjsKICBnYXA6IDEycHg7Cn0KCi5jaGF0LWhlYWRlciBoMiB7CiAgZm9udC1zaXplOiAxOHB4OwogIGRpc3BsYXk6IGZsZXg7CiAgYWxpZ24taXRlbXM6IGNlbnRlcjsKICBnYXA6IDhweDsKfQoKLmNoYXQtc3VidGl0bGUgewogIGZvbnQtc2l6ZTogMTNweDsKICBjb2xvcjogdmFyKC0tdGV4dC1zZWNvbmRhcnkpOwp9CgouY2hhdC1ib2R5IHsKICBmbGV4OiAxOwogIGRpc3BsYXk6IGZsZXg7CiAgZmxleC1kaXJlY3Rpb246IGNvbHVtbjsKICB3aWR0aDogY2FsYygxMDAlIC0gMzJweCk7CiAgbWF4LXdpZHRoOiA3MjBweDsKICBtYXJnaW46IDE2cHggYXV0bzsKICBvdmVyZmxvdzogaGlkZGVuOwp9CgouY2hhdC1tZXNzYWdlcyB7CiAgZmxleDogMTsKICBvdmVyZmxvdy15OiBhdXRvOwogIHBhZGRpbmctcmlnaHQ6IDhweDsKICBwYWRkaW5nLWJvdHRvbTogMTZweDsKfQoKLmVtcHR5LXN0YXRlIHsKICBkaXNwbGF5OiBmbGV4OwogIGZsZXgtZGlyZWN0aW9uOiBjb2x1bW47CiAgYWxpZ24taXRlbXM6IGNlbnRlcjsKICBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjsKICBoZWlnaHQ6IDEwMCU7CiAgY29sb3I6IHZhcigtLXRleHQtc2Vjb25kYXJ5KTsKICBnYXA6IDE2cHg7Cn0KCi5lbXB0eS1zdGF0ZSBwIHsKICBmb250LXNpemU6IDE0cHg7CiAgbWF4LXdpZHRoOiA0MDBweDsKICB0ZXh0LWFsaWduOiBjZW50ZXI7Cn0KCi5xdWljay1xdWVzdGlvbnMgewogIGRpc3BsYXk6IGZsZXg7CiAgZmxleC13cmFwOiB3cmFwOwogIGdhcDogOHB4OwogIGp1c3RpZnktY29udGVudDogY2VudGVyOwp9CgoucXVpY2stdGFnIHsKICBjdXJzb3I6IHBvaW50ZXI7CiAgdHJhbnNpdGlvbjogYWxsIDAuMnM7Cn0KCi5xdWljay10YWc6aG92ZXIgewogIHRyYW5zZm9ybTogdHJhbnNsYXRlWSgtMXB4KTsKICBib3gtc2hhZG93OiAwIDJweCA4cHggcmdiYSg2NCwgMTU4LCAyNTUsIDAuMyk7Cn0KCi5tZXNzYWdlLXdyYXBwZXIgewogIG1hcmdpbi1ib3R0b206IDE2cHg7Cn0KCi5tZXNzYWdlLXRpbWUgewogIGZvbnQtc2l6ZTogMTFweDsKICBjb2xvcjogdmFyKC0tdGV4dC1zZWNvbmRhcnkpOwogIG1hcmdpbi10b3A6IDRweDsKICB0ZXh0LWFsaWduOiByaWdodDsKfQoKLm1lc3NhZ2UtY29udGVudCB7CiAgd2hpdGUtc3BhY2U6IHByZS13cmFwOwp9Cgouc291cmNlcy1wYW5lbCB7CiAgbWFyZ2luLXRvcDogOHB4OwogIHBhZGRpbmc6IDEycHg7CiAgYmFja2dyb3VuZDogdmFyKC0tY2FyZC1iZyk7CiAgYm9yZGVyOiAxcHggc29saWQgdmFyKC0tYm9yZGVyLWNvbG9yKTsKICBib3JkZXItcmFkaXVzOiA4cHg7CiAgZm9udC1zaXplOiAxM3B4Owp9Cgouc291cmNlcy10aXRsZSB7CiAgZm9udC13ZWlnaHQ6IDYwMDsKICBtYXJnaW4tYm90dG9tOiA4cHg7CiAgY29sb3I6IHZhcigtLXRleHQtcHJpbWFyeSk7Cn0KCi5zb3VyY2UtaXRlbSB7CiAgcGFkZGluZzogNnB4IDA7CiAgYm9yZGVyLWJvdHRvbTogMXB4IHNvbGlkIHZhcigtLWJvcmRlci1jb2xvcik7Cn0KCi5zb3VyY2UtaXRlbTpsYXN0LWNoaWxkIHsKICBib3JkZXItYm90dG9tOiBub25lOwp9Cgouc291cmNlLWlkIHsKICBjb2xvcjogdmFyKC0tcHJpbWFyeS1jb2xvcik7CiAgZm9udC1zaXplOiAxMnB4Owp9Cgouc291cmNlLXNjb3JlIHsKICBjb2xvcjogdmFyKC0tdGV4dC1zZWNvbmRhcnkpOwogIGZvbnQtc2l6ZTogMTFweDsKfQoKLnNvdXJjZS1wcmV2aWV3IHsKICBjb2xvcjogdmFyKC0tdGV4dC1yZWd1bGFyKTsKICBmb250LXNpemU6IDEycHg7CiAgbWFyZ2luLXRvcDogMnB4Owp9CgouY2hhdC1pbnB1dC1hcmVhIHsKICBiYWNrZ3JvdW5kOiB2YXIoLS1jYXJkLWJnKTsKICBib3JkZXItcmFkaXVzOiAxMnB4OwogIHBhZGRpbmc6IDEycHg7CiAgYm94LXNoYWRvdzogMCAtMnB4IDEycHggcmdiYSgwLCAwLCAwLCAwLjA0KTsKfQoKLmlucHV0LWFjdGlvbnMgewogIGRpc3BsYXk6IGZsZXg7CiAganVzdGlmeS1jb250ZW50OiBzcGFjZS1iZXR3ZWVuOwogIGFsaWduLWl0ZW1zOiBjZW50ZXI7CiAgbWFyZ2luLXRvcDogOHB4Owp9CgouaW5wdXQtaGludCB7CiAgZm9udC1zaXplOiAxMnB4OwogIGNvbG9yOiB2YXIoLS10ZXh0LXNlY29uZGFyeSk7CiAgZGlzcGxheTogZmxleDsKICBhbGlnbi1pdGVtczogY2VudGVyOwogIGdhcDogNHB4Owp9Cjwvc3R5bGU+Cg==
+<template>
+  <div class="chat-view">
+    <div class="chat-header card-wrapper">
+      <h2>
+        <el-icon><ChatDotRound /></el-icon>
+        RAG 知识库问答
+      </h2>
+      <span class="chat-subtitle">基于题库+知识库双源检索，AI 增强回答</span>
+    </div>
+
+    <div class="chat-body">
+      <!-- 对话消息 -->
+      <div class="chat-messages" ref="messagesContainer">
+        <div v-if="messages.length === 0" class="empty-state">
+          <el-icon :size="48"><ChatDotRound /></el-icon>
+          <p>输入你的问题，AI 将从知识库中检索相关信息并给出增强回答</p>
+          <div class="quick-questions">
+            <el-tag
+              v-for="q in quickQuestions"
+              :key="q"
+              class="quick-tag"
+              @click="sendMessage(q)"
+            >{{ q }}</el-tag>
+          </div>
+        </div>
+
+        <div
+          v-for="(msg, idx) in messages"
+          :key="idx"
+          class="message-wrapper"
+        >
+          <div
+            class="message-bubble"
+            :class="msg.role === 'user' ? 'message-user' : 'message-ai'"
+          >
+            <div class="message-content" v-html="renderMarkdown(msg.content)"></div>
+            <div class="message-time">{{ formatTime(msg.time) }}</div>
+          </div>
+
+          <!-- 引用来源 -->
+          <div v-if="msg.sources && msg.sources.length > 0" class="sources-panel">
+            <div class="sources-title">📚 引用来源</div>
+            <div v-for="src in msg.sources" :key="src.doc_id" class="source-item">
+              <div class="source-id">{{ src.doc_id }}</div>
+              <div class="source-score">相似度: {{ (src.score * 100).toFixed(0) }}%</div>
+              <div class="source-preview">{{ src.preview }}</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 加载中 -->
+        <div v-if="store.ragLoading" class="message-wrapper">
+          <div class="message-bubble message-ai">
+            <el-icon class="is-loading"><Loading /></el-icon>
+            正在检索知识库...
+          </div>
+        </div>
+      </div>
+
+      <!-- 输入区 -->
+      <div class="chat-input-area">
+        <el-input
+          v-model="inputText"
+          type="textarea"
+          :rows="3"
+          placeholder="输入你的问题，如：Python中装饰器的原理是什么？"
+          @keydown.enter="handleEnterKey"
+          resize="none"
+        />
+        <div class="input-actions">
+          <div class="input-hint">
+            <el-icon><InfoFilled /></el-icon>
+            RAG 检索模式: {{ store.config.rag_mode === 'tfidf' ? 'TF-IDF（默认）' : 'Embedding API' }}
+          </div>
+          <el-button
+            type="primary"
+            :loading="store.ragLoading"
+            :disabled="!inputText.trim()"
+            @click="sendMessage(inputText)"
+          >
+            发送 <el-icon><Promotion /></el-icon>
+          </el-button>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<script setup lang="ts">
+import { ref, nextTick, onMounted } from 'vue'
+import { ChatDotRound, Loading, Promotion, InfoFilled } from '@element-plus/icons-vue'
+import { useAppStore } from '@/stores'
+import { ragQuery } from '@/utils/bridge'
+
+const store = useAppStore()
+const inputText = ref('')
+const messagesContainer = ref<HTMLElement>()
+
+interface Message {
+  role: 'user' | 'ai'
+  content: string
+  time: string
+  sources?: any[]
+}
+
+const messages = ref<Message[]>([])
+
+const quickQuestions = [
+  'RAG 检索增强生成的原理是什么？',
+  'Python 装饰器的实现原理',
+  '进程和线程的区别',
+  '什么是 TF-IDF？',
+]
+
+function handleEnterKey(e: KeyboardEvent) {
+  if (e.key === 'Enter' && !e.shiftKey) {
+    e.preventDefault()
+    sendMessage(inputText.value)
+  }
+  // Shift+Enter → 让默认行为（换行）通过
+}
+
+function sendMessage(text: string) {
+  if (!text.trim() || store.ragLoading) return
+
+  const query = text.trim()
+  inputText.value = ''
+
+  // 添加用户消息
+  messages.value.push({
+    role: 'user',
+    content: query,
+    time: new Date().toISOString(),
+  })
+
+  // 调用 RAG
+  ragQuery(query)
+
+  // 监听结果（简单轮询方式）
+  const checkInterval = setInterval(() => {
+    if (!store.ragLoading) {
+      clearInterval(checkInterval)
+      const sources = [...store.ragResult.sources]
+      messages.value.push({
+        role: 'ai',
+        content: store.ragResult.answer || '抱歉，查询失败',
+        time: new Date().toISOString(),
+        sources,
+      })
+      scrollToBottom()
+    }
+  }, 200)
+
+  scrollToBottom()
+}
+
+function scrollToBottom() {
+  nextTick(() => {
+    if (messagesContainer.value) {
+      messagesContainer.value.scrollTop = messagesContainer.value.scrollHeight
+    }
+  })
+}
+
+function formatTime(time: string) {
+  try {
+    return new Date(time).toLocaleTimeString('zh-CN', {
+      hour: '2-digit',
+      minute: '2-digit',
+    })
+  } catch {
+    return ''
+  }
+}
+
+function renderMarkdown(text: string) {
+  // 简单的 Markdown 渲染（粗体、代码、换行）
+  return text
+    .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+    .replace(/`([^`]+)`/g, '<code style="background:#f0f0f0;padding:2px 6px;border-radius:4px;">$1</code>')
+    .replace(/\n/g, '<br>')
+}
+</script>
+
+<style scoped>
+.chat-view {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  align-items: center;
+}
+
+.chat-header {
+  width: calc(100% - 32px);
+  max-width: 720px;
+  margin: 16px auto 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.chat-header h2 {
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.chat-subtitle {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.chat-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  width: calc(100% - 32px);
+  max-width: 720px;
+  margin: 16px auto;
+  overflow: hidden;
+}
+
+.chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 8px;
+  padding-bottom: 16px;
+}
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: var(--text-secondary);
+  gap: 16px;
+}
+
+.empty-state p {
+  font-size: 14px;
+  max-width: 400px;
+  text-align: center;
+}
+
+.quick-questions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+.quick-tag {
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.quick-tag:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(64, 158, 255, 0.3);
+}
+
+.message-wrapper {
+  margin-bottom: 16px;
+}
+
+.message-time {
+  font-size: 11px;
+  color: var(--text-secondary);
+  margin-top: 4px;
+  text-align: right;
+}
+
+.message-content {
+  white-space: pre-wrap;
+}
+
+.sources-panel {
+  margin-top: 8px;
+  padding: 12px;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.sources-title {
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--text-primary);
+}
+
+.source-item {
+  padding: 6px 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.source-item:last-child {
+  border-bottom: none;
+}
+
+.source-id {
+  color: var(--primary-color);
+  font-size: 12px;
+}
+
+.source-score {
+  color: var(--text-secondary);
+  font-size: 11px;
+}
+
+.source-preview {
+  color: var(--text-regular);
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+.chat-input-area {
+  background: var(--card-bg);
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 -2px 12px rgba(0, 0, 0, 0.04);
+}
+
+.input-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.input-hint {
+  font-size: 12px;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+</style>

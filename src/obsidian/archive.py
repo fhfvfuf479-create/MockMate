@@ -1,1 +1,517 @@
-IiIi6Z2i6K+V6K6w5b2V5b2S5qGj5qih5Z2XCgrpnaLor5Xnu5PmnZ/lkI7oh6rliqjnlJ/miJAgTWFya2Rvd24g6K6w5b2V5paH5Lu277yM5L+d5a2Y5YiwIEludGVydmlld3Mg55uu5b2V44CCCiIiIgoKaW1wb3J0IG9zCmltcG9ydCByZQppbXBvcnQgemlwZmlsZQpmcm9tIGRhdGV0aW1lIGltcG9ydCBkYXRldGltZQpmcm9tIGh0bWwgaW1wb3J0IGVzY2FwZQpmcm9tIHR5cGluZyBpbXBvcnQgRGljdCwgTGlzdCwgT3B0aW9uYWwKCgpjbGFzcyBJbnRlcnZpZXdBcmNoaXZlcjoKICAgICIiIumdouivleiusOW9leW9kuaho+WZqCIiIgoKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBpbnRlcnZpZXdzX3BhdGg6IHN0cikgLT4gTm9uZToKICAgICAgICBzZWxmLl9pbnRlcnZpZXdzX3BhdGggPSBpbnRlcnZpZXdzX3BhdGgKCiAgICBkZWYgZ2V0X25leHRfc2VxdWVuY2Uoc2VsZikgLT4gaW50OgogICAgICAgICIiIuiOt+WPluS4i+S4gOS4quW6j+WPt++8iOWPluacgOWkp+WAvCsx77yM5LiN6KGl57y677yJCgogICAgICAgIFJldHVybnM6CiAgICAgICAgICAgIOS4i+S4gOS4quW6j+WPtwogICAgICAgICIiIgogICAgICAgIGlmIG5vdCBvcy5wYXRoLmV4aXN0cyhzZWxmLl9pbnRlcnZpZXdzX3BhdGgpOgogICAgICAgICAgICByZXR1cm4gMQoKICAgICAgICBtYXhfc2VxID0gMAogICAgICAgIHBhdHRlcm4gPSByZS5jb21waWxlKHIiXumdouivlee7k+aenChcZCspXCguKj9cKS0uKj9cLm1kJCIpCiAgICAgICAgZm9yIGZpbGVuYW1lIGluIG9zLmxpc3RkaXIoc2VsZi5faW50ZXJ2aWV3c19wYXRoKToKICAgICAgICAgICAgbWF0Y2ggPSBwYXR0ZXJuLm1hdGNoKGZpbGVuYW1lKQogICAgICAgICAgICBpZiBtYXRjaDoKICAgICAgICAgICAgICAgIHNlcSA9IGludChtYXRjaC5ncm91cCgxKSkKICAgICAgICAgICAgICAgIGlmIHNlcSA+IG1heF9zZXE6CiAgICAgICAgICAgICAgICAgICAgbWF4X3NlcSA9IHNlcQoKICAgICAgICByZXR1cm4gbWF4X3NlcSArIDEKCiAgICBkZWYgYXJjaGl2ZSgKICAgICAgICBzZWxmLAogICAgICAgIHNlc3Npb25fZGF0YTogZGljdCwKICAgICAgICBzY29yZTogaW50LAogICAgICAgIGNvbXBsZXRpb25fcmF0ZTogZmxvYXQsCiAgICAgICAgaW50ZXJ2aWV3X3RyYW5zY3JpcHQ6IHN0ciA9ICIiLAogICAgKSAtPiBzdHI6CiAgICAgICAgIiIi5b2S5qGj6Z2i6K+V57uT5p6cCgogICAgICAgIEFyZ3M6CiAgICAgICAgICAgIHNlc3Npb25fZGF0YTog6Z2i6K+V5Lya6K+d5pWw5o2u77yISW50ZXJ2aWV3QWdlbnQg5o+Q5L6b77yJCiAgICAgICAgICAgIHNjb3JlOiDmgLvliIYgKDAtMTAwKQogICAgICAgICAgICBjb21wbGV0aW9uX3JhdGU6IOWujOaIkOeOhyAoMC0xMDApCiAgICAgICAgICAgIGludGVydmlld190cmFuc2NyaXB0OiDor4TliIYgTExNIOi/lOWbnueahOWujOaVtOivhOS7t+aWh+acrAoKICAgICAgICBSZXR1cm5zOgogICAgICAgICAgICDnlJ/miJDnmoQgTWFya2Rvd24g5paH5Lu26Lev5b6ECiAgICAgICAgIiIiCiAgICAgICAgb3MubWFrZWRpcnMoc2VsZi5faW50ZXJ2aWV3c19wYXRoLCBleGlzdF9vaz1UcnVlKQoKICAgICAgICBzZXEgPSBzZWxmLmdldF9uZXh0X3NlcXVlbmNlKCkKICAgICAgICBub3cgPSBkYXRldGltZS5ub3coKQogICAgICAgIHRpbWVfc3RyID0gbm93LnN0cmZ0aW1lKCIlWSVtJWQlSCVNIikKICAgICAgICBjb21wbGV0aW9uX3N0ciA9IGYie2ludChjb21wbGV0aW9uX3JhdGUpfSUiCgogICAgICAgIGZpbGVuYW1lID0gZiLpnaLor5Xnu5Pmnpx7c2VxfSh7Y29tcGxldGlvbl9zdHJ9KS17c2NvcmV95YiGLXt0aW1lX3N0cn0ubWQiCiAgICAgICAgZmlsZV9wYXRoID0gb3MucGF0aC5qb2luKHNlbGYuX2ludGVydmlld3NfcGF0aCwgZmlsZW5hbWUpCgogICAgICAgIGNvbnRlbnQgPSBzZWxmLl9idWlsZF9tYXJrZG93bigKICAgICAgICAgICAgc2VxLCBzZXNzaW9uX2RhdGEsIHNjb3JlLCBjb21wbGV0aW9uX3JhdGUsIGludGVydmlld190cmFuc2NyaXB0LCBub3cKICAgICAgICApCgogICAgICAgIHdpdGggb3BlbihmaWxlX3BhdGgsICJ3IiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgICAgICAgICAgZi53cml0ZShjb250ZW50KQoKICAgICAgICByZXR1cm4gZmlsZV9wYXRoCgogICAgZGVmIF9idWlsZF9tYXJrZG93bigKICAgICAgICBzZWxmLAogICAgICAgIHNlcTogaW50LAogICAgICAgIHNlc3Npb25fZGF0YTogZGljdCwKICAgICAgICBzY29yZTogaW50LAogICAgICAgIGNvbXBsZXRpb25fcmF0ZTogZmxvYXQsCiAgICAgICAgdHJhbnNjcmlwdDogc3RyLAogICAgICAgIG5vdzogZGF0ZXRpbWUsCiAgICApIC0+IHN0cjoKICAgICAgICAiIiLmnoTlu7rpnaLor5XorrDlvZUgTWFya2Rvd24g5YaF5a65IiIiCiAgICAgICAgbGluZXMgPSBbCiAgICAgICAgICAgIGYiIyDpnaLor5Xnu5Pmnpx7c2VxfSIsCiAgICAgICAgICAgICIiLAogICAgICAgICAgICBmIi0gKirml7bpl7QqKu+8mntub3cuc3RyZnRpbWUoJyVZLSVtLSVkICVIOiVNJyl9IiwKICAgICAgICAgICAgZiItICoq5pa55ZCRKirvvJp7c2Vzc2lvbl9kYXRhLmdldCgnZGlyZWN0aW9uJywgJ+e7vOWQiCcpfSIsCiAgICAgICAgICAgIGYiLSAqKumavuW6pioq77yae3Nlc3Npb25fZGF0YS5nZXQoJ2RpZmZpY3VsdHknLCAn5LitJyl9IiwKICAgICAgICAgICAgZiItICoq6aKY5pWwKirvvJp7c2Vzc2lvbl9kYXRhLmdldCgndG90YWxfcXVlc3Rpb25zJywgMCl9IiwKICAgICAgICAgICAgZiItICoq5oC75YiGKirvvJoqKntzY29yZX3liIYqKiIsCiAgICAgICAgICAgIGYiLSAqKuWujOaIkOeOhyoq77yaKip7aW50KGNvbXBsZXRpb25fcmF0ZSl9JSoqIiwKICAgICAgICAgICAgZiItICoq54q25oCBKirvvJp7J+S4remAlOmAgOWHuicgaWYgc2Vzc2lvbl9kYXRhLmdldCgnc2F2ZWRfbWlkd2F5JykgZWxzZSAn5q2j5bi457uT5p2fJ30iLAogICAgICAgICAgICAiIiwKICAgICAgICAgICAgIi0tLSIsCiAgICAgICAgICAgICIiLAogICAgICAgIF0KCiAgICAgICAgIyDmr4/popjor6bmg4UKICAgICAgICBmb3IgciBpbiBzZXNzaW9uX2RhdGEuZ2V0KCJyZWNvcmRzIiwgW10pOgogICAgICAgICAgICBsaW5lcy5hcHBlbmQoZiIjIyDnrKx7clsncXVlc3Rpb25fbnVtYmVyJ1196aKYIikKICAgICAgICAgICAgbGluZXMuYXBwZW5kKGYiPiB7clsncXVlc3Rpb24nXX0iKQogICAgICAgICAgICBsaW5lcy5hcHBlbmQoIiIpCiAgICAgICAgICAgIGxpbmVzLmFwcGVuZChmIioq5Zue562UKirvvJp7ci5nZXQoJ2Fuc3dlcicsICfvvIjmnKrkvZznrZTvvIknKX0iKQogICAgICAgICAgICBsaW5lcy5hcHBlbmQoIiIpCgogICAgICAgICAgICBpZiByLmdldCgiZmluYWxfcmVzdWx0Iik6CiAgICAgICAgICAgICAgICByZXN1bHRfbWFwID0gewogICAgICAgICAgICAgICAgICAgICLmraPnoa4iOiAi4pyFIOato+ehriIsCiAgICAgICAgICAgICAgICAgICAgIumUmeivryI6ICLinYwg6ZSZ6K+vIiwKICAgICAgICAgICAgICAgICAgICAi5Zue562U5LiN6Laz5LiU5pyq57qg5q2jIjogIuKaoO+4jyDlm57nrZTkuI3otrPvvIjmnKrnuqDmraPvvIkiLAogICAgICAgICAgICAgICAgICAgICLmnKrkvZznrZQiOiAi4o+t77iPIOacquS9nOetlCIsCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBmaW5hbF9sYWJlbCA9IHJlc3VsdF9tYXAuZ2V0KAogICAgICAgICAgICAgICAgICAgIHJbImZpbmFsX3Jlc3VsdCJdLCByWyJmaW5hbF9yZXN1bHQiXQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgbGluZXMuYXBwZW5kKGYiKirnu5PmnpwqKu+8mntmaW5hbF9sYWJlbH0iKQogICAgICAgICAgICAgICAgaWYgci5nZXQoImNvbXBsZXRpb25fd2VpZ2h0Iik6CiAgICAgICAgICAgICAgICAgICAgbGluZXMuYXBwZW5kKGYiKirlrozmiJDmnYPph40qKu+8mntyWydjb21wbGV0aW9uX3dlaWdodCddfSIpCgogICAgICAgICAgICBsaW5lcy5hcHBlbmQoIiIpCiAgICAgICAgICAgIGxpbmVzLmFwcGVuZCgiLS0tIikKICAgICAgICAgICAgbGluZXMuYXBwZW5kKCIiKQoKICAgICAgICAjIOivhOWIhuivpuaDhQogICAgICAgIGlmIHRyYW5zY3JpcHQ6CiAgICAgICAgICAgIGxpbmVzLmFwcGVuZCgiIyMg57u85ZCI6K+E5Lu3IikKICAgICAgICAgICAgbGluZXMuYXBwZW5kKCIiKQogICAgICAgICAgICBsaW5lcy5hcHBlbmQodHJhbnNjcmlwdCkKICAgICAgICAgICAgbGluZXMuYXBwZW5kKCIiKQoKICAgICAgICByZXR1cm4gIlxuIi5qb2luKGxpbmVzKQoKICAgIGRlZiBsaXN0X2ludGVydmlld3Moc2VsZikgLT4gTGlzdFtkaWN0XToKICAgICAgICAiIiLliJflh7rmiYDmnInljoblj7LpnaLor5XorrDlvZUKCiAgICAgICAgUmV0dXJuczoKICAgICAgICAgICAgW3siZmlsZW5hbWUiOiBzdHIsICJwYXRoIjogc3RyLCAic2VxIjogaW50LCAic2NvcmUiOiBpbnQsICJjb21wbGV0aW9uX3JhdGUiOiBmbG9hdCwgImRhdGV0aW1lIjogc3RyfSwgLi4uXQogICAgICAgICIiIgogICAgICAgIGlmIG5vdCBvcy5wYXRoLmV4aXN0cyhzZWxmLl9pbnRlcnZpZXdzX3BhdGgpOgogICAgICAgICAgICByZXR1cm4gW10KCiAgICAgICAgcmVzdWx0cyA9IFtdCiAgICAgICAgcGF0dGVybiA9IHJlLmNvbXBpbGUoCiAgICAgICAgICAgIHIiXumdouivlee7k+aenChcZCspXCgoXGQrKSVcKS0oXGQrKeWIhi0oXGR7MTJ9KVwubWQkIgogICAgICAgICkKICAgICAgICBmb3IgZmlsZW5hbWUgaW4gb3MubGlzdGRpcihzZWxmLl9pbnRlcnZpZXdzX3BhdGgpOgogICAgICAgICAgICBpZiBub3QgZmlsZW5hbWUuZW5kc3dpdGgoIi5tZCIpOgogICAgICAgICAgICAgICAgY29udGludWUKCiAgICAgICAgICAgIG1hdGNoID0gcGF0dGVybi5tYXRjaChmaWxlbmFtZSkKICAgICAgICAgICAgaWYgbm90IG1hdGNoOgogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgcmVzdWx0cy5hcHBlbmQoCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgImZpbGVuYW1lIjogZmlsZW5hbWUsCiAgICAgICAgICAgICAgICAgICAgInBhdGgiOiBvcy5wYXRoLmpvaW4oc2VsZi5faW50ZXJ2aWV3c19wYXRoLCBmaWxlbmFtZSksCiAgICAgICAgICAgICAgICAgICAgInNlcSI6IGludChtYXRjaC5ncm91cCgxKSksCiAgICAgICAgICAgICAgICAgICAgImNvbXBsZXRpb25fcmF0ZSI6IGZsb2F0KG1hdGNoLmdyb3VwKDIpKSwKICAgICAgICAgICAgICAgICAgICAic2NvcmUiOiBpbnQobWF0Y2guZ3JvdXAoMykpLAogICAgICAgICAgICAgICAgICAgICJkYXRldGltZSI6IHNlbGYuX2Zvcm1hdF9kYXRldGltZShtYXRjaC5ncm91cCg0KSksCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICkKCiAgICAgICAgIyDmjIkgc2VxIOaVsOWtl+aOkuW6j++8iOmZjeW6j++8jOacgOaWsOmdouivleWcqOWJje+8iQogICAgICAgIHJlc3VsdHMuc29ydChrZXk9bGFtYmRhIHI6IHJbInNlcSJdLCByZXZlcnNlPVRydWUpCiAgICAgICAgcmV0dXJuIHJlc3VsdHMKCiAgICBkZWYgX2Zvcm1hdF9kYXRldGltZShzZWxmLCBkdF9zdHI6IHN0cikgLT4gc3RyOgogICAgICAgICIiIuagvOW8j+WMluaXtumXtOWtl+espuS4siIiIgogICAgICAgIHRyeToKICAgICAgICAgICAgZHQgPSBkYXRldGltZS5zdHJwdGltZShkdF9zdHIsICIlWSVtJWQlSCVNIikKICAgICAgICAgICAgcmV0dXJuIGR0LnN0cmZ0aW1lKCIlWS0lbS0lZCAlSDolTSIpCiAgICAgICAgZXhjZXB0IFZhbHVlRXJyb3I6CiAgICAgICAgICAgIHJldHVybiBkdF9zdHIKCiAgICBAc3RhdGljbWV0aG9kCiAgICBkZWYgc2Nhbl9tdWx0aXBsZV9wYXRocyhwYXRoczogTGlzdFtzdHJdKSAtPiBMaXN0W2RpY3RdOgogICAgICAgICIiIuS7juWkmuS4quebruW9leaxh+aAu+mdouivleiusOW9le+8jOaMieaWh+S7tuWQjeWOu+mHje+8jHNlcSDpmY3luo/mjpLliJcKCiAgICAgICAgQXJnczoKICAgICAgICAgICAgcGF0aHM6IOebruW9lei3r+W+hOWIl+ihqAoKICAgICAgICBSZXR1cm5zOgogICAgICAgICAgICBbeyJmaWxlbmFtZSIsICJwYXRoIiwgInNlcSIsICJjb21wbGV0aW9uX3JhdGUiLCAic2NvcmUiLCAiZGF0ZXRpbWUifSwgLi4uXQogICAgICAgICIiIgogICAgICAgIHNlZW46IHNldCA9IHNldCgpCiAgICAgICAgcmVzdWx0czogTGlzdFtkaWN0XSA9IFtdCiAgICAgICAgcGF0dGVybiA9IHJlLmNvbXBpbGUociJe6Z2i6K+V57uT5p6cKFxkKylcKChcZCspJVwpLShcZCsp5YiGLShcZHsxMn0pXC5tZCQiKQoKICAgICAgICBkZWYgX2ZtdF9kdChkdF9zdHI6IHN0cikgLT4gc3RyOgogICAgICAgICAgICB0cnk6CiAgICAgICAgICAgICAgICBkdCA9IGRhdGV0aW1lLnN0cnB0aW1lKGR0X3N0ciwgIiVZJW0lZCVIJU0iKQogICAgICAgICAgICAgICAgcmV0dXJuIGR0LnN0cmZ0aW1lKCIlWS0lbS0lZCAlSDolTSIpCiAgICAgICAgICAgIGV4Y2VwdCBWYWx1ZUVycm9yOgogICAgICAgICAgICAgICAgcmV0dXJuIGR0X3N0cgoKICAgICAgICBmb3IgcCBpbiBwYXRoczoKICAgICAgICAgICAgaWYgbm90IG9zLnBhdGguaXNkaXIocCk6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBmb3IgZmlsZW5hbWUgaW4gb3MubGlzdGRpcihwKToKICAgICAgICAgICAgICAgIGlmIG5vdCBmaWxlbmFtZS5lbmRzd2l0aCgiLm1kIik6CiAgICAgICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgICAgIGlmIGZpbGVuYW1lIGluIHNlZW46CiAgICAgICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgICAgIG1hdGNoID0gcGF0dGVybi5tYXRjaChmaWxlbmFtZSkKICAgICAgICAgICAgICAgIGlmIG5vdCBtYXRjaDoKICAgICAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICAgICAgc2Vlbi5hZGQoZmlsZW5hbWUpCiAgICAgICAgICAgICAgICByZXN1bHRzLmFwcGVuZCh7CiAgICAgICAgICAgICAgICAgICAgImZpbGVuYW1lIjogZmlsZW5hbWUsCiAgICAgICAgICAgICAgICAgICAgInBhdGgiOiBvcy5wYXRoLmpvaW4ocCwgZmlsZW5hbWUpLAogICAgICAgICAgICAgICAgICAgICJzZXEiOiBpbnQobWF0Y2guZ3JvdXAoMSkpLAogICAgICAgICAgICAgICAgICAgICJjb21wbGV0aW9uX3JhdGUiOiBmbG9hdChtYXRjaC5ncm91cCgyKSksCiAgICAgICAgICAgICAgICAgICAgInNjb3JlIjogaW50KG1hdGNoLmdyb3VwKDMpKSwKICAgICAgICAgICAgICAgICAgICAiZGF0ZXRpbWUiOiBfZm10X2R0KG1hdGNoLmdyb3VwKDQpKSwKICAgICAgICAgICAgICAgIH0pCgogICAgICAgIHJlc3VsdHMuc29ydChrZXk9bGFtYmRhIHI6IHJbInNlcSJdLCByZXZlcnNlPVRydWUpCiAgICAgICAgcmV0dXJuIHJlc3VsdHMKCiAgICBkZWYgZ2V0X2Z1bGxfcGF0aChzZWxmLCBmaWxlbmFtZTogc3RyKSAtPiBPcHRpb25hbFtzdHJdOgogICAgICAgICIiIuWuieWFqOino+aekOaWh+S7tui3r+W+hO+8iOmYsuatouebruW9leepv+i2iu+8iSIiIgogICAgICAgIGlmIG5vdCBmaWxlbmFtZSBvciAiLyIgaW4gZmlsZW5hbWUgb3IgIlxcIiBpbiBmaWxlbmFtZToKICAgICAgICAgICAgcmV0dXJuIE5vbmUKICAgICAgICBpZiBub3QgZmlsZW5hbWUuZW5kc3dpdGgoIi5tZCIpOgogICAgICAgICAgICByZXR1cm4gTm9uZQogICAgICAgIGZ1bGxfcGF0aCA9IG9zLnBhdGguam9pbihzZWxmLl9pbnRlcnZpZXdzX3BhdGgsIGZpbGVuYW1lKQogICAgICAgIHJlYWxfcGF0aCA9IG9zLnBhdGgucmVhbHBhdGgoZnVsbF9wYXRoKQogICAgICAgIHJlYWxfZGlyID0gb3MucGF0aC5yZWFscGF0aChzZWxmLl9pbnRlcnZpZXdzX3BhdGgpCiAgICAgICAgaWYgbm90IHJlYWxfcGF0aC5zdGFydHN3aXRoKHJlYWxfZGlyKToKICAgICAgICAgICAgcmV0dXJuIE5vbmUKICAgICAgICBpZiBub3Qgb3MucGF0aC5leGlzdHMoZnVsbF9wYXRoKToKICAgICAgICAgICAgcmV0dXJuIE5vbmUKICAgICAgICByZXR1cm4gZnVsbF9wYXRoCgogICAgZGVmIHJlYWRfY29udGVudChzZWxmLCBmaWxlbmFtZTogc3RyKSAtPiBPcHRpb25hbFtzdHJdOgogICAgICAgICIiIuivu+WPluiusOW9leeahCBNYXJrZG93biDlhajmlociIiIKICAgICAgICBmdWxsX3BhdGggPSBzZWxmLmdldF9mdWxsX3BhdGgoZmlsZW5hbWUpCiAgICAgICAgaWYgbm90IGZ1bGxfcGF0aDoKICAgICAgICAgICAgcmV0dXJuIE5vbmUKICAgICAgICB3aXRoIG9wZW4oZnVsbF9wYXRoLCAiciIsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGY6CiAgICAgICAgICAgIHJldHVybiBmLnJlYWQoKQoKICAgIGRlZiBkZWxldGVfaW50ZXJ2aWV3KHNlbGYsIGZpbGVuYW1lOiBzdHIpIC0+IGJvb2w6CiAgICAgICAgIiIi5Yig6Zmk5LiA5p2h6Z2i6K+V6K6w5b2VIiIiCiAgICAgICAgZnVsbF9wYXRoID0gc2VsZi5nZXRfZnVsbF9wYXRoKGZpbGVuYW1lKQogICAgICAgIGlmIG5vdCBmdWxsX3BhdGg6CiAgICAgICAgICAgIHJldHVybiBGYWxzZQogICAgICAgIHRyeToKICAgICAgICAgICAgb3MucmVtb3ZlKGZ1bGxfcGF0aCkKICAgICAgICAgICAgcmV0dXJuIFRydWUKICAgICAgICBleGNlcHQgT1NFcnJvcjoKICAgICAgICAgICAgcmV0dXJuIEZhbHNlCgogICAgIyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KICAgICMg5aSa5qC85byP5a+85Ye6CiAgICAjID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQoKICAgIGRlZiBleHBvcnRfYXNfaHRtbChzZWxmLCBmaWxlbmFtZTogc3RyLCB0aXRsZTogc3RyID0gIumdouivlee7k+aenCIpIC0+IE9wdGlvbmFsW3N0cl06CiAgICAgICAgIiIi5a+85Ye65Li65qC35byP5YyWIEhUTUzvvIjoh6rljIXlkKvmoLflvI/vvIkiIiIKICAgICAgICBtZCA9IHNlbGYucmVhZF9jb250ZW50KGZpbGVuYW1lKQogICAgICAgIGlmIG1kIGlzIE5vbmU6CiAgICAgICAgICAgIHJldHVybiBOb25lCiAgICAgICAgYm9keV9odG1sID0gc2VsZi5fbWRfdG9faHRtbChtZCkKICAgICAgICBzdGVtID0gb3MucGF0aC5zcGxpdGV4dChmaWxlbmFtZSlbMF0KICAgICAgICBvdXRfcGF0aCA9IG9zLnBhdGguam9pbihzZWxmLl9pbnRlcnZpZXdzX3BhdGgsIGYie3N0ZW19Lmh0bWwiKQoKICAgICAgICBodG1sID0gZiIiIjwhRE9DVFlQRSBodG1sPgo8aHRtbCBsYW5nPSJ6aC1DTiI+CjxoZWFkPgo8bWV0YSBjaGFyc2V0PSJVVEYtOCIvPgo8dGl0bGU+e2VzY2FwZSh0aXRsZSl9PC90aXRsZT4KPHN0eWxlPgpib2R5IHt7IGZvbnQtZmFtaWx5OiAtYXBwbGUtc3lzdGVtLCBCbGlua01hY1N5c3RlbUZvbnQsICJTZWdvZSBVSSIsICJQaW5nRmFuZyBTQyIsICJNaWNyb3NvZnQgWWFIZWkiLCBzYW5zLXNlcmlmOyBiYWNrZ3JvdW5kOiAjZjVmN2ZhOyBjb2xvcjogIzMwMzEzMzsgbGluZS1oZWlnaHQ6IDEuNzsgcGFkZGluZzogMjRweDsgbWF4LXdpZHRoOiA4ODBweDsgbWFyZ2luOiAwIGF1dG87IH19CmgxIHt7IGZvbnQtc2l6ZTogMjRweDsgYm9yZGVyLWJvdHRvbTogMnB4IHNvbGlkICM0MDllZmY7IHBhZGRpbmctYm90dG9tOiA4cHg7IGNvbG9yOiAjMzAzMTMzOyB9fQpoMiB7eyBmb250LXNpemU6IDE4cHg7IG1hcmdpbi10b3A6IDI0cHg7IGNvbG9yOiAjNDA5ZWZmOyBib3JkZXItbGVmdDogNHB4IHNvbGlkICM0MDllZmY7IHBhZGRpbmctbGVmdDogMTBweDsgfX0KaDMge3sgZm9udC1zaXplOiAxNnB4OyBtYXJnaW4tdG9wOiAxNnB4OyB9fQpociB7eyBib3JkZXI6IG5vbmU7IGJvcmRlci10b3A6IDFweCBkYXNoZWQgI2RjZGZlNjsgbWFyZ2luOiAxOHB4IDA7IH19CmJsb2NrcXVvdGUge3sgYm9yZGVyLWxlZnQ6IDRweCBzb2xpZCAjNDA5ZWZmOyBiYWNrZ3JvdW5kOiByZ2JhKDY0LCAxNTgsIDI1NSwgMC4wOCk7IG1hcmdpbjogOHB4IDA7IHBhZGRpbmc6IDhweCAxMnB4OyBjb2xvcjogIzYwNjI2NjsgfX0KY29kZSB7eyBiYWNrZ3JvdW5kOiByZ2JhKDI3LCAzMSwgMzUsIDAuMDgpOyBwYWRkaW5nOiAxcHggNnB4OyBib3JkZXItcmFkaXVzOiA0cHg7IGZvbnQtZmFtaWx5OiBDb25zb2xhcywgTW9uYWNvLCBtb25vc3BhY2U7IH19CnByZSB7eyBiYWNrZ3JvdW5kOiAjMWUxZTFlOyBjb2xvcjogI2U2ZTZlNjsgcGFkZGluZzogMTJweDsgYm9yZGVyLXJhZGl1czogNnB4OyBvdmVyZmxvdy14OiBhdXRvOyB9fQp1bCB7eyBwYWRkaW5nLWxlZnQ6IDIycHg7IH19CnN0cm9uZyB7eyBjb2xvcjogIzQwOWVmZjsgfX0KLm1ldGEge3sgYmFja2dyb3VuZDogI2ZmZjsgYm9yZGVyLXJhZGl1czogOHB4OyBwYWRkaW5nOiAxMnB4IDE2cHg7IGJveC1zaGFkb3c6IDAgMXB4IDZweCByZ2JhKDAsMCwwLDAuMDQpOyB9fQo8L3N0eWxlPgo8L2hlYWQ+Cjxib2R5Pgp7Ym9keV9odG1sfQo8L2JvZHk+CjwvaHRtbD4KIiIiCiAgICAgICAgd2l0aCBvcGVuKG91dF9wYXRoLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGY6CiAgICAgICAgICAgIGYud3JpdGUoaHRtbCkKICAgICAgICByZXR1cm4gb3V0X3BhdGgKCiAgICBkZWYgZXhwb3J0X2FzX3BkZihzZWxmLCBmaWxlbmFtZTogc3RyKSAtPiBPcHRpb25hbFtzdHJdOgogICAgICAgICIiIuWvvOWHuuS4uiBQREbvvJrkvb/nlKggUVByaW50ZXIgKyBRVGV4dERvY3VtZW50IOebtOaOpea4suafkyBIVE1MIOWQjOatpei+k+WHuuOAgiIiIgogICAgICAgIG1kID0gc2VsZi5yZWFkX2NvbnRlbnQoZmlsZW5hbWUpCiAgICAgICAgaWYgbWQgaXMgTm9uZToKICAgICAgICAgICAgcmV0dXJuIE5vbmUKCiAgICAgICAgc3RlbSA9IG9zLnBhdGguc3BsaXRleHQoZmlsZW5hbWUpWzBdCiAgICAgICAgb3V0X3BhdGggPSBvcy5wYXRoLmpvaW4oc2VsZi5faW50ZXJ2aWV3c19wYXRoLCBmIntzdGVtfS5wZGYiKQoKICAgICAgICAjIOaehOmAoOiHquWMheWQq+eahOagt+W8j+WMliBIVE1MCiAgICAgICAgYm9keV9odG1sID0gc2VsZi5fbWRfdG9faHRtbChtZCkKICAgICAgICBmdWxsX2h0bWwgPSBmIiIiPCFET0NUWVBFIGh0bWw+CjxodG1sPjxoZWFkPjxtZXRhIGNoYXJzZXQ9IlVURi04Ii8+CjxzdHlsZT4KYm9keSB7eyBmb250LWZhbWlseTogLWFwcGxlLXN5c3RlbSwgIlBpbmdGYW5nIFNDIiwgIk1pY3Jvc29mdCBZYUhlaSIsIHNhbnMtc2VyaWY7IGNvbG9yOiAjMzAzMTMzOyBsaW5lLWhlaWdodDogMS42OyBwYWRkaW5nOiAxNnB4OyBmb250LXNpemU6IDExcHQ7IH19CmgxIHt7IGZvbnQtc2l6ZTogMjJwdDsgYm9yZGVyLWJvdHRvbTogMnB4IHNvbGlkICM0MDllZmY7IHBhZGRpbmctYm90dG9tOiA2cHQ7IH19CmgyIHt7IGZvbnQtc2l6ZTogMTZwdDsgbWFyZ2luLXRvcDogMTZwdDsgY29sb3I6ICM0MDllZmY7IGJvcmRlci1sZWZ0OiA0cHQgc29saWQgIzQwOWVmZjsgcGFkZGluZy1sZWZ0OiA4cHQ7IH19CmgzIHt7IGZvbnQtc2l6ZTogMTNwdDsgbWFyZ2luLXRvcDogMTJwdDsgY29sb3I6ICMzMDMxMzM7IH19CmhyIHt7IGJvcmRlcjogbm9uZTsgYm9yZGVyLXRvcDogMXB0IGRhc2hlZCAjZGNkZmU2OyBtYXJnaW46IDE0cHQgMDsgfX0KYmxvY2txdW90ZSB7eyBib3JkZXItbGVmdDogNHB0IHNvbGlkICM0MDllZmY7IGJhY2tncm91bmQ6IHJnYmEoNjQsIDE1OCwgMjU1LCAwLjA4KTsgbWFyZ2luOiA4cHQgMDsgcGFkZGluZzogNnB0IDEwcHQ7IGNvbG9yOiAjNjA2MjY2OyB9fQpwIHt7IG1hcmdpbjogNnB0IDA7IH19CnVsIHt7IHBhZGRpbmctbGVmdDogMjBwdDsgfX0Kc3Ryb25nIHt7IGNvbG9yOiAjNDA5ZWZmOyB9fQo8L3N0eWxlPjwvaGVhZD4KPGJvZHk+e2JvZHlfaHRtbH08L2JvZHk+PC9odG1sPgoiIiIKCiAgICAgICAgdHJ5OgogICAgICAgICAgICBmcm9tIFB5UXQ2LlF0Q29yZSBpbXBvcnQgUVNpemVGLCBRdAogICAgICAgICAgICBmcm9tIFB5UXQ2LlF0R3VpIGltcG9ydCBRUGFnZUxheW91dCwgUVBhZ2VTaXplLCBRVGV4dERvY3VtZW50CiAgICAgICAgICAgIGZyb20gUHlRdDYuUXRQcmludFN1cHBvcnQgaW1wb3J0IFFQcmludGVyCiAgICAgICAgICAgIGZyb20gUHlRdDYuUXRXaWRnZXRzIGltcG9ydCBRQXBwbGljYXRpb24KCiAgICAgICAgICAgIGFwcCA9IFFBcHBsaWNhdGlvbi5pbnN0YW5jZSgpIG9yIFFBcHBsaWNhdGlvbihbXSkKICAgICAgICAgICAgcHJpbnRlciA9IFFQcmludGVyKFFQcmludGVyLlByaW50ZXJNb2RlLkhpZ2hSZXNvbHV0aW9uKQogICAgICAgICAgICBmcm9tIFB5UXQ2LlF0R3VpIGltcG9ydCBRUGFnZUxheW91dAogICAgICAgICAgICBmcm9tIFB5UXQ2LlF0Q29yZSBpbXBvcnQgUU1hcmdpbnNGCiAgICAgICAgICAgIHByaW50ZXIuc2V0T3V0cHV0Rm9ybWF0KFFQcmludGVyLk91dHB1dEZvcm1hdC5QZGZGb3JtYXQpCiAgICAgICAgICAgIHByaW50ZXIuc2V0T3V0cHV0RmlsZU5hbWUob3V0X3BhdGgpCiAgICAgICAgICAgIGxheW91dCA9IFFQYWdlTGF5b3V0KAogICAgICAgICAgICAgICAgUVBhZ2VTaXplKFFQYWdlU2l6ZS5QYWdlU2l6ZUlkLkE0KSwKICAgICAgICAgICAgICAgIFFQYWdlTGF5b3V0Lk9yaWVudGF0aW9uLlBvcnRyYWl0LAogICAgICAgICAgICAgICAgUU1hcmdpbnNGKDE1LCAxNSwgMTUsIDE1KSwKICAgICAgICAgICAgICAgIFFQYWdlTGF5b3V0LlVuaXQuTWlsbGltZXRlciwKICAgICAgICAgICAgKQogICAgICAgICAgICBwcmludGVyLnNldFBhZ2VMYXlvdXQobGF5b3V0KQoKICAgICAgICAgICAgZG9jID0gUVRleHREb2N1bWVudCgpCiAgICAgICAgICAgIGRvYy5zZXRIdG1sKGZ1bGxfaHRtbCkKICAgICAgICAgICAgZG9jLnByaW50KHByaW50ZXIpCiAgICAgICAgICAgIGRvYy5kZWxldGVMYXRlcigpCgogICAgICAgICAgICBpZiBvcy5wYXRoLmV4aXN0cyhvdXRfcGF0aCkgYW5kIG9zLnBhdGguZ2V0c2l6ZShvdXRfcGF0aCkgPiAwOgogICAgICAgICAgICAgICAgcmV0dXJuIG91dF9wYXRoCiAgICAgICAgICAgIHJldHVybiBOb25lCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOgogICAgICAgICAgICBwcmludChmIlBERiBleHBvcnQgZmFpbGVkOiB7ZX0iKQogICAgICAgICAgICByZXR1cm4gTm9uZQoKICAgIGRlZiBleHBvcnRfYXNfZG9jeChzZWxmLCBmaWxlbmFtZTogc3RyKSAtPiBPcHRpb25hbFtzdHJdOgogICAgICAgICIiIuWvvOWHuuS4uuacgOeugOeJiCBET0NY77yI55So57qv5qCH5YeG5bqT55Sf5oiQIE9wZW5YTUwg5paH5qGj77yJ44CCIiIiCiAgICAgICAgbWQgPSBzZWxmLnJlYWRfY29udGVudChmaWxlbmFtZSkKICAgICAgICBpZiBtZCBpcyBOb25lOgogICAgICAgICAgICByZXR1cm4gTm9uZQoKICAgICAgICBzdGVtID0gb3MucGF0aC5zcGxpdGV4dChmaWxlbmFtZSlbMF0KICAgICAgICBvdXRfcGF0aCA9IG9zLnBhdGguam9pbihzZWxmLl9pbnRlcnZpZXdzX3BhdGgsIGYie3N0ZW19LmRvY3giKQoKICAgICAgICAjIOaKiiBtYXJrZG93biDovazmiJDmrrXokL3liJfooagKICAgICAgICBwYXJhZ3JhcGhzID0gc2VsZi5fbWRfdG9fZG9jeF9wYXJhZ3JhcGhzKG1kKQoKICAgICAgICAjIOaehOW7uiBPcGVuWE1MCiAgICAgICAgZG9jdW1lbnRfeG1sID0gc2VsZi5fYnVpbGRfZG9jeF9kb2N1bWVudF94bWwocGFyYWdyYXBocykKICAgICAgICBjb250ZW50X3R5cGVzX3htbCA9ICIiIjw/eG1sIHZlcnNpb249IjEuMCIgZW5jb2Rpbmc9IlVURi04IiBzdGFuZGFsb25lPSJ5ZXMiPz4KPFR5cGVzIHhtbG5zPSJodHRwOi8vc2NoZW1hcy5vcGVueG1sZm9ybWF0cy5vcmcvcGFja2FnZS8yMDA2L2NvbnRlbnQtdHlwZXMiPgo8RGVmYXVsdCBFeHRlbnNpb249InJlbHMiIENvbnRlbnRUeXBlPSJhcHBsaWNhdGlvbi92bmQub3BlbnhtbGZvcm1hdHMtcGFja2FnZS5yZWxhdGlvbnNoaXBzK3htbCIvPgo8RGVmYXVsdCBFeHRlbnNpb249InhtbCIgQ29udGVudFR5cGU9ImFwcGxpY2F0aW9uL3htbCIvPgo8T3ZlcnJpZGUgUGFydE5hbWU9Ii93b3JkL2RvY3VtZW50LnhtbCIgQ29udGVudFR5cGU9ImFwcGxpY2F0aW9uL3ZuZC5vcGVueG1sZm9ybWF0cy1vZmZpY2Vkb2N1bWVudC53b3JkcHJvY2Vzc2luZ21sLmRvY3VtZW50Lm1haW4reG1sIi8+CjwvVHlwZXM+IiIiCgogICAgICAgIHJlbHNfeG1sID0gIiIiPD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9InllcyI/Pgo8UmVsYXRpb25zaGlwcyB4bWxucz0iaHR0cDovL3NjaGVtYXMub3BlbnhtbGZvcm1hdHMub3JnL3BhY2thZ2UvMjAwNi9yZWxhdGlvbnNoaXBzIj4KPFJlbGF0aW9uc2hpcCBJZD0icklkMSIgVHlwZT0iaHR0cDovL3NjaGVtYXMub3BlbnhtbGZvcm1hdHMub3JnL29mZmljZURvY3VtZW50LzIwMDYvcmVsYXRpb25zaGlwcy9vZmZpY2VEb2N1bWVudCIgVGFyZ2V0PSJ3b3JkL2RvY3VtZW50LnhtbCIvPgo8L1JlbGF0aW9uc2hpcHM+IiIiCgogICAgICAgIHRyeToKICAgICAgICAgICAgd2l0aCB6aXBmaWxlLlppcEZpbGUob3V0X3BhdGgsICJ3IiwgemlwZmlsZS5aSVBfREVGTEFURUQpIGFzIHpmOgogICAgICAgICAgICAgICAgemYud3JpdGVzdHIoIltDb250ZW50X1R5cGVzXS54bWwiLCBjb250ZW50X3R5cGVzX3htbCkKICAgICAgICAgICAgICAgIHpmLndyaXRlc3RyKCJfcmVscy8ucmVscyIsIHJlbHNfeG1sKQogICAgICAgICAgICAgICAgemYud3JpdGVzdHIoIndvcmQvZG9jdW1lbnQueG1sIiwgZG9jdW1lbnRfeG1sKQogICAgICAgICAgICByZXR1cm4gb3V0X3BhdGgKICAgICAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICAgICAgICAgIHByaW50KGYiRE9DWCBleHBvcnQgZmFpbGVkOiB7ZX0iKQogICAgICAgICAgICByZXR1cm4gTm9uZQoKICAgIGRlZiBfbWRfdG9fZG9jeF9wYXJhZ3JhcGhzKHNlbGYsIG1kOiBzdHIpIC0+IExpc3RbRGljdF06CiAgICAgICAgIiIi5bCGIE1hcmtkb3duIOi9rOS4uuauteiQve+8iOWQq+agh+mimOe6p+WIq++8ieOAgiIiIgogICAgICAgIHJlc3VsdCA9IFtdCiAgICAgICAgZm9yIHJhdyBpbiBtZC5zcGxpdGxpbmVzKCk6CiAgICAgICAgICAgIGxpbmUgPSByYXcucnN0cmlwKCkKICAgICAgICAgICAgaWYgbm90IGxpbmUuc3RyaXAoKToKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIGlmIGxpbmUuc3RhcnRzd2l0aCgiIyMjIyMjIik6CiAgICAgICAgICAgICAgICByZXN1bHQuYXBwZW5kKHsidGV4dCI6IGxpbmUubHN0cmlwKCIjIikuc3RyaXAoKSwgImxldmVsIjogNn0pCiAgICAgICAgICAgIGVsaWYgbGluZS5zdGFydHN3aXRoKCIjIyMjIyIpOgogICAgICAgICAgICAgICAgcmVzdWx0LmFwcGVuZCh7InRleHQiOiBsaW5lLmxzdHJpcCgiIyIpLnN0cmlwKCksICJsZXZlbCI6IDV9KQogICAgICAgICAgICBlbGlmIGxpbmUuc3RhcnRzd2l0aCgiIyMjIyIpOgogICAgICAgICAgICAgICAgcmVzdWx0LmFwcGVuZCh7InRleHQiOiBsaW5lLmxzdHJpcCgiIyIpLnN0cmlwKCksICJsZXZlbCI6IDR9KQogICAgICAgICAgICBlbGlmIGxpbmUuc3RhcnRzd2l0aCgiIyMjIik6CiAgICAgICAgICAgICAgICByZXN1bHQuYXBwZW5kKHsidGV4dCI6IGxpbmUubHN0cmlwKCIjIikuc3RyaXAoKSwgImxldmVsIjogM30pCiAgICAgICAgICAgIGVsaWYgbGluZS5zdGFydHN3aXRoKCIjIyIpOgogICAgICAgICAgICAgICAgcmVzdWx0LmFwcGVuZCh7InRleHQiOiBsaW5lLmxzdHJpcCgiIyIpLnN0cmlwKCksICJsZXZlbCI6IDJ9KQogICAgICAgICAgICBlbGlmIGxpbmUuc3RhcnRzd2l0aCgiIyIpOgogICAgICAgICAgICAgICAgcmVzdWx0LmFwcGVuZCh7InRleHQiOiBsaW5lLmxzdHJpcCgiIyIpLnN0cmlwKCksICJsZXZlbCI6IDF9KQogICAgICAgICAgICBlbGlmIGxpbmUuc3RhcnRzd2l0aCgiLS0tIik6CiAgICAgICAgICAgICAgICByZXN1bHQuYXBwZW5kKHsidGV4dCI6ICIiLCAibGV2ZWwiOiAicnVsZSJ9KQogICAgICAgICAgICBlbGlmIGxpbmUuc3RhcnRzd2l0aCgiPiIpOgogICAgICAgICAgICAgICAgcmVzdWx0LmFwcGVuZCh7InRleHQiOiBsaW5lLmxzdHJpcCgiPiIpLnN0cmlwKCksICJsZXZlbCI6ICJxdW90ZSJ9KQogICAgICAgICAgICBlbGlmIGxpbmUuc3RhcnRzd2l0aCgoIi0gIiwgIiogIikpOgogICAgICAgICAgICAgICAgcmVzdWx0LmFwcGVuZCh7InRleHQiOiBsaW5lWzI6XS5zdHJpcCgpLCAibGV2ZWwiOiAibGlzdCJ9KQogICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgcmVzdWx0LmFwcGVuZCh7InRleHQiOiBsaW5lLCAibGV2ZWwiOiAicCJ9KQogICAgICAgIHJldHVybiByZXN1bHQKCiAgICBkZWYgX2J1aWxkX2RvY3hfZG9jdW1lbnRfeG1sKHNlbGYsIHBhcmFncmFwaHM6IExpc3RbRGljdF0pIC0+IHN0cjoKICAgICAgICAiIiLmnoTpgKAgd29yZC9kb2N1bWVudC54bWwg5YaF5a6544CCIiIiCgogICAgICAgIGRlZiBlc2NhcGVfeG1sKHM6IHN0cikgLT4gc3RyOgogICAgICAgICAgICByZXR1cm4gKAogICAgICAgICAgICAgICAgcy5yZXBsYWNlKCImIiwgIiZhbXA7IikKICAgICAgICAgICAgICAgIC5yZXBsYWNlKCI8IiwgIiZsdDsiKQogICAgICAgICAgICAgICAgLnJlcGxhY2UoIj4iLCAiJmd0OyIpCiAgICAgICAgICAgICAgICAucmVwbGFjZSgnIicsICImcXVvdDsiKQogICAgICAgICAgICApCgogICAgICAgIGJvZHlfcGFydHMgPSBbXQogICAgICAgIGZvciBwIGluIHBhcmFncmFwaHM6CiAgICAgICAgICAgIHRleHQgPSBlc2NhcGVfeG1sKHBbInRleHQiXSkKICAgICAgICAgICAgbGV2ZWwgPSBwWyJsZXZlbCJdCiAgICAgICAgICAgIGlmIGxldmVsID09IDE6CiAgICAgICAgICAgICAgICBib2R5X3BhcnRzLmFwcGVuZCgKICAgICAgICAgICAgICAgICAgICBmJzx3OnA+PHc6cFByPjx3OnBTdHlsZSB3OnZhbD0iSGVhZGluZzEiLz48L3c6cFByPjx3OnI+PHc6clByPjx3OmIvPjx3OnN6IHc6dmFsPSI0MCIvPjwvdzpyUHI+PHc6dCB4bWw6c3BhY2U9InByZXNlcnZlIj57dGV4dH08L3c6dD48L3c6cj48L3c6cD4nCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIGVsaWYgbGV2ZWwgPT0gMjoKICAgICAgICAgICAgICAgIGJvZHlfcGFydHMuYXBwZW5kKAogICAgICAgICAgICAgICAgICAgIGYnPHc6cD48dzpwUHI+PHc6cFN0eWxlIHc6dmFsPSJIZWFkaW5nMiIvPjwvdzpwUHI+PHc6cj48dzpyUHI+PHc6Yi8+PHc6c3ogdzp2YWw9IjMyIi8+PHc6Y29sb3Igdzp2YWw9IjQwOUVGRiIvPjwvdzpyUHI+PHc6dCB4bWw6c3BhY2U9InByZXNlcnZlIj57dGV4dH08L3c6dD48L3c6cj48L3c6cD4nCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIGVsaWYgbGV2ZWwgPT0gMzoKICAgICAgICAgICAgICAgIGJvZHlfcGFydHMuYXBwZW5kKAogICAgICAgICAgICAgICAgICAgIGYnPHc6cD48dzpwUHI+PHc6cFN0eWxlIHc6dmFsPSJIZWFkaW5nMyIvPjwvdzpwUHI+PHc6cj48dzpyUHI+PHc6Yi8+PHc6c3ogdzp2YWw9IjI4Ii8+PC93OnJQcj48dzp0IHhtbDpzcGFjZT0icHJlc2VydmUiPnt0ZXh0fTwvdzp0PjwvdzpyPjwvdzpwPicKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgZWxpZiBsZXZlbCA9PSAicXVvdGUiOgogICAgICAgICAgICAgICAgYm9keV9wYXJ0cy5hcHBlbmQoCiAgICAgICAgICAgICAgICAgICAgZic8dzpwPjx3OnBQcj48dzppbmQgdzpsZWZ0PSI2MDAiLz48L3c6cFByPjx3OnI+PHc6clByPjx3OmNvbG9yIHc6dmFsPSI2MDYyNjYiLz48dzppLz48L3c6clByPjx3OnQgeG1sOnNwYWNlPSJwcmVzZXJ2ZSI+e3RleHR9PC93OnQ+PC93OnI+PC93OnA+JwogICAgICAgICAgICAgICAgKQogICAgICAgICAgICBlbGlmIGxldmVsID09ICJsaXN0IjoKICAgICAgICAgICAgICAgIGJvZHlfcGFydHMuYXBwZW5kKAogICAgICAgICAgICAgICAgICAgIGYnPHc6cD48dzpwUHI+PHc6aW5kIHc6bGVmdD0iNDIwIi8+PC93OnBQcj48dzpyPjx3OnQgeG1sOnNwYWNlPSJwcmVzZXJ2ZSI+4oCiIHt0ZXh0fTwvdzp0PjwvdzpyPjwvdzpwPicKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgZWxpZiBsZXZlbCA9PSAicnVsZSI6CiAgICAgICAgICAgICAgICBib2R5X3BhcnRzLmFwcGVuZCgKICAgICAgICAgICAgICAgICAgICAnPHc6cD48dzpwUHI+PHc6cEJkcj48dzpib3R0b20gdzp2YWw9InNpbmdsZSIgdzpzej0iNiIgdzpzcGFjZT0iMSIgdzpjb2xvcj0iRENERkU2Ii8+PC93OnBCZHI+PC93OnBQcj48L3c6cD4nCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICBib2R5X3BhcnRzLmFwcGVuZCgKICAgICAgICAgICAgICAgICAgICBmJzx3OnA+PHc6cj48dzp0IHhtbDpzcGFjZT0icHJlc2VydmUiPnt0ZXh0fTwvdzp0PjwvdzpyPjwvdzpwPicKICAgICAgICAgICAgICAgICkKCiAgICAgICAgcmV0dXJuIGYiIiI8P3htbCB2ZXJzaW9uPSIxLjAiIGVuY29kaW5nPSJVVEYtOCIgc3RhbmRhbG9uZT0ieWVzIj8+Cjx3OmRvY3VtZW50IHhtbG5zOnc9Imh0dHA6Ly9zY2hlbWFzLm9wZW54bWxmb3JtYXRzLm9yZy93b3JkcHJvY2Vzc2luZ21sLzIwMDYvbWFpbiI+Cjx3OmJvZHk+CnsnJy5qb2luKGJvZHlfcGFydHMpfQo8L3c6Ym9keT4KPC93OmRvY3VtZW50PiIiIgoKICAgIGRlZiBfbWRfdG9faHRtbChzZWxmLCBtZDogc3RyKSAtPiBzdHI6CiAgICAgICAgIiIiTWFya2Rvd24g4oaSIEhUTUwg6L2s5o2i77yI5LiO5YmN56uv5L+d5oyB5LiA6Ie077yJ44CCIiIiCiAgICAgICAgIyDovazkuYkKICAgICAgICBodG1sID0gZXNjYXBlKG1kKQogICAgICAgIGh0bWwgPSBodG1sLnJlcGxhY2UoIlxyXG4iLCAiXG4iKQoKICAgICAgICAjIOS7o+eggeWdlyBgYGAKICAgICAgICBodG1sID0gcmUuc3ViKHIiYGBgKFtcc1xTXSo/KWBgYCIsIGxhbWJkYSBtOiBmJzxwcmU+PGNvZGU+e20uZ3JvdXAoMSkuc3RyaXAoKX08L2NvZGU+PC9wcmU+JywgaHRtbCkKCiAgICAgICAgIyDmoIfpopgKICAgICAgICBodG1sID0gcmUuc3ViKHIiXiMjIyMjI1xzPyguKikkIiwgciI8aDY+XDE8L2g2PiIsIGh0bWwsIGZsYWdzPXJlLk1VTFRJTElORSkKICAgICAgICBodG1sID0gcmUuc3ViKHIiXiMjIyMjXHM/KC4qKSQiLCByIjxoNT5cMTwvaDU+IiwgaHRtbCwgZmxhZ3M9cmUuTVVMVElMSU5FKQogICAgICAgIGh0bWwgPSByZS5zdWIociJeIyMjI1xzPyguKikkIiwgciI8aDQ+XDE8L2g0PiIsIGh0bWwsIGZsYWdzPXJlLk1VTFRJTElORSkKICAgICAgICBodG1sID0gcmUuc3ViKHIiXiMjI1xzPyguKikkIiwgciI8aDM+XDE8L2gzPiIsIGh0bWwsIGZsYWdzPXJlLk1VTFRJTElORSkKICAgICAgICBodG1sID0gcmUuc3ViKHIiXiMjXHM/KC4qKSQiLCByIjxoMj5cMTwvaDI+IiwgaHRtbCwgZmxhZ3M9cmUuTVVMVElMSU5FKQogICAgICAgIGh0bWwgPSByZS5zdWIociJeI1xzPyguKikkIiwgciI8aDE+XDE8L2gxPiIsIGh0bWwsIGZsYWdzPXJlLk1VTFRJTElORSkKCiAgICAgICAgIyDmsLTlubPnur8KICAgICAgICBodG1sID0gcmUuc3ViKHIiXi0tLSskIiwgIjxoci8+IiwgaHRtbCwgZmxhZ3M9cmUuTVVMVElMSU5FKQoKICAgICAgICAjIOW8leeUqAogICAgICAgIGh0bWwgPSByZS5zdWIociJePlxzPyguKikkIiwgciI8YmxvY2txdW90ZT5cMTwvYmxvY2txdW90ZT4iLCBodG1sLCBmbGFncz1yZS5NVUxUSUxJTkUpCgogICAgICAgICMg57KX5L2TCiAgICAgICAgaHRtbCA9IHJlLnN1YihyIlwqXCooW14qXSspXCpcKiIsIHIiPHN0cm9uZz5cMTwvc3Ryb25nPiIsIGh0bWwpCiAgICAgICAgaHRtbCA9IHJlLnN1YihyIl9fKFteX10rKV9fIiwgciI8c3Ryb25nPlwxPC9zdHJvbmc+IiwgaHRtbCkKCiAgICAgICAgIyDooYzlhoXku6PnoIEKICAgICAgICBodG1sID0gcmUuc3ViKHIiYChbXmBdKylgIiwgciI8Y29kZT5cMTwvY29kZT4iLCBodG1sKQoKICAgICAgICAjIOauteiQveWMheijhQogICAgICAgIHBhcnRzID0gaHRtbC5zcGxpdCgiXG5cbiIpCiAgICAgICAgb3V0ID0gW10KICAgICAgICBmb3IgYmxvY2sgaW4gcGFydHM6CiAgICAgICAgICAgIHQgPSBibG9jay5zdHJpcCgpCiAgICAgICAgICAgIGlmIG5vdCB0OgogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgaWYgcmUubWF0Y2gociJePChoXGR8dWx8b2x8cHJlfGhyfGJsb2NrcXVvdGUpLz8+IiwgdCk6CiAgICAgICAgICAgICAgICBvdXQuYXBwZW5kKHQpCiAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICB0ID0gdC5yZXBsYWNlKCJcbiIsICI8YnIvPiIpCiAgICAgICAgICAgICAgICBvdXQuYXBwZW5kKGYiPHA+e3R9PC9wPiIpCiAgICAgICAgcmV0dXJuICJcbiIuam9pbihvdXQpCg==
+"""面试记录归档模块
+
+面试结束后自动生成 Markdown 记录文件，保存到 Interviews 目录。
+"""
+
+import os
+import re
+import zipfile
+from datetime import datetime
+from html import escape
+from typing import Dict, List, Optional
+
+
+class InterviewArchiver:
+    """面试记录归档器"""
+
+    def __init__(self, interviews_path: str) -> None:
+        self._interviews_path = interviews_path
+
+    def get_next_sequence(self) -> int:
+        """获取下一个序号（取最大值+1，不补缺）
+
+        Returns:
+            下一个序号
+        """
+        if not os.path.exists(self._interviews_path):
+            return 1
+
+        max_seq = 0
+        pattern = re.compile(r"^面试结果(\d+)\(.*?\)-.*?\.md$")
+        for filename in os.listdir(self._interviews_path):
+            match = pattern.match(filename)
+            if match:
+                seq = int(match.group(1))
+                if seq > max_seq:
+                    max_seq = seq
+
+        return max_seq + 1
+
+    def archive(
+        self,
+        session_data: dict,
+        score: int,
+        completion_rate: float,
+        interview_transcript: str = "",
+    ) -> str:
+        """归档面试结果
+
+        Args:
+            session_data: 面试会话数据（InterviewAgent 提供）
+            score: 总分 (0-100)
+            completion_rate: 完成率 (0-100)
+            interview_transcript: 评分 LLM 返回的完整评价文本
+
+        Returns:
+            生成的 Markdown 文件路径
+        """
+        os.makedirs(self._interviews_path, exist_ok=True)
+
+        seq = self.get_next_sequence()
+        now = datetime.now()
+        time_str = now.strftime("%Y%m%d%H%M")
+        completion_str = f"{int(completion_rate)}%"
+
+        filename = f"面试结果{seq}({completion_str})-{score}分-{time_str}.md"
+        file_path = os.path.join(self._interviews_path, filename)
+
+        content = self._build_markdown(
+            seq, session_data, score, completion_rate, interview_transcript, now
+        )
+
+        with open(file_path, "w", encoding="utf-8") as f:
+            f.write(content)
+
+        return file_path
+
+    def _build_markdown(
+        self,
+        seq: int,
+        session_data: dict,
+        score: int,
+        completion_rate: float,
+        transcript: str,
+        now: datetime,
+    ) -> str:
+        """构建面试记录 Markdown 内容"""
+        lines = [
+            f"# 面试结果{seq}",
+            "",
+            f"- **时间**：{now.strftime('%Y-%m-%d %H:%M')}",
+            f"- **方向**：{session_data.get('direction', '综合')}",
+            f"- **难度**：{session_data.get('difficulty', '中')}",
+            f"- **题数**：{session_data.get('total_questions', 0)}",
+            f"- **总分**：**{score}分**",
+            f"- **完成率**：**{int(completion_rate)}%**",
+            f"- **状态**：{'中途退出' if session_data.get('saved_midway') else '正常结束'}",
+            "",
+            "---",
+            "",
+        ]
+
+        # 每题详情
+        for r in session_data.get("records", []):
+            lines.append(f"## 第{r['question_number']}题")
+            lines.append(f"> {r['question']}")
+            lines.append("")
+            lines.append(f"**回答**：{r.get('answer', '（未作答）')}")
+            lines.append("")
+
+            if r.get("final_result"):
+                result_map = {
+                    "正确": "✅ 正确",
+                    "错误": "❌ 错误",
+                    "回答不足且未纠正": "⚠️ 回答不足（未纠正）",
+                    "未作答": "⏭️ 未作答",
+                }
+                final_label = result_map.get(
+                    r["final_result"], r["final_result"]
+                )
+                lines.append(f"**结果**：{final_label}")
+                if r.get("completion_weight"):
+                    lines.append(f"**完成权重**：{r['completion_weight']}")
+
+            lines.append("")
+            lines.append("---")
+            lines.append("")
+
+        # 评分详情
+        if transcript:
+            lines.append("## 综合评价")
+            lines.append("")
+            lines.append(transcript)
+            lines.append("")
+
+        return "\n".join(lines)
+
+    def list_interviews(self) -> List[dict]:
+        """列出所有历史面试记录
+
+        Returns:
+            [{"filename": str, "path": str, "seq": int, "score": int, "completion_rate": float, "datetime": str}, ...]
+        """
+        if not os.path.exists(self._interviews_path):
+            return []
+
+        results = []
+        pattern = re.compile(
+            r"^面试结果(\d+)\((\d+)%\)-(\d+)分-(\d{12})\.md$"
+        )
+        for filename in os.listdir(self._interviews_path):
+            if not filename.endswith(".md"):
+                continue
+
+            match = pattern.match(filename)
+            if not match:
+                continue
+            results.append(
+                {
+                    "filename": filename,
+                    "path": os.path.join(self._interviews_path, filename),
+                    "seq": int(match.group(1)),
+                    "completion_rate": float(match.group(2)),
+                    "score": int(match.group(3)),
+                    "datetime": self._format_datetime(match.group(4)),
+                }
+            )
+
+        # 按 seq 数字排序（降序，最新面试在前）
+        results.sort(key=lambda r: r["seq"], reverse=True)
+        return results
+
+    def _format_datetime(self, dt_str: str) -> str:
+        """格式化时间字符串"""
+        try:
+            dt = datetime.strptime(dt_str, "%Y%m%d%H%M")
+            return dt.strftime("%Y-%m-%d %H:%M")
+        except ValueError:
+            return dt_str
+
+    @staticmethod
+    def scan_multiple_paths(paths: List[str]) -> List[dict]:
+        """从多个目录汇总面试记录，按文件名去重，seq 降序排列
+
+        Args:
+            paths: 目录路径列表
+
+        Returns:
+            [{"filename", "path", "seq", "completion_rate", "score", "datetime"}, ...]
+        """
+        seen: set = set()
+        results: List[dict] = []
+        pattern = re.compile(r"^面试结果(\d+)\((\d+)%\)-(\d+)分-(\d{12})\.md$")
+
+        def _fmt_dt(dt_str: str) -> str:
+            try:
+                dt = datetime.strptime(dt_str, "%Y%m%d%H%M")
+                return dt.strftime("%Y-%m-%d %H:%M")
+            except ValueError:
+                return dt_str
+
+        for p in paths:
+            if not os.path.isdir(p):
+                continue
+            for filename in os.listdir(p):
+                if not filename.endswith(".md"):
+                    continue
+                if filename in seen:
+                    continue
+                match = pattern.match(filename)
+                if not match:
+                    continue
+                seen.add(filename)
+                results.append({
+                    "filename": filename,
+                    "path": os.path.join(p, filename),
+                    "seq": int(match.group(1)),
+                    "completion_rate": float(match.group(2)),
+                    "score": int(match.group(3)),
+                    "datetime": _fmt_dt(match.group(4)),
+                })
+
+        results.sort(key=lambda r: r["seq"], reverse=True)
+        return results
+
+    def get_full_path(self, filename: str) -> Optional[str]:
+        """安全解析文件路径（防止目录穿越）"""
+        if not filename or "/" in filename or "\\" in filename:
+            return None
+        if not filename.endswith(".md"):
+            return None
+        full_path = os.path.join(self._interviews_path, filename)
+        real_path = os.path.realpath(full_path)
+        real_dir = os.path.realpath(self._interviews_path)
+        if not real_path.startswith(real_dir):
+            return None
+        if not os.path.exists(full_path):
+            return None
+        return full_path
+
+    def read_content(self, filename: str) -> Optional[str]:
+        """读取记录的 Markdown 全文"""
+        full_path = self.get_full_path(filename)
+        if not full_path:
+            return None
+        with open(full_path, "r", encoding="utf-8") as f:
+            return f.read()
+
+    def delete_interview(self, filename: str) -> bool:
+        """删除一条面试记录"""
+        full_path = self.get_full_path(filename)
+        if not full_path:
+            return False
+        try:
+            os.remove(full_path)
+            return True
+        except OSError:
+            return False
+
+    # ============================================================
+    # 多格式导出
+    # ============================================================
+
+    def export_as_html(self, filename: str, title: str = "面试结果") -> Optional[str]:
+        """导出为样式化 HTML（自包含样式）"""
+        md = self.read_content(filename)
+        if md is None:
+            return None
+        body_html = self._md_to_html(md)
+        stem = os.path.splitext(filename)[0]
+        out_path = os.path.join(self._interviews_path, f"{stem}.html")
+
+        html = f"""<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<title>{escape(title)}</title>
+<style>
+body {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; background: #f5f7fa; color: #303133; line-height: 1.7; padding: 24px; max-width: 880px; margin: 0 auto; }}
+h1 {{ font-size: 24px; border-bottom: 2px solid #409eff; padding-bottom: 8px; color: #303133; }}
+h2 {{ font-size: 18px; margin-top: 24px; color: #409eff; border-left: 4px solid #409eff; padding-left: 10px; }}
+h3 {{ font-size: 16px; margin-top: 16px; }}
+hr {{ border: none; border-top: 1px dashed #dcdfe6; margin: 18px 0; }}
+blockquote {{ border-left: 4px solid #409eff; background: rgba(64, 158, 255, 0.08); margin: 8px 0; padding: 8px 12px; color: #606266; }}
+code {{ background: rgba(27, 31, 35, 0.08); padding: 1px 6px; border-radius: 4px; font-family: Consolas, Monaco, monospace; }}
+pre {{ background: #1e1e1e; color: #e6e6e6; padding: 12px; border-radius: 6px; overflow-x: auto; }}
+ul {{ padding-left: 22px; }}
+strong {{ color: #409eff; }}
+.meta {{ background: #fff; border-radius: 8px; padding: 12px 16px; box-shadow: 0 1px 6px rgba(0,0,0,0.04); }}
+</style>
+</head>
+<body>
+{body_html}
+</body>
+</html>
+"""
+        with open(out_path, "w", encoding="utf-8") as f:
+            f.write(html)
+        return out_path
+
+    def export_as_pdf(self, filename: str) -> Optional[str]:
+        """导出为 PDF：使用 QPrinter + QTextDocument 直接渲染 HTML 同步输出。"""
+        md = self.read_content(filename)
+        if md is None:
+            return None
+
+        stem = os.path.splitext(filename)[0]
+        out_path = os.path.join(self._interviews_path, f"{stem}.pdf")
+
+        # 构造自包含的样式化 HTML
+        body_html = self._md_to_html(md)
+        full_html = f"""<!DOCTYPE html>
+<html><head><meta charset="UTF-8"/>
+<style>
+body {{ font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; color: #303133; line-height: 1.6; padding: 16px; font-size: 11pt; }}
+h1 {{ font-size: 22pt; border-bottom: 2px solid #409eff; padding-bottom: 6pt; }}
+h2 {{ font-size: 16pt; margin-top: 16pt; color: #409eff; border-left: 4pt solid #409eff; padding-left: 8pt; }}
+h3 {{ font-size: 13pt; margin-top: 12pt; color: #303133; }}
+hr {{ border: none; border-top: 1pt dashed #dcdfe6; margin: 14pt 0; }}
+blockquote {{ border-left: 4pt solid #409eff; background: rgba(64, 158, 255, 0.08); margin: 8pt 0; padding: 6pt 10pt; color: #606266; }}
+p {{ margin: 6pt 0; }}
+ul {{ padding-left: 20pt; }}
+strong {{ color: #409eff; }}
+</style></head>
+<body>{body_html}</body></html>
+"""
+
+        try:
+            from PyQt6.QtCore import QSizeF, Qt
+            from PyQt6.QtGui import QPageLayout, QPageSize, QTextDocument
+            from PyQt6.QtPrintSupport import QPrinter
+            from PyQt6.QtWidgets import QApplication
+
+            app = QApplication.instance() or QApplication([])
+            printer = QPrinter(QPrinter.PrinterMode.HighResolution)
+            from PyQt6.QtGui import QPageLayout
+            from PyQt6.QtCore import QMarginsF
+            printer.setOutputFormat(QPrinter.OutputFormat.PdfFormat)
+            printer.setOutputFileName(out_path)
+            layout = QPageLayout(
+                QPageSize(QPageSize.PageSizeId.A4),
+                QPageLayout.Orientation.Portrait,
+                QMarginsF(15, 15, 15, 15),
+                QPageLayout.Unit.Millimeter,
+            )
+            printer.setPageLayout(layout)
+
+            doc = QTextDocument()
+            doc.setHtml(full_html)
+            doc.print(printer)
+            doc.deleteLater()
+
+            if os.path.exists(out_path) and os.path.getsize(out_path) > 0:
+                return out_path
+            return None
+        except Exception as e:
+            print(f"PDF export failed: {e}")
+            return None
+
+    def export_as_docx(self, filename: str) -> Optional[str]:
+        """导出为最简版 DOCX（用纯标准库生成 OpenXML 文档）。"""
+        md = self.read_content(filename)
+        if md is None:
+            return None
+
+        stem = os.path.splitext(filename)[0]
+        out_path = os.path.join(self._interviews_path, f"{stem}.docx")
+
+        # 把 markdown 转成段落列表
+        paragraphs = self._md_to_docx_paragraphs(md)
+
+        # 构建 OpenXML
+        document_xml = self._build_docx_document_xml(paragraphs)
+        content_types_xml = """<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">
+<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>
+<Default Extension="xml" ContentType="application/xml"/>
+<Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/>
+</Types>"""
+
+        rels_xml = """<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/>
+</Relationships>"""
+
+        try:
+            with zipfile.ZipFile(out_path, "w", zipfile.ZIP_DEFLATED) as zf:
+                zf.writestr("[Content_Types].xml", content_types_xml)
+                zf.writestr("_rels/.rels", rels_xml)
+                zf.writestr("word/document.xml", document_xml)
+            return out_path
+        except Exception as e:
+            print(f"DOCX export failed: {e}")
+            return None
+
+    def _md_to_docx_paragraphs(self, md: str) -> List[Dict]:
+        """将 Markdown 转为段落（含标题级别）。"""
+        result = []
+        for raw in md.splitlines():
+            line = raw.rstrip()
+            if not line.strip():
+                continue
+            if line.startswith("######"):
+                result.append({"text": line.lstrip("#").strip(), "level": 6})
+            elif line.startswith("#####"):
+                result.append({"text": line.lstrip("#").strip(), "level": 5})
+            elif line.startswith("####"):
+                result.append({"text": line.lstrip("#").strip(), "level": 4})
+            elif line.startswith("###"):
+                result.append({"text": line.lstrip("#").strip(), "level": 3})
+            elif line.startswith("##"):
+                result.append({"text": line.lstrip("#").strip(), "level": 2})
+            elif line.startswith("#"):
+                result.append({"text": line.lstrip("#").strip(), "level": 1})
+            elif line.startswith("---"):
+                result.append({"text": "", "level": "rule"})
+            elif line.startswith(">"):
+                result.append({"text": line.lstrip(">").strip(), "level": "quote"})
+            elif line.startswith(("- ", "* ")):
+                result.append({"text": line[2:].strip(), "level": "list"})
+            else:
+                result.append({"text": line, "level": "p"})
+        return result
+
+    def _build_docx_document_xml(self, paragraphs: List[Dict]) -> str:
+        """构造 word/document.xml 内容。"""
+
+        def escape_xml(s: str) -> str:
+            return (
+                s.replace("&", "&amp;")
+                .replace("<", "&lt;")
+                .replace(">", "&gt;")
+                .replace('"', "&quot;")
+            )
+
+        body_parts = []
+        for p in paragraphs:
+            text = escape_xml(p["text"])
+            level = p["level"]
+            if level == 1:
+                body_parts.append(
+                    f'<w:p><w:pPr><w:pStyle w:val="Heading1"/></w:pPr><w:r><w:rPr><w:b/><w:sz w:val="40"/></w:rPr><w:t xml:space="preserve">{text}</w:t></w:r></w:p>'
+                )
+            elif level == 2:
+                body_parts.append(
+                    f'<w:p><w:pPr><w:pStyle w:val="Heading2"/></w:pPr><w:r><w:rPr><w:b/><w:sz w:val="32"/><w:color w:val="409EFF"/></w:rPr><w:t xml:space="preserve">{text}</w:t></w:r></w:p>'
+                )
+            elif level == 3:
+                body_parts.append(
+                    f'<w:p><w:pPr><w:pStyle w:val="Heading3"/></w:pPr><w:r><w:rPr><w:b/><w:sz w:val="28"/></w:rPr><w:t xml:space="preserve">{text}</w:t></w:r></w:p>'
+                )
+            elif level == "quote":
+                body_parts.append(
+                    f'<w:p><w:pPr><w:ind w:left="600"/></w:pPr><w:r><w:rPr><w:color w:val="606266"/><w:i/></w:rPr><w:t xml:space="preserve">{text}</w:t></w:r></w:p>'
+                )
+            elif level == "list":
+                body_parts.append(
+                    f'<w:p><w:pPr><w:ind w:left="420"/></w:pPr><w:r><w:t xml:space="preserve">• {text}</w:t></w:r></w:p>'
+                )
+            elif level == "rule":
+                body_parts.append(
+                    '<w:p><w:pPr><w:pBdr><w:bottom w:val="single" w:sz="6" w:space="1" w:color="DCDFE6"/></w:pBdr></w:pPr></w:p>'
+                )
+            else:
+                body_parts.append(
+                    f'<w:p><w:r><w:t xml:space="preserve">{text}</w:t></w:r></w:p>'
+                )
+
+        return f"""<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">
+<w:body>
+{''.join(body_parts)}
+</w:body>
+</w:document>"""
+
+    def _md_to_html(self, md: str) -> str:
+        """Markdown → HTML 转换（与前端保持一致）。"""
+        # 转义
+        html = escape(md)
+        html = html.replace("\r\n", "\n")
+
+        # 代码块 ```
+        html = re.sub(r"```([\s\S]*?)```", lambda m: f'<pre><code>{m.group(1).strip()}</code></pre>', html)
+
+        # 标题
+        html = re.sub(r"^######\s?(.*)$", r"<h6>\1</h6>", html, flags=re.MULTILINE)
+        html = re.sub(r"^#####\s?(.*)$", r"<h5>\1</h5>", html, flags=re.MULTILINE)
+        html = re.sub(r"^####\s?(.*)$", r"<h4>\1</h4>", html, flags=re.MULTILINE)
+        html = re.sub(r"^###\s?(.*)$", r"<h3>\1</h3>", html, flags=re.MULTILINE)
+        html = re.sub(r"^##\s?(.*)$", r"<h2>\1</h2>", html, flags=re.MULTILINE)
+        html = re.sub(r"^#\s?(.*)$", r"<h1>\1</h1>", html, flags=re.MULTILINE)
+
+        # 水平线
+        html = re.sub(r"^---+$", "<hr/>", html, flags=re.MULTILINE)
+
+        # 引用
+        html = re.sub(r"^>\s?(.*)$", r"<blockquote>\1</blockquote>", html, flags=re.MULTILINE)
+
+        # 粗体
+        html = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", html)
+        html = re.sub(r"__([^_]+)__", r"<strong>\1</strong>", html)
+
+        # 行内代码
+        html = re.sub(r"`([^`]+)`", r"<code>\1</code>", html)
+
+        # 段落包装
+        parts = html.split("\n\n")
+        out = []
+        for block in parts:
+            t = block.strip()
+            if not t:
+                continue
+            if re.match(r"^<(h\d|ul|ol|pre|hr|blockquote)/?>", t):
+                out.append(t)
+            else:
+                t = t.replace("\n", "<br/>")
+                out.append(f"<p>{t}</p>")
+        return "\n".join(out)

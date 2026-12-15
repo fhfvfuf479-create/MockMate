@@ -1,1 +1,77 @@
-LS0tCmNhdGVnb3J5OiDnrpfms5UKdGFnczogW0JGUywgREZTLCDlm77mkJzntKIsIOaQnOe0oueul+azlV0KZGlmZmljdWx0eTog5LitCi0tLQoKIyMgQkZTIOS4jiBERlMg5Zu+5pCc57SiCgrnu5nlrprkuIDkuKrml6DlkJHlm77vvIzliIbliKvkvb/nlKggQkZT77yI5bm/5bqm5LyY5YWI5pCc57Si77yJ5ZKMIERGU++8iOa3seW6puS8mOWFiOaQnOe0ou+8ieWunueOsOS7jui1t+eCueWIsOe7iOeCueeahOi3r+W+hOaQnOe0ouOAguivt+WunueOsOS4pOenjemBjeWOhuaWueW8j+eahOS7o+egge+8jOW5tuWIhuaekOWug+S7rOeahOWMuuWIq+OAgemAgueUqOWcuuaZr+WSjOepuumXtOWkjeadguW6puW3ruW8guOAggoKKirnpLrkvosqKu+8mgpgYGAK5Zu+57uT5p6EOgogIDAgLS0gMSAtLSAzCiAgfCAgICB8CiAgMiAtLSA0Cgrku47oioLngrkgMCDliLDoioLngrkgM++8mgpCRlMg6Lev5b6EOiAwIC0+IDEgLT4gM++8iOacgOefrei3r+W+hO+8iQpERlMg6Lev5b6EOiAwIC0+IDEgLT4gMyDmiJYgMCAtPiAyIC0+IDQgLT4gMSAtPiAz77yI5Y+W5Yaz5LqO6YGN5Y6G6aG65bqP77yJCmBgYAoKIyMjIOWPguiAg+etlOahiAoKQkZTIOS9v+eUqOmYn+WIl+WunueOsO+8jOmAkOWxgumBjeWOhu+8jOS/neivgemmluasoeiuv+mXruWIsOebruagh+iKgueCueaXtueahOi3r+W+hOaYr+acgOefrei3r+W+hO+8iOaXoOadg+Wbvu+8ieOAguWFuOWei+WunueOsOS4re+8jOS9v+eUqCB2aXNpdGVkIOaVsOe7hOaIliBTZXQg6YG/5YWN6YeN5aSN6K6/6Zeu77yM6Zif5YiX5a2Y5YKo5b6F6K6/6Zeu6IqC54K544CCCgpERlMg5L2/55So5qCI77yI5oiW6YCS5b2S77yJ5a6e546w77yM5rK/552A5LiA5p2h6Lev5b6E5rex5YWl5Yiw5bqV5YaN5Zue5rqv44CC6YCS5b2S5a6e546w566A5rSB5L2G5Y+v6IO95qCI5rqi5Ye677yI5rex5bqm6L+H5aSn5pe277yJ77yM6L+t5Luj5a6e546w5L2/55So5pi+5byP5qCI5pu05a6J5YWo44CCREZTIOS4jeS/neivgeacgOefrei3r+W+hO+8jOS9humAguWQiOaLk+aJkeaOkuW6j+OAgei/numAmuWIhumHj+OAgeWbnua6r+aQnOe0ouetieWcuuaZr+OAggoK5Lik6ICF5pe26Ze05aSN5p2C5bqm5Z2H5Li6IE8oViArIEUp77yM5L2G56m66Ze05aSN5p2C5bqm5LiN5ZCM77yaQkZTIOmYn+WIl+WcqOacgOWdj+aDheWGteS4i+WPr+iDveWtmOWCqOS4gOaVtOWxguiKgueCue+8iE8oVinvvInvvIzogIwgREZTIOagiOa3seW6puWPluWGs+S6juWbvueahOa3seW6pu+8iOS5n+WPr+iDveaYryBPKFYp77yJ44CC5Zyo5pCc57Si56m66Ze05beo5aSn5LiU6Kej5L2N5LqO5rex5bGC5pe277yMREZTIOWPr+iDveabtOWQiOmAgu+8m+W9k+mcgOimgeacgOefrei3r+W+hOaIlumAkOWxguWkhOeQhuaXtu+8jEJGUyDmm7TlkIjpgILjgIIKCmBgYGphdmEKLy8gQkZTCnB1YmxpYyBib29sZWFuIGJmcyhNYXA8SW50ZWdlciwgTGlzdDxJbnRlZ2VyPj4gZ3JhcGgsIGludCBzdGFydCwgaW50IHRhcmdldCkgewogICAgUXVldWU8SW50ZWdlcj4gcXVldWUgPSBuZXcgTGlua2VkTGlzdDw+KCk7CiAgICBTZXQ8SW50ZWdlcj4gdmlzaXRlZCA9IG5ldyBIYXNoU2V0PD4oKTsKICAgIHF1ZXVlLm9mZmVyKHN0YXJ0KTsKICAgIHZpc2l0ZWQuYWRkKHN0YXJ0KTsKICAgIHdoaWxlICghcXVldWUuaXNFbXB0eSgpKSB7CiAgICAgICAgaW50IG5vZGUgPSBxdWV1ZS5wb2xsKCk7CiAgICAgICAgaWYgKG5vZGUgPT0gdGFyZ2V0KSByZXR1cm4gdHJ1ZTsKICAgICAgICBmb3IgKGludCBuZXh0IDogZ3JhcGguZ2V0T3JEZWZhdWx0KG5vZGUsIENvbGxlY3Rpb25zLmVtcHR5TGlzdCgpKSkgewogICAgICAgICAgICBpZiAoIXZpc2l0ZWQuY29udGFpbnMobmV4dCkpIHsKICAgICAgICAgICAgICAgIHZpc2l0ZWQuYWRkKG5leHQpOwogICAgICAgICAgICAgICAgcXVldWUub2ZmZXIobmV4dCk7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CiAgICByZXR1cm4gZmFsc2U7Cn0KCi8vIERGUyAo6L+t5Luj77yM5L2/55So5qCIKQpwdWJsaWMgYm9vbGVhbiBkZnNJdGVyYXRpdmUoTWFwPEludGVnZXIsIExpc3Q8SW50ZWdlcj4+IGdyYXBoLCBpbnQgc3RhcnQsIGludCB0YXJnZXQpIHsKICAgIFN0YWNrPEludGVnZXI+IHN0YWNrID0gbmV3IFN0YWNrPD4oKTsKICAgIFNldDxJbnRlZ2VyPiB2aXNpdGVkID0gbmV3IEhhc2hTZXQ8PigpOwogICAgc3RhY2sucHVzaChzdGFydCk7CiAgICB3aGlsZSAoIXN0YWNrLmlzRW1wdHkoKSkgewogICAgICAgIGludCBub2RlID0gc3RhY2sucG9wKCk7CiAgICAgICAgaWYgKG5vZGUgPT0gdGFyZ2V0KSByZXR1cm4gdHJ1ZTsKICAgICAgICBpZiAoIXZpc2l0ZWQuY29udGFpbnMobm9kZSkpIHsKICAgICAgICAgICAgdmlzaXRlZC5hZGQobm9kZSk7CiAgICAgICAgICAgIGZvciAoaW50IG5leHQgOiBncmFwaC5nZXRPckRlZmF1bHQobm9kZSwgQ29sbGVjdGlvbnMuZW1wdHlMaXN0KCkpKSB7CiAgICAgICAgICAgICAgICBpZiAoIXZpc2l0ZWQuY29udGFpbnMobmV4dCkpIHN0YWNrLnB1c2gobmV4dCk7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CiAgICByZXR1cm4gZmFsc2U7Cn0KYGBgCgojIyMg6ICD5p+l6KaB54K5CgotIEJGUyDlkowgREZTIOeahOaguOW/g+aVsOaNrue7k+aehO+8mumYn+WIlyB2cyDmoIjvvIjmiJbpgJLlvZLvvIkKLSBCRlMg5Zyo5peg5p2D5Zu+5Lit5L+d6K+B5pyA55+t6Lev5b6E77yMREZTIOS4jeS/neivgQotIHZpc2l0ZWQg5qCH6K6w55qE5pe25py677ya5YWl6ZifL+WFpeagiOaXtuagh+iusCB2cyDlh7rpmJ8v5Ye65qCI5pe25qCH6K6wCi0g6YCS5b2SIERGUyDnmoTmoIjmuqLlh7rpo47pmanlj4rov63ku6Plrp7njrDnmoTkvJjlir8KLSDkuKTogIXml7bpl7TlpI3mnYLluqYgTyhWK0Up77yM56m66Ze05aSN5p2C5bqm55qE5beu5byC5ZKM5p6B6ZmQ5oOF5Ya15YiG5p6QCi0g5a6e6ZmF5bqU55So5Zy65pmv77yaQkZTIOmAguWQiOacgOefrei3r+W+hOOAgeWxguW6j+mBjeWOhu+8m0RGUyDpgILlkIjmi5PmiZHmjpLluo/jgIHov57pgJrmgKfmo4DmtYvjgIHlm57muq8K
+---
+category: 算法
+tags: [BFS, DFS, 图搜索, 搜索算法]
+difficulty: 中
+---
+
+## BFS 与 DFS 图搜索
+
+给定一个无向图，分别使用 BFS（广度优先搜索）和 DFS（深度优先搜索）实现从起点到终点的路径搜索。请实现两种遍历方式的代码，并分析它们的区别、适用场景和空间复杂度差异。
+
+**示例**：
+```
+图结构:
+  0 -- 1 -- 3
+  |    |
+  2 -- 4
+
+从节点 0 到节点 3：
+BFS 路径: 0 -> 1 -> 3（最短路径）
+DFS 路径: 0 -> 1 -> 3 或 0 -> 2 -> 4 -> 1 -> 3（取决于遍历顺序）
+```
+
+### 参考答案
+
+BFS 使用队列实现，逐层遍历，保证首次访问到目标节点时的路径是最短路径（无权图）。典型实现中，使用 visited 数组或 Set 避免重复访问，队列存储待访问节点。
+
+DFS 使用栈（或递归）实现，沿着一条路径深入到底再回溯。递归实现简洁但可能栈溢出（深度过大时），迭代实现使用显式栈更安全。DFS 不保证最短路径，但适合拓扑排序、连通分量、回溯搜索等场景。
+
+两者时间复杂度均为 O(V + E)，但空间复杂度不同：BFS 队列在最坏情况下可能存储一整层节点（O(V)），而 DFS 栈深度取决于图的深度（也可能是 O(V)）。在搜索空间巨大且解位于深层时，DFS 可能更合适；当需要最短路径或逐层处理时，BFS 更合适。
+
+```java
+// BFS
+public boolean bfs(Map<Integer, List<Integer>> graph, int start, int target) {
+    Queue<Integer> queue = new LinkedList<>();
+    Set<Integer> visited = new HashSet<>();
+    queue.offer(start);
+    visited.add(start);
+    while (!queue.isEmpty()) {
+        int node = queue.poll();
+        if (node == target) return true;
+        for (int next : graph.getOrDefault(node, Collections.emptyList())) {
+            if (!visited.contains(next)) {
+                visited.add(next);
+                queue.offer(next);
+            }
+        }
+    }
+    return false;
+}
+
+// DFS (迭代，使用栈)
+public boolean dfsIterative(Map<Integer, List<Integer>> graph, int start, int target) {
+    Stack<Integer> stack = new Stack<>();
+    Set<Integer> visited = new HashSet<>();
+    stack.push(start);
+    while (!stack.isEmpty()) {
+        int node = stack.pop();
+        if (node == target) return true;
+        if (!visited.contains(node)) {
+            visited.add(node);
+            for (int next : graph.getOrDefault(node, Collections.emptyList())) {
+                if (!visited.contains(next)) stack.push(next);
+            }
+        }
+    }
+    return false;
+}
+```
+
+### 考查要点
+
+- BFS 和 DFS 的核心数据结构：队列 vs 栈（或递归）
+- BFS 在无权图中保证最短路径，DFS 不保证
+- visited 标记的时机：入队/入栈时标记 vs 出队/出栈时标记
+- 递归 DFS 的栈溢出风险及迭代实现的优势
+- 两者时间复杂度 O(V+E)，空间复杂度的差异和极限情况分析
+- 实际应用场景：BFS 适合最短路径、层序遍历；DFS 适合拓扑排序、连通性检测、回溯

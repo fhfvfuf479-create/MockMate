@@ -1,1 +1,108 @@
-LS0tCmNhdGVnb3J5OiBQeXRob24KdGFnczogW+aAp+iDveS8mOWMliwgY1Byb2ZpbGUsIOaXtumXtOWkjeadguW6piwg5oCn6IO95YiG5p6QXQpkaWZmaWN1bHR5OiDpmr4KLS0tCgojIyDlpoLkvZXov5vooYxQeXRob27mgKfog73kvJjljJbvvJ/mnInlk6rkupvluLjnlKjnmoTkvJjljJbnrZbnlaXvvJ8KCuivt+ezu+e7n+aAp+WcsOivtOaYjlB5dGhvbuaAp+iDveS8mOWMlueahOaWueazleWSjOetlueVpe+8jOS7juaAp+iDveWIhuaekOWumuS9jeeTtumiiOWIsOWFt+S9k+eahOS8mOWMluaJi+aute+8jOa2teebluS7o+eggeWxgumdouOAgeeul+azleWxgumdouWSjOW3peWFt+WxgumdouOAggoKIyMjIOWPguiAg+etlOahiAoKUHl0aG9u5oCn6IO95LyY5YyW5piv5LiA5Liq57O757uf5oCn5bel56iL77yM5bqU6YG15b6qIuWFiOa1i+mHj+WQjuS8mOWMliLnmoTljp/liJnjgILnm7Lnm67kvJjljJbkuI3ku4XmtarotLnml7bpl7TvvIzov5jlj6/og73kvb/ku6PnoIHmm7TlpI3mnYLjgILmraPnoa7nmoTmtYHnqIvmmK/vvJrliIbmnpDlrprkvY3nk7bpoojihpLpkojlr7nmgKfkvJjljJbihpLpqozor4HkvJjljJbmlYjmnpzjgIIKCioq5oCn6IO95YiG5p6Q5LiO5a6a5L2N77yaKioKCmBjUHJvZmlsZWAg5pivUHl0aG9u5qCH5YeG5bqT55qE5oCn6IO95YiG5p6Q5bel5YW377yM57uf6K6h5q+P5Liq5Ye95pWw55qE6LCD55So5qyh5pWw5ZKM6ICX5pe277yaCgpgYGBweXRob24KaW1wb3J0IGNQcm9maWxlCgpkZWYgc2xvd19mdW5jdGlvbigpOgogICAgdG90YWwgPSAwCiAgICBmb3IgaSBpbiByYW5nZSgxMDAwMDAwKToKICAgICAgICB0b3RhbCArPSBpCiAgICByZXR1cm4gdG90YWwKCmNQcm9maWxlLnJ1bignc2xvd19mdW5jdGlvbigpJywgc29ydD0nY3VtdWxhdGl2ZScpCiMg6L6T5Ye65q+P5Liq5Ye95pWw55qE6LCD55So5qyh5pWwKG5jYWxscynjgIHmgLvml7bpl7QodG90dGltZSnjgIHntK/orqHml7bpl7QoY3VtdGltZSnnrYkKYGBgCgpgdGltZWl0YCDmqKHlnZfnlKjkuo7nsr7noa7mtYvph4/lsI/mrrXku6PnoIHnmoTmiafooYzml7bpl7TvvIzpgILlkIjlr7nmr5TkuI3lkIzlrp7njrDmlrnmoYjnmoTmgKfog73vvJoKCmBgYHB5dGhvbgppbXBvcnQgdGltZWl0CgojIOWvueavlOWIl+ihqOaOqOWvvOW8j+S4jm1hcOWHveaVsAp0MSA9IHRpbWVpdC50aW1laXQoJ1t4KjIgZm9yIHggaW4gcmFuZ2UoMTAwKV0nLCBudW1iZXI9MTAwMDApCnQyID0gdGltZWl0LnRpbWVpdCgnbGlzdChtYXAobGFtYmRhIHg6IHgqMiwgcmFuZ2UoMTAwKSkpJywgbnVtYmVyPTEwMDAwKQpwcmludChmIuWIl+ihqOaOqOWvvOW8jzoge3QxOi40Zn1zLCBtYXA6IHt0MjouNGZ9cyIpCmBgYAoKKirku6PnoIHlsYLpnaLnmoTkvJjljJbnrZbnlaXvvJoqKgoK56ys5LiA77yM5L2/55So5YaF572u5Ye95pWw5ZKM5qCH5YeG5bqT44CCUHl0aG9u5YaF572u5Ye95pWw55SxQ+WunueOsO+8jOmAmuW4uOavlOetieaViOeahFB5dGhvbuW+queOr+W/q+S4gOS4quaVsOmHj+e6p+OAguWmgiBgc3VtKClgIOavlCBgZm9yYCDlvqrnjq/ntK/liqDlv6vvvIxgc29ydGVkKClgIOavlOaJi+WGmeaOkuW6j+W/q+OAggoK56ys5LqM77yM5L2/55So5YiX6KGo5o6o5a+85byP5Luj5pu/5b6q546vICsgYXBwZW5k44CC5YiX6KGo5o6o5a+85byP5ZyoQ1B5dGhvbuS4reWBmuS6huS8mOWMlu+8jOavlOaYvuW8j+W+queOr+W/q+e6pjMwJS01MCXjgIIKCmBgYHB5dGhvbgojIOaFogpyZXN1bHQgPSBbXQpmb3IgaSBpbiByYW5nZSgxMDAwKToKICAgIHJlc3VsdC5hcHBlbmQoaSAqKiAyKQoKIyDlv6sKcmVzdWx0ID0gW2kgKiogMiBmb3IgaSBpbiByYW5nZSgxMDAwKV0KYGBgCgrnrKzkuInvvIzkvb/nlKjnlJ/miJDlmajlpITnkIblpKfmlbDmja7jgILlvZPmlbDmja7ph4/lpKfkuJTlj6rpnIDopoHpgY3ljobkuIDmrKHml7bvvIzkvb/nlKjnlJ/miJDlmajooajovr7lvI8gYCh4IGZvciB4IGluIGRhdGEpYCDmm7/ku6PliJfooajmjqjlr7zlvI8gYFt4IGZvciB4IGluIGRhdGFdYO+8jOiKguecgeWGheWtmOOAggoK56ys5Zub77yM5L2/55So6ZuG5ZCI6L+b6KGM5oiQ5ZGY5qOA5p+l44CCYHggaW4gc2V0YCDmmK9PKDEp77yMYHggaW4gbGlzdGAg5pivTyhuKeOAggoK56ys5LqU77yM5a2X56ym5Liy5ou85o6l5L2/55SoIGBqb2luKClgIOiAjOmdniBgK2DjgIJgK2Ag5q+P5qyh5Yib5bu65paw5a2X56ym5Liy5a+56LGh77yMYGpvaW5gIOS4gOasoeWujOaIkOaLvOaOpeOAggoK56ys5YWt77yM5L2/55So5bGA6YOo5Y+Y6YeP44CCUHl0aG9u6K6/6Zeu5bGA6YOo5Y+Y6YeP5q+U5YWo5bGA5Y+Y6YeP5b+r77yI5bGA6YOo5Y+Y6YeP6YCa6L+H57Si5byV6K6/6Zeu77yM5YWo5bGA5Y+Y6YeP6YCa6L+H5a2X5YW45p+l5om+77yJ44CC5bCG6aKR57mB6K6/6Zeu55qE5YWo5bGA5Y+Y6YeP6LWL5YC857uZ5bGA6YOo5Y+Y6YeP5Y+v5Lul5o+Q6YCf44CCCgoqKueul+azleWxgumdoueahOS8mOWMlu+8mioqCgrpgInmi6nlkIjpgILnmoTmlbDmja7nu5PmnoTlkoznrpfms5XmmK/moLnmnKzmgKfnmoTkvJjljJbjgILlsIZPKG7Csinnrpfms5XmlLnkuLpPKG4gbG9nIG4p5oiWTyhuKeeahOaViOaenOi/nOWkp+S6juS7o+eggeWxgumdoueahOW+ruS8mOWMluOAguS9v+eUqOWtl+WFuC/pm4blkIjku6Pmm7/liJfooajmn6Xmib7vvIzkvb/nlKggYGNvbGxlY3Rpb25zLmRlcXVlYCDku6Pmm7/liJfooajnmoTlpLTpg6jmk43kvZznrYnjgIIKCioq5bel5YW35LiO5omp5bGV5bGC6Z2i77yaKioKCuesrOS4gO+8jOS9v+eUqE51bVB56L+b6KGM5pWw5YC86K6h566X44CCTnVtUHnnmoTmlbDnu4Tmk43kvZznlLFD5ZKMRm9ydHJhbuWunueOsO+8jOWQkemHj+WMluaTjeS9nOavlFB5dGhvbuW+queOr+W/qzEwLTEwMOWAjeOAggoK56ys5LqM77yM5L2/55SoQ3l0aG9u5oiWQ+aJqeWxleWKoOmAn+eDreeCueS7o+eggeOAguWwhuaAp+iDveWFs+mUrueahOWHveaVsOeUqEN5dGhvbumHjeWGme+8jOWPr+S7peiOt+W+l+aOpei/kUPnmoTmiafooYzpgJ/luqbjgIIKCuesrOS4ie+8jOS9v+eUqOWkmui/m+eoi++8iGBtdWx0aXByb2Nlc3Npbmdg77yJ5oiW5byC5q2l77yIYGFzeW5jaW9g77yJ5a6e546w5bm26KGML+W5tuWPkeOAgklP5a+G6ZuG5Z6L5Lu75Yqh55SoYXN5bmNpb++8jENQVeWvhumbhuWei+S7u+WKoeeUqG11bHRpcHJvY2Vzc2luZ+e7lei/h0dJTOOAggoK56ys5Zub77yM5L2/55So57yT5a2Y44CCYGZ1bmN0b29scy5scnVfY2FjaGVgIOe8k+WtmOWHveaVsOe7k+aenO+8jOmBv+WFjemHjeWkjeiuoeeul+OAgumAgueUqOS6jue6r+WHveaVsO+8iOebuOWQjOi+k+WFpeebuOWQjOi+k+WHuu+8ieOAggoKYGBgcHl0aG9uCmZyb20gZnVuY3Rvb2xzIGltcG9ydCBscnVfY2FjaGUKCkBscnVfY2FjaGUobWF4c2l6ZT0xMDI0KQpkZWYgZmliKG4pOgogICAgaWYgbiA8IDI6CiAgICAgICAgcmV0dXJuIG4KICAgIHJldHVybiBmaWIobi0xKSArIGZpYihuLTIpCiMg5LuOIE8oMl5uKSDkvJjljJbliLAgTyhuKQpgYGAKCuesrOS6lO+8jOS9v+eUqCBgX19zbG90c19fYCDlh4/lsJHlhoXlrZjljaDnlKjjgILpu5jorqTmg4XlhrXkuItQeXRob27lr7nosaHpgJrov4cgYF9fZGljdF9fYCDlrZjlgqjlsZ7mgKfvvIzlhoXlrZjlvIDplIDlpKfjgILlrprkuYkgYF9fc2xvdHNfX2Ag5ZCO5bGe5oCn5a2Y5YKo5Zyo5Zu65a6a5aSn5bCP55qE5pWw57uE5Lit77yM6IqC55yB5YaF5a2Y5bm25Yqg5b+r5bGe5oCn6K6/6Zeu44CCCgpgYGBweXRob24KY2xhc3MgUG9pbnQ6CiAgICBfX3Nsb3RzX18gPSAoJ3gnLCAneScpCiAgICBkZWYgX19pbml0X18oc2VsZiwgeCwgeSk6CiAgICAgICAgc2VsZi54ID0geAogICAgICAgIHNlbGYueSA9IHkKYGBgCgojIyMg6ICD5p+l6KaB54K5CgotIGBjUHJvZmlsZWAg5a6a5L2N5oCn6IO955O26aKI44CBYHRpbWVpdGAg57K+56Gu5rWL6YeP5Luj56CB5omn6KGM5pe26Ze0Ci0g5YaF572u5Ye95pWw44CB5YiX6KGo5o6o5a+85byP44CBYGpvaW5g44CB6ZuG5ZCI5p+l5om+562J5Luj56CB5bGC5LyY5YyWCi0g5pWw5o2u57uT5p6E5ZKM566X5rOV6YCJ5oup5piv5qC55pys5oCn5LyY5YyWCi0gTnVtUHnlkJHph4/ljJbjgIFDeXRob27mianlsZXjgIHlpJrov5vnqIsvYXN5bmNpb+W5tuWPkeetieW3peWFt+WxguS8mOWMlgotIGBscnVfY2FjaGVgIOe8k+WtmOWSjCBgX19zbG90c19fYCDlhoXlrZjkvJjljJYK
+---
+category: Python
+tags: [性能优化, cProfile, 时间复杂度, 性能分析]
+difficulty: 难
+---
+
+## 如何进行Python性能优化？有哪些常用的优化策略？
+
+请系统性地说明Python性能优化的方法和策略，从性能分析定位瓶颈到具体的优化手段，涵盖代码层面、算法层面和工具层面。
+
+### 参考答案
+
+Python性能优化是一个系统性工程，应遵循"先测量后优化"的原则。盲目优化不仅浪费时间，还可能使代码更复杂。正确的流程是：分析定位瓶颈→针对性优化→验证优化效果。
+
+**性能分析与定位：**
+
+`cProfile` 是Python标准库的性能分析工具，统计每个函数的调用次数和耗时：
+
+```python
+import cProfile
+
+def slow_function():
+    total = 0
+    for i in range(1000000):
+        total += i
+    return total
+
+cProfile.run('slow_function()', sort='cumulative')
+# 输出每个函数的调用次数(ncalls)、总时间(tottime)、累计时间(cumtime)等
+```
+
+`timeit` 模块用于精确测量小段代码的执行时间，适合对比不同实现方案的性能：
+
+```python
+import timeit
+
+# 对比列表推导式与map函数
+t1 = timeit.timeit('[x*2 for x in range(100)]', number=10000)
+t2 = timeit.timeit('list(map(lambda x: x*2, range(100)))', number=10000)
+print(f"列表推导式: {t1:.4f}s, map: {t2:.4f}s")
+```
+
+**代码层面的优化策略：**
+
+第一，使用内置函数和标准库。Python内置函数由C实现，通常比等效的Python循环快一个数量级。如 `sum()` 比 `for` 循环累加快，`sorted()` 比手写排序快。
+
+第二，使用列表推导式代替循环 + append。列表推导式在CPython中做了优化，比显式循环快约30%-50%。
+
+```python
+# 慢
+result = []
+for i in range(1000):
+    result.append(i ** 2)
+
+# 快
+result = [i ** 2 for i in range(1000)]
+```
+
+第三，使用生成器处理大数据。当数据量大且只需要遍历一次时，使用生成器表达式 `(x for x in data)` 替代列表推导式 `[x for x in data]`，节省内存。
+
+第四，使用集合进行成员检查。`x in set` 是O(1)，`x in list` 是O(n)。
+
+第五，字符串拼接使用 `join()` 而非 `+`。`+` 每次创建新字符串对象，`join` 一次完成拼接。
+
+第六，使用局部变量。Python访问局部变量比全局变量快（局部变量通过索引访问，全局变量通过字典查找）。将频繁访问的全局变量赋值给局部变量可以提速。
+
+**算法层面的优化：**
+
+选择合适的数据结构和算法是根本性的优化。将O(n²)算法改为O(n log n)或O(n)的效果远大于代码层面的微优化。使用字典/集合代替列表查找，使用 `collections.deque` 代替列表的头部操作等。
+
+**工具与扩展层面：**
+
+第一，使用NumPy进行数值计算。NumPy的数组操作由C和Fortran实现，向量化操作比Python循环快10-100倍。
+
+第二，使用Cython或C扩展加速热点代码。将性能关键的函数用Cython重写，可以获得接近C的执行速度。
+
+第三，使用多进程（`multiprocessing`）或异步（`asyncio`）实现并行/并发。IO密集型任务用asyncio，CPU密集型任务用multiprocessing绕过GIL。
+
+第四，使用缓存。`functools.lru_cache` 缓存函数结果，避免重复计算。适用于纯函数（相同输入相同输出）。
+
+```python
+from functools import lru_cache
+
+@lru_cache(maxsize=1024)
+def fib(n):
+    if n < 2:
+        return n
+    return fib(n-1) + fib(n-2)
+# 从 O(2^n) 优化到 O(n)
+```
+
+第五，使用 `__slots__` 减少内存占用。默认情况下Python对象通过 `__dict__` 存储属性，内存开销大。定义 `__slots__` 后属性存储在固定大小的数组中，节省内存并加快属性访问。
+
+```python
+class Point:
+    __slots__ = ('x', 'y')
+    def __init__(self, x, y):
+        self.x = x
+        self.y = y
+```
+
+### 考查要点
+
+- `cProfile` 定位性能瓶颈、`timeit` 精确测量代码执行时间
+- 内置函数、列表推导式、`join`、集合查找等代码层优化
+- 数据结构和算法选择是根本性优化
+- NumPy向量化、Cython扩展、多进程/asyncio并发等工具层优化
+- `lru_cache` 缓存和 `__slots__` 内存优化

@@ -1,1 +1,59 @@
-LS0tCmNhdGVnb3J5OiDnrpfms5UKdGFnczogW+W/q+mAn+aOkuW6jywg5o6S5bqP566X5rOVLCDliIbmsrvms5VdCmRpZmZpY3VsdHk6IOS4rQotLS0KCiMjIOW/q+mAn+aOkuW6j++8iFF1aWNrIFNvcnTvvIkKCuWunueOsOW/q+mAn+aOkuW6j+eul+azle+8jOW5tuWbnuetlOS7peS4i+mXrumimO+8mgoxLiDlpoLkvZXpgInmi6kgcGl2b3Qg5Lul5LyY5YyW5oCn6IO977yfCjIuIOWmguS9leWkhOeQhuWMheWQq+Wkp+mHj+mHjeWkjeWFg+e0oOeahOaVsOe7hO+8iOS4iei3r+W/q+aOku+8ie+8nwozLiDliIbmnpDlv6vpgJ/mjpLluo/nmoTmnIDlpb3jgIHmnIDlnY/lkozlubPlnYfml7bpl7TlpI3mnYLluqYKCioq56S65L6LKirvvJoKYGBgCui+k+WFpTogWzMsIDEsIDQsIDEsIDUsIDksIDIsIDZdCui+k+WHujogWzEsIDEsIDIsIDMsIDQsIDUsIDYsIDldCmBgYAoKIyMjIOWPguiAg+etlOahiAoK5b+r6YCf5o6S5bqP55qE5qC45b+D5piv5YiG5rK75oCd5oOz77ya6YCJ5oup5LiA5Liq5Z+65YeG5YWD57Sg77yIcGl2b3TvvInvvIzlsIbmlbDnu4TliIbkuLoi5bCP5LqOIHBpdm90IuWSjCLlpKfkuo4gcGl2b3Qi5Lik6YOo5YiG77yM54S25ZCO6YCS5b2S5o6S5bqP5Lik6YOo5YiG44CC5YWz6ZSu5pON5L2c5pivIHBhcnRpdGlvbu+8iOWIhuWMuu+8ieOAggoK5Z+656GA54mI5pys5Lit77yMcGl2b3Qg6YCJ5pyA5bem5oiW5pyA5Y+z5YWD57Sg77yM5pyA5Z2P5oOF5Ya15Y+R55Sf5Zyo5bey5o6S5bqP5pWw57uE5LiK77yM6YCA5YyW5Li6IE8obsKyKeOAguS8mOWMluetlueVpeWMheaLrO+8mumaj+acuumAieaLqSBwaXZvdO+8iOacn+acmyBPKG4gbG9nIG4p77yJ44CB5LiJ5pWw5Y+W5Lit77yIbWVkaWFuLW9mLXRocmVl77yJ6YCJIHBpdm9044CC5a+55LqO5YyF5ZCr5aSn6YeP6YeN5aSN5YWD57Sg55qE5pWw57uE77yM5LiJ6Lev5b+r5o6S77yIdGhyZWUtd2F5IHBhcnRpdGlvbmluZ++8ieWwhuaVsOe7hOWIhuS4uuWwj+S6juOAgeetieS6juOAgeWkp+S6jiBwaXZvdCDkuInpg6jliIbvvIzpgb/lhY3kuoblr7nnm7jnrYnlhYPntKDnmoTph43lpI3lpITnkIbvvIzml7bpl7TlpI3mnYLluqblj6/ovr7liLAgTyhuKSDlvZPmiYDmnInlhYPntKDnm7jlkIzml7bjgIIKCuW/q+aOkueahOW5s+Wdh+aXtumXtOWkjeadguW6puS4uiBPKG4gbG9nIG4p77yM5pyA5Z2PIE8obsKyKe+8jOepuumXtOWkjeadguW6piBPKGxvZyBuKe+8iOmAkuW9kuagiOa3seW6pu+8ieOAguebuOavlOS6juW9kuW5tuaOkuW6j++8jOW/q+aOkuaYr+WOn+WcsOaOkuW6j++8jOe8k+WtmOWPi+Wlve+8jOW4uOaVsOWboOWtkOWwj++8jOWcqOWunui3teS4remAmuW4uOacgOW/q++8jOWboOatpOiiq+W5v+azm+S9v+eUqOOAggoKYGBgamF2YQpwdWJsaWMgdm9pZCBxdWlja1NvcnQoaW50W10gbnVtcywgaW50IGxlZnQsIGludCByaWdodCkgewogICAgaWYgKGxlZnQgPj0gcmlnaHQpIHJldHVybjsKICAgIGludCBwaXZvdCA9IHBhcnRpdGlvbihudW1zLCBsZWZ0LCByaWdodCk7CiAgICBxdWlja1NvcnQobnVtcywgbGVmdCwgcGl2b3QgLSAxKTsKICAgIHF1aWNrU29ydChudW1zLCBwaXZvdCArIDEsIHJpZ2h0KTsKfQoKcHJpdmF0ZSBpbnQgcGFydGl0aW9uKGludFtdIG51bXMsIGludCBsZWZ0LCBpbnQgcmlnaHQpIHsKICAgIC8vIOmaj+acuumAieaLqSBwaXZvdCDlubbkuqTmjaLliLDmnIDlj7MKICAgIGludCByYW5kSWR4ID0gbGVmdCArIChpbnQpKE1hdGgucmFuZG9tKCkgKiAocmlnaHQgLSBsZWZ0ICsgMSkpOwogICAgc3dhcChudW1zLCByYW5kSWR4LCByaWdodCk7CiAgICBpbnQgcGl2b3QgPSBudW1zW3JpZ2h0XTsKICAgIGludCBpID0gbGVmdCAtIDE7CiAgICBmb3IgKGludCBqID0gbGVmdDsgaiA8IHJpZ2h0OyBqKyspIHsKICAgICAgICBpZiAobnVtc1tqXSA8IHBpdm90KSB7CiAgICAgICAgICAgIHN3YXAobnVtcywgKytpLCBqKTsKICAgICAgICB9CiAgICB9CiAgICBzd2FwKG51bXMsIGkgKyAxLCByaWdodCk7CiAgICByZXR1cm4gaSArIDE7Cn0KYGBgCgojIyMg6ICD5p+l6KaB54K5CgotIHBhcnRpdGlvbiDlh73mlbDnmoTlrp7njrDnu4boioLvvIhMb211dG8g5LiOIEhvYXJlIOWIhuWMuuaWueahiOeahOWMuuWIq++8iQotIHBpdm90IOmAieaLqeetlueVpeWvueaAp+iDveeahOW9seWTje+8iOmaj+acuuWMluOAgeS4ieaVsOWPluS4re+8iQotIOS4iei3r+W/q+aOkuWkhOeQhumHjeWkjeWFg+e0oOeahOaAneaDs+WSjOWunueOsAotIOaXtumXtOWkjeadguW6puWIhuaekO+8muacgOWlvSBPKG4gbG9nIG4p44CB5bmz5Z2HIE8obiBsb2cgbinjgIHmnIDlnY8gTyhuwrIpCi0g56m66Ze05aSN5p2C5bqmIE8obG9nIG4p77yI6YCS5b2S5qCI77yJ77yM5Y6f5Zyw5o6S5bqP55qE5LyY5Yq/Ci0g5LiO5b2S5bm25o6S5bqP55qE5a+55q+U77yI56iz5a6a5oCn44CB5Y6f5Zyw5oCn44CB5a6e6ZmF5oCn6IO977yJCg==
+---
+category: 算法
+tags: [快速排序, 排序算法, 分治法]
+difficulty: 中
+---
+
+## 快速排序（Quick Sort）
+
+实现快速排序算法，并回答以下问题：
+1. 如何选择 pivot 以优化性能？
+2. 如何处理包含大量重复元素的数组（三路快排）？
+3. 分析快速排序的最好、最坏和平均时间复杂度
+
+**示例**：
+```
+输入: [3, 1, 4, 1, 5, 9, 2, 6]
+输出: [1, 1, 2, 3, 4, 5, 6, 9]
+```
+
+### 参考答案
+
+快速排序的核心是分治思想：选择一个基准元素（pivot），将数组分为"小于 pivot"和"大于 pivot"两部分，然后递归排序两部分。关键操作是 partition（分区）。
+
+基础版本中，pivot 选最左或最右元素，最坏情况发生在已排序数组上，退化为 O(n²)。优化策略包括：随机选择 pivot（期望 O(n log n)）、三数取中（median-of-three）选 pivot。对于包含大量重复元素的数组，三路快排（three-way partitioning）将数组分为小于、等于、大于 pivot 三部分，避免了对相等元素的重复处理，时间复杂度可达到 O(n) 当所有元素相同时。
+
+快排的平均时间复杂度为 O(n log n)，最坏 O(n²)，空间复杂度 O(log n)（递归栈深度）。相比于归并排序，快排是原地排序，缓存友好，常数因子小，在实践中通常最快，因此被广泛使用。
+
+```java
+public void quickSort(int[] nums, int left, int right) {
+    if (left >= right) return;
+    int pivot = partition(nums, left, right);
+    quickSort(nums, left, pivot - 1);
+    quickSort(nums, pivot + 1, right);
+}
+
+private int partition(int[] nums, int left, int right) {
+    // 随机选择 pivot 并交换到最右
+    int randIdx = left + (int)(Math.random() * (right - left + 1));
+    swap(nums, randIdx, right);
+    int pivot = nums[right];
+    int i = left - 1;
+    for (int j = left; j < right; j++) {
+        if (nums[j] < pivot) {
+            swap(nums, ++i, j);
+        }
+    }
+    swap(nums, i + 1, right);
+    return i + 1;
+}
+```
+
+### 考查要点
+
+- partition 函数的实现细节（Lomuto 与 Hoare 分区方案的区别）
+- pivot 选择策略对性能的影响（随机化、三数取中）
+- 三路快排处理重复元素的思想和实现
+- 时间复杂度分析：最好 O(n log n)、平均 O(n log n)、最坏 O(n²)
+- 空间复杂度 O(log n)（递归栈），原地排序的优势
+- 与归并排序的对比（稳定性、原地性、实际性能）

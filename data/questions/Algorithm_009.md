@@ -1,1 +1,72 @@
-LS0tCmNhdGVnb3J5OiDnrpfms5UKdGFnczogW+WKqOaAgeinhOWIkiwg57yW6L6R6Led56a7LCDlrZfnrKbkuLLljLnphY0sIOS6jOe7tERQXQpkaWZmaWN1bHR5OiDpmr4KLS0tCgojIyDnvJbovpHot53nprvvvIhFZGl0IERpc3RhbmNlIC8gTGV2ZW5zaHRlaW4gRGlzdGFuY2XvvIkKCue7meWumuS4pOS4quWNleivjSB3b3JkMSDlkowgd29yZDLvvIzorqHnrpflsIYgd29yZDEg6L2s5o2i5oiQIHdvcmQyIOaJgOS9v+eUqOeahOacgOWwkeaTjeS9nOaVsOOAguS9oOWPr+S7peWvueS4gOS4quWNleivjei/m+ihjOWmguS4i+S4ieenjeaTjeS9nO+8mgotIOaPkuWFpeS4gOS4quWtl+espgotIOWIoOmZpOS4gOS4quWtl+espgotIOabv+aNouS4gOS4quWtl+espgoK6K+35o6o5a+854q25oCB6L2s56e75pa556iL77yM5bm25YiG5p6Q5aaC5L2V56m66Ze05LyY5YyW44CB5aaC5L2V5Zue5rqv5b6X5Yiw5YW35L2T5pON5L2c5bqP5YiX44CCCgoqKuekuuS+iyoq77yaCmBgYArovpPlhaU6IHdvcmQxID0gImhvcnNlIiwgd29yZDIgPSAicm9zIgrovpPlh7o6IDMK6Kej6YeKOgpob3JzZSAtPiByb3JzZSAo5pu/5o2iICdoJyDkuLogJ3InKQpyb3JzZSAtPiByb3NlICAo5Yig6ZmkICdyJykKcm9zZSAgLT4gcm9zICAgKOWIoOmZpCAnZScpCgrovpPlhaU6IHdvcmQxID0gImludGVudGlvbiIsIHdvcmQyID0gImV4ZWN1dGlvbiIK6L6T5Ye6OiA1CmBgYAoKIyMjIOWPguiAg+etlOahiAoK57yW6L6R6Led56a777yITGV2ZW5zaHRlaW4gRGlzdGFuY2XvvInmmK/liqjmgIHop4TliJLnmoTlj4jkuIDnu4/lhbjpl67popjjgILlrprkuYkgZHBbaV1bal0g6KGo56S65bCGIHdvcmQxIOeahOWJjSBpIOS4quWtl+espui9rOaNouS4uiB3b3JkMiDnmoTliY0gaiDkuKrlrZfnrKbmiYDpnIDnmoTmnIDlsJHmk43kvZzmlbDjgIIKCueKtuaAgei9rOenu+aWueeoi+WFs+mUruWIhuaekO+8mgotIOiLpSB3b3JkMVtpLTFdID09IHdvcmQyW2otMV3vvIzliJnml6DpnIDmk43kvZzvvJpkcFtpXVtqXSA9IGRwW2ktMV1bai0xXQotIOWQpuWIme+8jOacieS4ieenjemAieaLqeWPluacgOWwj++8mgogIC0g5pu/5o2i77yaZHBbaS0xXVtqLTFdICsgMQogIC0g5Yig6Zmk77yI5LuOIHdvcmQxIOWIoOWtl+espuetieS7t+S6juS7jiB3b3JkMSDliY3ov5vvvInvvJpkcFtpLTFdW2pdICsgMQogIC0g5o+S5YWl77yI5ZCRIHdvcmQxIOaPkuWtl+espuetieS7t+S6juS7jiB3b3JkMiDlm57pgIDvvInvvJpkcFtpXVtqLTFdICsgMQoK5Yid5aeL5YyW77yaZHBbaV1bMF0gPSBp77yI5YWo5Yig6Zmk77yJ77yMZHBbMF1bal0gPSBq77yI5YWo5o+S5YWl77yJ44CC5pe26Ze0IE8obcOXbinvvIznqbrpl7QgTyhtw5duKe+8jOWPr+eUqOa7muWKqOaVsOe7hOS8mOWMluS4uiBPKG1pbihtLG4pKeOAggoK5Zue5rqv5pON5L2c5bqP5YiX77ya5LuOIGRwW21dW25dIOWHuuWPke+8jOagueaNriBkcCDlgLzliKTmlq3lvZPliY3pgInmi6nkuoblk6rnp43mk43kvZzvvIzpgIblkJHov73ouKrlubborrDlvZXjgILnvJbovpHot53nprvlnKjlrp7pmYXkuK3mnInlub/ms5vlupTnlKjvvIzlpoLmi7zlhpnmo4Dmn6XjgIFETkEg5bqP5YiX5q+U5a+544CB5qih57OK5Yy56YWN44CB5beu5byC5oCn6K6h566X562J44CCCgpgYGBqYXZhCnB1YmxpYyBpbnQgbWluRGlzdGFuY2UoU3RyaW5nIHdvcmQxLCBTdHJpbmcgd29yZDIpIHsKICAgIGludCBtID0gd29yZDEubGVuZ3RoKCksIG4gPSB3b3JkMi5sZW5ndGgoKTsKICAgIGludFtdW10gZHAgPSBuZXcgaW50W20gKyAxXVtuICsgMV07CiAgICBmb3IgKGludCBpID0gMDsgaSA8PSBtOyBpKyspIGRwW2ldWzBdID0gaTsKICAgIGZvciAoaW50IGogPSAwOyBqIDw9IG47IGorKykgZHBbMF1bal0gPSBqOwogICAgCiAgICBmb3IgKGludCBpID0gMTsgaSA8PSBtOyBpKyspIHsKICAgICAgICBmb3IgKGludCBqID0gMTsgaiA8PSBuOyBqKyspIHsKICAgICAgICAgICAgaWYgKHdvcmQxLmNoYXJBdChpIC0gMSkgPT0gd29yZDIuY2hhckF0KGogLSAxKSkgewogICAgICAgICAgICAgICAgZHBbaV1bal0gPSBkcFtpIC0gMV1baiAtIDFdOwogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgZHBbaV1bal0gPSAxICsgTWF0aC5taW4oZHBbaSAtIDFdW2ogLSAxXSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIE1hdGgubWluKGRwW2kgLSAxXVtqXSwgZHBbaV1baiAtIDFdKSk7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CiAgICByZXR1cm4gZHBbbV1bbl07Cn0KYGBgCgojIyMg6ICD5p+l6KaB54K5CgotIOmXrumimOW7uuaooe+8muWwhuWtl+espuS4sui9rOaNouaKveixoeS4uuS6jOe7tCBEUCDooajmoLwKLSDkuInnp43mk43kvZzlnKggRFAg6KGo5Lit55qE5Yeg5L2V5ZCr5LmJ77ya5pu/5o2i77yI5pac5a+56KeS77yJ44CB5Yig6Zmk77yI5LiL56e777yJ44CB5o+S5YWl77yI5Y+z56e777yJCi0g5Yid5aeL5p2h5Lu255qE5q2j56Gu6K6+572u77yI56ys5LiA6KGM5ZKM56ys5LiA5YiX55qE5ZCr5LmJ77yJCi0g56m66Ze05LyY5YyW77ya5rua5Yqo5pWw57uEL+S4gOe7tOaVsOe7hOWunueOsAotIOWbnua6r+aTjeS9nOW6j+WIl+eahOaWueazlQotIOe8lui+kei3neemu+eahOWPmOS9k++8muWPquWFgeiuuOWIoOmZpO+8iOacgOmVv+WFrOWFseWtkOW6j+WIl++8ieOAgURhbWVyYXUtTGV2ZW5zaHRlaW7vvIjlhYHorrjnm7jpgrvlrZfnrKbkuqTmjaLvvInjgIHluKbmnYPph43nmoTnvJbovpHot53nprsK
+---
+category: 算法
+tags: [动态规划, 编辑距离, 字符串匹配, 二维DP]
+difficulty: 难
+---
+
+## 编辑距离（Edit Distance / Levenshtein Distance）
+
+给定两个单词 word1 和 word2，计算将 word1 转换成 word2 所使用的最少操作数。你可以对一个单词进行如下三种操作：
+- 插入一个字符
+- 删除一个字符
+- 替换一个字符
+
+请推导状态转移方程，并分析如何空间优化、如何回溯得到具体操作序列。
+
+**示例**：
+```
+输入: word1 = "horse", word2 = "ros"
+输出: 3
+解释:
+horse -> rorse (替换 'h' 为 'r')
+rorse -> rose  (删除 'r')
+rose  -> ros   (删除 'e')
+
+输入: word1 = "intention", word2 = "execution"
+输出: 5
+```
+
+### 参考答案
+
+编辑距离（Levenshtein Distance）是动态规划的又一经典问题。定义 dp[i][j] 表示将 word1 的前 i 个字符转换为 word2 的前 j 个字符所需的最少操作数。
+
+状态转移方程关键分析：
+- 若 word1[i-1] == word2[j-1]，则无需操作：dp[i][j] = dp[i-1][j-1]
+- 否则，有三种选择取最小：
+  - 替换：dp[i-1][j-1] + 1
+  - 删除（从 word1 删字符等价于从 word1 前进）：dp[i-1][j] + 1
+  - 插入（向 word1 插字符等价于从 word2 回退）：dp[i][j-1] + 1
+
+初始化：dp[i][0] = i（全删除），dp[0][j] = j（全插入）。时间 O(m×n)，空间 O(m×n)，可用滚动数组优化为 O(min(m,n))。
+
+回溯操作序列：从 dp[m][n] 出发，根据 dp 值判断当前选择了哪种操作，逆向追踪并记录。编辑距离在实际中有广泛应用，如拼写检查、DNA 序列比对、模糊匹配、差异性计算等。
+
+```java
+public int minDistance(String word1, String word2) {
+    int m = word1.length(), n = word2.length();
+    int[][] dp = new int[m + 1][n + 1];
+    for (int i = 0; i <= m; i++) dp[i][0] = i;
+    for (int j = 0; j <= n; j++) dp[0][j] = j;
+    
+    for (int i = 1; i <= m; i++) {
+        for (int j = 1; j <= n; j++) {
+            if (word1.charAt(i - 1) == word2.charAt(j - 1)) {
+                dp[i][j] = dp[i - 1][j - 1];
+            } else {
+                dp[i][j] = 1 + Math.min(dp[i - 1][j - 1],
+                               Math.min(dp[i - 1][j], dp[i][j - 1]));
+            }
+        }
+    }
+    return dp[m][n];
+}
+```
+
+### 考查要点
+
+- 问题建模：将字符串转换抽象为二维 DP 表格
+- 三种操作在 DP 表中的几何含义：替换（斜对角）、删除（下移）、插入（右移）
+- 初始条件的正确设置（第一行和第一列的含义）
+- 空间优化：滚动数组/一维数组实现
+- 回溯操作序列的方法
+- 编辑距离的变体：只允许删除（最长公共子序列）、Damerau-Levenshtein（允许相邻字符交换）、带权重的编辑距离

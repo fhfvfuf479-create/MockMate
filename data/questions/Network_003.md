@@ -1,1 +1,42 @@
-LS0tCmNhdGVnb3J5OiDorqHnrpfmnLrnvZHnu5wKdGFnczogW1RDUCwg5oul5aGe5o6n5Yi2LCDmhaLlkK/liqgsIOaLpeWhnumBv+WFjSwg5b+r6YeN5LygLCDkvKDovpPlsYJdCmRpZmZpY3VsdHk6IOmavgotLS0KCiMjIOivt+ivpue7huino+mHiiBUQ1Ag5oul5aGe5o6n5Yi255qE5Zub5Liq5qC45b+D566X5rOV77ya5oWi5ZCv5Yqo44CB5oul5aGe6YG/5YWN44CB5b+r6YeN5Lyg5ZKM5b+r5oGi5aSNCgpUQ1Ag5oul5aGe5o6n5Yi25piv5L+d6K+B572R57uc56iz5a6a5oCn55qE5YWz6ZSu5py65Yi244CC6K+35YiG5Yir6K+05piO5q+P5Liq566X5rOV55qE5bel5L2c5Y6f55CG44CB5a6D5Lus5LmL6Ze055qE5YiH5o2i5p2h5Lu277yM5bm257uT5ZCI5oul5aGe56qX5Y+j77yIY3duZO+8ieWSjOaFouWQr+WKqOmXqOmZkO+8iHNzdGhyZXNo77yJ55qE5Y+Y5YyW77yM6Kej6YeKIFRDUCDlpoLkvZXoh6rpgILlupTnvZHnu5znirblhrXjgIIKCiMjIyDlj4LogIPnrZTmoYgKClRDUCDmi6XloZ7mjqfliLbpgJrov4flm5vkuKrmoLjlv4Pnrpfms5XliqjmgIHosIPmlbTmi6XloZ7nqpflj6PvvIhjd25k77yJ77yM5a6e546w572R57uc6LWE5rqQ55qE5ZCI55CG5Yip55So77yaCgoqKjEuIOaFouWQr+WKqO+8iFNsb3cgU3RhcnTvvIkqKgotIOi/nuaOpeW7uueri+WIneacn++8jGN3bmQg5Yid5aeL5Li6IDEg5LiqIE1TU++8iOacgOWkp+aKpeaWh+autemVv+W6pu+8ieOAggotIOavj+aUtuWIsOS4gOS4qiBBQ0vvvIxjd25kIOWinuWKoCAxIOS4qiBNU1PvvIjmjIfmlbDlop7plb/vvJox4oaSMuKGkjTihpI4Li4u77yJ44CCCi0g5b2TIGN3bmQg4omlIHNzdGhyZXNoIOaXtu+8jOi/m+WFpeaLpeWhnumBv+WFjemYtuauteOAggotIOebrueahO+8muaOoua1i+e9kee7nOWPr+eUqOW4puWuve+8jOmBv+WFjeS4gOW8gOWni+WwseazqOWFpeWkp+mHj+aVsOaNruOAggoKKioyLiDmi6XloZ7pgb/lhY3vvIhDb25nZXN0aW9uIEF2b2lkYW5jZe+8iSoqCi0g5q+P57uP6L+H5LiA5LiqIFJUVO+8iOW+gOi/lOaXtumXtO+8ie+8jGN3bmQg5aKe5YqgIDEg5LiqIE1TU++8iOe6v+aAp+WinumVv++8ieOAggotIOWcqOWunumZheWunueOsO+8iOWmgiBMaW51eO+8ieS4reW4uOS9v+eUqOavj+aUtuWIsOS4gOS4qiBBQ0sg5aKe5YqgIGBNU1MgKiAoTVNTL2N3bmQpYCDmnaXov5HkvLznur/mgKflop7plb/jgIIKLSDnm67nmoTvvJrlnKjmjqXov5HnvZHnu5znk7bpoojml7bvvIznvJPmhaLlop7liqDlj5HpgIHpgJ/njofku6XmjqLmtYvpop3lpJblj6/nlKjluKblrr3jgIIKCioqMy4g5b+r6YeN5Lyg77yIRmFzdCBSZXRyYW5zbWl077yJKioKLSDlvZPlj5HpgIHmlrnov57nu63mlLbliLAgMyDkuKrph43lpI3nmoQgQUNL77yIRHVwIEFDS++8ieaXtu+8jOS4jeetiei2heaXtuiuoeaXtuWZqOWIsOacn++8jOeri+WNs+mHjeS8oOS4ouWkseeahOaKpeaWh+auteOAggotIOivtOaYjue9kee7nOS7jeiDveS8oOmAkuaVsOaNruWMhe+8jOWPquaYr+S4quWIq+S4ouWMhe+8jOS4jeW6lOi/h+W6pumZjeS9juWPkemAgemAn+eOh+OAggoKKio0LiDlv6vmgaLlpI3vvIhGYXN0IFJlY292ZXJ577yJKioKLSDmlLbliLAgMyDkuKrph43lpI0gQUNLIOWQju+8jHNzdGhyZXNoID0gY3duZCAvIDLvvIxjd25kID0gc3N0aHJlc2ggKyAzICogTVNT77yIMyDkuKogRHVwIEFDSyDku6PooaggMyDkuKrmiqXmloflt7LnprvlvIDnvZHnu5zvvInjgIIKLSDlkI7nu63mr4/mlLbliLDkuIDkuKrph43lpI0gQUNL77yMY3duZCDlop7liqAgMSDkuKogTVNT44CC5pS25Yiw5paw5pWw5o2u55qEIEFDSyDlkI7vvIxjd25kID0gc3N0aHJlc2jvvIzov5vlhaXmi6XloZ7pgb/lhY3jgIIKLSDnm67nmoTvvJrnm7jmr5TotoXml7bph43kvKDnm7TmjqXmiafooYzmhaLlkK/liqjvvIhjd25kID0gMe+8ie+8jOW/q+aBouWkjeabtOa4qeWSjO+8jOmBv+WFjee9kee7nOWIqeeUqOeOh+WJp+eDiOazouWKqOOAggoKKirnirbmgIHovazmjaLmgLvnu5MqKu+8mui2heaXtumHjeS8oCDihpIgc3N0aHJlc2ggPSBjd25kLzIsIGN3bmQgPSAxLCDmhaLlkK/liqjvvJszIOS4qiBEdXAgQUNLIOKGkiDlv6vph43kvKAgKyDlv6vmgaLlpI0g4oaSIOaLpeWhnumBv+WFjeOAggoKIyMjIOiAg+afpeimgeeCuQoKLSBjd25kIOWSjCBzc3RocmVzaCDlnKjkuI3lkIzpmLbmrrXnmoTlop7plb/op4TlvosKLSDotoXml7bph43kvKDkuI7lv6vph43kvKDnmoTop6blj5HmnaHku7blkozlkI7nu63lpITnkIblt67lvIIKLSDlv6vmgaLlpI3kuLrku4DkuYjmr5Tlm57pgIDliLDmhaLlkK/liqjmm7Tpq5jmlYgKLSBUQ1AgVGFob2Ug5LiOIFRDUCBSZW5vIOeJiOacrOW3ruW8gu+8iFJlbm8g5Yqg5YWl5LqG5b+r5oGi5aSN77yJCg==
+---
+category: 计算机网络
+tags: [TCP, 拥塞控制, 慢启动, 拥塞避免, 快重传, 传输层]
+difficulty: 难
+---
+
+## 请详细解释 TCP 拥塞控制的四个核心算法：慢启动、拥塞避免、快重传和快恢复
+
+TCP 拥塞控制是保证网络稳定性的关键机制。请分别说明每个算法的工作原理、它们之间的切换条件，并结合拥塞窗口（cwnd）和慢启动门限（ssthresh）的变化，解释 TCP 如何自适应网络状况。
+
+### 参考答案
+
+TCP 拥塞控制通过四个核心算法动态调整拥塞窗口（cwnd），实现网络资源的合理利用：
+
+**1. 慢启动（Slow Start）**
+- 连接建立初期，cwnd 初始为 1 个 MSS（最大报文段长度）。
+- 每收到一个 ACK，cwnd 增加 1 个 MSS（指数增长：1→2→4→8...）。
+- 当 cwnd ≥ ssthresh 时，进入拥塞避免阶段。
+- 目的：探测网络可用带宽，避免一开始就注入大量数据。
+
+**2. 拥塞避免（Congestion Avoidance）**
+- 每经过一个 RTT（往返时间），cwnd 增加 1 个 MSS（线性增长）。
+- 在实际实现（如 Linux）中常使用每收到一个 ACK 增加 `MSS * (MSS/cwnd)` 来近似线性增长。
+- 目的：在接近网络瓶颈时，缓慢增加发送速率以探测额外可用带宽。
+
+**3. 快重传（Fast Retransmit）**
+- 当发送方连续收到 3 个重复的 ACK（Dup ACK）时，不等超时计时器到期，立即重传丢失的报文段。
+- 说明网络仍能传递数据包，只是个别丢包，不应过度降低发送速率。
+
+**4. 快恢复（Fast Recovery）**
+- 收到 3 个重复 ACK 后，ssthresh = cwnd / 2，cwnd = ssthresh + 3 * MSS（3 个 Dup ACK 代表 3 个报文已离开网络）。
+- 后续每收到一个重复 ACK，cwnd 增加 1 个 MSS。收到新数据的 ACK 后，cwnd = ssthresh，进入拥塞避免。
+- 目的：相比超时重传直接执行慢启动（cwnd = 1），快恢复更温和，避免网络利用率剧烈波动。
+
+**状态转换总结**：超时重传 → ssthresh = cwnd/2, cwnd = 1, 慢启动；3 个 Dup ACK → 快重传 + 快恢复 → 拥塞避免。
+
+### 考查要点
+
+- cwnd 和 ssthresh 在不同阶段的增长规律
+- 超时重传与快重传的触发条件和后续处理差异
+- 快恢复为什么比回退到慢启动更高效
+- TCP Tahoe 与 TCP Reno 版本差异（Reno 加入了快恢复）

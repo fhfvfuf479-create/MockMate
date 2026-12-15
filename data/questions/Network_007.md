@@ -1,1 +1,42 @@
-LS0tCmNhdGVnb3J5OiDorqHnrpfmnLrnvZHnu5wKdGFnczogW09TSeaooeWeiywgVENQL0lQ5qih5Z6LLCDnvZHnu5zliIblsYIsIOWNj+iuruagiF0KZGlmZmljdWx0eTog5piTCi0tLQoKIyMg6K+35o+P6L+wIE9TSSDkuIPlsYLmqKHlnovlkowgVENQL0lQIOWbm+WxguaooeWei+eahOWvueW6lOWFs+ezu++8jOW5tuivtOaYjuWQhOWxgueahOS4u+imgeWKn+iDveS4juWFuOWei+WNj+iurgoK572R57uc5YiG5bGC5piv6K6h566X5py6572R57uc6K6+6K6h55qE5Z+656GA44CC6K+35LuO5LiL5Yiw5LiK6K+05piOIE9TSSDkuIPlsYLmqKHlnovkuK3lkITlsYLnmoTlkI3np7DjgIHlip/og73jgIHmlbDmja7ljZXlhYPlkI3np7Dku6Xlj4rlhbjlnovljY/orq4v6K6+5aSH77yM5bm25LiOIFRDUC9JUCDlm5vlsYLmqKHlnovov5vooYzlr7nmr5TvvIzop6Pph4rliIblsYLorr7orqHnmoTlpb3lpITjgIIKCiMjIyDlj4LogIPnrZTmoYgKCioqT1NJIOS4g+WxguaooeWei++8iOS7juS4iuWIsOS4i++8iSoq77yaCgp8IOWxguWPtyB8IOWQjeensCB8IOWKn+iDvSB8IOaVsOaNruWNleWFgyB8IOWFuOWei+WNj+iuri/orr7lpIcgfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tLS0tLXwtLS0tLS0tLS0tLS0tLXwKfCA3IHwg5bqU55So5bGCIHwg5Li65bqU55So5o+Q5L6b572R57uc5pyN5Yqh5o6l5Y+jIHwg5pWw5o2uIHwgSFRUUOOAgUZUUOOAgVNNVFDjgIFETlMgfAp8IDYgfCDooajnpLrlsYIgfCDmlbDmja7moLzlvI/ovazmjaLjgIHliqDlr4bop6Plr4bjgIHljovnvKkgfCDmlbDmja4gfCBTU0wvVExT44CBSlBFR+OAgUFTQ0lJIHwKfCA1IHwg5Lya6K+d5bGCIHwg5bu656uLL+euoeeQhi/nu4jmraLkvJror50gfCDmlbDmja4gfCBSUEPjgIFOZXRCSU9TIHwKfCA0IHwg5Lyg6L6T5bGCIHwg56uv5Yiw56uv55qE5Y+v6Z2gL+S4jeWPr+mdoOS8oOi+kyB8IOautS/mlbDmja7miqUgfCBUQ1DjgIFVRFAgfAp8IDMgfCDnvZHnu5zlsYIgfCDot6/nlLHpgInmi6njgIHpgLvovpHlr7vlnYAgfCDmlbDmja7ljIUgfCBJUOOAgUlDTVDjgIHot6/nlLHlmaggfAp8IDIgfCDmlbDmja7pk77ot6/lsYIgfCDluKflsIHoo4XjgIFNQUMg5a+75Z2A44CB5beu6ZSZ5qOA5rWLIHwg5binIHwgRXRoZXJuZXTjgIFBUlDjgIHkuqTmjaLmnLogfAp8IDEgfCDniannkIblsYIgfCDmr5TnibnmtYHkvKDovpPjgIHniannkIbku4votKggfCDmr5TnibkgfCDnvZHnur/jgIHlhYnnuqTjgIHpm4bnur/lmaggfAoKKipUQ1AvSVAg5Zub5bGC5qih5Z6L5a+554WnKirvvJoKLSDlupTnlKjlsYIgPSBPU0kg5bqU55So5bGCICsg6KGo56S65bGCICsg5Lya6K+d5bGC77yISFRUUOOAgUROU+OAgVRMU++8iQotIOS8oOi+k+WxgiA9IE9TSSDkvKDovpPlsYLvvIhUQ1DjgIFVRFDvvIkKLSDnvZHpmYXlsYIgPSBPU0kg572R57uc5bGC77yISVDjgIFJQ01Q77yJCi0g572R57uc5o6l5Y+j5bGCID0gT1NJIOaVsOaNrumTvui3r+WxgiArIOeJqeeQhuWxgu+8iEV0aGVybmV077yJCgoqKuWIhuWxguiuvuiuoeeahOWlveWkhCoq77yaCjEuICoq6Kej6ICmKirvvJrlkITlsYLni6znq4vlvIDlj5HmvJTov5vvvIzkuIrlsYLml6DpnIDlhbPlv4PkuK3lsYLlrp7njrDnu4boioLjgIJUQ1Ag5Y2P6K6u5Y2H57qn5LiN5b2x5ZON5L2/55SoIFRDUCDnmoTkuIrlsYLlupTnlKjjgIIKMi4gKirmoIflh4bljJYqKu+8muS4jeWQjOWOguWVhueahOiuvuWkh+WPr+S7peWcqOWQjOS4gOWxguS6kuaTjeS9nOOAggozLiAqKuaYk+S6juWtpuS5oOWSjOaOkuafpSoq77ya572R57uc6Zeu6aKY5Y+v5Lul6YCQ5bGC5a6a5L2N77yI54mp55CG5bGC4oaS6ZO+6Lev5bGC4oaSLi4u4oaS5bqU55So5bGC77yJ44CCCjQuICoq5qih5Z2X5YyWKirvvJrmn5DkuIDlsYLlj6/ku6XngbXmtLvmm7/mjaLjgILkvovlpoLniannkIblsYLku47ku6XlpKrnvZHmjaLkuLogV2lGae+8jOS4iuWxguWNj+iuruaXoOmcgOS/ruaUueOAggoKIyMjIOiAg+afpeimgeeCuQoKLSBPU0kg5LiOIFRDUC9JUCDnmoTlsYLmlbDlr7nlupTlhbPns7sKLSDlkITlsYLmlbDmja7ljZXlhYPlkI3np7DvvIhQRFXvvInlj4rlhbblj5jljJYKLSDluLjop4HnvZHnu5zorr7lpIflt6XkvZzlnKjnmoTlsYLvvIjkuqTmjaLmnLrihpLmlbDmja7pk77ot6/lsYLvvIzot6/nlLHlmajihpLnvZHnu5zlsYLvvIkKLSDliIblsYLorr7orqHnmoTmgJ3mg7PkuI7lt6XnqIvkvJjlir8K
+---
+category: 计算机网络
+tags: [OSI模型, TCP/IP模型, 网络分层, 协议栈]
+difficulty: 易
+---
+
+## 请描述 OSI 七层模型和 TCP/IP 四层模型的对应关系，并说明各层的主要功能与典型协议
+
+网络分层是计算机网络设计的基础。请从下到上说明 OSI 七层模型中各层的名称、功能、数据单元名称以及典型协议/设备，并与 TCP/IP 四层模型进行对比，解释分层设计的好处。
+
+### 参考答案
+
+**OSI 七层模型（从上到下）**：
+
+| 层号 | 名称 | 功能 | 数据单元 | 典型协议/设备 |
+|------|------|------|----------|--------------|
+| 7 | 应用层 | 为应用提供网络服务接口 | 数据 | HTTP、FTP、SMTP、DNS |
+| 6 | 表示层 | 数据格式转换、加密解密、压缩 | 数据 | SSL/TLS、JPEG、ASCII |
+| 5 | 会话层 | 建立/管理/终止会话 | 数据 | RPC、NetBIOS |
+| 4 | 传输层 | 端到端的可靠/不可靠传输 | 段/数据报 | TCP、UDP |
+| 3 | 网络层 | 路由选择、逻辑寻址 | 数据包 | IP、ICMP、路由器 |
+| 2 | 数据链路层 | 帧封装、MAC 寻址、差错检测 | 帧 | Ethernet、ARP、交换机 |
+| 1 | 物理层 | 比特流传输、物理介质 | 比特 | 网线、光纤、集线器 |
+
+**TCP/IP 四层模型对照**：
+- 应用层 = OSI 应用层 + 表示层 + 会话层（HTTP、DNS、TLS）
+- 传输层 = OSI 传输层（TCP、UDP）
+- 网际层 = OSI 网络层（IP、ICMP）
+- 网络接口层 = OSI 数据链路层 + 物理层（Ethernet）
+
+**分层设计的好处**：
+1. **解耦**：各层独立开发演进，上层无需关心中层实现细节。TCP 协议升级不影响使用 TCP 的上层应用。
+2. **标准化**：不同厂商的设备可以在同一层互操作。
+3. **易于学习和排查**：网络问题可以逐层定位（物理层→链路层→...→应用层）。
+4. **模块化**：某一层可以灵活替换。例如物理层从以太网换为 WiFi，上层协议无需修改。
+
+### 考查要点
+
+- OSI 与 TCP/IP 的层数对应关系
+- 各层数据单元名称（PDU）及其变化
+- 常见网络设备工作在的层（交换机→数据链路层，路由器→网络层）
+- 分层设计的思想与工程优势

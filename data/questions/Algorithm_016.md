@@ -1,1 +1,113 @@
-LS0tCmNhdGVnb3J5OiDnrpfms5UKdGFnczogW+WTiOW4jOihqCwgSGFzaE1hcCwg5ZOI5biM5Ye95pWwLCDmlbDmja7nu5PmnoRdCmRpZmZpY3VsdHk6IOS4rQotLS0KCiMjIOWTiOW4jOihqOiuvuiuoeS4juWunueOsAoK6K+36K6+6K6h5bm25a6e546w5LiA5Liq566A5Y2V55qE5ZOI5biM6KGo77yM5pSv5oyBIHB1dChrZXksIHZhbHVlKeOAgWdldChrZXkp44CBcmVtb3ZlKGtleSkg5pON5L2c44CC6K+35Zue562U5Lul5LiL6Zeu6aKY77yaCgoxLiDlpoLkvZXorr7orqHlk4jluIzlh73mlbDvvJ/kuLrku4DkuYjlpb3nmoTlk4jluIzlh73mlbDpnIDopoHlnYfljIDliIbluIPvvJ8KMi4g5Li65LuA5LmIIEhhc2hNYXAg55qE5a656YeP6YCa5bi46YCJ5oupIDIg55qE5bmC5qyh5pa577yfCjMuIOS7gOS5iOaDheWGteS4i+S8muWPkeeUn+WTiOW4jOeisOaSnu+8n+acieWTquS6m+ino+WGs+eisOaSnueahOaWueazle+8nwo0LiDliIbmnpDlk4jluIzooajnmoToo4Xovb3lm6DlrZDvvIhsb2FkIGZhY3Rvcu+8ieS7peWPiuS9leaXtumcgOimgeaJqeWuue+8iHJlaGFzaGluZ++8iQoKKirnpLrkvosqKu+8mgpgYGAKTXlIYXNoTWFwIG1hcCA9IG5ldyBNeUhhc2hNYXAoKTsKbWFwLnB1dCgxLCAiYXBwbGUiKTsKbWFwLnB1dCgyLCAiYmFuYW5hIik7Cm1hcC5nZXQoMSk7ICAgIC8vIOi/lOWbniAiYXBwbGUiCm1hcC5yZW1vdmUoMik7Cm1hcC5nZXQoMik7ICAgIC8vIOi/lOWbniBudWxsCmBgYAoKIyMjIOWPguiAg+etlOahiAoK5ZOI5biM6KGo6YCa6L+H5ZOI5biM5Ye95pWw5bCGIGtleSDmmKDlsITliLDmlbDnu4TntKLlvJXvvIzlrp7njrAgTygxKSDlubPlnYfml7bpl7TlpI3mnYLluqbnmoTlop7liKDmn6Xmk43kvZzjgILmoLjlv4Pnu4Tku7bljIXmi6zlk4jluIzlh73mlbDjgIHlupXlsYLmlbDnu4TjgIHnorDmkp7op6PlhrPnrZbnlaXlkozliqjmgIHmianlrrnmnLrliLbjgIIKCuWTiOW4jOWHveaVsOiuvuiuoeWOn+WIme+8muiuoeeul+eugOWNlemrmOaViOOAgeWIhuW4g+Wdh+WMgO+8iOWHj+WwkeeisOaSnu+8ieOAgeehruWumuaAp++8iOWQjOS4gCBrZXkg5oC75piv5Lqn55Sf55u45ZCM5ZOI5biM5YC877yJ44CC5bi455So5pa55rOV5YyF5ous6Zmk55WZ5L2Z5pWw5rOV77yIa2V5Lmhhc2hDb2RlKCkgJSBjYXBhY2l0ee+8ieOAgeS5mOazleWTiOW4jOetieOAgkphdmEgSGFzaE1hcCDpgJrov4cgYChuIC0gMSkgJiBoYXNoYCDlrp7njrDlj5bmqKHvvIzlhbbkuK0gbiDkuLogMiDnmoTluYLvvIzkvY3ov5Dnrpfmr5Tlj5bmqKHlv6vjgIIKCuWuuemHj+mAieaLqSAyIOeahOW5guasoeaWueeahOWlveWkhO+8muWPluaooei/kOeul+WPr+S8mOWMluS4uuS9jei/kOeul++8iGhhc2ggJiAobi0xKe+8ie+8m+aJqeWuueaXtiByZWhhc2gg5pu06auY5pWI4oCU4oCU5YWD57Sg5Zyo5paw5pWw57uE5Lit6KaB5LmI5Zyo5Y6f5L2N572u77yM6KaB5LmI5Zyo5Y6f5L2N572uICsg5Y6f5a656YeP44CCCgroo4Xovb3lm6DlrZAgPSDlhYPntKDmlbDph48gLyDmlbDnu4Tlrrnph4/jgILlvZPoo4Xovb3lm6DlrZDotoXov4fpmIjlgLzvvIhKYXZhIEhhc2hNYXAg5Li6IDAuNzXvvInml7bop6blj5HmianlrrnvvIjpgJrluLjmianlpKfkuLogMiDlgI3vvInvvIzmiYDmnInlhYPntKDpnIDopoHph43mlrDlk4jluIzliLDmlrDmlbDnu4TjgILpmIjlgLwgMC43NSDlnKjnqbrpl7TliKnnlKjlkozml7bpl7TmgKfog73kuYvpl7Tlj5blvpflubPooaHigJTigJTov4fkvY7mtarotLnnqbrpl7TvvIzov4fpq5jlop7liqDnorDmkp7mpoLnjofjgIIKCmBgYGphdmEKY2xhc3MgTXlIYXNoTWFwPEssIFY+IHsKICAgIHN0YXRpYyBjbGFzcyBOb2RlPEssIFY+IHsKICAgICAgICBLIGtleTsgViB2YWx1ZTsgTm9kZTxLLCBWPiBuZXh0OwogICAgICAgIE5vZGUoSyBrLCBWIHYpIHsga2V5ID0gazsgdmFsdWUgPSB2OyB9CiAgICB9CiAgICAKICAgIHByaXZhdGUgTm9kZTxLLCBWPltdIGJ1Y2tldHM7CiAgICBwcml2YXRlIGludCBzaXplOwogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgZG91YmxlIExPQURfRkFDVE9SID0gMC43NTsKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIGludCBJTklUSUFMX0NBUEFDSVRZID0gMTY7CiAgICAKICAgIHB1YmxpYyBNeUhhc2hNYXAoKSB7CiAgICAgICAgYnVja2V0cyA9IG5ldyBOb2RlW0lOSVRJQUxfQ0FQQUNJVFldOwogICAgfQogICAgCiAgICBwcml2YXRlIGludCBoYXNoKEsga2V5KSB7CiAgICAgICAgcmV0dXJuIChrZXkuaGFzaENvZGUoKSAmIDB4N0ZGRkZGRkYpICUgYnVja2V0cy5sZW5ndGg7CiAgICB9CiAgICAKICAgIHB1YmxpYyB2b2lkIHB1dChLIGtleSwgViB2YWx1ZSkgewogICAgICAgIGludCBpZHggPSBoYXNoKGtleSk7CiAgICAgICAgTm9kZTxLLCBWPiBjdXJyID0gYnVja2V0c1tpZHhdOwogICAgICAgIHdoaWxlIChjdXJyICE9IG51bGwpIHsKICAgICAgICAgICAgaWYgKGN1cnIua2V5LmVxdWFscyhrZXkpKSB7IGN1cnIudmFsdWUgPSB2YWx1ZTsgcmV0dXJuOyB9CiAgICAgICAgICAgIGN1cnIgPSBjdXJyLm5leHQ7CiAgICAgICAgfQogICAgICAgIE5vZGU8SywgVj4gbmV3Tm9kZSA9IG5ldyBOb2RlPD4oa2V5LCB2YWx1ZSk7CiAgICAgICAgbmV3Tm9kZS5uZXh0ID0gYnVja2V0c1tpZHhdOwogICAgICAgIGJ1Y2tldHNbaWR4XSA9IG5ld05vZGU7CiAgICAgICAgc2l6ZSsrOwogICAgICAgIGlmICgoZG91YmxlKSBzaXplIC8gYnVja2V0cy5sZW5ndGggPiBMT0FEX0ZBQ1RPUikgcmVoYXNoKCk7CiAgICB9CiAgICAKICAgIHB1YmxpYyBWIGdldChLIGtleSkgewogICAgICAgIE5vZGU8SywgVj4gY3VyciA9IGJ1Y2tldHNbaGFzaChrZXkpXTsKICAgICAgICB3aGlsZSAoY3VyciAhPSBudWxsKSB7CiAgICAgICAgICAgIGlmIChjdXJyLmtleS5lcXVhbHMoa2V5KSkgcmV0dXJuIGN1cnIudmFsdWU7CiAgICAgICAgICAgIGN1cnIgPSBjdXJyLm5leHQ7CiAgICAgICAgfQogICAgICAgIHJldHVybiBudWxsOwogICAgfQogICAgCiAgICBwdWJsaWMgdm9pZCByZW1vdmUoSyBrZXkpIHsKICAgICAgICBpbnQgaWR4ID0gaGFzaChrZXkpOwogICAgICAgIE5vZGU8SywgVj4gY3VyciA9IGJ1Y2tldHNbaWR4XSwgcHJldiA9IG51bGw7CiAgICAgICAgd2hpbGUgKGN1cnIgIT0gbnVsbCkgewogICAgICAgICAgICBpZiAoY3Vyci5rZXkuZXF1YWxzKGtleSkpIHsKICAgICAgICAgICAgICAgIGlmIChwcmV2ID09IG51bGwpIGJ1Y2tldHNbaWR4XSA9IGN1cnIubmV4dDsKICAgICAgICAgICAgICAgIGVsc2UgcHJldi5uZXh0ID0gY3Vyci5uZXh0OwogICAgICAgICAgICAgICAgc2l6ZS0tOyByZXR1cm47CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcHJldiA9IGN1cnI7IGN1cnIgPSBjdXJyLm5leHQ7CiAgICAgICAgfQogICAgfQogICAgCiAgICBwcml2YXRlIHZvaWQgcmVoYXNoKCkgewogICAgICAgIE5vZGU8SywgVj5bXSBvbGQgPSBidWNrZXRzOwogICAgICAgIGJ1Y2tldHMgPSBuZXcgTm9kZVtvbGQubGVuZ3RoICogMl07CiAgICAgICAgc2l6ZSA9IDA7CiAgICAgICAgZm9yIChOb2RlPEssIFY+IG5vZGUgOiBvbGQpIHsKICAgICAgICAgICAgd2hpbGUgKG5vZGUgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgcHV0KG5vZGUua2V5LCBub2RlLnZhbHVlKTsKICAgICAgICAgICAgICAgIG5vZGUgPSBub2RlLm5leHQ7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0KYGBgCgojIyMg6ICD5p+l6KaB54K5CgotIOWTiOW4jOWHveaVsOeahOiuvuiuoeWOn+WIme+8muWdh+WMgOWIhuW4g+OAgeehruWumuaAp+OAgemrmOaViOiuoeeulwotIOWuuemHj+S4uiAyIOeahOW5gueahOS8mOWMlu+8iOS9jei/kOeul+WPluaooeOAgeaJqeWuueaXtiByZWhhc2gg566A5YyW77yJCi0g6KOF6L295Zug5a2Q55qE5ZCr5LmJ5ZKM5omp5a656ZiI5YC855qE6YCJ5Y+W77yIMC43NSDnmoQgdHJhZGUtb2Zm77yJCi0g5omp5a6577yIcmVoYXNo77yJ55qE6Kem5Y+R5p2h5Lu25ZKM5a6e546wCi0gZXF1YWxzKCkg5ZKMIGhhc2hDb2RlKCkg55qE5aWR57qm5YWz57O777ya55u4562J55qE5a+56LGh5b+F6aG75pyJ55u45ZCM55qEIGhhc2hDb2RlCi0g5YWz6ZSu5ZOI5biM5YC8IGAweDdGRkZGRkZGYCDljrvmjonnrKblj7fkvY3vvIzkv53or4Hlj5bmqKHnu5PmnpzkuLrpnZ7otJ/ntKLlvJUK
+---
+category: 算法
+tags: [哈希表, HashMap, 哈希函数, 数据结构]
+difficulty: 中
+---
+
+## 哈希表设计与实现
+
+请设计并实现一个简单的哈希表，支持 put(key, value)、get(key)、remove(key) 操作。请回答以下问题：
+
+1. 如何设计哈希函数？为什么好的哈希函数需要均匀分布？
+2. 为什么 HashMap 的容量通常选择 2 的幂次方？
+3. 什么情况下会发生哈希碰撞？有哪些解决碰撞的方法？
+4. 分析哈希表的装载因子（load factor）以及何时需要扩容（rehashing）
+
+**示例**：
+```
+MyHashMap map = new MyHashMap();
+map.put(1, "apple");
+map.put(2, "banana");
+map.get(1);    // 返回 "apple"
+map.remove(2);
+map.get(2);    // 返回 null
+```
+
+### 参考答案
+
+哈希表通过哈希函数将 key 映射到数组索引，实现 O(1) 平均时间复杂度的增删查操作。核心组件包括哈希函数、底层数组、碰撞解决策略和动态扩容机制。
+
+哈希函数设计原则：计算简单高效、分布均匀（减少碰撞）、确定性（同一 key 总是产生相同哈希值）。常用方法包括除留余数法（key.hashCode() % capacity）、乘法哈希等。Java HashMap 通过 `(n - 1) & hash` 实现取模，其中 n 为 2 的幂，位运算比取模快。
+
+容量选择 2 的幂次方的好处：取模运算可优化为位运算（hash & (n-1)）；扩容时 rehash 更高效——元素在新数组中要么在原位置，要么在原位置 + 原容量。
+
+装载因子 = 元素数量 / 数组容量。当装载因子超过阈值（Java HashMap 为 0.75）时触发扩容（通常扩大为 2 倍），所有元素需要重新哈希到新数组。阈值 0.75 在空间利用和时间性能之间取得平衡——过低浪费空间，过高增加碰撞概率。
+
+```java
+class MyHashMap<K, V> {
+    static class Node<K, V> {
+        K key; V value; Node<K, V> next;
+        Node(K k, V v) { key = k; value = v; }
+    }
+    
+    private Node<K, V>[] buckets;
+    private int size;
+    private static final double LOAD_FACTOR = 0.75;
+    private static final int INITIAL_CAPACITY = 16;
+    
+    public MyHashMap() {
+        buckets = new Node[INITIAL_CAPACITY];
+    }
+    
+    private int hash(K key) {
+        return (key.hashCode() & 0x7FFFFFFF) % buckets.length;
+    }
+    
+    public void put(K key, V value) {
+        int idx = hash(key);
+        Node<K, V> curr = buckets[idx];
+        while (curr != null) {
+            if (curr.key.equals(key)) { curr.value = value; return; }
+            curr = curr.next;
+        }
+        Node<K, V> newNode = new Node<>(key, value);
+        newNode.next = buckets[idx];
+        buckets[idx] = newNode;
+        size++;
+        if ((double) size / buckets.length > LOAD_FACTOR) rehash();
+    }
+    
+    public V get(K key) {
+        Node<K, V> curr = buckets[hash(key)];
+        while (curr != null) {
+            if (curr.key.equals(key)) return curr.value;
+            curr = curr.next;
+        }
+        return null;
+    }
+    
+    public void remove(K key) {
+        int idx = hash(key);
+        Node<K, V> curr = buckets[idx], prev = null;
+        while (curr != null) {
+            if (curr.key.equals(key)) {
+                if (prev == null) buckets[idx] = curr.next;
+                else prev.next = curr.next;
+                size--; return;
+            }
+            prev = curr; curr = curr.next;
+        }
+    }
+    
+    private void rehash() {
+        Node<K, V>[] old = buckets;
+        buckets = new Node[old.length * 2];
+        size = 0;
+        for (Node<K, V> node : old) {
+            while (node != null) {
+                put(node.key, node.value);
+                node = node.next;
+            }
+        }
+    }
+}
+```
+
+### 考查要点
+
+- 哈希函数的设计原则：均匀分布、确定性、高效计算
+- 容量为 2 的幂的优化（位运算取模、扩容时 rehash 简化）
+- 装载因子的含义和扩容阈值的选取（0.75 的 trade-off）
+- 扩容（rehash）的触发条件和实现
+- equals() 和 hashCode() 的契约关系：相等的对象必须有相同的 hashCode
+- 关键哈希值 `0x7FFFFFFF` 去掉符号位，保证取模结果为非负索引

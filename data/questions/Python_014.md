@@ -1,1 +1,61 @@
-LS0tCmNhdGVnb3J5OiBQeXRob24KdGFnczogW+WFg+exuywgbWV0YWNsYXNzLCB0eXBlLCDlhYPnvJbnqItdCmRpZmZpY3VsdHk6IOmavgotLS0KCiMjIOS7gOS5iOaYr+WFg+exu++8n21ldGFjbGFzc+eahOW3peS9nOWOn+eQhuaYr+S7gOS5iO+8nwoK5YWD57G777yIbWV0YWNsYXNz77yJ5pivUHl0aG9u5LitIuexu+eahOexuyLov5nkuIDmpoLlv7XjgILor7fop6Pph4rlhYPnsbvnmoTlrprkuYnjgIFgdHlwZWAg55qE5Y+M6YeN6KeS6Imy44CBYF9fbmV3X19gIC8gYF9faW5pdF9fYCAvIGBfX2NhbGxfX2Ag5Zyo5YWD57G75Lit55qE5L2c55So77yM5Lul5Y+K5YWD57G755qE5a6e6ZmF5bqU55So5Zy65pmv44CCCgojIyMg5Y+C6ICD562U5qGICgrlhYPnsbvmmK9QeXRob27lhYPnvJbnqIvkuK3mnIDpq5jnuqfnmoTnibnmgKfkuYvkuIDvvIzlroPlhYHorrjlnKjnsbvliJvlu7rml7bku4vlhaXlubbkv67mlLnnsbvnmoTlrprkuYnjgILnkIbop6PlhYPnsbvpnIDopoHlhYjnkIbop6NQeXRob27kuK0i5LiA5YiH55qG5a+56LGhIueahOWTsuWtpuKAlOKAlOWcqFB5dGhvbuS4re+8jOexu+acrOi6q+S5n+aYr+Wvueixoe+8jOiAjOWIm+W7uuexu+WvueixoeeahCLnsbsi5bCx5piv5YWD57G744CCCgrlnKhQeXRob27kuK3vvIxgdHlwZWAg5pei5piv5YaF572u55qE57G75Z6L5Ye95pWw77yM5Lmf5piv5omA5pyJ57G755qE6buY6K6k5YWD57G744CC5b2T5L2/55SoIGBjbGFzc2Ag5YWz6ZSu5a2X5a6a5LmJ57G75pe277yMUHl0aG9u5a6e6ZmF5LiK6LCD55SoIGB0eXBlKG5hbWUsIGJhc2VzLCBhdHRycylgIOadpeWIm+W7uuexu+WvueixoeOAgmB0eXBlYCDnmoTkuInlj4LmlbDlvaLlvI8gYHR5cGUobmFtZSwgYmFzZXMsIGRpY3QpYCDlsLHmmK/liqjmgIHliJvlu7rnsbvnmoTor63ms5Xns5bjgIIKCmBgYHB5dGhvbgojIOS7peS4i+S4pOenjeaWueW8j+etieS7twpjbGFzcyBGb28oQmFzZSwgbWV0YWNsYXNzPU15TWV0YSk6CiAgICB4ID0gMQoKIyDnrYnku7fkuo4KRm9vID0gTXlNZXRhKCdGb28nLCAoQmFzZSwpLCB7J3gnOiAxfSkKYGBgCgrlhYPnsbvpgJrov4fopobnm5YgYF9fbmV3X19g44CBYF9faW5pdF9fYCDmiJYgYF9fY2FsbF9fYCDmlrnms5XmnaXku4vlhaXnsbvnmoTliJvlu7rov4fnqIvjgIJgX19uZXdfX2Ag5Zyo57G75a+56LGh5Yib5bu65LmL5YmN6LCD55So77yM5Y+v5Lul5L+u5pS555Sa6Iez5pu/5o2i5pyA57uI6L+U5Zue55qE57G75a+56LGh77ybYF9faW5pdF9fYCDlnKjnsbvlr7nosaHliJvlu7rkuYvlkI7osIPnlKjvvIznlKjkuo7lr7nlt7LliJvlu7rnmoTnsbvov5vooYzpop3lpJbliJ3lp4vljJbvvJtgX19jYWxsX19gIOWcqOexu+iiq+WunuS+i+WMluaXtu+8iOWNs+WIm+W7uuWunuS+i+aXtu+8ieiwg+eUqO+8jOWPr+S7peaOp+WItuexu+eahOWunuS+i+WMlui/h+eoi+OAggoKYGBgcHl0aG9uCmNsYXNzIE15TWV0YSh0eXBlKToKICAgIGRlZiBfX25ld19fKG1jcywgbmFtZSwgYmFzZXMsIG5hbWVzcGFjZSwgKiprd2FyZ3MpOgogICAgICAgICMg5Zyo57G75Yib5bu65YmN5L+u5pS55ZG95ZCN56m66Ze0CiAgICAgICAgY2xzID0gc3VwZXIoKS5fX25ld19fKG1jcywgbmFtZSwgYmFzZXMsIG5hbWVzcGFjZSwgKiprd2FyZ3MpCiAgICAgICAgIyDlj6/ku6XlnKjmraTmt7vliqDmlrnms5XjgIHkv67mlLnlsZ7mgKfjgIHms6jlhoznsbvnrYkKICAgICAgICBwcmludChmIuexuyB7bmFtZX0g6KKr5Yib5bu6IikKICAgICAgICByZXR1cm4gY2xzCgpjbGFzcyBCYXNlKG1ldGFjbGFzcz1NeU1ldGEpOgogICAgcGFzcwpgYGAKCuWFg+exu+eahOW4uOingeW6lOeUqOWcuuaZr+WMheaLrO+8muesrOS4gO+8jE9STeahhuaetu+8iOWmgkRqYW5nbyBPUk3jgIFTUUxBbGNoZW1577yJ6Ieq5Yqo5bCG57G75bGe5oCn5pig5bCE5Li65pWw5o2u5bqT5a2X5q6144CC56ys5LqM77yM5o+S5Lu257O757uf5oiW5rOo5YaM6KGo5py65Yi277yM5YWD57G75Zyo57G75Yib5bu65pe26Ieq5Yqo5rOo5YaM57G744CC56ys5LiJ77yM5o6l5Y+jL+aKveixoeWfuuexu+eahOW8uuWItuWunueOsO+8iOWmgiBgYWJjLkFCQ01ldGFg77yJ44CC56ys5Zub77yM6Ieq5Yqo55Sf5oiQ5paH5qGj5oiWQVBJIHNjaGVtYeOAguesrOS6lO+8jOWNleS+i+aooeW8j+eahOWFqOWxgOaOp+WItuOAggoK5YWD57G755qE5p+l5om+6aG65bqP6YG15b6q5Lul5LiL6KeE5YiZ77yaUHl0aG9u5LuO5LiL5Yiw5LiK5p+l5om+5omA5pyJ5Z+657G755qE5YWD57G777yM6YCJ5oup5pyA5rS+55Sf55qE5YWD57G744CC5aaC5p6c5a2Y5Zyo5aSa5Liq5YWD57G75LiU5peg57un5om/5YWz57O777yM5Lya5oqb5Ye6IGBUeXBlRXJyb3Jg44CC6L+Z5Lmf5pivIGBBQkNNZXRhYCDlkoznlKjmiLfoh6rlrprkuYnlhYPnsbvlkIzml7bkvb/nlKjml7bpnIDopoHms6jmhI/lhrLnqoHnmoTljp/lm6DjgIIKCumcgOimgeazqOaEj+eahOaYr++8jOWFg+exu+aYr+aegeWFtuW8uuWkp+eahOW3peWFt++8jOS9huS5n+WinuWKoOS6huS7o+eggeWkjeadguW6puOAguWcqOWkp+WkmuaVsOaDheWGteS4i++8jOexu+ijhemlsOWZqOaIliBgX19pbml0X3N1YmNsYXNzX19gIOmSqeWtkOWPr+S7peS7peabtOeugOWNleeahOaWueW8j+WunueOsOebuOWQjOebrueahO+8jOW6lOS8mOWFiOiAg+iZkei/meS6m+aWueahiOOAggoKYGBgcHl0aG9uCiMgX19pbml0X3N1YmNsYXNzX18g5pu/5Luj5pa55qGIIChQeXRob24gMy42KykKY2xhc3MgQmFzZToKICAgIGRlZiBfX2luaXRfc3ViY2xhc3NfXyhjbHMsICoqa3dhcmdzKToKICAgICAgICBzdXBlcigpLl9faW5pdF9zdWJjbGFzc19fKCoqa3dhcmdzKQogICAgICAgIHByaW50KGYi5a2Q57G7IHtjbHMuX19uYW1lX199IOiiq+WIm+W7uiIpCmBgYAoKIyMjIOiAg+afpeimgeeCuQoKLSDlhYPnsbvmmK8i57G755qE57G7Iu+8jGB0eXBlYCDmmK/pu5jorqTlhYPnsbvkuJTlj6/ku6XliqjmgIHliJvlu7rnsbsKLSDlhYPnsbsgYF9fbmV3X19gL2BfX2luaXRfX2AvYF9fY2FsbF9fYCDlnKjnsbvliJvlu7rlkozlrp7kvovljJblkITpmLbmrrXnmoTku4vlhaXml7bmnLoKLSDlhYPnsbvlnKhPUk3jgIHms6jlhozooajjgIHmir3osaHln7rnsbvnrYnlnLrmma/nmoTlrp7pmYXlupTnlKgKLSDlhYPnsbvmn6Xmib7kuI7lhrLnqoHop6PlhrPmnLrliLYKLSBgX19pbml0X3N1YmNsYXNzX19gIOS9nOS4uuWFg+exu+eahOi9u+mHj+abv+S7o+aWueahiAo=
+---
+category: Python
+tags: [元类, metaclass, type, 元编程]
+difficulty: 难
+---
+
+## 什么是元类？metaclass的工作原理是什么？
+
+元类（metaclass）是Python中"类的类"这一概念。请解释元类的定义、`type` 的双重角色、`__new__` / `__init__` / `__call__` 在元类中的作用，以及元类的实际应用场景。
+
+### 参考答案
+
+元类是Python元编程中最高级的特性之一，它允许在类创建时介入并修改类的定义。理解元类需要先理解Python中"一切皆对象"的哲学——在Python中，类本身也是对象，而创建类对象的"类"就是元类。
+
+在Python中，`type` 既是内置的类型函数，也是所有类的默认元类。当使用 `class` 关键字定义类时，Python实际上调用 `type(name, bases, attrs)` 来创建类对象。`type` 的三参数形式 `type(name, bases, dict)` 就是动态创建类的语法糖。
+
+```python
+# 以下两种方式等价
+class Foo(Base, metaclass=MyMeta):
+    x = 1
+
+# 等价于
+Foo = MyMeta('Foo', (Base,), {'x': 1})
+```
+
+元类通过覆盖 `__new__`、`__init__` 或 `__call__` 方法来介入类的创建过程。`__new__` 在类对象创建之前调用，可以修改甚至替换最终返回的类对象；`__init__` 在类对象创建之后调用，用于对已创建的类进行额外初始化；`__call__` 在类被实例化时（即创建实例时）调用，可以控制类的实例化过程。
+
+```python
+class MyMeta(type):
+    def __new__(mcs, name, bases, namespace, **kwargs):
+        # 在类创建前修改命名空间
+        cls = super().__new__(mcs, name, bases, namespace, **kwargs)
+        # 可以在此添加方法、修改属性、注册类等
+        print(f"类 {name} 被创建")
+        return cls
+
+class Base(metaclass=MyMeta):
+    pass
+```
+
+元类的常见应用场景包括：第一，ORM框架（如Django ORM、SQLAlchemy）自动将类属性映射为数据库字段。第二，插件系统或注册表机制，元类在类创建时自动注册类。第三，接口/抽象基类的强制实现（如 `abc.ABCMeta`）。第四，自动生成文档或API schema。第五，单例模式的全局控制。
+
+元类的查找顺序遵循以下规则：Python从下到上查找所有基类的元类，选择最派生的元类。如果存在多个元类且无继承关系，会抛出 `TypeError`。这也是 `ABCMeta` 和用户自定义元类同时使用时需要注意冲突的原因。
+
+需要注意的是，元类是极其强大的工具，但也增加了代码复杂度。在大多数情况下，类装饰器或 `__init_subclass__` 钩子可以以更简单的方式实现相同目的，应优先考虑这些方案。
+
+```python
+# __init_subclass__ 替代方案 (Python 3.6+)
+class Base:
+    def __init_subclass__(cls, **kwargs):
+        super().__init_subclass__(**kwargs)
+        print(f"子类 {cls.__name__} 被创建")
+```
+
+### 考查要点
+
+- 元类是"类的类"，`type` 是默认元类且可以动态创建类
+- 元类 `__new__`/`__init__`/`__call__` 在类创建和实例化各阶段的介入时机
+- 元类在ORM、注册表、抽象基类等场景的实际应用
+- 元类查找与冲突解决机制
+- `__init_subclass__` 作为元类的轻量替代方案

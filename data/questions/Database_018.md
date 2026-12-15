@@ -1,1 +1,45 @@
-LS0tCmNhdGVnb3J5OiDmlbDmja7lupMKdGFnczogW05vU1FMLCBTUUwsIOaVsOaNruW6k+mAieWei10KZGlmZmljdWx0eTog5piTCi0tLQoKIyMgU1FMIOaVsOaNruW6k+WSjCBOb1NRTCDmlbDmja7lupPmnInku4DkuYjljLrliKvvvJ/lkIToh6rpgILnlKjku4DkuYjlnLrmma/vvJ8KCuivt+S7juaVsOaNruaooeWei+OAgeaJqeWxleaWueW8j+OAgeS4gOiHtOaAp+S/neivgeOAgeafpeivouiDveWKm+etieaWuemdouWvueavlOWFs+ezu+Wei+aVsOaNruW6k++8iOWmgiBNeVNRTOOAgVBvc3RncmVTUUzvvInlkowgTm9TUUwg5pWw5o2u5bqT77yI5aaCIE1vbmdvRELjgIFSZWRpc+OAgUNhc3NhbmRyYe+8ie+8jOW5tuivtOaYjuWcqOS4jeWQjOS4muWKoeWcuuaZr+S4i+WmguS9lei/m+ihjOaVsOaNruW6k+mAieWei+OAggoKIyMjIOWPguiAg+etlOahiAoKKirmoLjlv4PljLrliKvvvJoqKgoKfCDnu7TluqYgfCBTUUzvvIjlhbPns7vlnovvvIkgfCBOb1NRTO+8iOmdnuWFs+ezu+Wei++8iSB8CnwtLS0tLS18LS0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLXwKfCDmlbDmja7mqKHlnosgfCDkuKXmoLznmoTnu5PmnoTljJbooajnu5PmnoTvvIzooYzliJflm7rlrprvvIzmlK/mjIHlhbPns7vlkozlpJbplK4gfCDngbXmtLvnmoTmlbDmja7mqKHlnovvvJpLZXktVmFsdWXjgIHmlofmoaPjgIHliJfml4/jgIHlm77nrYkgfAp8IFNjaGVtYSB8IFNjaGVtYSDlm7rlrprvvIzpooTlhYjlrprkuYnooajnu5PmnoTvvIhEREzvvIkgfCBTY2hlbWEtbGVzc++8jOaVsOaNrue7k+aehOWPr+WKqOaAgeWPmOWMliB8CnwgQUNJRCB8IOWujOaVtOaUr+aMgSBBQ0lEIOS6i+WKoSB8IOWkmuaVsOWPquaUr+aMgeacgOe7iOS4gOiHtOaAp++8iEJBU0XvvInvvIzpg6jliIbmlK/mjIHljZXooYwgQUNJRCB8Cnwg5omp5bGV5pa55byPIHwg5Lul5Z6C55u05omp5bGV5Li65Li777yI5Y2H57qn56Gs5Lu277yJ77yM5rC05bmz5omp5bGV5aSN5p2CIHwg5Lul5rC05bmz5omp5bGV5Li65Li777yI5Yqg5py65Zmo77yJ77yM5aSp54S25pSv5oyB5YiG5biD5byPIHwKfCDmn6Xor6Log73lipsgfCBTUUwg5qCH5YeG6K+t6KiA77yM5Yqf6IO95by65aSn77yM5pSv5oyB5aSN5p2CIEpPSU7jgIHlrZDmn6Xor6LnrYkgfCDlkITkuqflk4Hmn6Xor6LmlrnlvI/kuI3lkIzvvIxKT0lOIOaUr+aMgeW8seaIluS4jeaUr+aMgSB8Cnwg5LiA6Ie05oCnIHwg5by65LiA6Ie05oCn77yIQ0HvvIxDQVAg5Lit55qEIEPvvIkgfCDlpJrmlK/mjIHmnIDnu4jkuIDoh7TmgKfvvIhBUO+8ie+8jOWmgiBNb25nb0RC44CBQ2Fzc2FuZHJhIHwKCioqTm9TUUwg5Li76KaB57G75Z6L77yaKioKCi0gKipLZXktVmFsdWUg5a2Y5YKoKirvvIhSZWRpc+OAgU1lbWNhY2hlZO+8ie+8muaegemrmOeahOivu+WGmeaAp+iDve+8jOmAguWQiOe8k+WtmOOAgeS8muivneeuoeeQhuOAgeiuoeaVsOWZqOOAgeaOkuihjOamnOOAggotICoq5paH5qGj5Z6L5pWw5o2u5bqTKirvvIhNb25nb0RC77yJ77ya5LulIEJTT04g5paH5qGj5a2Y5YKo5Y2K57uT5p6E5YyW5pWw5o2u77yM6YCC5ZCI5YaF5a65566h55CG44CB55So5oi355S75YOP44CB54mp6IGU572R5pWw5o2u562JIFNjaGVtYSDngbXmtLvnmoTlnLrmma/jgIIKLSAqKuWIl+aXj+WtmOWCqCoq77yISEJhc2XjgIFDYXNzYW5kcmHvvInvvJrmjInliJfnu4Tnu4flrZjlgqjvvIzpgILlkIjlpKfmlbDmja7liIbmnpDjgIHml7bluo/mlbDmja7jgIHml6Xlv5fns7vnu5/jgIIKLSAqKuWbvuaVsOaNruW6kyoq77yITmVvNGrvvInvvJrku6XoioLngrnlkozovrnooajnpLrmlbDmja7lkozlhbPns7vvvIzpgILlkIjnpL7kuqTnvZHnu5zjgIHmjqjojZDns7vnu5/jgIHnn6Xor4blm77osLHnrYnlhbPns7vlr4bpm4blnovlupTnlKjjgIIKCioq6YCJ5Z6L5bu66K6u77yaKioKCi0g5LyY5YWI6YCJ5oup5YWz57O75Z6L5pWw5o2u5bqT77yITXlTUUzjgIFQb3N0Z3JlU1FM77yJ5b2T77ya5pWw5o2u5pyJ5piO56Gu55qE5YWz57O757uT5p6E44CB6ZyA6KaBIEFDSUQg5LqL5Yqh5L+d6K+B44CB6ZyA6KaB5aSN5p2C5p+l6K+i77yI5aSa6KGoIEpPSU7vvInjgIHmlbDmja7ph4/lnKjlj6/mjqfojIPlm7TlhoXjgIIKLSDpgInmi6kgUmVkaXMg5b2T77ya6ZyA6KaB5p6B6auY6K+75YaZ5oCn6IO955qE57yT5a2Y44CB6K6h5pWw5Zmo44CB5YiG5biD5byP6ZSB44CB5raI5oGv6Zif5YiX5Zy65pmv44CCCi0g6YCJ5oupIE1vbmdvREIg5b2T77ya5pWw5o2u57uT5p6E5LiN5Zu65a6a5oiW5oyB57ut5Y+Y5YyW44CB6ZyA6KaB5b+r6YCf6L+t5Luj5byA5Y+R44CB5pWw5o2u6YeP6L6D5aSn5L2G5p+l6K+i5qih5byP55u45a+5566A5Y2V44CB6Z2e5LqL5Yqh5a+G6ZuG5Z6L5bqU55So44CCCi0g6YCJ5oupIENhc3NhbmRyYS9IQmFzZSDlvZPvvJrmtbfph4/lhpnlhaXlnLrmma/vvIjml7bluo/mlbDmja7jgIHml6Xlv5fvvInjgIHmlbDmja7ph4/ovr7liLAgUEIg57qn5Yir44CB6ZyA6KaB6Leo5pWw5o2u5Lit5b+D5aSa5rS76YOo572y44CCCi0g5re35ZCI5L2/55So77ya546w5Luj5aSn5Z6L57O757uf5pmu6YGN6YeH55So44CMU1FMICsgTm9TUUzjgI3mt7flkIjmnrbmnoTjgILlhbPns7vlnovmlbDmja7lupPkvZzkuLrmoLjlv4PmlbDmja7lrZjlgqjvvIjnlKjmiLfjgIHorqLljZXnrYnvvInvvIxSZWRpcyDkvZzkuLrnvJPlrZjlsYLvvIxNb25nb0RCIOWtmOWCqOmdnue7k+aehOWMluaXpeW/l+aIluaWh+aho++8jEVsYXN0aWNzZWFyY2gg5o+Q5L6b5YWo5paH5pCc57Si44CCCgojIyMg6ICD5p+l6KaB54K5CgotIFNRTCDkuI4gTm9TUUwg5ZyoIFNjaGVtYeOAgUFDSUTjgIHmianlsZXmlrnlvI/kuIrnmoTmoLjlv4Plt67lvIIKLSBOb1NRTCDnmoTlm5vnp43kuLvopoHnsbvlnovlkozku6Pooajkuqflk4EKLSBDQVAg55CG6K665Lit55qEIENQIHZzIEFQIOmAieaLqQotIOagueaNruS4muWKoemcgOaxgui/m+ihjOaVsOaNruW6k+mAieWei+eahOaAnei3rwotIOa3t+WQiOaetuaehOS4reWQhOexu+aVsOaNruW6k+eahOWIhuW3pQo=
+---
+category: 数据库
+tags: [NoSQL, SQL, 数据库选型]
+difficulty: 易
+---
+
+## SQL 数据库和 NoSQL 数据库有什么区别？各自适用什么场景？
+
+请从数据模型、扩展方式、一致性保证、查询能力等方面对比关系型数据库（如 MySQL、PostgreSQL）和 NoSQL 数据库（如 MongoDB、Redis、Cassandra），并说明在不同业务场景下如何进行数据库选型。
+
+### 参考答案
+
+**核心区别：**
+
+| 维度 | SQL（关系型） | NoSQL（非关系型） |
+|------|-------------|-----------------|
+| 数据模型 | 严格的结构化表结构，行列固定，支持关系和外键 | 灵活的数据模型：Key-Value、文档、列族、图等 |
+| Schema | Schema 固定，预先定义表结构（DDL） | Schema-less，数据结构可动态变化 |
+| ACID | 完整支持 ACID 事务 | 多数只支持最终一致性（BASE），部分支持单行 ACID |
+| 扩展方式 | 以垂直扩展为主（升级硬件），水平扩展复杂 | 以水平扩展为主（加机器），天然支持分布式 |
+| 查询能力 | SQL 标准语言，功能强大，支持复杂 JOIN、子查询等 | 各产品查询方式不同，JOIN 支持弱或不支持 |
+| 一致性 | 强一致性（CA，CAP 中的 C） | 多支持最终一致性（AP），如 MongoDB、Cassandra |
+
+**NoSQL 主要类型：**
+
+- **Key-Value 存储**（Redis、Memcached）：极高的读写性能，适合缓存、会话管理、计数器、排行榜。
+- **文档型数据库**（MongoDB）：以 BSON 文档存储半结构化数据，适合内容管理、用户画像、物联网数据等 Schema 灵活的场景。
+- **列族存储**（HBase、Cassandra）：按列组织存储，适合大数据分析、时序数据、日志系统。
+- **图数据库**（Neo4j）：以节点和边表示数据和关系，适合社交网络、推荐系统、知识图谱等关系密集型应用。
+
+**选型建议：**
+
+- 优先选择关系型数据库（MySQL、PostgreSQL）当：数据有明确的关系结构、需要 ACID 事务保证、需要复杂查询（多表 JOIN）、数据量在可控范围内。
+- 选择 Redis 当：需要极高读写性能的缓存、计数器、分布式锁、消息队列场景。
+- 选择 MongoDB 当：数据结构不固定或持续变化、需要快速迭代开发、数据量较大但查询模式相对简单、非事务密集型应用。
+- 选择 Cassandra/HBase 当：海量写入场景（时序数据、日志）、数据量达到 PB 级别、需要跨数据中心多活部署。
+- 混合使用：现代大型系统普遍采用「SQL + NoSQL」混合架构。关系型数据库作为核心数据存储（用户、订单等），Redis 作为缓存层，MongoDB 存储非结构化日志或文档，Elasticsearch 提供全文搜索。
+
+### 考查要点
+
+- SQL 与 NoSQL 在 Schema、ACID、扩展方式上的核心差异
+- NoSQL 的四种主要类型和代表产品
+- CAP 理论中的 CP vs AP 选择
+- 根据业务需求进行数据库选型的思路
+- 混合架构中各类数据库的分工

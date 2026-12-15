@@ -1,1 +1,71 @@
-LS0tCmNhdGVnb3J5OiBQeXRob24KdGFnczogW+ijhemlsOWZqCwg57G76KOF6aWw5ZmoLCDlhYPnvJbnqItdCmRpZmZpY3VsdHk6IOmavgotLS0KCiMjIOWmguS9leWunueOsOW4puWPguaVsOeahOijhemlsOWZqO+8n+exu+ijhemlsOWZqOWmguS9leW3peS9nO+8nwoK6K+36K+m57uG6K6y6Kej5bim5Y+C5pWw55qE6KOF6aWw5Zmo55qE5a6e546w5Y6f55CG77yI5LiJ5bGC5bWM5aWX57uT5p6E77yJ77yM5Lul5Y+K57G76KOF6aWw5Zmo55qE5bel5L2c5py65Yi244CC6K+357uZ5Ye65Luj56CB56S65L6L77yM5bm26K+05piO6KOF6aWw57G75LiO6KOF6aWw5Ye95pWw5pe255qE5Yy65Yir44CCCgojIyMg5Y+C6ICD562U5qGICgrluKblj4LmlbDnmoToo4XppbDlmajlkoznsbvoo4XppbDlmajmmK/oo4XppbDlmajnmoTpq5jnuqfnlKjms5XvvIznkIbop6PlroPku6zpnIDopoHmt7HlhaXmjozmj6Hpl63ljIXlkoxQeXRob27lr7nosaHmqKHlnovjgIIKCuW4puWPguaVsOeahOijhemlsOWZqOmcgOimgeS4ieWxguW1jOWll+WHveaVsOe7k+aehOOAguacgOWkluWxguWHveaVsOaOpeaUtuijhemlsOWZqOWPguaVsO+8jOi/lOWbnuS4gOS4quecn+ato+eahOijhemlsOWZqOWHveaVsO+8m+S4remXtOWxguaYr+ijhemlsOWZqOWHveaVsO+8jOaOpeaUtuiiq+ijhemlsOeahOWHveaVsO+8m+acgOWGheWxguaYr+WMheijheWHveaVsO+8jOaJp+ihjOmineWklueahOmAu+i+keOAgui/meaYr+WboOS4uuW4puWPguaVsOeahOijhemlsOWZqOiwg+eUqOi/h+eoi+WIhuS4pOatpe+8muWFiOaJp+ihjCBgZGVjb3JhdG9yKGFyZ3MpYCDojrflj5bnnJ/mraPnmoToo4XppbDlmajvvIzlho3lr7nlh73mlbDov5vooYzoo4XppbDjgIIKCmBgYHB5dGhvbgppbXBvcnQgZnVuY3Rvb2xzCgpkZWYgcmVwZWF0KHRpbWVzKToKICAgICIiIuW4puWPguaVsOeahOijhemlsOWZqO+8mumHjeWkjeaJp+ihjOWHveaVsCB0aW1lcyDmrKEiIiIKICAgIGRlZiBkZWNvcmF0b3IoZnVuYyk6CiAgICAgICAgQGZ1bmN0b29scy53cmFwcyhmdW5jKQogICAgICAgIGRlZiB3cmFwcGVyKCphcmdzLCAqKmt3YXJncyk6CiAgICAgICAgICAgIHJlc3VsdCA9IE5vbmUKICAgICAgICAgICAgZm9yIF8gaW4gcmFuZ2UodGltZXMpOgogICAgICAgICAgICAgICAgcmVzdWx0ID0gZnVuYygqYXJncywgKiprd2FyZ3MpCiAgICAgICAgICAgIHJldHVybiByZXN1bHQKICAgICAgICByZXR1cm4gd3JhcHBlcgogICAgcmV0dXJuIGRlY29yYXRvcgoKQHJlcGVhdCh0aW1lcz0zKQpkZWYgZ3JlZXQobmFtZSk6CiAgICBwcmludChmIkhlbGxvLCB7bmFtZX0iKQoKZ3JlZXQoIldvcmxkIikgICMg5omT5Y2wM+asoQpgYGAKCuexu+ijhemlsOWZqOWIqeeUqOS6hiBgX19jYWxsX19gIOmtlOacr+aWueazleOAguW9k+S4gOS4quexu+WunueOsOS6hiBgX19jYWxsX19gIOaWueazleWQju+8jOWFtuWunuS+i+WwseWPr+S7peWDj+WHveaVsOS4gOagt+iiq+iwg+eUqOOAguexu+ijhemlsOWZqOWPr+S7peeUqOadpeijhemlsOWHveaVsO+8jOS5n+WPr+S7peeUqOadpeijhemlsOexu+OAggoK5b2T57G76KOF6aWw5Zmo6KOF6aWw5Ye95pWw5pe277yMYF9faW5pdF9fYCDmjqXmlLbooqvoo4XppbDnmoTlh73mlbDlubbkv53lrZjvvIxgX19jYWxsX19gIOaJp+ihjOWMheijhemAu+i+keOAguW9k+exu+ijhemlsOWZqOijhemlsOexu+aXtu+8jOWPr+S7peS/ruaUueiiq+ijhemlsOexu+eahOihjOS4uu+8jOS+i+Wmgua3u+WKoOaWueazleOAgeWxnuaAp+aIluS/ruaUuee7p+aJv+WFs+ezu+OAggoKYGBgcHl0aG9uCmNsYXNzIENvdW50Q2FsbHM6CiAgICAiIiLnsbvoo4XppbDlmajvvJrnu5/orqHlh73mlbDooqvosIPnlKjnmoTmrKHmlbAiIiIKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBmdW5jKToKICAgICAgICBmdW5jdG9vbHMudXBkYXRlX3dyYXBwZXIoc2VsZiwgZnVuYykKICAgICAgICBzZWxmLmZ1bmMgPSBmdW5jCiAgICAgICAgc2VsZi5jb3VudCA9IDAKCiAgICBkZWYgX19jYWxsX18oc2VsZiwgKmFyZ3MsICoqa3dhcmdzKToKICAgICAgICBzZWxmLmNvdW50ICs9IDEKICAgICAgICBwcmludChmIuiwg+eUqOasoeaVsDoge3NlbGYuY291bnR9IikKICAgICAgICByZXR1cm4gc2VsZi5mdW5jKCphcmdzLCAqKmt3YXJncykKCkBDb3VudENhbGxzCmRlZiBzYXlfaGVsbG8oKToKICAgIHByaW50KCJIZWxsbyEiKQpgYGAKCuexu+ijhemlsOWZqOebuOavlOWHveaVsOijhemlsOWZqOeahOS8mOWKv+WcqOS6juWPr+S7pemAmui/h+WunuS+i+WxnuaAp+e7tOaKpOeKtuaAge+8jOe7k+aehOabtOa4heaZsO+8jOmAguWQiOWunueOsOWkjeadgumAu+i+keeahOijhemlsOWZqOOAguiAjOWHveaVsOijhemlsOWZqOabtOi9u+mHj++8jOmAguWQiOeugOWNleWcuuaZr+OAggoK6L+Y6ZyA5rOo5oSP77yM5b2T5L2/55SoIGBmdW5jdG9vbHMud3JhcHNgIOijhemlsOS4gOS4quexu+ijhemlsOWZqOaXtuS4jeiDveebtOaOpeS9v+eUqO+8jOWboOS4uiBgd3JhcHNgIOWBh+iuvuiiq+ijhemlsOeahOaYr+WHveaVsOOAguWcqOexu+ijhemlsOWZqOS4reW6lOS9v+eUqCBgZnVuY3Rvb2xzLnVwZGF0ZV93cmFwcGVyKHNlbGYsIGZ1bmMpYCDmnaXmiYvliqjmm7TmlrDlhYPkv6Hmga/jgILmraTlpJbvvIzooqvoo4XppbDlkI7nmoTlr7nosaHmmK/nsbvlrp7kvovogIzpnZ7lh73mlbDvvIzlpoLmnpzmnInku6PnoIHkvp3otZblh73mlbDnsbvlnovmo4Dmn6XvvIzlj6/og73pnIDopoHpop3lpJblpITnkIbjgIIKCiMjIyDogIPmn6XopoHngrkKCi0g5bim5Y+C5pWw6KOF6aWw5Zmo55qE5LiJ5bGC5bWM5aWX57uT5p6E77yI5Y+C5pWw5bGC4oaS6KOF6aWw5Zmo5bGC4oaS5YyF6KOF5bGC77yJCi0gYEByZXBlYXQodGltZXM9MylgIOeahOaJp+ihjOmhuuW6j+ino+aekAotIOexu+ijhemlsOWZqOS+nei1liBgX19jYWxsX19gIOaWueazleeahOacuuWItgotIOexu+ijhemlsOWZqOijhemlsOWHveaVsOS4juijhemlsOexu+eahOWMuuWIqwotIGBmdW5jdG9vbHMudXBkYXRlX3dyYXBwZXJgIOWcqOexu+ijhemlsOWZqOS4reeahOS9v+eUqAo=
+---
+category: Python
+tags: [装饰器, 类装饰器, 元编程]
+difficulty: 难
+---
+
+## 如何实现带参数的装饰器？类装饰器如何工作？
+
+请详细讲解带参数的装饰器的实现原理（三层嵌套结构），以及类装饰器的工作机制。请给出代码示例，并说明装饰类与装饰函数时的区别。
+
+### 参考答案
+
+带参数的装饰器和类装饰器是装饰器的高级用法，理解它们需要深入掌握闭包和Python对象模型。
+
+带参数的装饰器需要三层嵌套函数结构。最外层函数接收装饰器参数，返回一个真正的装饰器函数；中间层是装饰器函数，接收被装饰的函数；最内层是包装函数，执行额外的逻辑。这是因为带参数的装饰器调用过程分两步：先执行 `decorator(args)` 获取真正的装饰器，再对函数进行装饰。
+
+```python
+import functools
+
+def repeat(times):
+    """带参数的装饰器：重复执行函数 times 次"""
+    def decorator(func):
+        @functools.wraps(func)
+        def wrapper(*args, **kwargs):
+            result = None
+            for _ in range(times):
+                result = func(*args, **kwargs)
+            return result
+        return wrapper
+    return decorator
+
+@repeat(times=3)
+def greet(name):
+    print(f"Hello, {name}")
+
+greet("World")  # 打印3次
+```
+
+类装饰器利用了 `__call__` 魔术方法。当一个类实现了 `__call__` 方法后，其实例就可以像函数一样被调用。类装饰器可以用来装饰函数，也可以用来装饰类。
+
+当类装饰器装饰函数时，`__init__` 接收被装饰的函数并保存，`__call__` 执行包装逻辑。当类装饰器装饰类时，可以修改被装饰类的行为，例如添加方法、属性或修改继承关系。
+
+```python
+class CountCalls:
+    """类装饰器：统计函数被调用的次数"""
+    def __init__(self, func):
+        functools.update_wrapper(self, func)
+        self.func = func
+        self.count = 0
+
+    def __call__(self, *args, **kwargs):
+        self.count += 1
+        print(f"调用次数: {self.count}")
+        return self.func(*args, **kwargs)
+
+@CountCalls
+def say_hello():
+    print("Hello!")
+```
+
+类装饰器相比函数装饰器的优势在于可以通过实例属性维护状态，结构更清晰，适合实现复杂逻辑的装饰器。而函数装饰器更轻量，适合简单场景。
+
+还需注意，当使用 `functools.wraps` 装饰一个类装饰器时不能直接使用，因为 `wraps` 假设被装饰的是函数。在类装饰器中应使用 `functools.update_wrapper(self, func)` 来手动更新元信息。此外，被装饰后的对象是类实例而非函数，如果有代码依赖函数类型检查，可能需要额外处理。
+
+### 考查要点
+
+- 带参数装饰器的三层嵌套结构（参数层→装饰器层→包装层）
+- `@repeat(times=3)` 的执行顺序解析
+- 类装饰器依赖 `__call__` 方法的机制
+- 类装饰器装饰函数与装饰类的区别
+- `functools.update_wrapper` 在类装饰器中的使用

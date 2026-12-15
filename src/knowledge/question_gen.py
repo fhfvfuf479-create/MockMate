@@ -1,1 +1,188 @@
-IiIi6Z2i6K+V6aKY55Sf5oiQ5ZmoCgrln7rkuo7nn6Xor4blupPlhoXlrrnvvIzkvb/nlKggTExNIOaJuemHj+eUn+aIkOe7k+aehOWMlumdouivlemimOOAggoiIiIKCmltcG9ydCBvcwpmcm9tIHR5cGluZyBpbXBvcnQgTGlzdCwgRGljdCwgT3B0aW9uYWwKCmZyb20gLmxvYWRlciBpbXBvcnQgbG9hZF9hbGxfa25vd2xlZGdlCmZyb20gLm1vZGVscyBpbXBvcnQgS25vd2xlZGdlSXRlbQpmcm9tIC4uY29yZS5wcm9tcHRzIGltcG9ydCBRVUVTVElPTl9HRU5fUFJPTVBUCgoKY2xhc3MgUXVlc3Rpb25HZW5lcmF0b3I6CiAgICAiIiLpnaLor5XpopjnlJ/miJDlmagiIiIKCiAgICAjIOm7mOiupOWIhuexu+WSjOaVsOmHjwogICAgREVGQVVMVF9DQVRFR09SSUVTID0gWwogICAgICAgIHsibmFtZSI6ICJBSS9MTE0iLCAiY291bnQiOiAzNSwgImRpZmZpY3VsdHkiOiAi5LitIn0sCiAgICAgICAgeyJuYW1lIjogIlB5dGhvbiIsICJjb3VudCI6IDM1LCAiZGlmZmljdWx0eSI6ICLkuK0ifSwKICAgICAgICB7Im5hbWUiOiAi5pWw5o2u5bqTIiwgImNvdW50IjogMTgsICJkaWZmaWN1bHR5IjogIuS4rSJ9LAogICAgICAgIHsibmFtZSI6ICLnrpfms5UiLCAiY291bnQiOiAxOCwgImRpZmZpY3VsdHkiOiAi5LitIn0sCiAgICAgICAgeyJuYW1lIjogIuiuoeeul+acuue9kee7nCIsICJjb3VudCI6IDEyLCAiZGlmZmljdWx0eSI6ICLkuK0ifSwKICAgICAgICB7Im5hbWUiOiAi5pON5L2c57O757ufIiwgImNvdW50IjogMTIsICJkaWZmaWN1bHR5IjogIuS4rSJ9LAogICAgXQoKICAgIFFVRVNUSU9OX1RZUEVTID0gWyLmpoLlv7XnkIbop6MiLCAi5a6e6Le15bqU55SoIiwgIuS7o+eggeWunueOsCJdCgogICAgZGVmIF9faW5pdF9fKAogICAgICAgIHNlbGYsCiAgICAgICAga25vd2xlZGdlX2Jhc2VfcGF0aDogc3RyLAogICAgICAgIHF1ZXN0aW9uc19kaXI6IHN0ciwKICAgICAgICBsbG1fY2FsbDogT3B0aW9uYWxbY2FsbGFibGVdID0gTm9uZSwKICAgICkgLT4gTm9uZToKICAgICAgICAiIiIKICAgICAgICBBcmdzOgogICAgICAgICAgICBrbm93bGVkZ2VfYmFzZV9wYXRoOiDnn6Xor4blupPot6/lvoQKICAgICAgICAgICAgcXVlc3Rpb25zX2Rpcjog6aKY55uu6L6T5Ye66Lev5b6ECiAgICAgICAgICAgIGxsbV9jYWxsOiBMTE0g6LCD55So5Ye95pWwIChtZXNzYWdlcykgLT4gKHJlc3BvbnNlLCB1c2FnZSkKICAgICAgICAiIiIKICAgICAgICBzZWxmLl9rbm93bGVkZ2VfYmFzZV9wYXRoID0ga25vd2xlZGdlX2Jhc2VfcGF0aAogICAgICAgIHNlbGYuX3F1ZXN0aW9uc19kaXIgPSBxdWVzdGlvbnNfZGlyCiAgICAgICAgc2VsZi5fbGxtX2NhbGwgPSBsbG1fY2FsbAoKICAgIGRlZiBnZW5lcmF0ZV9xdWVzdGlvbnMoCiAgICAgICAgc2VsZiwgY2F0ZWdvcmllczogT3B0aW9uYWxbTGlzdFtkaWN0XV0gPSBOb25lCiAgICApIC0+IExpc3Rbc3RyXToKICAgICAgICAiIiLmibnph4/nlJ/miJDpnaLor5XpopgKCiAgICAgICAgQXJnczoKICAgICAgICAgICAgY2F0ZWdvcmllczog5YiG57G75YiX6KGo77yM6buY6K6k5L2/55SoIERFRkFVTFRfQ0FURUdPUklFUwoKICAgICAgICBSZXR1cm5zOgogICAgICAgICAgICDnlJ/miJDnmoTmlofku7bot6/lvoTliJfooagKICAgICAgICAiIiIKICAgICAgICBpZiBjYXRlZ29yaWVzIGlzIE5vbmU6CiAgICAgICAgICAgIGNhdGVnb3JpZXMgPSBzZWxmLkRFRkFVTFRfQ0FURUdPUklFUwoKICAgICAgICAjIOWKoOi9veefpeivhuW6k+WGheWuuQogICAgICAgIGtub3dsZWRnZV9pdGVtcyA9IGxvYWRfYWxsX2tub3dsZWRnZSgKICAgICAgICAgICAgc2VsZi5fa25vd2xlZGdlX2Jhc2VfcGF0aCwKICAgICAgICAgICAgc2VsZi5fcXVlc3Rpb25zX2RpciwKICAgICAgICApCgogICAgICAgICMg5oyJ5YiG57G757uE57uH55+l6K+GCiAgICAgICAga25vd2xlZGdlX2J5X2NhdGVnb3J5ID0gc2VsZi5fZ3JvdXBfYnlfY2F0ZWdvcnkoa25vd2xlZGdlX2l0ZW1zKQoKICAgICAgICBnZW5lcmF0ZWRfZmlsZXMgPSBbXQogICAgICAgIGZvciBjYXQgaW4gY2F0ZWdvcmllczoKICAgICAgICAgICAgY2F0X25hbWUgPSBjYXRbIm5hbWUiXQogICAgICAgICAgICBjb3VudCA9IGNhdFsiY291bnQiXQogICAgICAgICAgICBkaWZmaWN1bHR5ID0gY2F0LmdldCgiZGlmZmljdWx0eSIsICLkuK0iKQoKICAgICAgICAgICAgIyDojrflj5bor6XliIbnsbvnmoTnn6Xor4blhoXlrrkKICAgICAgICAgICAgY2F0X2tub3dsZWRnZSA9IGtub3dsZWRnZV9ieV9jYXRlZ29yeS5nZXQoY2F0X25hbWUsIFtdKQogICAgICAgICAgICBrbm93bGVkZ2VfdGV4dCA9IHNlbGYuX2Zvcm1hdF9rbm93bGVkZ2UoY2F0X2tub3dsZWRnZSkKCiAgICAgICAgICAgIGZvciBpIGluIHJhbmdlKGNvdW50KToKICAgICAgICAgICAgICAgICMg6L2u5o2i6aKY55uu57G75Z6LCiAgICAgICAgICAgICAgICBxX3R5cGUgPSBzZWxmLlFVRVNUSU9OX1RZUEVTW2kgJSBsZW4oc2VsZi5RVUVTVElPTl9UWVBFUyldCgogICAgICAgICAgICAgICAgcXVlc3Rpb25fdGV4dCA9IHNlbGYuX2dlbmVyYXRlX3NpbmdsZV9xdWVzdGlvbigKICAgICAgICAgICAgICAgICAgICBjYXRfbmFtZSwgZGlmZmljdWx0eSwgcV90eXBlLCBrbm93bGVkZ2VfdGV4dAogICAgICAgICAgICAgICAgKQoKICAgICAgICAgICAgICAgIGlmIHF1ZXN0aW9uX3RleHQ6CiAgICAgICAgICAgICAgICAgICAgZmlsZW5hbWUgPSBmIntjYXRfbmFtZS5yZXBsYWNlKCcvJywgJ18nKX1fe2krMTowM2R9Lm1kIgogICAgICAgICAgICAgICAgICAgIGZpbGVfcGF0aCA9IG9zLnBhdGguam9pbihzZWxmLl9xdWVzdGlvbnNfZGlyLCBmaWxlbmFtZSkKICAgICAgICAgICAgICAgICAgICB3aXRoIG9wZW4oZmlsZV9wYXRoLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGY6CiAgICAgICAgICAgICAgICAgICAgICAgIGYud3JpdGUocXVlc3Rpb25fdGV4dCkKICAgICAgICAgICAgICAgICAgICBnZW5lcmF0ZWRfZmlsZXMuYXBwZW5kKGZpbGVfcGF0aCkKCiAgICAgICAgcmV0dXJuIGdlbmVyYXRlZF9maWxlcwoKICAgIGRlZiBnZW5lcmF0ZV9zaW5nbGUoCiAgICAgICAgc2VsZiwgY2F0ZWdvcnk6IHN0ciwgZGlmZmljdWx0eTogc3RyID0gIuS4rSIKICAgICkgLT4gT3B0aW9uYWxbc3RyXToKICAgICAgICAiIiLnlJ/miJDljZXpgZPpnaLor5XpopgKCiAgICAgICAgQXJnczoKICAgICAgICAgICAgY2F0ZWdvcnk6IOWIhuexu+WQjeensAogICAgICAgICAgICBkaWZmaWN1bHR5OiDpmr7luqYKCiAgICAgICAgUmV0dXJuczoKICAgICAgICAgICAg55Sf5oiQ55qE6aKY55uuIE1hcmtkb3duIOaWh+acrAogICAgICAgICIiIgogICAgICAgIGtub3dsZWRnZV9pdGVtcyA9IGxvYWRfYWxsX2tub3dsZWRnZSgKICAgICAgICAgICAgc2VsZi5fa25vd2xlZGdlX2Jhc2VfcGF0aCwKICAgICAgICAgICAgc2VsZi5fcXVlc3Rpb25zX2RpciwKICAgICAgICApCiAgICAgICAga25vd2xlZGdlX2J5X2NhdGVnb3J5ID0gc2VsZi5fZ3JvdXBfYnlfY2F0ZWdvcnkoa25vd2xlZGdlX2l0ZW1zKQogICAgICAgIGNhdF9rbm93bGVkZ2UgPSBrbm93bGVkZ2VfYnlfY2F0ZWdvcnkuZ2V0KGNhdGVnb3J5LCBbXSkKICAgICAgICBrbm93bGVkZ2VfdGV4dCA9IHNlbGYuX2Zvcm1hdF9rbm93bGVkZ2UoY2F0X2tub3dsZWRnZSkKCiAgICAgICAgcmV0dXJuIHNlbGYuX2dlbmVyYXRlX3NpbmdsZV9xdWVzdGlvbigKICAgICAgICAgICAgY2F0ZWdvcnksIGRpZmZpY3VsdHksICLmpoLlv7XnkIbop6MiLCBrbm93bGVkZ2VfdGV4dAogICAgICAgICkKCiAgICBkZWYgX2dlbmVyYXRlX3NpbmdsZV9xdWVzdGlvbigKICAgICAgICBzZWxmLAogICAgICAgIGNhdGVnb3J5OiBzdHIsCiAgICAgICAgZGlmZmljdWx0eTogc3RyLAogICAgICAgIHFfdHlwZTogc3RyLAogICAgICAgIGtub3dsZWRnZV90ZXh0OiBzdHIsCiAgICApIC0+IE9wdGlvbmFsW3N0cl06CiAgICAgICAgIiIi55Sf5oiQ5Y2V6YGT6aKY55uu55qE5YaF6YOo5pa55rOVIiIiCiAgICAgICAgaWYgbm90IHNlbGYuX2xsbV9jYWxsOgogICAgICAgICAgICByZXR1cm4gc2VsZi5fZmFsbGJhY2tfcXVlc3Rpb24oY2F0ZWdvcnksIGRpZmZpY3VsdHksIHFfdHlwZSkKCiAgICAgICAgcHJvbXB0ID0gUVVFU1RJT05fR0VOX1BST01QVC5mb3JtYXQoCiAgICAgICAgICAgIGtub3dsZWRnZV9jb250ZW50PWtub3dsZWRnZV90ZXh0CiAgICAgICAgICAgIGlmIGtub3dsZWRnZV90ZXh0CiAgICAgICAgICAgIGVsc2UgZiLvvIjnn6Xor4blupPkuK3mmoLml6Age2NhdGVnb3J5fSDnm7jlhbPlhoXlrrnvvIzor7fln7rkuo7kvaDnmoTnn6Xor4bnlJ/miJDpopjnm67vvIkiLAogICAgICAgICAgICBjYXRlZ29yeT1jYXRlZ29yeSwKICAgICAgICAgICAgZGlmZmljdWx0eT1kaWZmaWN1bHR5LAogICAgICAgICAgICBxdWVzdGlvbl90eXBlPXFfdHlwZSwKICAgICAgICApCgogICAgICAgIG1lc3NhZ2VzID0gW3sicm9sZSI6ICJ1c2VyIiwgImNvbnRlbnQiOiBwcm9tcHR9XQogICAgICAgIHJlc3BvbnNlLCB1c2FnZSA9IHNlbGYuX2xsbV9jYWxsKG1lc3NhZ2VzKQogICAgICAgIHJldHVybiByZXNwb25zZQoKICAgIGRlZiBfZmFsbGJhY2tfcXVlc3Rpb24oCiAgICAgICAgc2VsZiwgY2F0ZWdvcnk6IHN0ciwgZGlmZmljdWx0eTogc3RyLCBxX3R5cGU6IHN0cgogICAgKSAtPiBzdHI6CiAgICAgICAgIiIi5pegIExMTSDml7bnmoQgZmFsbGJhY2sg6aKY55uu5qih5p2/IiIiCiAgICAgICAgcmV0dXJuIGYiIiItLS0KY2F0ZWdvcnk6IHtjYXRlZ29yeX0KdGFnczogW3tjYXRlZ29yeX0sIOmdouivlemimF0KZGlmZmljdWx0eToge2RpZmZpY3VsdHl9Ci0tLQoKIyMge2NhdGVnb3J5fSDpnaLor5XpopgKCuivt+ihpeWFheWFt+S9k+eahOmimOebruWGheWuueOAggoKIyMjIOWPguiAg+etlOahiAoK6K+36KGl5YWF5Y+C6ICD562U5qGI44CCCgojIyMg6ICD5p+l6KaB54K5CgotIOimgeeCuTEKLSDopoHngrkyCiIiIgoKICAgIGRlZiBfZ3JvdXBfYnlfY2F0ZWdvcnkoCiAgICAgICAgc2VsZiwgaXRlbXM6IExpc3RbS25vd2xlZGdlSXRlbV0KICAgICkgLT4gRGljdFtzdHIsIExpc3RbS25vd2xlZGdlSXRlbV1dOgogICAgICAgICIiIuaMieWIhuexu+WIhue7hCIiIgogICAgICAgIGdyb3VwczogRGljdFtzdHIsIExpc3RbS25vd2xlZGdlSXRlbV1dID0ge30KICAgICAgICBmb3IgaXRlbSBpbiBpdGVtczoKICAgICAgICAgICAgY2F0ID0gaXRlbS5jYXRlZ29yeSBvciAi5pyq5YiG57G7IgogICAgICAgICAgICBpZiBjYXQgbm90IGluIGdyb3VwczoKICAgICAgICAgICAgICAgIGdyb3Vwc1tjYXRdID0gW10KICAgICAgICAgICAgZ3JvdXBzW2NhdF0uYXBwZW5kKGl0ZW0pCiAgICAgICAgcmV0dXJuIGdyb3VwcwoKICAgIGRlZiBfZm9ybWF0X2tub3dsZWRnZShzZWxmLCBpdGVtczogTGlzdFtLbm93bGVkZ2VJdGVtXSkgLT4gc3RyOgogICAgICAgICIiIuagvOW8j+WMluefpeivhuadoeebruS4uuaWh+acrCIiIgogICAgICAgIGlmIG5vdCBpdGVtczoKICAgICAgICAgICAgcmV0dXJuICIiCiAgICAgICAgcGFydHMgPSBbXQogICAgICAgIGZvciBpdGVtIGluIGl0ZW1zWzoxMF06ICAjIOacgOWkmuWPluWJjTEw5p2hCiAgICAgICAgICAgIHBhcnRzLmFwcGVuZChmIiMjIHtpdGVtLnRpdGxlfSIpCiAgICAgICAgICAgIHBhcnRzLmFwcGVuZChpdGVtLmNvbnRlbnRbOjUwMF0pCiAgICAgICAgICAgIHBhcnRzLmFwcGVuZCgiIikKICAgICAgICByZXR1cm4gIlxuIi5qb2luKHBhcnRzKQo=
+"""面试题生成器
+
+基于知识库内容，使用 LLM 批量生成结构化面试题。
+"""
+
+import os
+from typing import List, Dict, Optional
+
+from .loader import load_all_knowledge
+from .models import KnowledgeItem
+from ..core.prompts import QUESTION_GEN_PROMPT
+
+
+class QuestionGenerator:
+    """面试题生成器"""
+
+    # 默认分类和数量
+    DEFAULT_CATEGORIES = [
+        {"name": "AI/LLM", "count": 35, "difficulty": "中"},
+        {"name": "Python", "count": 35, "difficulty": "中"},
+        {"name": "数据库", "count": 18, "difficulty": "中"},
+        {"name": "算法", "count": 18, "difficulty": "中"},
+        {"name": "计算机网络", "count": 12, "difficulty": "中"},
+        {"name": "操作系统", "count": 12, "difficulty": "中"},
+    ]
+
+    QUESTION_TYPES = ["概念理解", "实践应用", "代码实现"]
+
+    def __init__(
+        self,
+        knowledge_base_path: str,
+        questions_dir: str,
+        llm_call: Optional[callable] = None,
+    ) -> None:
+        """
+        Args:
+            knowledge_base_path: 知识库路径
+            questions_dir: 题目输出路径
+            llm_call: LLM 调用函数 (messages) -> (response, usage)
+        """
+        self._knowledge_base_path = knowledge_base_path
+        self._questions_dir = questions_dir
+        self._llm_call = llm_call
+
+    def generate_questions(
+        self, categories: Optional[List[dict]] = None
+    ) -> List[str]:
+        """批量生成面试题
+
+        Args:
+            categories: 分类列表，默认使用 DEFAULT_CATEGORIES
+
+        Returns:
+            生成的文件路径列表
+        """
+        if categories is None:
+            categories = self.DEFAULT_CATEGORIES
+
+        # 加载知识库内容
+        knowledge_items = load_all_knowledge(
+            self._knowledge_base_path,
+            self._questions_dir,
+        )
+
+        # 按分类组织知识
+        knowledge_by_category = self._group_by_category(knowledge_items)
+
+        generated_files = []
+        for cat in categories:
+            cat_name = cat["name"]
+            count = cat["count"]
+            difficulty = cat.get("difficulty", "中")
+
+            # 获取该分类的知识内容
+            cat_knowledge = knowledge_by_category.get(cat_name, [])
+            knowledge_text = self._format_knowledge(cat_knowledge)
+
+            for i in range(count):
+                # 轮换题目类型
+                q_type = self.QUESTION_TYPES[i % len(self.QUESTION_TYPES)]
+
+                question_text = self._generate_single_question(
+                    cat_name, difficulty, q_type, knowledge_text
+                )
+
+                if question_text:
+                    filename = f"{cat_name.replace('/', '_')}_{i+1:03d}.md"
+                    file_path = os.path.join(self._questions_dir, filename)
+                    with open(file_path, "w", encoding="utf-8") as f:
+                        f.write(question_text)
+                    generated_files.append(file_path)
+
+        return generated_files
+
+    def generate_single(
+        self, category: str, difficulty: str = "中"
+    ) -> Optional[str]:
+        """生成单道面试题
+
+        Args:
+            category: 分类名称
+            difficulty: 难度
+
+        Returns:
+            生成的题目 Markdown 文本
+        """
+        knowledge_items = load_all_knowledge(
+            self._knowledge_base_path,
+            self._questions_dir,
+        )
+        knowledge_by_category = self._group_by_category(knowledge_items)
+        cat_knowledge = knowledge_by_category.get(category, [])
+        knowledge_text = self._format_knowledge(cat_knowledge)
+
+        return self._generate_single_question(
+            category, difficulty, "概念理解", knowledge_text
+        )
+
+    def _generate_single_question(
+        self,
+        category: str,
+        difficulty: str,
+        q_type: str,
+        knowledge_text: str,
+    ) -> Optional[str]:
+        """生成单道题目的内部方法"""
+        if not self._llm_call:
+            return self._fallback_question(category, difficulty, q_type)
+
+        prompt = QUESTION_GEN_PROMPT.format(
+            knowledge_content=knowledge_text
+            if knowledge_text
+            else f"（知识库中暂无 {category} 相关内容，请基于你的知识生成题目）",
+            category=category,
+            difficulty=difficulty,
+            question_type=q_type,
+        )
+
+        messages = [{"role": "user", "content": prompt}]
+        response, usage = self._llm_call(messages)
+        return response
+
+    def _fallback_question(
+        self, category: str, difficulty: str, q_type: str
+    ) -> str:
+        """无 LLM 时的 fallback 题目模板"""
+        return f"""---
+category: {category}
+tags: [{category}, 面试题]
+difficulty: {difficulty}
+---
+
+## {category} 面试题
+
+请补充具体的题目内容。
+
+### 参考答案
+
+请补充参考答案。
+
+### 考查要点
+
+- 要点1
+- 要点2
+"""
+
+    def _group_by_category(
+        self, items: List[KnowledgeItem]
+    ) -> Dict[str, List[KnowledgeItem]]:
+        """按分类分组"""
+        groups: Dict[str, List[KnowledgeItem]] = {}
+        for item in items:
+            cat = item.category or "未分类"
+            if cat not in groups:
+                groups[cat] = []
+            groups[cat].append(item)
+        return groups
+
+    def _format_knowledge(self, items: List[KnowledgeItem]) -> str:
+        """格式化知识条目为文本"""
+        if not items:
+            return ""
+        parts = []
+        for item in items[:10]:  # 最多取前10条
+            parts.append(f"## {item.title}")
+            parts.append(item.content[:500])
+            parts.append("")
+        return "\n".join(parts)

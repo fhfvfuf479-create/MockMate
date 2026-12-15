@@ -1,1 +1,68 @@
-LS0tCmNhdGVnb3J5OiBQeXRob24KdGFnczogW2FzeW5jaW8sIOW5tuWPkeaOp+WItiwgU2VtYXBob3JlLCBnYXRoZXJdCmRpZmZpY3VsdHk6IOmavgotLS0KCiMjIOWcqGFzeW5jaW/kuK3lpoLkvZXov5vooYzlubblj5HmjqfliLbvvJ9TZW1hcGhvcmXjgIFnYXRoZXLlkox3YWl05pyJ5LuA5LmI5Yy65Yir77yfCgrlnKjpq5jlubblj5HlvILmraXnvJbnqIvkuK3vvIzpnIDopoHmjqfliLblubblj5HmlbDph4/jgIHljY/osIPlpJrkuKrljY/nqIvnmoTmiafooYzjgILor7for6bnu4bor7TmmI4gYGFzeW5jaW8uU2VtYXBob3JlYOOAgWBhc3luY2lvLmdhdGhlcigpYCDlkowgYGFzeW5jaW8ud2FpdCgpYCDnmoTkvb/nlKjmlrnlvI/lkozljLrliKvjgIIKCiMjIyDlj4LogIPnrZTmoYgKCuWcqOW8guatpee8lueoi+S4re+8jOW5tuWPkeaOp+WItuaYr+ehruS/neezu+e7n+eos+WumuaAp+WSjOi1hOa6kOWuieWFqOeahOWFs+mUruaKgOacr+OAgmFzeW5jaW/mj5DkvpvkuoblpJrnp43lt6XlhbfmnaXnrqHnkIblubblj5HljY/nqIvnmoTmiafooYzjgIIKCmBhc3luY2lvLlNlbWFwaG9yZWDvvIjkv6Hlj7fph4/vvInnlKjkuo7pmZDliLblkIzml7bov5DooYznmoTljY/nqIvmlbDph4/jgILlroPnu7TmiqTkuIDkuKrlhoXpg6jorqHmlbDlmajvvIxgYWNxdWlyZSgpYCDojrflj5borrjlj6/vvIjorqHmlbDlh48x77yJ77yMYHJlbGVhc2UoKWAg6YeK5pS+6K645Y+v77yI6K6h5pWw5YqgMe+8ieOAguW9k+iuoeaVsOS4uumbtuaXtu+8jOWQjue7reeahCBgYWNxdWlyZSgpYCDkvJrpmLvloZ7nm7TliLDmnInorrjlj6/ph4rmlL7jgILov5nlnKjpnIDopoHpmZDliLblubblj5Hor7fmsYLmlbDvvIjlpoJBUEnpmZDmtYHjgIHmlbDmja7lupPov57mjqXmsaDvvInml7bpnZ7luLjmnInnlKjjgIIKCmBgYHB5dGhvbgppbXBvcnQgYXN5bmNpbwoKYXN5bmMgZGVmIGZldGNoX3dpdGhfbGltaXQodXJsLCBzZW1hcGhvcmUpOgogICAgYXN5bmMgd2l0aCBzZW1hcGhvcmU6ICAjIOiOt+WPluiuuOWPrwogICAgICAgIHByaW50KGYi6I635Y+WIHt1cmx9IikKICAgICAgICBhd2FpdCBhc3luY2lvLnNsZWVwKDEpCiAgICAgICAgcmV0dXJuIGYi57uT5p6cLXt1cmx9IgoKYXN5bmMgZGVmIG1haW4oKToKICAgIHNlbWFwaG9yZSA9IGFzeW5jaW8uU2VtYXBob3JlKDMpICAjIOacgOWkmuWQjOaXtjPkuKrlubblj5EKICAgIHVybHMgPSBbZiJ1cmwte2l9IiBmb3IgaSBpbiByYW5nZSgxMCldCiAgICB0YXNrcyA9IFtmZXRjaF93aXRoX2xpbWl0KHVybCwgc2VtYXBob3JlKSBmb3IgdXJsIGluIHVybHNdCiAgICByZXN1bHRzID0gYXdhaXQgYXN5bmNpby5nYXRoZXIoKnRhc2tzKQogICAgcHJpbnQocmVzdWx0cykKYGBgCgpgYXN5bmNpby5nYXRoZXIoKWAg55So5LqO5bm25Y+R6L+Q6KGM5aSa5Liq5Y2P56iL77yM5bm25oyJ6L6T5YWl6aG65bqP5pS26ZuG57uT5p6c44CC5a6D6L+U5Zue5LiA5Liq6IGa5ZCI55qERnV0dXJl77yM5b2T5omA5pyJ5Y2P56iL5a6M5oiQ5pe277yM57uT5p6c5piv5LiA5Liq5oyJ6L6T5YWl6aG65bqP5o6S5YiX55qE5YiX6KGo44CCYGdhdGhlcmAg55qE5YWz6ZSu54m55oCn5piv6buY6K6k5oOF5Ya15LiL5Lu75L2V5LiA5Liq5Y2P56iL5oqb5Ye65byC5bi477yM5pW05LiqIGBnYXRoZXJgIOS8mueri+WNs+S8oOaSreW8guW4uOOAguWPr+S7pemAmui/hyBgcmV0dXJuX2V4Y2VwdGlvbnM9VHJ1ZWAg5Y+C5pWw5pS55Y+Y6L+Z5LiA6KGM5Li677yM5L2/5byC5bi45L2c5Li657uT5p6c6L+U5Zue6ICM6Z2e5Lyg5pKt44CCCgpgYGBweXRob24KcmVzdWx0cyA9IGF3YWl0IGFzeW5jaW8uZ2F0aGVyKGNvcm8xLCBjb3JvMiwgY29ybzMpCiMgcmVzdWx0cyA9IFtyZXN1bHQxLCByZXN1bHQyLCByZXN1bHQzXSDmjInovpPlhaXpobrluo8KCnJlc3VsdHMgPSBhd2FpdCBhc3luY2lvLmdhdGhlcihjb3JvMSwgY29ybzIsIGNvcm8zLCByZXR1cm5fZXhjZXB0aW9ucz1UcnVlKQojIOWNs+S9v+afkOWNj+eoi+aKm+W8guW4uO+8jOS5n+S8muS7pSBFeGNlcHRpb24g5a+56LGh5b2i5byP5Ye6546w5Zyo57uT5p6c5YiX6KGo5LitCmBgYAoKYGFzeW5jaW8ud2FpdCgpYCDmj5Dkvpvkuobmm7Tnu4bnspLluqbnmoTmjqfliLbjgILlroPmjqXmlLbkuIDnu4TljY/nqIsvVGFza++8jOi/lOWbnuS4pOS4qumbhuWQiO+8muW3suWujOaIkOWSjOacquWujOaIkOOAguS4jiBgZ2F0aGVyYCDkuI3lkIzvvIxgd2FpdGAg5LiN6L+U5Zue57uT5p6c77yM6ICM5piv6L+U5ZueVGFza+Wvueixoe+8jOmcgOimgeaJi+WKqOiOt+WPlue7k+aenOOAgmB3YWl0YCDmlK/mjIHpgJrov4cgYHJldHVybl93aGVuYCDlj4LmlbDmjqfliLbov5Tlm57ml7bmnLrvvJpgRklSU1RfQ09NUExFVEVEYO+8iOS7u+S4gOWujOaIkO+8ieOAgWBGSVJTVF9FWENFUFRJT05g77yI5Lu75LiA5byC5bi477yJ44CBYEFMTF9DT01QTEVURURg77yI5YWo6YOo5a6M5oiQ77yM6buY6K6k77yJ44CCCgpgYGBweXRob24KZG9uZSwgcGVuZGluZyA9IGF3YWl0IGFzeW5jaW8ud2FpdCgKICAgIHRhc2tzLAogICAgcmV0dXJuX3doZW49YXN5bmNpby5GSVJTVF9DT01QTEVURUQKKQpmb3IgdGFzayBpbiBkb25lOgogICAgcmVzdWx0ID0gdGFzay5yZXN1bHQoKQogICAgcHJpbnQocmVzdWx0KQoKIyDlj5bmtojmnKrlrozmiJDnmoTku7vliqEKZm9yIHRhc2sgaW4gcGVuZGluZzoKICAgIHRhc2suY2FuY2VsKCkKYGBgCgpgZ2F0aGVyYCDkuI4gYHdhaXRgIOeahOaguOW/g+WMuuWIq+WcqOS6ju+8mmBnYXRoZXJgIOWFs+azqOe7k+aenOaUtumbhu+8jOaMiemhuuW6j+i/lOWbnue7k+aenO+8jOW8guW4uOWkhOeQhuabtOebtOaOpe+8m2B3YWl0YCDlhbPms6jmiafooYznirbmgIHmjqfliLbvvIzmj5Dkvpvmm7TngbXmtLvnmoTov5Tlm57ml7bmnLrlkozlj5bmtojmjqfliLbvvIzkvYbkuI3oh6rliqjmlLbpm4bnu5PmnpzjgILlnKjlrp7pmYXlvIDlj5HkuK3vvIzlpoLmnpzpnIDopoHnroDljZXnmoTlubblj5Er57uT5p6c5pS26ZuG77yM55SoIGBnYXRoZXJg77yb5aaC5p6c6ZyA6KaB5aSN5p2C55qE5o6n5Yi25rWB77yI5aaC6LaF5pe25Y+W5raI44CB56ys5LiA5om55a6M5oiQ5ZCO5Y+W5raI5YW25L2Z77yJ77yM55SoIGB3YWl0YOOAguatpOWklu+8jGBhc3luY2lvLlRhc2tHcm91cGDvvIhQeXRob24gMy4xMSvvvInmj5Dkvpvkuobnu5PmnoTljJblubblj5HnmoTmlrDmlrnlvI/vvIzoh6rliqjlpITnkIblvILluLjkvKDmkq3lkozku7vliqHlj5bmtojjgIIKCiMjIyDogIPmn6XopoHngrkKCi0gYFNlbWFwaG9yZWAg6ZmQ5Yi25bm25Y+R5pWw6YeP55qE5Y6f55CG5ZKMIGBhc3luYyB3aXRoYCDnlKjms5UKLSBgZ2F0aGVyYCDmjInluo/mlLbpm4bnu5PmnpzkuI4gYHJldHVybl9leGNlcHRpb25zYCDlvILluLjlpITnkIYKLSBgd2FpdGAg55qEIGBGSVJTVF9DT01QTEVURURgL2BGSVJTVF9FWENFUFRJT05gL2BBTExfQ09NUExFVEVEYCDov5Tlm57nrZbnlaUKLSBgZ2F0aGVyYCDkuI4gYHdhaXRgIOeahOaguOW/g+WMuuWIq++8iOe7k+aenOaUtumbhiB2cyDnirbmgIHmjqfliLbvvIkKLSBgVGFza0dyb3VwYO+8iDMuMTEr77yJ57uT5p6E5YyW5bm25Y+R55qE5paw6IyD5byPCg==
+---
+category: Python
+tags: [asyncio, 并发控制, Semaphore, gather]
+difficulty: 难
+---
+
+## 在asyncio中如何进行并发控制？Semaphore、gather和wait有什么区别？
+
+在高并发异步编程中，需要控制并发数量、协调多个协程的执行。请详细说明 `asyncio.Semaphore`、`asyncio.gather()` 和 `asyncio.wait()` 的使用方式和区别。
+
+### 参考答案
+
+在异步编程中，并发控制是确保系统稳定性和资源安全的关键技术。asyncio提供了多种工具来管理并发协程的执行。
+
+`asyncio.Semaphore`（信号量）用于限制同时运行的协程数量。它维护一个内部计数器，`acquire()` 获取许可（计数减1），`release()` 释放许可（计数加1）。当计数为零时，后续的 `acquire()` 会阻塞直到有许可释放。这在需要限制并发请求数（如API限流、数据库连接池）时非常有用。
+
+```python
+import asyncio
+
+async def fetch_with_limit(url, semaphore):
+    async with semaphore:  # 获取许可
+        print(f"获取 {url}")
+        await asyncio.sleep(1)
+        return f"结果-{url}"
+
+async def main():
+    semaphore = asyncio.Semaphore(3)  # 最多同时3个并发
+    urls = [f"url-{i}" for i in range(10)]
+    tasks = [fetch_with_limit(url, semaphore) for url in urls]
+    results = await asyncio.gather(*tasks)
+    print(results)
+```
+
+`asyncio.gather()` 用于并发运行多个协程，并按输入顺序收集结果。它返回一个聚合的Future，当所有协程完成时，结果是一个按输入顺序排列的列表。`gather` 的关键特性是默认情况下任何一个协程抛出异常，整个 `gather` 会立即传播异常。可以通过 `return_exceptions=True` 参数改变这一行为，使异常作为结果返回而非传播。
+
+```python
+results = await asyncio.gather(coro1, coro2, coro3)
+# results = [result1, result2, result3] 按输入顺序
+
+results = await asyncio.gather(coro1, coro2, coro3, return_exceptions=True)
+# 即使某协程抛异常，也会以 Exception 对象形式出现在结果列表中
+```
+
+`asyncio.wait()` 提供了更细粒度的控制。它接收一组协程/Task，返回两个集合：已完成和未完成。与 `gather` 不同，`wait` 不返回结果，而是返回Task对象，需要手动获取结果。`wait` 支持通过 `return_when` 参数控制返回时机：`FIRST_COMPLETED`（任一完成）、`FIRST_EXCEPTION`（任一异常）、`ALL_COMPLETED`（全部完成，默认）。
+
+```python
+done, pending = await asyncio.wait(
+    tasks,
+    return_when=asyncio.FIRST_COMPLETED
+)
+for task in done:
+    result = task.result()
+    print(result)
+
+# 取消未完成的任务
+for task in pending:
+    task.cancel()
+```
+
+`gather` 与 `wait` 的核心区别在于：`gather` 关注结果收集，按顺序返回结果，异常处理更直接；`wait` 关注执行状态控制，提供更灵活的返回时机和取消控制，但不自动收集结果。在实际开发中，如果需要简单的并发+结果收集，用 `gather`；如果需要复杂的控制流（如超时取消、第一批完成后取消其余），用 `wait`。此外，`asyncio.TaskGroup`（Python 3.11+）提供了结构化并发的新方式，自动处理异常传播和任务取消。
+
+### 考查要点
+
+- `Semaphore` 限制并发数量的原理和 `async with` 用法
+- `gather` 按序收集结果与 `return_exceptions` 异常处理
+- `wait` 的 `FIRST_COMPLETED`/`FIRST_EXCEPTION`/`ALL_COMPLETED` 返回策略
+- `gather` 与 `wait` 的核心区别（结果收集 vs 状态控制）
+- `TaskGroup`（3.11+）结构化并发的新范式

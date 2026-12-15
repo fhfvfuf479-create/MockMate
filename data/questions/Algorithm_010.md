@@ -1,1 +1,75 @@
-LS0tCmNhdGVnb3J5OiDnrpfms5UKdGFnczogW+mTvuihqCwg6ZO+6KGo5Y+N6L2sLCDlj4zmjIfpkohdCmRpZmZpY3VsdHk6IOaYkwotLS0KCiMjIOWPjei9rOmTvuihqO+8iFJldmVyc2UgTGlua2VkIExpc3TvvIkKCuWPjei9rOS4gOS4quWNlemTvuihqOOAguivt+WIhuWIq+WunueOsOi/reS7o+azleWSjOmAkuW9kuazle+8jOW5tuWIhuaekOS4pOenjeaWueazleeahOS8mOe8uueCueOAggoKKirov5vpmLYqKu+8muWPjei9rOmTvuihqOS4reS7juS9jee9riBtIOWIsCBuIOeahOmDqOWIhu+8iDEg4omkIG0g4omkIG4g4omkIOmTvuihqOmVv+W6pu+8ieOAggoKKirnpLrkvosqKu+8mgpgYGAK6L6T5YWlOiAxIC0+IDIgLT4gMyAtPiA0IC0+IDUgLT4gTlVMTArovpPlh7o6IDUgLT4gNCAtPiAzIC0+IDIgLT4gMSAtPiBOVUxMCgrov5vpmLYgLSDovpPlhaU6IDEgLT4gMiAtPiAzIC0+IDQgLT4gNSwgbSA9IDIsIG4gPSA0Cui+k+WHujogMSAtPiA0IC0+IDMgLT4gMiAtPiA1CmBgYAoKIyMjIOWPguiAg+etlOahiAoK6ZO+6KGo5Y+N6L2s5piv6ZO+6KGo5pON5L2c55qE5Z+65pys5Yqf44CC6L+t5Luj5rOV5L2/55So5LiJ5Liq5oyH6ZKIIHByZXbjgIFjdXJy44CBbmV4dO+8jOmBjeWOhumTvuihqOWQjOaXtuaUueWPmOaMh+mSiOaWueWQkeOAguaguOW/g+atpemqpO+8muS/neWtmCBuZXh0ID0gY3Vyci5uZXh077yM5bCGIGN1cnIubmV4dCDmjIflkJEgcHJldu+8jOeEtuWQjiBwcmV2IOWSjCBjdXJyIOWQjOatpeWJjeenu+OAguaXtumXtOWkjeadguW6piBPKG4p77yM56m66Ze0IE8oMSnjgIIKCumAkuW9kuazleWIqeeUqOWHveaVsOiwg+eUqOagiOWunueOsOmakOW8j+WPjei9rOOAgumAkuW9kuWIsOmTvuihqOWwvumDqO+8jOWbnua6r+aXtuiuqeW9k+WJjeiKgueCueeahOS4i+S4gOS4quiKgueCueaMh+WQkeW9k+WJjeiKgueCue+8iGhlYWQubmV4dC5uZXh0ID0gaGVhZO+8ie+8jOW5tuWwhuW9k+WJjeiKgueCueeahCBuZXh0IOe9ruepuuWIh+aWreeOr+OAgumAkuW9kuazleS7o+eggeeugOa0geS9huepuumXtOWkjeadguW6piBPKG4p77yI6LCD55So5qCI5rex5bqm77yJ77yM5a+55LqO5p6B6ZW/6ZO+6KGo5Y+v6IO95qCI5rqi5Ye644CCCgrpg6jliIbpk77ooajlj43ovazvvIhtIOWIsCBu77yJ6ZyA6KaB5YWI5a6a5L2N5Yiw56ysIG0tMSDkuKroioLngrnvvIznhLblkI7lr7nlkI7nu60gbi1tKzEg5Liq6IqC54K55omn6KGM5qCH5YeG55qE6ZO+6KGo5Y+N6L2s77yM5pyA5ZCO5q2j56Gu6L+e5o6l5YmN5ZCO6YOo5YiG44CC6L+Z6KaB5rGC57u05oqk5Y+N6L2s5Yy66Ze055qE5YmN6amx5ZKM5ZCO57un6IqC54K577yM6ICD6aqM5a+56ZO+6KGo5oyH6ZKI5pON5L2c55qE5o6M5o+h56iL5bqm44CCCgpgYGBqYXZhCi8vIOi/reS7o+azlQpwdWJsaWMgTGlzdE5vZGUgcmV2ZXJzZUxpc3QoTGlzdE5vZGUgaGVhZCkgewogICAgTGlzdE5vZGUgcHJldiA9IG51bGwsIGN1cnIgPSBoZWFkOwogICAgd2hpbGUgKGN1cnIgIT0gbnVsbCkgewogICAgICAgIExpc3ROb2RlIG5leHQgPSBjdXJyLm5leHQ7CiAgICAgICAgY3Vyci5uZXh0ID0gcHJldjsKICAgICAgICBwcmV2ID0gY3VycjsKICAgICAgICBjdXJyID0gbmV4dDsKICAgIH0KICAgIHJldHVybiBwcmV2Owp9CgovLyDpgJLlvZLms5UKcHVibGljIExpc3ROb2RlIHJldmVyc2VMaXN0UmVjdXJzaXZlKExpc3ROb2RlIGhlYWQpIHsKICAgIGlmIChoZWFkID09IG51bGwgfHwgaGVhZC5uZXh0ID09IG51bGwpIHJldHVybiBoZWFkOwogICAgTGlzdE5vZGUgbmV3SGVhZCA9IHJldmVyc2VMaXN0UmVjdXJzaXZlKGhlYWQubmV4dCk7CiAgICBoZWFkLm5leHQubmV4dCA9IGhlYWQ7CiAgICBoZWFkLm5leHQgPSBudWxsOwogICAgcmV0dXJuIG5ld0hlYWQ7Cn0KCi8vIOmDqOWIhuWPjei9rCAobSDliLAgbikKcHVibGljIExpc3ROb2RlIHJldmVyc2VCZXR3ZWVuKExpc3ROb2RlIGhlYWQsIGludCBtLCBpbnQgbikgewogICAgTGlzdE5vZGUgZHVtbXkgPSBuZXcgTGlzdE5vZGUoMCwgaGVhZCk7CiAgICBMaXN0Tm9kZSBwcmUgPSBkdW1teTsKICAgIGZvciAoaW50IGkgPSAwOyBpIDwgbSAtIDE7IGkrKykgcHJlID0gcHJlLm5leHQ7CiAgICBMaXN0Tm9kZSBjdXJyID0gcHJlLm5leHQ7CiAgICBmb3IgKGludCBpID0gMDsgaSA8IG4gLSBtOyBpKyspIHsKICAgICAgICBMaXN0Tm9kZSBuZXh0ID0gY3Vyci5uZXh0OwogICAgICAgIGN1cnIubmV4dCA9IG5leHQubmV4dDsKICAgICAgICBuZXh0Lm5leHQgPSBwcmUubmV4dDsKICAgICAgICBwcmUubmV4dCA9IG5leHQ7CiAgICB9CiAgICByZXR1cm4gZHVtbXkubmV4dDsKfQpgYGAKCiMjIyDogIPmn6XopoHngrkKCi0g6L+t5Luj5rOV5Y+N6L2s77ya5LiJ5oyH6ZKI5pON5L2c77yM5oyH6ZKI6YeN5a6a5ZCR55qE57K+56Gu6aG65bqPCi0g6YCS5b2S5rOV5Y+N6L2s77ya55CG6Kej6YCS5b2S6LCD55So5qCI5ZKMIGhlYWQubmV4dC5uZXh0IOeahOWQq+S5iQotIOWTqOWFteiKgueCue+8iGR1bW15IG5vZGXvvInlnKjlpITnkIblpLToioLngrnlj6/og73lj5jljJbml7bnmoTlupTnlKgKLSDpg6jliIblj43ovazkuK0i5aS05o+S5rOVIuWPjei9rOWtkOmTvuihqOeahOaKgOW3pwotIOmTvuihqOaTjeS9nOS4reeahOepuuaMh+mSiOmjjumZqeWPiumYsuW+oeaAp+e8lueoiwotIOaJqeWxle+8mksg5Liq5LiA57uE5Y+N6L2s6ZO+6KGo77yISGFyZCDlj5jkvZPvvIkK
+---
+category: 算法
+tags: [链表, 链表反转, 双指针]
+difficulty: 易
+---
+
+## 反转链表（Reverse Linked List）
+
+反转一个单链表。请分别实现迭代法和递归法，并分析两种方法的优缺点。
+
+**进阶**：反转链表中从位置 m 到 n 的部分（1 ≤ m ≤ n ≤ 链表长度）。
+
+**示例**：
+```
+输入: 1 -> 2 -> 3 -> 4 -> 5 -> NULL
+输出: 5 -> 4 -> 3 -> 2 -> 1 -> NULL
+
+进阶 - 输入: 1 -> 2 -> 3 -> 4 -> 5, m = 2, n = 4
+输出: 1 -> 4 -> 3 -> 2 -> 5
+```
+
+### 参考答案
+
+链表反转是链表操作的基本功。迭代法使用三个指针 prev、curr、next，遍历链表同时改变指针方向。核心步骤：保存 next = curr.next，将 curr.next 指向 prev，然后 prev 和 curr 同步前移。时间复杂度 O(n)，空间 O(1)。
+
+递归法利用函数调用栈实现隐式反转。递归到链表尾部，回溯时让当前节点的下一个节点指向当前节点（head.next.next = head），并将当前节点的 next 置空切断环。递归法代码简洁但空间复杂度 O(n)（调用栈深度），对于极长链表可能栈溢出。
+
+部分链表反转（m 到 n）需要先定位到第 m-1 个节点，然后对后续 n-m+1 个节点执行标准的链表反转，最后正确连接前后部分。这要求维护反转区间的前驱和后继节点，考验对链表指针操作的掌握程度。
+
+```java
+// 迭代法
+public ListNode reverseList(ListNode head) {
+    ListNode prev = null, curr = head;
+    while (curr != null) {
+        ListNode next = curr.next;
+        curr.next = prev;
+        prev = curr;
+        curr = next;
+    }
+    return prev;
+}
+
+// 递归法
+public ListNode reverseListRecursive(ListNode head) {
+    if (head == null || head.next == null) return head;
+    ListNode newHead = reverseListRecursive(head.next);
+    head.next.next = head;
+    head.next = null;
+    return newHead;
+}
+
+// 部分反转 (m 到 n)
+public ListNode reverseBetween(ListNode head, int m, int n) {
+    ListNode dummy = new ListNode(0, head);
+    ListNode pre = dummy;
+    for (int i = 0; i < m - 1; i++) pre = pre.next;
+    ListNode curr = pre.next;
+    for (int i = 0; i < n - m; i++) {
+        ListNode next = curr.next;
+        curr.next = next.next;
+        next.next = pre.next;
+        pre.next = next;
+    }
+    return dummy.next;
+}
+```
+
+### 考查要点
+
+- 迭代法反转：三指针操作，指针重定向的精确顺序
+- 递归法反转：理解递归调用栈和 head.next.next 的含义
+- 哨兵节点（dummy node）在处理头节点可能变化时的应用
+- 部分反转中"头插法"反转子链表的技巧
+- 链表操作中的空指针风险及防御性编程
+- 扩展：K 个一组反转链表（Hard 变体）

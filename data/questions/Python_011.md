@@ -1,1 +1,57 @@
-LS0tCmNhdGVnb3J5OiBQeXRob24KdGFnczogW09PUCwg57un5om/LCDlpJrmgIEsIOaWueazlemHjeWGmV0KZGlmZmljdWx0eTog5LitCi0tLQoKIyMg6K+36K+m57uG6Kej6YeKUHl0aG9u5Lit55qE57un5om/5ZKM5aSa5oCB5py65Yi2CgpQeXRob27mlK/mjIHpnaLlkJHlr7nosaHnmoTnu6fmib/lkozlpJrmgIHjgILor7for7TmmI5QeXRob27kuK3ljZXnu6fmib/jgIHlpJrph43nu6fmib/nmoTor63ms5XvvIxgc3VwZXIoKWAg55qE5L2c55So77yM5Lul5Y+K5aSa5oCB5ZyoUHl0aG9u5Lit55qE5L2T546w5pa55byP44CCCgojIyMg5Y+C6ICD562U5qGICgrnu6fmib/mmK/pnaLlkJHlr7nosaHnvJbnqIvnmoTmoLjlv4PmpoLlv7XkuYvkuIDvvIxQeXRob27mlK/mjIHljZXnu6fmib/lkozlpJrph43nu6fmib/jgILnu6fmib/lhYHorrjlrZDnsbvojrflvpfniLbnsbvnmoTlsZ7mgKflkozmlrnms5XvvIzlubblj6/ku6XmianlsZXmiJbkv67mlLnniLbnsbvnmoTooYzkuLrjgIIKCuWNlee7p+aJv+eahOivreazlemdnuW4uOeugOWNle+8jOWcqOexu+WumuS5ieaXtuWwhueItuexu+aUvuWcqOaLrOWPt+S4re+8mmBjbGFzcyBEb2coQW5pbWFsKTpg44CC5a2Q57G75Y+v5Lul6K6/6Zeu54i257G755qE5omA5pyJ5bGe5oCn5ZKM5pa55rOV77yI6Zmk5LqG5LulIGBfX2Ag5byA5aS055qE5ZCN56ew5pS55YaZ5bGe5oCn77yJ44CC5a2Q57G75Y+v5Lul6YeN5YaZ77yIb3ZlcnJpZGXvvInniLbnsbvnmoTmlrnms5XvvIzpgJrov4cgYHN1cGVyKClgIOiwg+eUqOeItuexu+eahOaWueazleOAggoKYHN1cGVyKClgIOaYr1B5dGhvbuS4reiwg+eUqOeItuexu+aWueazleeahOWFs+mUruW3peWFt+OAguWcqFB5dGhvbiAz5Lit77yMYHN1cGVyKClgIOWPr+S7peS4jeW4puWPguaVsOS9v+eUqO+8jOWug+WIqeeUqCBgX19jbGFzc19fYCDlkoznrKzkuIDkuKrlj4LmlbDoh6rliqjmjqjmlq3lvZPliY3nsbvlkozlrp7kvovjgIJgc3VwZXIoKWAg5a6e6ZmF5LiK6L+U5Zue5LiA5Liq5Luj55CG5a+56LGh77yM5oyJ54WnTVJP77yI5pa55rOV6Kej5p6Q6aG65bqP77yJ5om+5Yiw5LiL5LiA5Liq57G755qE5pa55rOV44CCCgpgYGBweXRob24KY2xhc3MgQW5pbWFsOgogICAgZGVmIF9faW5pdF9fKHNlbGYsIG5hbWUpOgogICAgICAgIHNlbGYubmFtZSA9IG5hbWUKCiAgICBkZWYgc3BlYWsoc2VsZik6CiAgICAgICAgcmV0dXJuIGYie3NlbGYubmFtZX0gbWFrZXMgYSBzb3VuZCIKCmNsYXNzIERvZyhBbmltYWwpOgogICAgZGVmIF9faW5pdF9fKHNlbGYsIG5hbWUsIGJyZWVkKToKICAgICAgICBzdXBlcigpLl9faW5pdF9fKG5hbWUpICAjIOiwg+eUqOeItuexu+WIneWni+WMlgogICAgICAgIHNlbGYuYnJlZWQgPSBicmVlZAoKICAgIGRlZiBzcGVhayhzZWxmKToKICAgICAgICByZXR1cm4gZiJ7c2VsZi5uYW1lfSBzYXlzIFdvb2YiCmBgYAoKUHl0aG9u5pSv5oyB5aSa6YeN57un5om/77yM5Y2z5LiA5Liq57G75Y+v5Lul57un5om/5aSa5Liq54i257G777yaYGNsYXNzIEMoQSwgQik6YOOAguWkmumHjee7p+aJv+eahOaWueazleafpeaJvumhuuW6j+eUsU1ST++8iEMz57q/5oCn5YyW566X5rOV77yJ5Yaz5a6a77yM5Y+v5Lul6YCa6L+HIGBDbGFzc05hbWUuX19tcm9fX2Ag5p+l55yL44CC5aSa6YeN57un5om/6Jm954S25by65aSn77yM5L2G5Lmf5bim5p2l5LqGIuiPseW9oue7p+aJvyLpl67popjigJTigJTlvZPlpJrkuKrniLbnsbvnu6fmib/oh6rlkIzkuIDkuKrnpZbniLbnsbvml7bvvIzmlrnms5XosIPnlKjnmoTpobrluo/pnIDopoFNUk/mnaXkv53or4HkuIDoh7TmgKfjgIIKCuWkmuaAgeWcqFB5dGhvbuS4reeahOS9k+eOsOaWueW8j+S4jumdmeaAgeexu+Wei+ivreiogOS4jeWQjOOAglB5dGhvbuaYr+WKqOaAgeexu+Wei+ivreiogO+8jOWkmuaAgeS4jeS+nei1luS6jue7p+aJv+WFs+ezu++8jOiAjOaYr+S+nei1luS6jum4reWtkOexu+Wei++8iGR1Y2sgdHlwaW5n77yJ4oCU4oCU5Y+q6KaB5a+56LGh5a6e546w5LqG5omA6ZyA55qE5pa55rOV77yM5bCx5Y+v5Lul6KKr5L2/55So77yM5peg6ZyA5aOw5piO5o6l5Y+j44CC6L+Z5oSP5ZGz552A5Y+q6KaB5LiN5ZCM57G755qE5a+56LGh5YW35pyJ55u45ZCM55qE5pa55rOV5ZCN77yM5bCx5Y+v5Lul55So55u45ZCM55qE5pa55byP6LCD55So44CCCgpgYGBweXRob24KZGVmIG1ha2Vfc3BlYWsoYW5pbWFsKToKICAgIHByaW50KGFuaW1hbC5zcGVhaygpKQoKIyDku7vkvZXlhbfmnIkgc3BlYWsg5pa55rOV55qE5a+56LGh6YO95Y+v5Lul5Lyg5YWlCm1ha2Vfc3BlYWsoRG9nKCJSZXgiLCAiTGFicmFkb3IiKSkKbWFrZV9zcGVhayhDYXQoIldoaXNrZXJzIikpICAjIENhdCDkuI3pnIDopoHnu6fmib8gQW5pbWFsCmBgYAoK6L+Z56eN5Z+65LqO6bit5a2Q57G75Z6L55qE5aSa5oCB5L2/UHl0aG9u6Z2e5bi454G15rS744CCYHN1cGVyKClgIOWcqOWkmumHjee7p+aJv+S4reeahOS9nOeUqOS4jeS7heS7heaYr+iwg+eUqOeItuexu+aWueazle+8jOWug+i/mOS8muagueaNrk1ST+e7p+e7reWQkeS4iuS8oOmAkuiwg+eUqO+8jOehruS/neiPseW9oue7p+aJv+S4reavj+S4quexu+eahOaWueazleWPquiiq+iwg+eUqOS4gOasoeOAggoKIyMjIOiAg+afpeimgeeCuQoKLSDljZXnu6fmib/or63ms5XkuI4gYHN1cGVyKClgIOiwg+eUqOeItuexu+aWueazlQotIOWkmumHjee7p+aJv+S4jk1ST++8iEMz57q/5oCn5YyW77yJ5pa55rOV6Kej5p6Q6aG65bqPCi0g6I+x5b2i57un5om/6Zeu6aKY5Y+KIGBzdXBlcigpYCDlnKjlhbbkuK3nmoTkvKDpgJLmnLrliLYKLSBQeXRob27lpJrmgIHln7rkuo7puK3lrZDnsbvlnovogIzpnZ7nu6fmib/lhbPns7sKLSDmlrnms5Xph43lhpnvvIhvdmVycmlkZe+8ieS4juWkmuaAgeeahOWFs+ezuwo=
+---
+category: Python
+tags: [OOP, 继承, 多态, 方法重写]
+difficulty: 中
+---
+
+## 请详细解释Python中的继承和多态机制
+
+Python支持面向对象的继承和多态。请说明Python中单继承、多重继承的语法，`super()` 的作用，以及多态在Python中的体现方式。
+
+### 参考答案
+
+继承是面向对象编程的核心概念之一，Python支持单继承和多重继承。继承允许子类获得父类的属性和方法，并可以扩展或修改父类的行为。
+
+单继承的语法非常简单，在类定义时将父类放在括号中：`class Dog(Animal):`。子类可以访问父类的所有属性和方法（除了以 `__` 开头的名称改写属性）。子类可以重写（override）父类的方法，通过 `super()` 调用父类的方法。
+
+`super()` 是Python中调用父类方法的关键工具。在Python 3中，`super()` 可以不带参数使用，它利用 `__class__` 和第一个参数自动推断当前类和实例。`super()` 实际上返回一个代理对象，按照MRO（方法解析顺序）找到下一个类的方法。
+
+```python
+class Animal:
+    def __init__(self, name):
+        self.name = name
+
+    def speak(self):
+        return f"{self.name} makes a sound"
+
+class Dog(Animal):
+    def __init__(self, name, breed):
+        super().__init__(name)  # 调用父类初始化
+        self.breed = breed
+
+    def speak(self):
+        return f"{self.name} says Woof"
+```
+
+Python支持多重继承，即一个类可以继承多个父类：`class C(A, B):`。多重继承的方法查找顺序由MRO（C3线性化算法）决定，可以通过 `ClassName.__mro__` 查看。多重继承虽然强大，但也带来了"菱形继承"问题——当多个父类继承自同一个祖父类时，方法调用的顺序需要MRO来保证一致性。
+
+多态在Python中的体现方式与静态类型语言不同。Python是动态类型语言，多态不依赖于继承关系，而是依赖于鸭子类型（duck typing）——只要对象实现了所需的方法，就可以被使用，无需声明接口。这意味着只要不同类的对象具有相同的方法名，就可以用相同的方式调用。
+
+```python
+def make_speak(animal):
+    print(animal.speak())
+
+# 任何具有 speak 方法的对象都可以传入
+make_speak(Dog("Rex", "Labrador"))
+make_speak(Cat("Whiskers"))  # Cat 不需要继承 Animal
+```
+
+这种基于鸭子类型的多态使Python非常灵活。`super()` 在多重继承中的作用不仅仅是调用父类方法，它还会根据MRO继续向上传递调用，确保菱形继承中每个类的方法只被调用一次。
+
+### 考查要点
+
+- 单继承语法与 `super()` 调用父类方法
+- 多重继承与MRO（C3线性化）方法解析顺序
+- 菱形继承问题及 `super()` 在其中的传递机制
+- Python多态基于鸭子类型而非继承关系
+- 方法重写（override）与多态的关系

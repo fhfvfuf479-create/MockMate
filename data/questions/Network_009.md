@@ -1,1 +1,64 @@
-LS0tCmNhdGVnb3J5OiDorqHnrpfmnLrnvZHnu5wKdGFnczogW1dlYlNvY2tldCwg5YWo5Y+M5bel6YCa5L+hLCDlrp7ml7bpgJrkv6EsIOW6lOeUqOWxgl0KZGlmZmljdWx0eTog6Zq+Ci0tLQoKIyMg6K+36K+m57uG6Kej6YeKIFdlYlNvY2tldCDljY/orq7nmoTlt6XkvZzljp/nkIbvvIzljIXmi6zmj6HmiYvljYfnuqfjgIHmlbDmja7luKfmoLzlvI/jgIHlv4Pot7PmnLrliLbvvIzku6Xlj4rkuI4gSFRUUCDplb/ova7or6LnmoTlr7nmr5QKCldlYlNvY2tldCDmmK/lrp7njrDlrp7ml7blj4zlkJHpgJrkv6HnmoTlhbPplK7ljY/orq7vvIzlub/ms5vlupTnlKjkuo7lnKjnur/ogYrlpKnjgIHlrp7ml7bmjqjpgIHjgIHljY/lkIznvJbovpHnrYnlnLrmma/jgILor7fku47ljY/orq7ljYfnuqfmj6HmiYvlvIDlp4vvvIzor7TmmI4gV2ViU29ja2V0IOWmguS9leWcqCBIVFRQIOWfuuehgOS4iuW7uueri+WFqOWPjOW3pei/nuaOpe+8jOino+mHiuWFtuaVsOaNruW4p+agvOW8j++8jOW5tuWvueavlCBXZWJTb2NrZXQg5LiOIEhUVFAg6ZW/6L2u6K+i77yITG9uZyBQb2xsaW5n77yJ44CBU2VydmVyLVNlbnQgRXZlbnRz77yIU1NF77yJ55qE5LyY5Yqj44CCCgojIyMg5Y+C6ICD562U5qGICgoqKldlYlNvY2tldCDmj6HmiYvljYfnuqcqKu+8mgoKV2ViU29ja2V0IOi/nuaOpemAmui/hyBIVFRQIFVwZ3JhZGUg5py65Yi25bu656uL44CC5a6i5oi356uv5Y+R6YCB5LiA5Liq54m55q6K55qEIEhUVFAg6K+35rGC77yaCmBgYApHRVQgL2NoYXQgSFRUUC8xLjEKSG9zdDogc2VydmVyLmV4YW1wbGUuY29tClVwZ3JhZGU6IHdlYnNvY2tldApDb25uZWN0aW9uOiBVcGdyYWRlClNlYy1XZWJTb2NrZXQtS2V5OiBkR2hsSUhOaGJYQnNaU0J1YjI1alpRPT0KU2VjLVdlYlNvY2tldC1WZXJzaW9uOiAxMwpgYGAKCuacjeWKoeWZqOmqjOivgeWQjui/lOWbniAxMDEgU3dpdGNoaW5nIFByb3RvY29sc++8mgpgYGAKSFRUUC8xLjEgMTAxIFN3aXRjaGluZyBQcm90b2NvbHMKVXBncmFkZTogd2Vic29ja2V0CkNvbm5lY3Rpb246IFVwZ3JhZGUKU2VjLVdlYlNvY2tldC1BY2NlcHQ6IHMzcFBMTUJpVHhhUTlrWUd6emhaUmJLK3hPbz0KYGBgCi0gYFNlYy1XZWJTb2NrZXQtQWNjZXB0YCDmmK/lr7nlrqLmiLfnq68gYFNlYy1XZWJTb2NrZXQtS2V5YCDmi7zmjqUgR1VJRCBgMjU4RUFGQTUtRTkxNC00N0RBLTk1Q0EtQzVBQjBEQzg1QjExYCDlkI7lgZogU0hBLTEg5YaNIEJhc2U2NCDnvJbnoIHvvIznlKjkuo7pqozor4Hmj6HmiYvlrozmlbTmgKfvvIzpmLLmraLmhI/lpJbnmoQgV2ViU29ja2V0IOi/nuaOpeOAggoKKirmlbDmja7luKfmoLzlvI8qKu+8mgotIEZJTu+8iDEgYml077yJ77ya5piv5ZCm5pyA5ZCO5LiA5bin44CCCi0gT3Bjb2Rl77yINCBiaXRz77yJ77ya5bin57G75Z6L77yIMHgxPeaWh+acrOOAgTB4Mj3kuozov5vliLbjgIEweDg95YWz6Zet44CBMHg5PVBpbmfjgIEweEE9UG9uZ++8ieOAggotIE1BU0vvvIgxIGJpdO+8ie+8muWuouaIt+err+WIsOacjeWKoeWZqOeahOW4p+W/hemhu+aOqeegge+8jOmYsuatoue8k+WtmOaKleavkuaUu+WHu+OAggotIFBheWxvYWQgTGVuZ3Ro77yINy83KzE2LzcrNjQgYml0c++8ie+8mui0n+i9vemVv+W6pu+8jOaUr+aMgSAwLTEyNeOAgTEyNu+8iDIg5a2X6IqC77yJ44CBMTI377yIOCDlrZfoioLvvInjgIIKLSBNYXNraW5nIEtlee+8iDQgYnl0ZXPvvInvvJrmjqnnoIHlr4bpkqXvvIzlrqLmiLfnq6/lr7notJ/ovb3lgZrlvILmiJbov5DnrpfjgIIKLSBQYXlsb2FkIERhdGHvvJrlrp7pmYXkvKDovpPnmoTlupTnlKjmlbDmja7jgIIKCioq5b+D6Lez5py65Yi277yIUGluZy9Qb25n77yJKirvvJoKLSDlj5HpgIHmlrnpgJrov4cgUGluZyDluKfvvIhPcGNvZGU9MHg577yJ5o6i5rWL5a+55pa55piv5ZCm5Zyo57q/44CCCi0g5o6l5pS25pa55Zue5aSNIFBvbmcg5bin77yIT3Bjb2RlPTB4Qe+8ieOAggotIOWmguaenOS4gOauteaXtumXtOacquaUtuWIsCBQb25n77yM5Yik5a6a6L+e5o6l5pat5byA77yM6Kem5Y+R6YeN6L+e44CCCgoqKldlYlNvY2tldCB2cyBIVFRQIOmVv+i9ruivoiB2cyBTU0UqKu+8mgoKfCDnibnmgKcgfCBXZWJTb2NrZXQgfCBIVFRQIOmVv+i9ruivoiB8IFNTRSB8CnwtLS0tLS18LS0tLS0tLS0tLS18LS0tLS0tLS0tLS0tfC0tLS0tfAp8IOmAmuS/oeaWueWQkSB8IOWFqOWPjOW3pSB8IOWNiuWPjOW3pe+8iOWuouaIt+err+WPkei1t++8iSB8IOWNleWQke+8iOacjeWKoeWZqOKGkuWuouaIt+err++8iSB8Cnwg5Y2P6K6u5byA6ZSAIHwg5bin5aS0IDItMTAg5a2X6IqCIHwg5q+P5qyh6K+35rGC5a6M5pW0IEhUVFAg5aS0IHwg5Z+65LqOIEhUVFDvvIzlpLTpg6jlvIDplIDlsI8gfAp8IOi/nuaOpeaVsCB8IDEg5LiqIFRDUCDov57mjqUgfCDlj43lpI3liJvlu7ov6YeK5pS+6L+e5o6lIHwgMSDkuKrplb/ov57mjqUgfAp8IOS6jOi/m+WItuaUr+aMgSB8IOWOn+eUn+aUr+aMgSB8IOmcgOe8lueggSB8IOS7heaWh+acrCB8Cnwg6Ieq5Yqo6YeN6L+eIHwg6ZyA6Ieq6KGM5a6e546wIHwg5aSp54S25oGi5aSNIHwg5rWP6KeI5Zmo5YaF572u6YeN6L+eIHwKfCDpgILnlKjlnLrmma8gfCDlrp7ml7blr7nor53jgIHmuLjmiI8gfCDlhbzlrrnmgKflpb3nmoTlrp7ml7bpgJrnn6UgfCDmtojmga/mjqjpgIHjgIHogqHnpajooYzmg4UgfAoKIyMjIOiAg+afpeimgeeCuQoKLSBIVFRQIFVwZ3JhZGUg5o+h5omL55qE6L+H56iL5ZKMIFNlYy1XZWJTb2NrZXQtS2V5L0FjY2VwdCDnmoTorqHnrpcKLSDkuLrku4DkuYjlrqLmiLfnq6/pnIDopoHmjqnnoIHvvIjpmLLmraLkuK3pl7Tku6PnkIbnvJPlrZjmipXmr5LvvIkKLSBXZWJTb2NrZXQg5bin55qEIE9wY29kZSDnsbvlnovlj4rlhbbnlKjpgJQKLSBXZWJTb2NrZXQg5LiOIFNTRSDnmoTlupTnlKjlnLrmma/pgInmi6kKLSDmlq3nur/ph43ov57lkozlv4Pot7Pkv53mtLvnmoTlt6XnqIvlrp7njrAK
+---
+category: 计算机网络
+tags: [WebSocket, 全双工通信, 实时通信, 应用层]
+difficulty: 难
+---
+
+## 请详细解释 WebSocket 协议的工作原理，包括握手升级、数据帧格式、心跳机制，以及与 HTTP 长轮询的对比
+
+WebSocket 是实现实时双向通信的关键协议，广泛应用于在线聊天、实时推送、协同编辑等场景。请从协议升级握手开始，说明 WebSocket 如何在 HTTP 基础上建立全双工连接，解释其数据帧格式，并对比 WebSocket 与 HTTP 长轮询（Long Polling）、Server-Sent Events（SSE）的优劣。
+
+### 参考答案
+
+**WebSocket 握手升级**：
+
+WebSocket 连接通过 HTTP Upgrade 机制建立。客户端发送一个特殊的 HTTP 请求：
+```
+GET /chat HTTP/1.1
+Host: server.example.com
+Upgrade: websocket
+Connection: Upgrade
+Sec-WebSocket-Key: dGhlIHNhbXBsZSBub25jZQ==
+Sec-WebSocket-Version: 13
+```
+
+服务器验证后返回 101 Switching Protocols：
+```
+HTTP/1.1 101 Switching Protocols
+Upgrade: websocket
+Connection: Upgrade
+Sec-WebSocket-Accept: s3pPLMBiTxaQ9kYGzzhZRbK+xOo=
+```
+- `Sec-WebSocket-Accept` 是对客户端 `Sec-WebSocket-Key` 拼接 GUID `258EAFA5-E914-47DA-95CA-C5AB0DC85B11` 后做 SHA-1 再 Base64 编码，用于验证握手完整性，防止意外的 WebSocket 连接。
+
+**数据帧格式**：
+- FIN（1 bit）：是否最后一帧。
+- Opcode（4 bits）：帧类型（0x1=文本、0x2=二进制、0x8=关闭、0x9=Ping、0xA=Pong）。
+- MASK（1 bit）：客户端到服务器的帧必须掩码，防止缓存投毒攻击。
+- Payload Length（7/7+16/7+64 bits）：负载长度，支持 0-125、126（2 字节）、127（8 字节）。
+- Masking Key（4 bytes）：掩码密钥，客户端对负载做异或运算。
+- Payload Data：实际传输的应用数据。
+
+**心跳机制（Ping/Pong）**：
+- 发送方通过 Ping 帧（Opcode=0x9）探测对方是否在线。
+- 接收方回复 Pong 帧（Opcode=0xA）。
+- 如果一段时间未收到 Pong，判定连接断开，触发重连。
+
+**WebSocket vs HTTP 长轮询 vs SSE**：
+
+| 特性 | WebSocket | HTTP 长轮询 | SSE |
+|------|-----------|------------|-----|
+| 通信方向 | 全双工 | 半双工（客户端发起） | 单向（服务器→客户端） |
+| 协议开销 | 帧头 2-10 字节 | 每次请求完整 HTTP 头 | 基于 HTTP，头部开销小 |
+| 连接数 | 1 个 TCP 连接 | 反复创建/释放连接 | 1 个长连接 |
+| 二进制支持 | 原生支持 | 需编码 | 仅文本 |
+| 自动重连 | 需自行实现 | 天然恢复 | 浏览器内置重连 |
+| 适用场景 | 实时对话、游戏 | 兼容性好的实时通知 | 消息推送、股票行情 |
+
+### 考查要点
+
+- HTTP Upgrade 握手的过程和 Sec-WebSocket-Key/Accept 的计算
+- 为什么客户端需要掩码（防止中间代理缓存投毒）
+- WebSocket 帧的 Opcode 类型及其用途
+- WebSocket 与 SSE 的应用场景选择
+- 断线重连和心跳保活的工程实现

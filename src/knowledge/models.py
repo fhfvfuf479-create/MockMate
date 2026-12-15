@@ -1,1 +1,64 @@
-IiIi55+l6K+G5p2h55uu5pWw5o2u5qih5Z6LIiIiCgpmcm9tIGRhdGFjbGFzc2VzIGltcG9ydCBkYXRhY2xhc3MsIGZpZWxkCmZyb20gdHlwaW5nIGltcG9ydCBMaXN0LCBPcHRpb25hbApmcm9tIGRhdGV0aW1lIGltcG9ydCBkYXRldGltZQoKCkBkYXRhY2xhc3MKY2xhc3MgS25vd2xlZGdlSXRlbToKICAgICIiIuefpeivhuW6k+S4reeahOS4gOadoeefpeivhuadoeebriIiIgoKICAgIGlkOiBzdHIgICMg5ZSv5LiA5qCH6K+G77yI5paH5Lu26Lev5b6E77yJCiAgICB0aXRsZTogc3RyCiAgICBjb250ZW50OiBzdHIKICAgIGNhdGVnb3J5OiBzdHIgPSAiIiAgIyDliIbnsbvvvJpBSS9MTE0sIFB5dGhvbiwg5pWw5o2u5bqTLCDnrpfms5UsIOiuoeeul+acuue9kee7nCwg5pON5L2c57O757ufCiAgICB0YWdzOiBMaXN0W3N0cl0gPSBmaWVsZChkZWZhdWx0X2ZhY3Rvcnk9bGlzdCkKICAgIGRpZmZpY3VsdHk6IHN0ciA9ICLkuK0iICAjIOmavi/kuK0v5piTCiAgICBzb3VyY2U6IHN0ciA9ICIiICAjIOadpea6kO+8mumimOW6kyhkYXRhL3F1ZXN0aW9ucy8pIC8g55+l6K+G5bqTKEtub3dsZWRnZSBCYXNlKSAvIFF1aWxsIEtCCiAgICBmaWxlX3BhdGg6IHN0ciA9ICIiICAjIOaWh+S7tuezu+e7n+i3r+W+hAogICAgY3JlYXRlZF9hdDogc3RyID0gIiIgICMg5Yib5bu65pe26Ze0CiAgICB1cGRhdGVkX2F0OiBzdHIgPSAiIiAgIyDmm7TmlrDml7bpl7QKCiAgICBkZWYgdG9fZGljdChzZWxmKSAtPiBkaWN0OgogICAgICAgIHJldHVybiB7CiAgICAgICAgICAgICJpZCI6IHNlbGYuaWQsCiAgICAgICAgICAgICJ0aXRsZSI6IHNlbGYudGl0bGUsCiAgICAgICAgICAgICJjb250ZW50Ijogc2VsZi5jb250ZW50LAogICAgICAgICAgICAiY2F0ZWdvcnkiOiBzZWxmLmNhdGVnb3J5LAogICAgICAgICAgICAidGFncyI6IHNlbGYudGFncywKICAgICAgICAgICAgImRpZmZpY3VsdHkiOiBzZWxmLmRpZmZpY3VsdHksCiAgICAgICAgICAgICJzb3VyY2UiOiBzZWxmLnNvdXJjZSwKICAgICAgICAgICAgImZpbGVfcGF0aCI6IHNlbGYuZmlsZV9wYXRoLAogICAgICAgICAgICAiY3JlYXRlZF9hdCI6IHNlbGYuY3JlYXRlZF9hdCwKICAgICAgICAgICAgInVwZGF0ZWRfYXQiOiBzZWxmLnVwZGF0ZWRfYXQsCiAgICAgICAgfQoKCkBkYXRhY2xhc3MKY2xhc3MgSW50ZXJ2aWV3UmVjb3JkOgogICAgIiIi6Z2i6K+V6K6w5b2VIiIiCgogICAgcXVlc3Rpb246IHN0cgogICAgdXNlcl9hbnN3ZXI6IHN0cgogICAganVkZ2VfcmVzdWx0OiBzdHIgPSAiIiAgIyDmraPnoa4v5LiN6LazL+mUmeivrwogICAgZm9sbG93X3VwczogTGlzdFtkaWN0XSA9IGZpZWxkKGRlZmF1bHRfZmFjdG9yeT1saXN0KSAgIyBbe3F1ZXN0aW9uLCBhbnN3ZXIsIGp1ZGdlX3Jlc3VsdH1dCiAgICBjb3JyZWN0aW9uOiBzdHIgPSAiIiAgIyDnuqDplJnlhoXlrrkKICAgIGZpbmFsX3Jlc3VsdDogc3RyID0gIiIgICMg5pyA57uI6K+E5Yik57uT5p6c77yI6ICD6JmR6L+96ZeuL+e6oOmUmeWQju+8iQogICAgY29tcGxldGlvbl93ZWlnaHQ6IGZsb2F0ID0gMS4wICAjIOWujOaIkOW6puadg+mHjQoKCkBkYXRhY2xhc3MKY2xhc3MgSW50ZXJ2aWV3U2Vzc2lvbjoKICAgICIiIuS4gOWcuumdouivleS8muivnSIiIgoKICAgIGlkOiBzdHIKICAgIHN0YXJ0X3RpbWU6IGRhdGV0aW1lCiAgICBlbmRfdGltZTogT3B0aW9uYWxbZGF0ZXRpbWVdID0gTm9uZQogICAgZGlyZWN0aW9uOiBzdHIgPSAi57u85ZCIIiAgIyDpnaLor5XmlrnlkJEKICAgIGRpZmZpY3VsdHk6IHN0ciA9ICLkuK0iCiAgICB0b3RhbF9xdWVzdGlvbnM6IGludCA9IDEwCiAgICByZWNvcmRzOiBMaXN0W0ludGVydmlld1JlY29yZF0gPSBmaWVsZChkZWZhdWx0X2ZhY3Rvcnk9bGlzdCkKICAgIGN1cnJlbnRfaW5kZXg6IGludCA9IDAgICMg5b2T5YmN6aKY5Y+377yIMC1iYXNlZO+8iQogICAgY29tcGxldGVkOiBib29sID0gRmFsc2UKICAgIHNhdmVkX21pZHdheTogYm9vbCA9IEZhbHNlICAjIOaYr+WQpuS4remAlOS/neWtmOmAgOWHugo=
+"""知识条目数据模型"""
+
+from dataclasses import dataclass, field
+from typing import List, Optional
+from datetime import datetime
+
+
+@dataclass
+class KnowledgeItem:
+    """知识库中的一条知识条目"""
+
+    id: str  # 唯一标识（文件路径）
+    title: str
+    content: str
+    category: str = ""  # 分类：AI/LLM, Python, 数据库, 算法, 计算机网络, 操作系统
+    tags: List[str] = field(default_factory=list)
+    difficulty: str = "中"  # 难/中/易
+    source: str = ""  # 来源：题库(data/questions/) / 知识库(Knowledge Base) / Quill KB
+    file_path: str = ""  # 文件系统路径
+    created_at: str = ""  # 创建时间
+    updated_at: str = ""  # 更新时间
+
+    def to_dict(self) -> dict:
+        return {
+            "id": self.id,
+            "title": self.title,
+            "content": self.content,
+            "category": self.category,
+            "tags": self.tags,
+            "difficulty": self.difficulty,
+            "source": self.source,
+            "file_path": self.file_path,
+            "created_at": self.created_at,
+            "updated_at": self.updated_at,
+        }
+
+
+@dataclass
+class InterviewRecord:
+    """面试记录"""
+
+    question: str
+    user_answer: str
+    judge_result: str = ""  # 正确/不足/错误
+    follow_ups: List[dict] = field(default_factory=list)  # [{question, answer, judge_result}]
+    correction: str = ""  # 纠错内容
+    final_result: str = ""  # 最终评判结果（考虑追问/纠错后）
+    completion_weight: float = 1.0  # 完成度权重
+
+
+@dataclass
+class InterviewSession:
+    """一场面试会话"""
+
+    id: str
+    start_time: datetime
+    end_time: Optional[datetime] = None
+    direction: str = "综合"  # 面试方向
+    difficulty: str = "中"
+    total_questions: int = 10
+    records: List[InterviewRecord] = field(default_factory=list)
+    current_index: int = 0  # 当前题号（0-based）
+    completed: bool = False
+    saved_midway: bool = False  # 是否中途保存退出

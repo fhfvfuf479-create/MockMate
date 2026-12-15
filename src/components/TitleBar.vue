@@ -1,1 +1,129 @@
-PHRlbXBsYXRlPgogIDxkaXYKICAgIGNsYXNzPSJ0aXRsZWJhciIKICAgIEBtb3VzZWRvd24ubGVmdD0ib25UaXRsZU1vdXNlRG93biIKICAgIEBkYmxjbGljaz0ib25UaXRsZURibENsaWNrIgogID4KICAgIDxkaXYgY2xhc3M9InRpdGxlYmFyLWxlZnQiPgogICAgICA8c3BhbiBjbGFzcz0iYXBwLW5hbWUiPkFJIOmdouivleWKqeaJizwvc3Bhbj4KICAgIDwvZGl2PgogICAgPGRpdiBjbGFzcz0idGl0bGViYXItcmlnaHQiPgogICAgICA8YnV0dG9uCiAgICAgICAgY2xhc3M9Indpbi1idG4gd2luLWJ0bi1taW4iCiAgICAgICAgdGl0bGU9IuacgOWwj+WMliIKICAgICAgICBAbW91c2Vkb3duLnN0b3AKICAgICAgICBAY2xpY2s9Im1pbmltaXplIgogICAgICA+CiAgICAgICAgPHN2ZyB3aWR0aD0iMTAiIGhlaWdodD0iMSIgdmlld0JveD0iMCAwIDEwIDEiPgogICAgICAgICAgPHJlY3Qgd2lkdGg9IjEwIiBoZWlnaHQ9IjEiIGZpbGw9ImN1cnJlbnRDb2xvciIgLz4KICAgICAgICA8L3N2Zz4KICAgICAgPC9idXR0b24+CiAgICAgIDxidXR0b24KICAgICAgICBjbGFzcz0id2luLWJ0biB3aW4tYnRuLW1heCIKICAgICAgICB0aXRsZT0i5pyA5aSn5YyWIgogICAgICAgIEBtb3VzZWRvd24uc3RvcAogICAgICAgIEBjbGljaz0ibWF4aW1pemUiCiAgICAgID4KICAgICAgICA8c3ZnIHdpZHRoPSIxMCIgaGVpZ2h0PSIxMCIgdmlld0JveD0iMCAwIDEwIDEwIj4KICAgICAgICAgIDxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSIxMCIgaGVpZ2h0PSIxMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMSIgLz4KICAgICAgICA8L3N2Zz4KICAgICAgPC9idXR0b24+CiAgICAgIDxidXR0b24KICAgICAgICBjbGFzcz0id2luLWJ0biB3aW4tYnRuLWNsb3NlIgogICAgICAgIHRpdGxlPSLlhbPpl60iCiAgICAgICAgQG1vdXNlZG93bi5zdG9wCiAgICAgICAgQGNsaWNrPSJjbG9zZVdpbiIKICAgICAgPgogICAgICAgIDxzdmcgd2lkdGg9IjEwIiBoZWlnaHQ9IjEwIiB2aWV3Qm94PSIwIDAgMTAgMTAiPgogICAgICAgICAgPGxpbmUgeDE9IjEiIHkxPSIxIiB4Mj0iOSIgeTI9IjkiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjEuMiIgLz4KICAgICAgICAgIDxsaW5lIHgxPSI5IiB5MT0iMSIgeDI9IjEiIHkyPSI5IiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIxLjIiIC8+CiAgICAgICAgPC9zdmc+CiAgICAgIDwvYnV0dG9uPgogICAgPC9kaXY+CiAgPC9kaXY+CjwvdGVtcGxhdGU+Cgo8c2NyaXB0IHNldHVwIGxhbmc9InRzIj4KaW1wb3J0IHsgdXNlQXBwU3RvcmUgfSBmcm9tICdAL3N0b3JlcycKCmNvbnN0IHN0b3JlID0gdXNlQXBwU3RvcmUoKQoKZnVuY3Rpb24gb25UaXRsZU1vdXNlRG93bigpIHsKICBzdG9yZS5zdGFydFdpbmRvd0RyYWcoKQp9CgpmdW5jdGlvbiBvblRpdGxlRGJsQ2xpY2soKSB7CiAgc3RvcmUubWF4aW1pemVXaW5kb3coKQp9CgpmdW5jdGlvbiBtaW5pbWl6ZSgpIHsKICBzdG9yZS5taW5pbWl6ZVdpbmRvdygpCn0KCmZ1bmN0aW9uIG1heGltaXplKCkgewogIHN0b3JlLm1heGltaXplV2luZG93KCkKfQoKZnVuY3Rpb24gY2xvc2VXaW4oKSB7CiAgLy8g6Kem5Y+R5YWo5bGAIEVsZW1lbnQgUGx1cyDpo47moLzpgIDlh7rnoa7orqTlvLnnqpfvvIzlvLnnqpflnKggQXBwLnZ1ZSDkuK3lrprkuYkKICBzdG9yZS5zaG93RXhpdENvbmZpcm0oKQp9Cjwvc2NyaXB0PgoKPHN0eWxlIHNjb3BlZD4KLnRpdGxlYmFyIHsKICBoZWlnaHQ6IDQwcHg7CiAgbWluLWhlaWdodDogNDBweDsKICBkaXNwbGF5OiBmbGV4OwogIGFsaWduLWl0ZW1zOiBjZW50ZXI7CiAganVzdGlmeS1jb250ZW50OiBzcGFjZS1iZXR3ZWVuOwogIHBhZGRpbmc6IDAgMCAwIDE2cHg7CiAgYmFja2dyb3VuZDogdmFyKC0tc2lkZWJhci1iZyk7CiAgYm9yZGVyLWJvdHRvbTogMXB4IHNvbGlkIHZhcigtLWJvcmRlci1jb2xvcik7CiAgdXNlci1zZWxlY3Q6IG5vbmU7CiAgY3Vyc29yOiBkZWZhdWx0Owp9CgoudGl0bGViYXItbGVmdCB7CiAgZGlzcGxheTogZmxleDsKICBhbGlnbi1pdGVtczogY2VudGVyOwogIGdhcDogOHB4OwogIGZsZXg6IDE7Cn0KCi5hcHAtbmFtZSB7CiAgZm9udC1zaXplOiAxM3B4OwogIGZvbnQtd2VpZ2h0OiA2MDA7CiAgY29sb3I6IHZhcigtLXRleHQtcHJpbWFyeSk7CiAgb3BhY2l0eTogMC44NTsKfQoKLnRpdGxlYmFyLXJpZ2h0IHsKICBkaXNwbGF5OiBmbGV4OwogIGFsaWduLWl0ZW1zOiBzdHJldGNoOwogIGhlaWdodDogMTAwJTsKfQoKLndpbi1idG4gewogIHdpZHRoOiA0NnB4OwogIGhlaWdodDogMTAwJTsKICBkaXNwbGF5OiBmbGV4OwogIGFsaWduLWl0ZW1zOiBjZW50ZXI7CiAganVzdGlmeS1jb250ZW50OiBjZW50ZXI7CiAgYmFja2dyb3VuZDogdHJhbnNwYXJlbnQ7CiAgYm9yZGVyOiBub25lOwogIGNvbG9yOiB2YXIoLS10ZXh0LXNlY29uZGFyeSk7CiAgY3Vyc29yOiBwb2ludGVyOwogIHRyYW5zaXRpb246IGJhY2tncm91bmQgMC4xNXM7Cn0KCi53aW4tYnRuOmhvdmVyIHsKICBiYWNrZ3JvdW5kOiByZ2JhKDI1NSwgMjU1LCAyNTUsIDAuMDgpOwogIGNvbG9yOiB2YXIoLS10ZXh0LXByaW1hcnkpOwp9Cgoud2luLWJ0bi1jbG9zZTpob3ZlciB7CiAgYmFja2dyb3VuZDogI2U4MTEyMzsKICBjb2xvcjogI2ZmZjsKfQo8L3N0eWxlPgo=
+<template>
+  <div
+    class="titlebar"
+    @mousedown.left="onTitleMouseDown"
+    @dblclick="onTitleDblClick"
+  >
+    <div class="titlebar-left">
+      <span class="app-name">AI 面试助手</span>
+    </div>
+    <div class="titlebar-right">
+      <button
+        class="win-btn win-btn-min"
+        title="最小化"
+        @mousedown.stop
+        @click="minimize"
+      >
+        <svg width="10" height="1" viewBox="0 0 10 1">
+          <rect width="10" height="1" fill="currentColor" />
+        </svg>
+      </button>
+      <button
+        class="win-btn win-btn-max"
+        title="最大化"
+        @mousedown.stop
+        @click="maximize"
+      >
+        <svg width="10" height="10" viewBox="0 0 10 10">
+          <rect x="0" y="0" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1" />
+        </svg>
+      </button>
+      <button
+        class="win-btn win-btn-close"
+        title="关闭"
+        @mousedown.stop
+        @click="closeWin"
+      >
+        <svg width="10" height="10" viewBox="0 0 10 10">
+          <line x1="1" y1="1" x2="9" y2="9" stroke="currentColor" stroke-width="1.2" />
+          <line x1="9" y1="1" x2="1" y2="9" stroke="currentColor" stroke-width="1.2" />
+        </svg>
+      </button>
+    </div>
+  </div>
+</template>
+
+<script setup lang="ts">
+import { useAppStore } from '@/stores'
+
+const store = useAppStore()
+
+function onTitleMouseDown() {
+  store.startWindowDrag()
+}
+
+function onTitleDblClick() {
+  store.maximizeWindow()
+}
+
+function minimize() {
+  store.minimizeWindow()
+}
+
+function maximize() {
+  store.maximizeWindow()
+}
+
+function closeWin() {
+  // 触发全局 Element Plus 风格退出确认弹窗，弹窗在 App.vue 中定义
+  store.showExitConfirm()
+}
+</script>
+
+<style scoped>
+.titlebar {
+  height: 40px;
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 0 0 16px;
+  background: var(--sidebar-bg);
+  border-bottom: 1px solid var(--border-color);
+  user-select: none;
+  cursor: default;
+}
+
+.titlebar-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+}
+
+.app-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+  opacity: 0.85;
+}
+
+.titlebar-right {
+  display: flex;
+  align-items: stretch;
+  height: 100%;
+}
+
+.win-btn {
+  width: 46px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.win-btn:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-primary);
+}
+
+.win-btn-close:hover {
+  background: #e81123;
+  color: #fff;
+}
+</style>

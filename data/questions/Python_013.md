@@ -1,1 +1,64 @@
-LS0tCmNhdGVnb3J5OiBQeXRob24KdGFnczogW09PUCwg57G75pa55rOVLCDpnZnmgIHmlrnms5UsIOWunuS+i+aWueazlV0KZGlmZmljdWx0eTog5LitCi0tLQoKIyMg57G75pa55rOV44CB6Z2Z5oCB5pa55rOV5ZKM5a6e5L6L5pa55rOV5pyJ5LuA5LmI5Yy65Yir77yfCgpQeXRob27kuK3mnInkuInnp43nsbvlnovnmoTmlrnms5XvvJrlrp7kvovmlrnms5XjgIHnsbvmlrnms5XvvIhgQGNsYXNzbWV0aG9kYO+8ieWSjOmdmeaAgeaWueazle+8iGBAc3RhdGljbWV0aG9kYO+8ieOAguivt+ivtOaYjuS4ieiAheeahOWMuuWIq+OAgeWQhOiHquaOpeaUtueahOesrOS4gOS4quWPguaVsOS7peWPiumAgueUqOWcuuaZr+OAggoKIyMjIOWPguiAg+etlOahiAoK5a6e5L6L5pa55rOV44CB57G75pa55rOV5ZKM6Z2Z5oCB5pa55rOV5pivUHl0aG9u57G75Lit5a6a5LmJ5pa55rOV55qE5LiJ56eN5b2i5byP77yM5a6D5Lus5Zyo5o6l5pS255qE6ZqQ5byP5Y+C5pWw5ZKM6YCC55So5Zy65pmv5LiK5pyJ5piO5pi+5Yy65Yir44CCCgrlrp7kvovmlrnms5XmmK/mnIDluLjop4HnmoTmlrnms5XnsbvlnovvvIzlrprkuYnml7bnrKzkuIDkuKrlj4LmlbDnuqblrprkuLogYHNlbGZg77yM5oyH5ZCR6LCD55So6K+l5pa55rOV55qE5a6e5L6L5a+56LGh44CC5a6e5L6L5pa55rOV5Y+v5Lul6Ieq55Sx6K6/6Zeu5ZKM5L+u5pS55a6e5L6L5bGe5oCn5ZKM57G75bGe5oCn44CC6YCC55So5LqO6ZyA6KaB5pON5L2c5a6e5L6L54q25oCB55qE5Zy65pmv44CCCgpgYGBweXRob24KY2xhc3MgTXlDbGFzczoKICAgIGRlZiBpbnN0YW5jZV9tZXRob2Qoc2VsZik6CiAgICAgICAgcHJpbnQoZiLlrp7kvovmlrnms5UsIHNlbGY9e3NlbGZ9IikKYGBgCgrnsbvmlrnms5Xkvb/nlKggYEBjbGFzc21ldGhvZGAg6KOF6aWw5Zmo77yM56ys5LiA5Liq5Y+C5pWw57qm5a6a5Li6IGBjbHNg77yM5oyH5ZCR57G75pys6Lqr6ICM6Z2e5a6e5L6L44CC57G75pa55rOV5Y+v5Lul6YCa6L+H57G75ZCN5oiW5a6e5L6L6LCD55So77yMYGNsc2Ag5aeL57uI5piv57G75a+56LGh44CC57G75pa55rOV5bi455So5LqO5bel5Y6C5qih5byP77yI5pu/5Luj5p6E6YCg5Ye95pWw77yJ44CB5pON5L2c57G757qn5Yir54q25oCB55qE5Zy65pmv44CC5LiA5Liq57uP5YW45bqU55So5Zy65pmv5piv5pu/5Luj5p6E6YCg5Ye95pWw77yaCgpgYGBweXRob24KY2xhc3MgRGF0ZToKICAgIGRlZiBfX2luaXRfXyhzZWxmLCB5ZWFyLCBtb250aCwgZGF5KToKICAgICAgICBzZWxmLnllYXIgPSB5ZWFyCiAgICAgICAgc2VsZi5tb250aCA9IG1vbnRoCiAgICAgICAgc2VsZi5kYXkgPSBkYXkKCiAgICBAY2xhc3NtZXRob2QKICAgIGRlZiBmcm9tX3N0cmluZyhjbHMsIGRhdGVfc3RyKToKICAgICAgICB5ZWFyLCBtb250aCwgZGF5ID0gbWFwKGludCwgZGF0ZV9zdHIuc3BsaXQoJy0nKSkKICAgICAgICByZXR1cm4gY2xzKHllYXIsIG1vbnRoLCBkYXkpICAjIGNscyDlj6/ku6XmmK8gRGF0ZSDmiJblhbblrZDnsbsKCmQgPSBEYXRlLmZyb21fc3RyaW5nKCIyMDI0LTAxLTE1IikKYGBgCgrnsbvmlrnms5XlnKjnu6fmib/kvZPns7vkuK3lsKTkuLrph43opoHvvIzlvZPlrZDnsbvosIPnlKggYGZyb21fc3RyaW5nYCDml7bvvIxgY2xzYCDkvJroh6rliqjmjIflkJHlrZDnsbvvvIzlt6XljoLmlrnms5Xov5Tlm57nmoTkuZ/mmK/lrZDnsbvlrp7kvovvvIzov5nmr5TnoaznvJbnoIEgYERhdGUoLi4uKWAg5pu05Yqg54G15rS744CCCgrpnZnmgIHmlrnms5Xkvb/nlKggYEBzdGF0aWNtZXRob2RgIOijhemlsOWZqO+8jOS4jeaOpeaUtumakOW8j+eahCBgc2VsZmAg5oiWIGBjbHNgIOWPguaVsOOAguWug+acrOi0qOS4iuaYr+S4gOS4quiiq+aUvuWcqOexu+WRveWQjeepuumXtOS4reeahOaZrumAmuWHveaVsOOAgumdmeaAgeaWueazleS4jeiDveiuv+mXruaIluS/ruaUueWunuS+i+aIluexu+eKtuaAge+8jOmAgueUqOS6jumAu+i+keS4iuWxnuS6juexu+eahOiBjOi0o+iMg+WbtOS9huS4jemcgOimgeiuv+mXruexu+aIluWunuS+i+aVsOaNrueahOWKn+iDveOAggoKYGBgcHl0aG9uCmNsYXNzIE1hdGhVdGlsczoKICAgIEBzdGF0aWNtZXRob2QKICAgIGRlZiBpc19wcmltZShuKToKICAgICAgICBpZiBuIDwgMjoKICAgICAgICAgICAgcmV0dXJuIEZhbHNlCiAgICAgICAgZm9yIGkgaW4gcmFuZ2UoMiwgaW50KG4qKjAuNSkgKyAxKToKICAgICAgICAgICAgaWYgbiAlIGkgPT0gMDoKICAgICAgICAgICAgICAgIHJldHVybiBGYWxzZQogICAgICAgIHJldHVybiBUcnVlCmBgYAoK6YCJ5oup5Y6f5YiZ77ya5aaC5p6c5pa55rOV6ZyA6KaB6K6/6Zeu5a6e5L6L5bGe5oCn77yM5L2/55So5a6e5L6L5pa55rOV77yb5aaC5p6c5pa55rOV6ZyA6KaB6K6/6Zeu5oiW5L+u5pS557G757qn5Yir55qE54q25oCB77yM5oiW6ICF5L2c5Li65bel5Y6C5pa55rOV5Yib5bu65a6e5L6L77yM5L2/55So57G75pa55rOV77yb5aaC5p6c5pa55rOV6YC76L6R5LiK5bGe5LqO57G755qE5Yqf6IO96IyD55W05L2G5LiN6ZyA6KaB6K6/6Zeu5a6e5L6L5oiW57G75pWw5o2u77yM5L2/55So6Z2Z5oCB5pa55rOV44CCCgojIyMg6ICD5p+l6KaB54K5CgotIOS4ieenjeaWueazleeahOesrOS4gOS4qumakOW8j+WPguaVsOWMuuWIq++8iGBzZWxmYCB2cyBgY2xzYCB2cyDml6DvvIkKLSBgQGNsYXNzbWV0aG9kYCDlnKjlt6XljoLmlrnms5Xlkoznu6fmib/kuK3nmoTngbXmtLvmgKcKLSBgQHN0YXRpY21ldGhvZGAg5L2c5Li657G75ZG95ZCN56m66Ze05Lit5pmu6YCa5Ye95pWw55qE5pys6LSoCi0g5LiJ56eN5pa55rOV55qE6YCJ5oup5Y6f5YiZCi0g57G75pa55rOV5LitIGBjbHNgIOWcqOe7p+aJv+aXtuiHquWKqOaMh+WQkeWtkOexu+eahOeJueaApwo=
+---
+category: Python
+tags: [OOP, 类方法, 静态方法, 实例方法]
+difficulty: 中
+---
+
+## 类方法、静态方法和实例方法有什么区别？
+
+Python中有三种类型的方法：实例方法、类方法（`@classmethod`）和静态方法（`@staticmethod`）。请说明三者的区别、各自接收的第一个参数以及适用场景。
+
+### 参考答案
+
+实例方法、类方法和静态方法是Python类中定义方法的三种形式，它们在接收的隐式参数和适用场景上有明显区别。
+
+实例方法是最常见的方法类型，定义时第一个参数约定为 `self`，指向调用该方法的实例对象。实例方法可以自由访问和修改实例属性和类属性。适用于需要操作实例状态的场景。
+
+```python
+class MyClass:
+    def instance_method(self):
+        print(f"实例方法, self={self}")
+```
+
+类方法使用 `@classmethod` 装饰器，第一个参数约定为 `cls`，指向类本身而非实例。类方法可以通过类名或实例调用，`cls` 始终是类对象。类方法常用于工厂模式（替代构造函数）、操作类级别状态的场景。一个经典应用场景是替代构造函数：
+
+```python
+class Date:
+    def __init__(self, year, month, day):
+        self.year = year
+        self.month = month
+        self.day = day
+
+    @classmethod
+    def from_string(cls, date_str):
+        year, month, day = map(int, date_str.split('-'))
+        return cls(year, month, day)  # cls 可以是 Date 或其子类
+
+d = Date.from_string("2024-01-15")
+```
+
+类方法在继承体系中尤为重要，当子类调用 `from_string` 时，`cls` 会自动指向子类，工厂方法返回的也是子类实例，这比硬编码 `Date(...)` 更加灵活。
+
+静态方法使用 `@staticmethod` 装饰器，不接收隐式的 `self` 或 `cls` 参数。它本质上是一个被放在类命名空间中的普通函数。静态方法不能访问或修改实例或类状态，适用于逻辑上属于类的职责范围但不需要访问类或实例数据的功能。
+
+```python
+class MathUtils:
+    @staticmethod
+    def is_prime(n):
+        if n < 2:
+            return False
+        for i in range(2, int(n**0.5) + 1):
+            if n % i == 0:
+                return False
+        return True
+```
+
+选择原则：如果方法需要访问实例属性，使用实例方法；如果方法需要访问或修改类级别的状态，或者作为工厂方法创建实例，使用类方法；如果方法逻辑上属于类的功能范畴但不需要访问实例或类数据，使用静态方法。
+
+### 考查要点
+
+- 三种方法的第一个隐式参数区别（`self` vs `cls` vs 无）
+- `@classmethod` 在工厂方法和继承中的灵活性
+- `@staticmethod` 作为类命名空间中普通函数的本质
+- 三种方法的选择原则
+- 类方法中 `cls` 在继承时自动指向子类的特性

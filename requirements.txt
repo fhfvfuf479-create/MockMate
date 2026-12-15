@@ -1,1 +1,7 @@
-UHlRdDY+PTYuNi4wClB5UXQ2LVdlYkVuZ2luZT49Ni42LjAKcmVxdWVzdHM+PTIuMzEuMApudW1weT49MS4yNi4wCnNjaWtpdC1sZWFybj49MS4zLjAKcHl5YW1sPj02LjAKcHl0ZXN0Pj04LjAK
+PyQt6>=6.6.0
+PyQt6-WebEngine>=6.6.0
+requests>=2.31.0
+numpy>=1.26.0
+scikit-learn>=1.3.0
+pyyaml>=6.0
+pytest>=8.0

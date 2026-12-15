@@ -1,1 +1,106 @@
-IiIiUkFHIOeuoee6v+WNleWFg+a1i+ivlQoK5rWL6K+V5Y+M5rqQ5qOA57Si5rWB56iL77ya5ZCR6YeP5YyWIOKGkiDnm7jkvLzluqYg4oaSIFRvcC1LIOKGkiDlkIjlubYKIiIiCgppbXBvcnQgcHl0ZXN0CmltcG9ydCBvcwppbXBvcnQgc3lzCgpzeXMucGF0aC5pbnNlcnQoMCwgb3MucGF0aC5qb2luKG9zLnBhdGguZGlybmFtZShfX2ZpbGVfXyksICIuLiIsICJzcmMiKSkKCmZyb20gY29yZS52ZWN0b3Jfc3RvcmUgaW1wb3J0IFZlY3RvclN0b3JlCmZyb20gY29yZS5yYWcgaW1wb3J0IFJBR1BpcGVsaW5lCmZyb20gY29yZS5jb3N0X3RyYWNrZXIgaW1wb3J0IENvc3RUcmFja2VyCgoKY2xhc3MgVGVzdFZlY3RvclN0b3JlOgogICAgIiIiVmVjdG9yU3RvcmUg5Y2V5YWD5rWL6K+VIiIiCgogICAgZGVmIHRlc3RfYnVpbGRfaW5kZXhfd2l0aF9lbXB0eV9kb2NzKHNlbGYpOgogICAgICAgIHN0b3JlID0gVmVjdG9yU3RvcmUobW9kZT0idGZpZGYiKQogICAgICAgIHN0b3JlLmJ1aWxkX2luZGV4KFtdLCBbXSkKICAgICAgICByZXN1bHRzID0gc3RvcmUuc2VhcmNoKCJ0ZXN0IHF1ZXJ5IikKICAgICAgICBhc3NlcnQgcmVzdWx0cyA9PSBbXQoKICAgIGRlZiB0ZXN0X2J1aWxkX2luZGV4X2FuZF9zZWFyY2goc2VsZik6CiAgICAgICAgc3RvcmUgPSBWZWN0b3JTdG9yZShtb2RlPSJ0ZmlkZiIpCiAgICAgICAgZG9jcyA9IFsKICAgICAgICAgICAgIlB5dGhvbuS4reeahOijhemlsOWZqOaYr+S4gOenjemrmOmYtuWHveaVsO+8jOeUqOS6juWcqOS4jeS/ruaUueWOn+WHveaVsOeahOaDheWGteS4i+a3u+WKoOWKn+iDveOAgiIsCiAgICAgICAgICAgICJSQUfvvIjmo4DntKLlop7lvLrnlJ/miJDvvInmmK/kuIDnp43nu5PlkIjmo4DntKLlkoznlJ/miJDnmoTmioDmnK/mnrbmnoTjgIIiLAogICAgICAgICAgICAiVENQ5LiJ5qyh5o+h5omL5piv5bu656uL5Y+v6Z2g6L+e5o6l55qE6L+H56iL77yM5YyF5ZCrU1lO44CBU1lOLUFDS+WSjEFDS+OAgiIsCiAgICAgICAgICAgICLlv6vpgJ/mjpLluo/mmK/kuIDnp43liIbmsrvnrpfms5XvvIzlubPlnYfml7bpl7TlpI3mnYLluqbkuLpPKG5sb2duKeOAgiIsCiAgICAgICAgICAgICJSZWRpc+aYr+S4gOS4quWGheWtmOaVsOaNruW6k++8jOaUr+aMgeWkmuenjeaVsOaNrue7k+aehOWmgnN0cmluZ+OAgWhhc2jjgIFsaXN0562J44CCIiwKICAgICAgICBdCiAgICAgICAgaWRzID0gWyJkb2MxIiwgImRvYzIiLCAiZG9jMyIsICJkb2M0IiwgImRvYzUiXQogICAgICAgIHN0b3JlLmJ1aWxkX2luZGV4KGRvY3MsIGlkcykKCiAgICAgICAgIyDmkJzntKIgUHl0aG9uIOebuOWFs+WGheWuuQogICAgICAgIHJlc3VsdHMgPSBzdG9yZS5zZWFyY2goIlB5dGhvbuijhemlsOWZqCIsIHRvcF9rPTMpCiAgICAgICAgYXNzZXJ0IGxlbihyZXN1bHRzKSA+IDAKICAgICAgICAjIOacgOWMuemFjeeahOW6lOivpeaYryBkb2MxCiAgICAgICAgYXNzZXJ0IHJlc3VsdHNbMF1bMF0gPT0gImRvYzEiCiAgICAgICAgYXNzZXJ0IHJlc3VsdHNbMF1bMV0gPiAwICAjIOebuOS8vOW6piA+IDAKCiAgICBkZWYgdGVzdF9zZWFyY2hfd2l0aF9ub19yZXN1bHRzKHNlbGYpOgogICAgICAgIHN0b3JlID0gVmVjdG9yU3RvcmUobW9kZT0idGZpZGYiKQogICAgICAgIGRvY3MgPSBbIuWNleS4gOaWh+ahoyJdCiAgICAgICAgaWRzID0gWyJkb2MxIl0KICAgICAgICBzdG9yZS5idWlsZF9pbmRleChkb2NzLCBpZHMpCiAgICAgICAgcmVzdWx0cyA9IHN0b3JlLnNlYXJjaCgi5a6M5YWo5LiN55u45YWz5p+l6K+iWFlaQUJDIikKICAgICAgICBhc3NlcnQgbGVuKHJlc3VsdHMpID49IDAgICMg5bqU6K+l5LiN5Lya5oql6ZSZCgogICAgZGVmIHRlc3RfdG9wX2tfbGltaXQoc2VsZik6CiAgICAgICAgc3RvcmUgPSBWZWN0b3JTdG9yZShtb2RlPSJ0ZmlkZiIpCiAgICAgICAgZG9jcyA9IFtmIuaWh+ahoyB7aX0g55qE5YaF5a655rWL6K+VIiBmb3IgaSBpbiByYW5nZSgxMCldCiAgICAgICAgaWRzID0gW2YiZG9je2l9IiBmb3IgaSBpbiByYW5nZSgxMCldCiAgICAgICAgc3RvcmUuYnVpbGRfaW5kZXgoZG9jcywgaWRzKQogICAgICAgIHJlc3VsdHMgPSBzdG9yZS5zZWFyY2goIua1i+ivlSIsIHRvcF9rPTUpCiAgICAgICAgYXNzZXJ0IGxlbihyZXN1bHRzKSA8PSA1CgoKY2xhc3MgVGVzdFJBR1BpcGVsaW5lOgogICAgIiIiUkFHUGlwZWxpbmUg5Y2V5YWD5rWL6K+VIiIiCgogICAgZGVmIHRlc3Rfc2VhcmNoX3dpdGhvdXRfbGxtKHNlbGYpOgogICAgICAgIHN0b3JlID0gVmVjdG9yU3RvcmUobW9kZT0idGZpZGYiKQogICAgICAgIGNvc3RfdHJhY2tlciA9IENvc3RUcmFja2VyKGRhdGFfZGlyPSJkYXRhIikKICAgICAgICBwaXBlbGluZSA9IFJBR1BpcGVsaW5lKHN0b3JlLCBjb3N0X3RyYWNrZXIsIGxsbV9jYWxsPU5vbmUpCgogICAgICAgIGRvY3MgPSBbIlJBR+aKgOacr+aWh+ahoyIsICJQeXRob27nvJbnqIsiLCAi572R57uc5Y2P6K6uIl0KICAgICAgICBpZHMgPSBbInJhZy5tZCIsICJweXRob24ubWQiLCAibmV0d29yay5tZCJdCiAgICAgICAgc3RvcmUuYnVpbGRfaW5kZXgoZG9jcywgaWRzKQoKICAgICAgICAjIOaXoCBMTE0g5pe255qE5p+l6K+iCiAgICAgICAgcmVzdWx0ID0gcGlwZWxpbmUucXVlcnkoIlJBR+ebuOWFsyIsIHRvcF9rPTIpCiAgICAgICAgYXNzZXJ0ICJhbnN3ZXIiIGluIHJlc3VsdAogICAgICAgIGFzc2VydCAic291cmNlcyIgaW4gcmVzdWx0CiAgICAgICAgYXNzZXJ0ICJjb3N0IiBpbiByZXN1bHQKICAgICAgICBhc3NlcnQgIkFQSSBLZXkiIGluIHJlc3VsdFsiYW5zd2VyIl0gb3IgbGVuKHJlc3VsdFsic291cmNlcyJdKSA+IDAKCiAgICBkZWYgdGVzdF9yZWxldmFudF9xdWVzdGlvbnMoc2VsZik6CiAgICAgICAgc3RvcmUgPSBWZWN0b3JTdG9yZShtb2RlPSJ0ZmlkZiIpCiAgICAgICAgY29zdF90cmFja2VyID0gQ29zdFRyYWNrZXIoZGF0YV9kaXI9ImRhdGEiKQogICAgICAgIHBpcGVsaW5lID0gUkFHUGlwZWxpbmUoc3RvcmUsIGNvc3RfdHJhY2tlcikKCiAgICAgICAgZG9jcyA9IFsKICAgICAgICAgICAgIlB5dGhvbumdouWQkeWvueixoee8lueoiyIsCiAgICAgICAgICAgICJKYXZhIFNwcmluZ+ahhuaetiIsCiAgICAgICAgICAgICJQeXRob27lvILmraXnvJbnqIthc3luY2lvIiwKICAgICAgICBdCiAgICAgICAgaWRzID0gWyJweXRob25fb29wIiwgImphdmFfc3ByaW5nIiwgInB5dGhvbl9hc3luYyJdCiAgICAgICAgc3RvcmUuYnVpbGRfaW5kZXgoZG9jcywgaWRzKQoKICAgICAgICByZXN1bHRzID0gcGlwZWxpbmUuZ2V0X3JlbGV2YW50X3F1ZXN0aW9ucygiUHl0aG9uIiwgdG9wX2s9MykKICAgICAgICBhc3NlcnQgbGVuKHJlc3VsdHMpID4gMAogICAgICAgICMg5qOA5p+l5ZKMIFB5dGhvbiDnm7jlhbPnmoTnu5PmnpwKICAgICAgICBweXRob25fcmVzdWx0cyA9IFtyIGZvciByIGluIHJlc3VsdHMgaWYgInB5dGhvbiIgaW4gclsiZG9jX2lkIl1dCiAgICAgICAgYXNzZXJ0IGxlbihweXRob25fcmVzdWx0cykgPiAwCgogICAgZGVmIHRlc3Rfc2VhcmNoX2VtcHR5X2luZGV4KHNlbGYpOgogICAgICAgIHN0b3JlID0gVmVjdG9yU3RvcmUobW9kZT0idGZpZGYiKQogICAgICAgIGNvc3RfdHJhY2tlciA9IENvc3RUcmFja2VyKGRhdGFfZGlyPSJkYXRhIikKICAgICAgICBwaXBlbGluZSA9IFJBR1BpcGVsaW5lKHN0b3JlLCBjb3N0X3RyYWNrZXIpCgogICAgICAgIGFzc2VydCBwaXBlbGluZS5zZWFyY2goInF1ZXJ5IikgPT0gW10KICAgICAgICBhc3NlcnQgbGVuKHBpcGVsaW5lLmdldF9yZWxldmFudF9xdWVzdGlvbnMoInF1ZXJ5IikpID09IDAK
+"""RAG 管线单元测试
+
+测试双源检索流程：向量化 → 相似度 → Top-K → 合并
+"""
+
+import pytest
+import os
+import sys
+
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
+
+from core.vector_store import VectorStore
+from core.rag import RAGPipeline
+from core.cost_tracker import CostTracker
+
+
+class TestVectorStore:
+    """VectorStore 单元测试"""
+
+    def test_build_index_with_empty_docs(self):
+        store = VectorStore(mode="tfidf")
+        store.build_index([], [])
+        results = store.search("test query")
+        assert results == []
+
+    def test_build_index_and_search(self):
+        store = VectorStore(mode="tfidf")
+        docs = [
+            "Python中的装饰器是一种高阶函数，用于在不修改原函数的情况下添加功能。",
+            "RAG（检索增强生成）是一种结合检索和生成的技术架构。",
+            "TCP三次握手是建立可靠连接的过程，包含SYN、SYN-ACK和ACK。",
+            "快速排序是一种分治算法，平均时间复杂度为O(nlogn)。",
+            "Redis是一个内存数据库，支持多种数据结构如string、hash、list等。",
+        ]
+        ids = ["doc1", "doc2", "doc3", "doc4", "doc5"]
+        store.build_index(docs, ids)
+
+        # 搜索 Python 相关内容
+        results = store.search("Python装饰器", top_k=3)
+        assert len(results) > 0
+        # 最匹配的应该是 doc1
+        assert results[0][0] == "doc1"
+        assert results[0][1] > 0  # 相似度 > 0
+
+    def test_search_with_no_results(self):
+        store = VectorStore(mode="tfidf")
+        docs = ["单一文档"]
+        ids = ["doc1"]
+        store.build_index(docs, ids)
+        results = store.search("完全不相关查询XYZABC")
+        assert len(results) >= 0  # 应该不会报错
+
+    def test_top_k_limit(self):
+        store = VectorStore(mode="tfidf")
+        docs = [f"文档 {i} 的内容测试" for i in range(10)]
+        ids = [f"doc{i}" for i in range(10)]
+        store.build_index(docs, ids)
+        results = store.search("测试", top_k=5)
+        assert len(results) <= 5
+
+
+class TestRAGPipeline:
+    """RAGPipeline 单元测试"""
+
+    def test_search_without_llm(self):
+        store = VectorStore(mode="tfidf")
+        cost_tracker = CostTracker(data_dir="data")
+        pipeline = RAGPipeline(store, cost_tracker, llm_call=None)
+
+        docs = ["RAG技术文档", "Python编程", "网络协议"]
+        ids = ["rag.md", "python.md", "network.md"]
+        store.build_index(docs, ids)
+
+        # 无 LLM 时的查询
+        result = pipeline.query("RAG相关", top_k=2)
+        assert "answer" in result
+        assert "sources" in result
+        assert "cost" in result
+        assert "API Key" in result["answer"] or len(result["sources"]) > 0
+
+    def test_relevant_questions(self):
+        store = VectorStore(mode="tfidf")
+        cost_tracker = CostTracker(data_dir="data")
+        pipeline = RAGPipeline(store, cost_tracker)
+
+        docs = [
+            "Python面向对象编程",
+            "Java Spring框架",
+            "Python异步编程asyncio",
+        ]
+        ids = ["python_oop", "java_spring", "python_async"]
+        store.build_index(docs, ids)
+
+        results = pipeline.get_relevant_questions("Python", top_k=3)
+        assert len(results) > 0
+        # 检查和 Python 相关的结果
+        python_results = [r for r in results if "python" in r["doc_id"]]
+        assert len(python_results) > 0
+
+    def test_search_empty_index(self):
+        store = VectorStore(mode="tfidf")
+        cost_tracker = CostTracker(data_dir="data")
+        pipeline = RAGPipeline(store, cost_tracker)
+
+        assert pipeline.search("query") == []
+        assert len(pipeline.get_relevant_questions("query")) == 0

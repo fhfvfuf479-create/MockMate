@@ -1,1 +1,74 @@
-LS0tCmNhdGVnb3J5OiBQeXRob24KdGFnczogW2FzeW5jaW8sIOW8guatpei/reS7o+WZqCwgYXN5bmMgZm9yLCBhc3luY+eUn+aIkOWZqF0KZGlmZmljdWx0eTog5LitCi0tLQoKIyMg5LuA5LmI5piv5byC5q2l6L+t5Luj5Zmo77yfYXN5bmMgZm9y5ZKMYXN5bmMgd2l0aOeahOeUqOazleaYr+S7gOS5iO+8nwoKUHl0aG9uIDMuNSvlvJXlhaXkuoblvILmraXov63ku6PlmajlkozlvILmraXkuIrkuIvmlofnrqHnkIblmajjgILor7fop6Pph4ogYGFzeW5jIGZvcmAg5ZKMIGBhc3luYyB3aXRoYCDnmoTljp/nkIbvvIzlubbnu5nlh7rlvILmraXnlJ/miJDlmajnmoTlrp7njrDnpLrkvovjgIIKCiMjIyDlj4LogIPnrZTmoYgKCuW8guatpei/reS7o+WZqOWSjOW8guatpeS4iuS4i+aWh+euoeeQhuWZqOaYr2FzeW5jaW/nlJ/mgIHkuK3nmoTph43opoHnibnmgKfvvIzlroPku6zlhYHorrjlnKjlvILmraXnjq/looPkuK3ov5vooYzov63ku6PlkozotYTmupDnrqHnkIbjgIIKCuW8guatpei/reS7o+WZqOmcgOimgeWunueOsCBgX19haXRlcl9fKClgIOWSjCBgX19hbmV4dF9fKClgIOS4pOS4quaWueazleOAgmBfX2FpdGVyX19gIOi/lOWbnui/reS7o+WZqOiHqui6q++8jGBfX2FuZXh0X19gIOi/lOWbnuS4gOS4quWPr+etieW+heWvueixoe+8jOW9k+ayoeacieabtOWkmuWFg+e0oOaXtuaKm+WHuiBgU3RvcEFzeW5jSXRlcmF0aW9uYCDlvILluLjjgIJgYXN5bmMgZm9yYCDor63ms5XkvJroh6rliqggYGF3YWl0YCDmr4/mrKEgYF9fYW5leHRfXygpYCDnmoTov5Tlm57lgLzjgIIKCuW8guatpeeUn+aIkOWZqOS9v+eUqCBgYXN5bmMgZGVmYCDphY3lkIggYHlpZWxkYCDlrprkuYnvvIzoh6rliqjlrp7njrDlvILmraXov63ku6PlmajljY/orq7vvJoKCmBgYHB5dGhvbgppbXBvcnQgYXN5bmNpbwoKYXN5bmMgZGVmIGFzeW5jX3JhbmdlKG4pOgogICAgZm9yIGkgaW4gcmFuZ2Uobik6CiAgICAgICAgYXdhaXQgYXN5bmNpby5zbGVlcCgwLjEpICAjIOaooeaLn+W8guatpeaTjeS9nAogICAgICAgIHlpZWxkIGkKCmFzeW5jIGRlZiBtYWluKCk6CiAgICBhc3luYyBmb3IgaXRlbSBpbiBhc3luY19yYW5nZSg1KToKICAgICAgICBwcmludChpdGVtKSAgIyAwLCAxLCAyLCAzLCA0ICjmr4/pmpQwLjHnp5IpCgphc3luY2lvLnJ1bihtYWluKCkpCmBgYAoK5byC5q2l55Sf5oiQ5Zmo55qE5LyY5Yq/5Zyo5LqO5Y+v5Lul5aSE55CG5rWB5byP5pWw5o2u4oCU4oCU6YCQ5Liq5Lqn5Ye65YWD57Sg77yM5q+P5Liq5YWD57Sg5Y+v6IO95raJ5Y+K5byC5q2lSU/mk43kvZzvvIjlpoLku47mlbDmja7lupPliIbmibnor7vlj5bjgIHku45XZWJTb2NrZXTmjqXmlLbmtojmga/mtYHvvInvvIzogIzkuI3pnIDopoHnrYnlvoXmiYDmnInmlbDmja7liqDovb3lrozmr5XjgIIKCuW8guatpeS4iuS4i+aWh+euoeeQhuWZqOmcgOimgeWunueOsCBgX19hZW50ZXJfXygpYCDlkowgYF9fYWV4aXRfXygpYCDmlrnms5XvvIzkvb/nlKggYGFzeW5jIHdpdGhgIOivreazleOAguS4juWQjOatpeeahCBgd2l0aGAg57G75Ly877yMYF9fYWVudGVyX19gIOWcqOi/m+WFpeS4iuS4i+aWh+aXtuaJp+ihjOW5tui/lOWbnui1hOa6kO+8jGBfX2FleGl0X19gIOWcqOmAgOWHuuS4iuS4i+aWh+aXtuaJp+ihjOa4heeQhuW3peS9nOOAguWMuuWIq+WcqOS6jui/meS6m+aWueazleWPr+S7peaYr+WNj+eoi++8jOWFgeiuuOWcqOi/m+WFpS/pgIDlh7rml7bmiafooYzlvILmraXmk43kvZzjgIIKCmBgYHB5dGhvbgpjbGFzcyBBc3luY0RCQ29ubmVjdGlvbjoKICAgIGFzeW5jIGRlZiBfX2FlbnRlcl9fKHNlbGYpOgogICAgICAgIHNlbGYuY29ubiA9IGF3YWl0IGNyZWF0ZV9jb25uZWN0aW9uKCkKICAgICAgICByZXR1cm4gc2VsZi5jb25uCgogICAgYXN5bmMgZGVmIF9fYWV4aXRfXyhzZWxmLCBleGNfdHlwZSwgZXhjX3ZhbCwgZXhjX3RiKToKICAgICAgICBhd2FpdCBzZWxmLmNvbm4uY2xvc2UoKQogICAgICAgIHJldHVybiBGYWxzZSAgIyDkuI3mipHliLblvILluLgKCmFzeW5jIGRlZiBtYWluKCk6CiAgICBhc3luYyB3aXRoIEFzeW5jREJDb25uZWN0aW9uKCkgYXMgY29ubjoKICAgICAgICBkYXRhID0gYXdhaXQgY29ubi5xdWVyeSgiU0VMRUNUICogRlJPTSB1c2VycyIpCiAgICAgICAgcHJpbnQoZGF0YSkKYGBgCgrlvILmraXkuIrkuIvmlofnrqHnkIblmajnmoTlhbjlnovlupTnlKjlnLrmma/ljIXmi6zvvJrlvILmraXmlbDmja7lupPov57mjqXnrqHnkIbjgIHlvILmraXplIHvvIhgYXN5bmNpby5Mb2NrYO+8ieOAgeW8guatpeaWh+S7tklP44CB572R57uc6L+e5o6l5rGg566h55CG562J44CCYGFzeW5jaW8udGltZW91dCgpYO+8iFB5dGhvbiAzLjExK++8ieS5n+S9v+eUqOW8guatpeS4iuS4i+aWh+euoeeQhuWZqOadpeaPkOS+m+i2heaXtuaOp+WItu+8mgoKYGBgcHl0aG9uCmFzeW5jIGRlZiBmZXRjaF93aXRoX3RpbWVvdXQoKToKICAgIHRyeToKICAgICAgICBhc3luYyB3aXRoIGFzeW5jaW8udGltZW91dCg1KToKICAgICAgICAgICAgZGF0YSA9IGF3YWl0IHNsb3dfZmV0Y2goKQogICAgICAgICAgICByZXR1cm4gZGF0YQogICAgZXhjZXB0IGFzeW5jaW8uVGltZW91dEVycm9yOgogICAgICAgIHByaW50KCLmk43kvZzotoXml7YiKQpgYGAKCumcgOimgeazqOaEj++8jOW8guatpeeUn+aIkOWZqOWcqFB5dGhvbiAzLjbkuYvliY3kuI3mlK/mjIEgYHlpZWxkYCDlnKggYGFzeW5jIGRlZmAg5Lit5L2/55So77yMMy425LmL5ZCO6L+Z5LiA6ZmQ5Yi26KKr56e76Zmk44CC5q2k5aSW77yM5byC5q2l55Sf5oiQ5Zmo5pyJ54m55q6K55qE5Z6D5Zy+5Zue5pS25py65Yi277yM5Zyo5LqL5Lu25b6q546v5YWz6Zet5pe26ZyA6KaB56Gu5L+d5byC5q2l55Sf5oiQ5Zmo6KKr5q2j56Gu5YWz6Zet77yI6YCa6L+HIGBhZ2VuLmFjbG9zZSgpYO+8ie+8jOWQpuWImeWPr+iDveWvvOiHtOi1hOa6kOazhOa8j+aIluitpuWRiuOAggoKIyMjIOiAg+afpeimgeeCuQoKLSDlvILmraXov63ku6PlmajljY/orq7vvIhgX19haXRlcl9fYCDlkowgYF9fYW5leHRfX2DvvInkuI4gYGFzeW5jIGZvcmAKLSDlvILmraXnlJ/miJDlmajvvIhgYXN5bmMgZGVmYCArIGB5aWVsZGDvvInnmoTnroDmtIHor63ms5UKLSDlvILmraXkuIrkuIvmlofnrqHnkIblmajvvIhgX19hZW50ZXJfX2AvYF9fYWV4aXRfX2DvvInkuI4gYGFzeW5jIHdpdGhgCi0g5byC5q2l55Sf5oiQ5Zmo5Zyo5rWB5byP5pWw5o2u5aSE55CG5Lit55qE5bqU55SoCi0g5byC5q2l55Sf5oiQ5Zmo55qE6LWE5rqQ5riF55CG77yIYGFjbG9zZSgpYO+8iemcgOaxggo=
+---
+category: Python
+tags: [asyncio, 异步迭代器, async for, async生成器]
+difficulty: 中
+---
+
+## 什么是异步迭代器？async for和async with的用法是什么？
+
+Python 3.5+引入了异步迭代器和异步上下文管理器。请解释 `async for` 和 `async with` 的原理，并给出异步生成器的实现示例。
+
+### 参考答案
+
+异步迭代器和异步上下文管理器是asyncio生态中的重要特性，它们允许在异步环境中进行迭代和资源管理。
+
+异步迭代器需要实现 `__aiter__()` 和 `__anext__()` 两个方法。`__aiter__` 返回迭代器自身，`__anext__` 返回一个可等待对象，当没有更多元素时抛出 `StopAsyncIteration` 异常。`async for` 语法会自动 `await` 每次 `__anext__()` 的返回值。
+
+异步生成器使用 `async def` 配合 `yield` 定义，自动实现异步迭代器协议：
+
+```python
+import asyncio
+
+async def async_range(n):
+    for i in range(n):
+        await asyncio.sleep(0.1)  # 模拟异步操作
+        yield i
+
+async def main():
+    async for item in async_range(5):
+        print(item)  # 0, 1, 2, 3, 4 (每隔0.1秒)
+
+asyncio.run(main())
+```
+
+异步生成器的优势在于可以处理流式数据——逐个产出元素，每个元素可能涉及异步IO操作（如从数据库分批读取、从WebSocket接收消息流），而不需要等待所有数据加载完毕。
+
+异步上下文管理器需要实现 `__aenter__()` 和 `__aexit__()` 方法，使用 `async with` 语法。与同步的 `with` 类似，`__aenter__` 在进入上下文时执行并返回资源，`__aexit__` 在退出上下文时执行清理工作。区别在于这些方法可以是协程，允许在进入/退出时执行异步操作。
+
+```python
+class AsyncDBConnection:
+    async def __aenter__(self):
+        self.conn = await create_connection()
+        return self.conn
+
+    async def __aexit__(self, exc_type, exc_val, exc_tb):
+        await self.conn.close()
+        return False  # 不抑制异常
+
+async def main():
+    async with AsyncDBConnection() as conn:
+        data = await conn.query("SELECT * FROM users")
+        print(data)
+```
+
+异步上下文管理器的典型应用场景包括：异步数据库连接管理、异步锁（`asyncio.Lock`）、异步文件IO、网络连接池管理等。`asyncio.timeout()`（Python 3.11+）也使用异步上下文管理器来提供超时控制：
+
+```python
+async def fetch_with_timeout():
+    try:
+        async with asyncio.timeout(5):
+            data = await slow_fetch()
+            return data
+    except asyncio.TimeoutError:
+        print("操作超时")
+```
+
+需要注意，异步生成器在Python 3.6之前不支持 `yield` 在 `async def` 中使用，3.6之后这一限制被移除。此外，异步生成器有特殊的垃圾回收机制，在事件循环关闭时需要确保异步生成器被正确关闭（通过 `agen.aclose()`），否则可能导致资源泄漏或警告。
+
+### 考查要点
+
+- 异步迭代器协议（`__aiter__` 和 `__anext__`）与 `async for`
+- 异步生成器（`async def` + `yield`）的简洁语法
+- 异步上下文管理器（`__aenter__`/`__aexit__`）与 `async with`
+- 异步生成器在流式数据处理中的应用
+- 异步生成器的资源清理（`aclose()`）需求

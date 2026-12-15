@@ -1,1 +1,140 @@
-IyAtKi0gbW9kZTogcHl0aG9uIDsgY29kaW5nOiB1dGYtOCAtKi0KIiIiQUkg6Z2i6K+V5Yqp5omLIOKAlCBQeUluc3RhbGxlciDmiZPljIXphY3nva4KCuS9v+eUqOaWueazlToKICAgIHBpcCBpbnN0YWxsIHB5aW5zdGFsbGVyCiAgICBweWluc3RhbGxlciBpbnRlcnZpZXctYXNzaXN0YW50LnNwZWMKCui+k+WHujogZGlzdC9BSemdouivleWKqeaJiy9BSemdouivleWKqeaJiy5leGUKIiIiCgppbXBvcnQgb3MKZnJvbSBQeUluc3RhbGxlci51dGlscy5ob29rcyBpbXBvcnQgY29sbGVjdF9kYXRhX2ZpbGVzLCBjb2xsZWN0X3N1Ym1vZHVsZXMKCiMgc3BlYyDoh6rouqvmiYDlnKjnm67lvZUgPSDpobnnm67moLnnm67lvZUKUFJPSkVDVF9ST09UID0gb3MucGF0aC5hYnNwYXRoKFNQRUNQQVRIKSAgIyBub3FhOiBGODIxIChTUEVDUEFUSCDnlLEgUHlJbnN0YWxsZXIg5rOo5YWlKQpTUkNfRElSID0gb3MucGF0aC5qb2luKFBST0pFQ1RfUk9PVCwgInNyYyIpCgojIOKUgOKUgCDpmpDol4/lr7zlhaUg4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACiMg5rOo5oSPOiBzcmMvX19pbml0X18ucHkg5a2Y5ZyoIC0+IHNyYy8g5piv5LiA5LiqIHBhY2thZ2Us5qih5Z2X5ZCN5pivIHNyYy54eHgKaGlkZGVuaW1wb3J0cyA9IFsKICAgICMgc2Npa2l0LWxlYXJuIC8gbnVtcHkg5YWo6YOo5a2Q5qih5Z2XCiAgICAic2tsZWFybiIsCiAgICAic2tsZWFybi5mZWF0dXJlX2V4dHJhY3Rpb24udGV4dCIsCiAgICAic2tsZWFybi5tZXRyaWNzLnBhaXJ3aXNlIiwKICAgICJza2xlYXJuLnV0aWxzLl90eXBlZGVmcyIsCiAgICAic2tsZWFybi51dGlscy5fd2VpZ2h0X3ZlY3RvciIsCiAgICAic2tsZWFybi5uZWlnaGJvcnMuX3R5cGVkZWZzIiwKICAgICJza2xlYXJuLm5laWdoYm9ycy5fcXVhZF90cmVlIiwKICAgICJudW1weSIsCiAgICAibnVtcHkuX2NvcmUiLAogICAgIm51bXB5Ll9jb3JlLl9tdWx0aWFycmF5X3VtYXRoIiwKICAgICMg6aG555uu5YaF6YOo5qih5Z2XKOS7pSBzcmMuIOS4uuWJjee8gCzlm6DkuLogc3JjL19faW5pdF9fLnB5IOWtmOWcqCkKICAgICJzcmMiLAogICAgInNyYy5hcHAiLAogICAgInNyYy5icmlkZ2UiLAogICAgInNyYy5jb25maWciLAogICAgInNyYy52ZXJzaW9uIiwKICAgICJzcmMuY29yZSIsCiAgICAic3JjLmNvcmUuY29zdF90cmFja2VyIiwKICAgICJzcmMuY29yZS52ZWN0b3Jfc3RvcmUiLAogICAgInNyYy5jb3JlLnJhZyIsCiAgICAic3JjLmNvcmUuYWdlbnQiLAogICAgInNyYy5rbm93bGVkZ2UiLAogICAgInNyYy5rbm93bGVkZ2UubG9hZGVyIiwKICAgICJzcmMua25vd2xlZGdlLm1vZGVscyIsCiAgICAic3JjLmtub3dsZWRnZS5pbmRleGVyIiwKICAgICJzcmMua25vd2xlZGdlLnF1ZXN0aW9uX2dlbiIsCiAgICAic3JjLm9ic2lkaWFuIiwKICAgICJzcmMub2JzaWRpYW4uYXJjaGl2ZSIsCl0KaGlkZGVuaW1wb3J0cyArPSBjb2xsZWN0X3N1Ym1vZHVsZXMoInNrbGVhcm4iKQpoaWRkZW5pbXBvcnRzICs9IGNvbGxlY3Rfc3VibW9kdWxlcygibnVtcHkiKQpoaWRkZW5pbXBvcnRzICs9IGNvbGxlY3Rfc3VibW9kdWxlcygiUHlRdDYiKQpoaWRkZW5pbXBvcnRzICs9IGNvbGxlY3Rfc3VibW9kdWxlcygiUHlRdDYuUXRDb3JlIikKaGlkZGVuaW1wb3J0cyArPSBjb2xsZWN0X3N1Ym1vZHVsZXMoIlB5UXQ2LlF0R3VpIikKaGlkZGVuaW1wb3J0cyArPSBjb2xsZWN0X3N1Ym1vZHVsZXMoIlB5UXQ2LlF0V2lkZ2V0cyIpCmhpZGRlbmltcG9ydHMgKz0gY29sbGVjdF9zdWJtb2R1bGVzKCJQeVF0Ni5RdFdlYkVuZ2luZUNvcmUiKQpoaWRkZW5pbXBvcnRzICs9IGNvbGxlY3Rfc3VibW9kdWxlcygiUHlRdDYuUXRXZWJFbmdpbmVXaWRnZXRzIikKaGlkZGVuaW1wb3J0cyArPSBjb2xsZWN0X3N1Ym1vZHVsZXMoIlB5UXQ2LlF0V2ViQ2hhbm5lbCIpCmhpZGRlbmltcG9ydHMgKz0gY29sbGVjdF9zdWJtb2R1bGVzKCJQeVF0Ni5RdE5ldHdvcmsiKQpoaWRkZW5pbXBvcnRzICs9IGNvbGxlY3Rfc3VibW9kdWxlcygiUHlRdDYuUXRRbWwiKQpoaWRkZW5pbXBvcnRzICs9IGNvbGxlY3Rfc3VibW9kdWxlcygiUHlRdDYuUXRRdWljayIpCiMg5Y676YeNCmhpZGRlbmltcG9ydHMgPSBzb3J0ZWQoc2V0KGhpZGRlbmltcG9ydHMpKQoKIyDilIDilIAg5pWw5o2u5paH5Lu2IOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgApkYXRhcyA9IFsKICAgIChvcy5wYXRoLmpvaW4oUFJPSkVDVF9ST09ULCAiZnJvbnRlbmQiLCAiZGlzdCIpLCAiZnJvbnRlbmQvZGlzdCIpLAogICAgKG9zLnBhdGguam9pbihQUk9KRUNUX1JPT1QsICJjb25maWcuZXhhbXBsZS5qc29uIiksICIuIiksCiAgICAob3MucGF0aC5qb2luKFBST0pFQ1RfUk9PVCwgImRhdGEiLCAicXVlc3Rpb25zIiksICJkYXRhL3F1ZXN0aW9ucyIpLApdCgojIFB5UXQ2IOiHqui6q+eahCB0cmFuc2xhdGlvbi9xbWwvcXJjIOaWh+S7tijpgb/lhY0gV2ViRW5naW5lIOi/kOihjOaXtuaJvuS4jeWIsCBRdCDotYTmupApCmZvciBwa2cgaW4gKCJQeVF0NiIsICJQeVF0Ni5RdENvcmUiLCAiUHlRdDYuUXROZXR3b3JrIiwgIlB5UXQ2LlF0V2ViRW5naW5lQ29yZSIpOgogICAgZGF0YXMgKz0gY29sbGVjdF9kYXRhX2ZpbGVzKAogICAgICAgIHBrZywKICAgICAgICBpbmNsdWRlcz1bIioucW0iLCAiKi5xcmMiLCAiKi5xbWwiXSwKICAgICkKZGF0YXMgPSBsaXN0KHNldChkYXRhcykpCgojIOKUgOKUgCBBbmFseXNpcyDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKYSA9IEFuYWx5c2lzKAogICAgWyJydW4ucHkiXSwKICAgICMgcGF0aGV4IOWKoOWFpSBzcmMvIOagueebruW9leS4jumhueebruagueebruW9lSzorqkgUHlJbnN0YWxsZXIg6IO96Kej5p6QIHNyYy54eHgg5b2i5byP5a+85YWlCiAgICBwYXRoZXg9W1BST0pFQ1RfUk9PVCwgU1JDX0RJUl0sCiAgICBiaW5hcmllcz1bXSwKICAgIGRhdGFzPWRhdGFzLAogICAgaGlkZGVuaW1wb3J0cz1oaWRkZW5pbXBvcnRzLAogICAgaG9va3NwYXRoPVtdLAogICAgaG9va3Njb25maWc9e30sCiAgICBydW50aW1lX2hvb2tzPVtdLAogICAgZXhjbHVkZXM9WwogICAgICAgICMg5rOo5oSPOnB5dGVzdCDkuI4gdW5pdHRlc3Qg5LiN5Y+v5o6S6ZmkIOKAlCBudW1weS50ZXN0aW5nIC8gc2NpcHkgLyBza2xlYXJuIOmTvui3r+S+nei1liB1bml0dGVzdAogICAgICAgICJtYXRwbG90bGliIiwKICAgICAgICAiUElMIiwKICAgICAgICAiY3YyIiwKICAgICAgICAiUHlTaWRlNiIsCiAgICAgICAgIlB5U2lkZTYuUXRDb3JlIiwKICAgICAgICAiUHlTaWRlNi5RdEd1aSIsCiAgICAgICAgIlB5U2lkZTYuUXRXaWRnZXRzIiwKICAgICAgICAic2hpYm9rZW42IiwKICAgIF0sCiAgICBub2FyY2hpdmU9RmFsc2UsCikKCiMg4pSA4pSAIFBZWiDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKcHl6ID0gUFlaKGEucHVyZSkKCiMg4pSA4pSAIEVYRSDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKZXhlID0gRVhFKAogICAgcHl6LAogICAgYS5zY3JpcHRzLAogICAgYS5iaW5hcmllcywKICAgIGEuZGF0YXMsCiAgICBbXSwKICAgIG5hbWU9IkFJ6Z2i6K+V5Yqp5omLIiwKICAgIGRlYnVnPUZhbHNlLAogICAgYm9vdGxvYWRlcl9pZ25vcmVfc2lnbmFscz1GYWxzZSwKICAgIHN0cmlwPUZhbHNlLAogICAgdXB4PVRydWUsCiAgICB1cHhfZXhjbHVkZT1bXSwKICAgIHJ1bnRpbWVfdG1wZGlyPU5vbmUsCiAgICBjb25zb2xlPUZhbHNlLAogICAgZGlzYWJsZV93aW5kb3dlZF90cmFjZWJhY2s9VHJ1ZSwKICAgIGFyZ3ZfZW11bGF0aW9uPUZhbHNlLAogICAgdGFyZ2V0X2FyY2g9Tm9uZSwKICAgIGNvZGVzaWduX2lkZW50aXR5PU5vbmUsCiAgICBlbnRpdGxlbWVudHNfZmlsZT1Ob25lLAopCgojIOKUgOKUgCBDT0xMRUNUIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgApjb2xsID0gQ09MTEVDVCgKICAgIGV4ZSwKICAgIGEuYmluYXJpZXMsCiAgICBhLmRhdGFzLAogICAgc3RyaXA9RmFsc2UsCiAgICB1cHg9VHJ1ZSwKICAgIHVweF9leGNsdWRlPVtdLAogICAgbmFtZT0iQUnpnaLor5XliqnmiYsiLAopCg==
+# -*- mode: python ; coding: utf-8 -*-
+"""AI 面试助手 — PyInstaller 打包配置
+
+使用方法:
+    pip install pyinstaller
+    pyinstaller interview-assistant.spec
+
+输出: dist/AI面试助手/AI面试助手.exe
+"""
+
+import os
+from PyInstaller.utils.hooks import collect_data_files, collect_submodules
+
+# spec 自身所在目录 = 项目根目录
+PROJECT_ROOT = os.path.abspath(SPECPATH)  # noqa: F821 (SPECPATH 由 PyInstaller 注入)
+SRC_DIR = os.path.join(PROJECT_ROOT, "src")
+
+# ── 隐藏导入 ──────────────────────────────────────────────────────────
+# 注意: src/__init__.py 存在 -> src/ 是一个 package,模块名是 src.xxx
+hiddenimports = [
+    # scikit-learn / numpy 全部子模块
+    "sklearn",
+    "sklearn.feature_extraction.text",
+    "sklearn.metrics.pairwise",
+    "sklearn.utils._typedefs",
+    "sklearn.utils._weight_vector",
+    "sklearn.neighbors._typedefs",
+    "sklearn.neighbors._quad_tree",
+    "numpy",
+    "numpy._core",
+    "numpy._core._multiarray_umath",
+    # 项目内部模块(以 src. 为前缀,因为 src/__init__.py 存在)
+    "src",
+    "src.app",
+    "src.bridge",
+    "src.config",
+    "src.version",
+    "src.core",
+    "src.core.cost_tracker",
+    "src.core.vector_store",
+    "src.core.rag",
+    "src.core.agent",
+    "src.knowledge",
+    "src.knowledge.loader",
+    "src.knowledge.models",
+    "src.knowledge.indexer",
+    "src.knowledge.question_gen",
+    "src.obsidian",
+    "src.obsidian.archive",
+]
+hiddenimports += collect_submodules("sklearn")
+hiddenimports += collect_submodules("numpy")
+hiddenimports += collect_submodules("PyQt6")
+hiddenimports += collect_submodules("PyQt6.QtCore")
+hiddenimports += collect_submodules("PyQt6.QtGui")
+hiddenimports += collect_submodules("PyQt6.QtWidgets")
+hiddenimports += collect_submodules("PyQt6.QtWebEngineCore")
+hiddenimports += collect_submodules("PyQt6.QtWebEngineWidgets")
+hiddenimports += collect_submodules("PyQt6.QtWebChannel")
+hiddenimports += collect_submodules("PyQt6.QtNetwork")
+hiddenimports += collect_submodules("PyQt6.QtQml")
+hiddenimports += collect_submodules("PyQt6.QtQuick")
+# 去重
+hiddenimports = sorted(set(hiddenimports))
+
+# ── 数据文件 ──────────────────────────────────────────────────────────
+datas = [
+    (os.path.join(PROJECT_ROOT, "frontend", "dist"), "frontend/dist"),
+    (os.path.join(PROJECT_ROOT, "config.example.json"), "."),
+    (os.path.join(PROJECT_ROOT, "data", "questions"), "data/questions"),
+]
+
+# PyQt6 自身的 translation/qml/qrc 文件(避免 WebEngine 运行时找不到 Qt 资源)
+for pkg in ("PyQt6", "PyQt6.QtCore", "PyQt6.QtNetwork", "PyQt6.QtWebEngineCore"):
+    datas += collect_data_files(
+        pkg,
+        includes=["*.qm", "*.qrc", "*.qml"],
+    )
+datas = list(set(datas))
+
+# ── Analysis ──────────────────────────────────────────────────────────
+a = Analysis(
+    ["run.py"],
+    # pathex 加入 src/ 根目录与项目根目录,让 PyInstaller 能解析 src.xxx 形式导入
+    pathex=[PROJECT_ROOT, SRC_DIR],
+    binaries=[],
+    datas=datas,
+    hiddenimports=hiddenimports,
+    hookspath=[],
+    hooksconfig={},
+    runtime_hooks=[],
+    excludes=[
+        # 注意:pytest 与 unittest 不可排除 — numpy.testing / scipy / sklearn 链路依赖 unittest
+        "matplotlib",
+        "PIL",
+        "cv2",
+        "PySide6",
+        "PySide6.QtCore",
+        "PySide6.QtGui",
+        "PySide6.QtWidgets",
+        "shiboken6",
+    ],
+    noarchive=False,
+)
+
+# ── PYZ ───────────────────────────────────────────────────────────────
+pyz = PYZ(a.pure)
+
+# ── EXE ───────────────────────────────────────────────────────────────
+exe = EXE(
+    pyz,
+    a.scripts,
+    a.binaries,
+    a.datas,
+    [],
+    name="AI面试助手",
+    debug=False,
+    bootloader_ignore_signals=False,
+    strip=False,
+    upx=True,
+    upx_exclude=[],
+    runtime_tmpdir=None,
+    console=False,
+    disable_windowed_traceback=True,
+    argv_emulation=False,
+    target_arch=None,
+    codesign_identity=None,
+    entitlements_file=None,
+)
+
+# ── COLLECT ───────────────────────────────────────────────────────────
+coll = COLLECT(
+    exe,
+    a.binaries,
+    a.datas,
+    strip=False,
+    upx=True,
+    upx_exclude=[],
+    name="AI面试助手",
+)

@@ -1,1 +1,64 @@
-LS0tCmNhdGVnb3J5OiDnrpfms5UKdGFnczogW+WghuaOkuW6jywg5o6S5bqP566X5rOVLCDkvJjlhYjpmJ/liJcsIOWghl0KZGlmZmljdWx0eTog5LitCi0tLQoKIyMg5aCG5o6S5bqP77yISGVhcCBTb3J077yJCgrlrp7njrDloIbmjpLluo/nrpfms5XjgILljIXmi6zvvJoKMS4g5bu65aCG77yIaGVhcGlmee+8iei/h+eoiwoyLiDliKnnlKjlpKfpobbloIblrozmiJDljYfluo/mjpLluo8KMy4g5YiG5p6Q5aCG5o6S5bqP5LiO5b+r6YCf5o6S5bqP44CB5b2S5bm25o6S5bqP55qE5LyY5YqjCgoqKui/m+mYtioq77ya5L2/55So5aCG5a6e546wIFRvcC1LIOmXrumimOeahOaxguino+OAggoKKirnpLrkvosqKu+8mgpgYGAK6L6T5YWlOiBbNCwgMTAsIDMsIDUsIDEsIDJdCuW7uuWghuWQju+8iOWkp+mhtuWghu+8iTogWzEwLCA1LCAzLCA0LCAxLCAyXQrloIbmjpLluo/ov4fnqIvpgJDmraXmj5Dlj5bmnIDlpKflgLzvvIzmnIDnu4jnu5Pmnpw6IFsxLCAyLCAzLCA0LCA1LCAxMF0KYGBgCgojIyMg5Y+C6ICD562U5qGICgrloIbmjpLluo/liKnnlKjloIbov5nkuIDmlbDmja7nu5PmnoTov5vooYzmjpLluo/jgILpppblhYjpgJrov4flu7rloIbmk43kvZzvvIjku47mnIDlkI7kuIDkuKrpnZ7lj7blrZDoioLngrnlvIDlp4vlkJHkuIvosIPmlbQgc2lmdERvd27vvInmnoTlu7rlpKfpobbloIbvvIzml7bpl7TlpI3mnYLluqYgTyhuKeOAgueEtuWQjuWPjeWkjeWwhuWghumhtu+8iOacgOWkp+WAvO+8ieS4juWghuacq+WwvuWFg+e0oOS6pOaNou+8jOWghuWkp+Wwj+WHj+S4gO+8jOWGjeWvueaWsOeahOWghumhtuaJp+ihjCBzaWZ0RG93biDmgaLlpI3loIbmgKfotKjjgILlhbEgbi0xIOasoeS6pOaNouWSjOiwg+aVtO+8jOavj+asoSBPKGxvZyBuKe+8jOaAu+aXtumXtOWkjeadguW6piBPKG4gbG9nIG4p44CCCgrloIbmjpLluo/mmK/ljp/lnLDmjpLluo/vvIjnqbrpl7QgTygxKe+8ie+8jOS9huS4jeaYr+eos+WumuaOkuW6j+OAgueUseS6juWghuaYr+aVsOe7hOWunueOsOeahOWujOWFqOS6jOWPieagke+8jOWvueS6juiKgueCuSBp77yM5bem5a2Q6IqC54K55Li6IDJpKzHvvIzlj7PlrZDoioLngrnkuLogMmkrMu+8jOeItuiKgueCueS4uiAoaS0xKS8y44CC55u45q+U5b+r5o6S5ZKM5b2S5bm25o6S5bqP77yM5aCG5o6S5bqP55qE5a6e6ZmF5oCn6IO96YCa5bi46L6D5oWi77yM5Zug5Li65YW26Lez6LeD5byP6K6/6Zeu5qih5byP5LiN5Yip5LqOIENQVSDnvJPlrZjjgIIKCuWghueahOmHjeimgeW6lOeUqOaYr+axguinoyBUb3AtSyDpl67popjvvJrnu7TmiqTlpKflsI/kuLogSyDnmoTlsI/pobbloIbvvIzpgY3ljobmiYDmnInlhYPntKDvvIzlvZPlhYPntKDlpKfkuo7loIbpobbml7bmm7/mjaLlubbosIPmlbTvvIzmnIDnu4jloIbkuK3kv53nlZnkuobmnIDlpKfnmoQgSyDkuKrlhYPntKDjgILml7bpl7TlpI3mnYLluqYgTyhuIGxvZyBrKe+8jOW9kyBrIOi/nOWwj+S6jiBuIOaXtuaViOeOh+aegemrmOOAggoKYGBgamF2YQpwdWJsaWMgdm9pZCBoZWFwU29ydChpbnRbXSBudW1zKSB7CiAgICBpbnQgbiA9IG51bXMubGVuZ3RoOwogICAgLy8g5bu65aCG77ya5LuO5pyA5ZCO5LiA5Liq6Z2e5Y+25a2Q6IqC54K55byA5aeL5ZCR5LiL6LCD5pW0CiAgICBmb3IgKGludCBpID0gbiAvIDIgLSAxOyBpID49IDA7IGktLSkgewogICAgICAgIHNpZnREb3duKG51bXMsIG4sIGkpOwogICAgfQogICAgLy8g5o6S5bqP77ya5L6d5qyh5o+Q5Y+W5aCG6aG2CiAgICBmb3IgKGludCBpID0gbiAtIDE7IGkgPiAwOyBpLS0pIHsKICAgICAgICBzd2FwKG51bXMsIDAsIGkpOwogICAgICAgIHNpZnREb3duKG51bXMsIGksIDApOwogICAgfQp9Cgpwcml2YXRlIHZvaWQgc2lmdERvd24oaW50W10gbnVtcywgaW50IGhlYXBTaXplLCBpbnQgaSkgewogICAgaW50IGxhcmdlc3QgPSBpOwogICAgaW50IGxlZnQgPSAyICogaSArIDEsIHJpZ2h0ID0gMiAqIGkgKyAyOwogICAgaWYgKGxlZnQgPCBoZWFwU2l6ZSAmJiBudW1zW2xlZnRdID4gbnVtc1tsYXJnZXN0XSkgbGFyZ2VzdCA9IGxlZnQ7CiAgICBpZiAocmlnaHQgPCBoZWFwU2l6ZSAmJiBudW1zW3JpZ2h0XSA+IG51bXNbbGFyZ2VzdF0pIGxhcmdlc3QgPSByaWdodDsKICAgIGlmIChsYXJnZXN0ICE9IGkpIHsKICAgICAgICBzd2FwKG51bXMsIGksIGxhcmdlc3QpOwogICAgICAgIHNpZnREb3duKG51bXMsIGhlYXBTaXplLCBsYXJnZXN0KTsKICAgIH0KfQpgYGAKCiMjIyDogIPmn6XopoHngrkKCi0g5aCG55qE5pWw57uE6KGo56S677ya5a+55LqO57Si5byVIGnvvIzniLblrZDoioLngrnlhbPns7vlhazlvI8KLSDlu7rloIbvvIhoZWFwaWZ577yJ55qEIE8obikg5pe26Ze05aSN5p2C5bqm5o6o5a+877yI6Ieq5bqV5ZCR5LiKIHNpZnREb3du77yJCi0gc2lmdERvd24g5ZKMIHNpZnRVcCDmk43kvZznmoTlrp7njrDlkozljLrliKsKLSDloIbmjpLluo/nmoTljp/lnLDmgKflkozkuI3nqLPlrprmgKfnmoTljp/lm6AKLSBUb3AtSyDpl67popjnmoTloIbop6Pms5XvvJpPKG4gbG9nIGspIOaXtumXtO+8jE8oaykg56m66Ze0Ci0g5LiO5YW25LuW5o6S5bqP566X5rOV55qE5a+55q+U77ya5a6e6ZmF5oCn6IO944CB56iz5a6a5oCn44CB56m66Ze05aSN5p2C5bqmCg==
+---
+category: 算法
+tags: [堆排序, 排序算法, 优先队列, 堆]
+difficulty: 中
+---
+
+## 堆排序（Heap Sort）
+
+实现堆排序算法。包括：
+1. 建堆（heapify）过程
+2. 利用大顶堆完成升序排序
+3. 分析堆排序与快速排序、归并排序的优劣
+
+**进阶**：使用堆实现 Top-K 问题的求解。
+
+**示例**：
+```
+输入: [4, 10, 3, 5, 1, 2]
+建堆后（大顶堆）: [10, 5, 3, 4, 1, 2]
+堆排序过程逐步提取最大值，最终结果: [1, 2, 3, 4, 5, 10]
+```
+
+### 参考答案
+
+堆排序利用堆这一数据结构进行排序。首先通过建堆操作（从最后一个非叶子节点开始向下调整 siftDown）构建大顶堆，时间复杂度 O(n)。然后反复将堆顶（最大值）与堆末尾元素交换，堆大小减一，再对新的堆顶执行 siftDown 恢复堆性质。共 n-1 次交换和调整，每次 O(log n)，总时间复杂度 O(n log n)。
+
+堆排序是原地排序（空间 O(1)），但不是稳定排序。由于堆是数组实现的完全二叉树，对于节点 i，左子节点为 2i+1，右子节点为 2i+2，父节点为 (i-1)/2。相比快排和归并排序，堆排序的实际性能通常较慢，因为其跳跃式访问模式不利于 CPU 缓存。
+
+堆的重要应用是求解 Top-K 问题：维护大小为 K 的小顶堆，遍历所有元素，当元素大于堆顶时替换并调整，最终堆中保留了最大的 K 个元素。时间复杂度 O(n log k)，当 k 远小于 n 时效率极高。
+
+```java
+public void heapSort(int[] nums) {
+    int n = nums.length;
+    // 建堆：从最后一个非叶子节点开始向下调整
+    for (int i = n / 2 - 1; i >= 0; i--) {
+        siftDown(nums, n, i);
+    }
+    // 排序：依次提取堆顶
+    for (int i = n - 1; i > 0; i--) {
+        swap(nums, 0, i);
+        siftDown(nums, i, 0);
+    }
+}
+
+private void siftDown(int[] nums, int heapSize, int i) {
+    int largest = i;
+    int left = 2 * i + 1, right = 2 * i + 2;
+    if (left < heapSize && nums[left] > nums[largest]) largest = left;
+    if (right < heapSize && nums[right] > nums[largest]) largest = right;
+    if (largest != i) {
+        swap(nums, i, largest);
+        siftDown(nums, heapSize, largest);
+    }
+}
+```
+
+### 考查要点
+
+- 堆的数组表示：对于索引 i，父子节点关系公式
+- 建堆（heapify）的 O(n) 时间复杂度推导（自底向上 siftDown）
+- siftDown 和 siftUp 操作的实现和区别
+- 堆排序的原地性和不稳定性的原因
+- Top-K 问题的堆解法：O(n log k) 时间，O(k) 空间
+- 与其他排序算法的对比：实际性能、稳定性、空间复杂度

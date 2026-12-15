@@ -1,1 +1,117 @@
-IiIiQUkg6Z2i6K+V5Yqp5omL6YWN572u566h55CG5qih5Z2XIiIiCgppbXBvcnQganNvbgppbXBvcnQgb3MKZnJvbSB0eXBpbmcgaW1wb3J0IEFueSwgRGljdCwgTGlzdCwgT3B0aW9uYWwKCgpjbGFzcyBDb25maWc6CiAgICAiIiLphY3nva7nrqHnkIblmajvvIzor7vlhpkgY29uZmlnLmpzb24iIiIKCiAgICBERUZBVUxUX0NPTkZJRzogRGljdFtzdHIsIEFueV0gPSB7CiAgICAgICAgImtub3dsZWRnZV9iYXNlX3BhdGgiOiAiIiwKICAgICAgICAiaW50ZXJ2aWV3c19wYXRoIjogIiIsCiAgICAgICAgInByb3ZpZGVycyI6IFsKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgImlkIjogImRlZmF1bHQiLAogICAgICAgICAgICAgICAgIm5hbWUiOiAiRGVlcFNlZWsiLAogICAgICAgICAgICAgICAgImFwaV9rZXkiOiAiIiwKICAgICAgICAgICAgICAgICJiYXNlX3VybCI6ICJodHRwczovL2FwaS5kZWVwc2Vlay5jb20iLAogICAgICAgICAgICAgICAgIm1vZGVsIjogImRlZXBzZWVrLWNoYXQiLAogICAgICAgICAgICAgICAgImVuYWJsZWQiOiBUcnVlLAogICAgICAgICAgICB9CiAgICAgICAgXSwKICAgICAgICAiYWN0aXZlX3Byb3ZpZGVyX2lkIjogImRlZmF1bHQiLAogICAgICAgICJyYWdfbW9kZSI6ICJ0ZmlkZiIsICAjICJ0ZmlkZiIg5oiWICJlbWJlZGRpbmciCiAgICAgICAgImVtYmVkZGluZ19hcGkiOiB7CiAgICAgICAgICAgICJ1cmwiOiAiIiwKICAgICAgICAgICAgImFwaV9rZXkiOiAiIiwKICAgICAgICAgICAgIm1vZGVsIjogIiIsCiAgICAgICAgfSwKICAgICAgICAibWF4X2ZvbGxvd191cHMiOiAyLAogICAgICAgICJjb250ZXh0X3dpbmRvdyI6IDMsCiAgICAgICAgInRvcF9rIjogNSwKICAgICAgICAidGhlbWUiOiAibGlnaHQiLCAgIyAibGlnaHQiIC8gImRhcmsiIC8gInN5c3RlbSIKICAgICAgICAiYWxsX2ludGVydmlld3NfcGF0aHMiOiBbXSwgICMg5omA5pyJ5L2/55So6L+H55qE6Z2i6K+V6K6w5b2V5paH5Lu25aS577yI5Y6G5Y+y6K6w5b2V5rGH5oC755So77yJCiAgICB9CgogICAgZGVmIF9faW5pdF9fKHNlbGYsIGNvbmZpZ19wYXRoOiBzdHIpIC0+IE5vbmU6CiAgICAgICAgc2VsZi5fY29uZmlnX3BhdGggPSBjb25maWdfcGF0aAogICAgICAgIHNlbGYuX2RhdGE6IERpY3Rbc3RyLCBBbnldID0ge30KICAgICAgICBzZWxmLmxvYWQoKQoKICAgIGRlZiBsb2FkKHNlbGYpIC0+IE5vbmU6CiAgICAgICAgIiIi5LuO5paH5Lu25Yqg6L296YWN572u77yM5LiN5a2Y5Zyo5YiZ5L2/55So6buY6K6k5YC8IiIiCiAgICAgICAgaWYgb3MucGF0aC5leGlzdHMoc2VsZi5fY29uZmlnX3BhdGgpOgogICAgICAgICAgICB3aXRoIG9wZW4oc2VsZi5fY29uZmlnX3BhdGgsICJyIiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgICAgICAgICAgICAgIHNlbGYuX2RhdGEgPSBqc29uLmxvYWQoZikKICAgICAgICBlbHNlOgogICAgICAgICAgICBzZWxmLl9kYXRhID0gZGljdChzZWxmLkRFRkFVTFRfQ09ORklHKQoKICAgIGRlZiBzYXZlKHNlbGYpIC0+IE5vbmU6CiAgICAgICAgIiIi5L+d5a2Y6YWN572u5Yiw5paH5Lu2IiIiCiAgICAgICAgb3MubWFrZWRpcnMob3MucGF0aC5kaXJuYW1lKHNlbGYuX2NvbmZpZ19wYXRoKSwgZXhpc3Rfb2s9VHJ1ZSkKICAgICAgICB3aXRoIG9wZW4oc2VsZi5fY29uZmlnX3BhdGgsICJ3IiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgICAgICAgICAganNvbi5kdW1wKHNlbGYuX2RhdGEsIGYsIGVuc3VyZV9hc2NpaT1GYWxzZSwgaW5kZW50PTIpCgogICAgZGVmIGdldChzZWxmLCBrZXk6IHN0ciwgZGVmYXVsdDogQW55ID0gTm9uZSkgLT4gQW55OgogICAgICAgICIiIuiOt+WPlumFjee9rumhuSIiIgogICAgICAgIHJldHVybiBzZWxmLl9kYXRhLmdldChrZXksIHNlbGYuREVGQVVMVF9DT05GSUcuZ2V0KGtleSwgZGVmYXVsdCkpCgogICAgZGVmIHNldChzZWxmLCBrZXk6IHN0ciwgdmFsdWU6IEFueSkgLT4gTm9uZToKICAgICAgICAiIiLorr7nva7phY3nva7pobnlubbkv53lrZgiIiIKICAgICAgICBzZWxmLl9kYXRhW2tleV0gPSB2YWx1ZQogICAgICAgIHNlbGYuc2F2ZSgpCgogICAgZGVmIHVwZGF0ZShzZWxmLCB1cGRhdGVzOiBEaWN0W3N0ciwgQW55XSkgLT4gTm9uZToKICAgICAgICAiIiLmibnph4/mm7TmlrDphY3nva7pobnlubbkv53lrZgiIiIKICAgICAgICBzZWxmLl9kYXRhLnVwZGF0ZSh1cGRhdGVzKQogICAgICAgIHNlbGYuc2F2ZSgpCgogICAgQHByb3BlcnR5CiAgICBkZWYga25vd2xlZGdlX2Jhc2VfcGF0aChzZWxmKSAtPiBzdHI6CiAgICAgICAgcmV0dXJuIHNlbGYuZ2V0KCJrbm93bGVkZ2VfYmFzZV9wYXRoIiwgIiIpCgogICAgQHByb3BlcnR5CiAgICBkZWYgaW50ZXJ2aWV3c19wYXRoKHNlbGYpIC0+IHN0cjoKICAgICAgICByZXR1cm4gc2VsZi5nZXQoImludGVydmlld3NfcGF0aCIsICIiKQoKICAgIEBwcm9wZXJ0eQogICAgZGVmIGFjdGl2ZV9wcm92aWRlcihzZWxmKSAtPiBPcHRpb25hbFtEaWN0W3N0ciwgQW55XV06CiAgICAgICAgIiIi6I635Y+W5b2T5YmN5r+A5rS755qEIExMTSDkvpvlupTllYbphY3nva4iIiIKICAgICAgICBhY3RpdmVfaWQgPSBzZWxmLmdldCgiYWN0aXZlX3Byb3ZpZGVyX2lkIiwgImRlZmF1bHQiKQogICAgICAgIGZvciBwcm92aWRlciBpbiBzZWxmLmdldCgicHJvdmlkZXJzIiwgW10pOgogICAgICAgICAgICBpZiBwcm92aWRlci5nZXQoImlkIikgPT0gYWN0aXZlX2lkIGFuZCBwcm92aWRlci5nZXQoImVuYWJsZWQiLCBGYWxzZSk6CiAgICAgICAgICAgICAgICByZXR1cm4gcHJvdmlkZXIKICAgICAgICByZXR1cm4gTm9uZQoKICAgIEBwcm9wZXJ0eQogICAgZGVmIHJhZ19tb2RlKHNlbGYpIC0+IHN0cjoKICAgICAgICByZXR1cm4gc2VsZi5nZXQoInJhZ19tb2RlIiwgInRmaWRmIikKCiAgICBAcHJvcGVydHkKICAgIGRlZiBlbWJlZGRpbmdfY29uZmlnKHNlbGYpIC0+IERpY3Rbc3RyLCBzdHJdOgogICAgICAgIHJldHVybiBzZWxmLmdldCgiZW1iZWRkaW5nX2FwaSIsIHt9KQoKICAgIEBwcm9wZXJ0eQogICAgZGVmIG1heF9mb2xsb3dfdXBzKHNlbGYpIC0+IGludDoKICAgICAgICByZXR1cm4gc2VsZi5nZXQoIm1heF9mb2xsb3dfdXBzIiwgMikKCiAgICBAcHJvcGVydHkKICAgIGRlZiBjb250ZXh0X3dpbmRvdyhzZWxmKSAtPiBpbnQ6CiAgICAgICAgcmV0dXJuIHNlbGYuZ2V0KCJjb250ZXh0X3dpbmRvdyIsIDMpCgogICAgQHByb3BlcnR5CiAgICBkZWYgYWxsX2ludGVydmlld3NfcGF0aHMoc2VsZikgLT4gTGlzdFtzdHJdOgogICAgICAgIHJldHVybiBzZWxmLmdldCgiYWxsX2ludGVydmlld3NfcGF0aHMiLCBbXSkKCiAgICBkZWYgYWRkX2ludGVydmlld3NfcGF0aChzZWxmLCBwYXRoOiBzdHIpIC0+IE5vbmU6CiAgICAgICAgIiIi6K6w5b2V6Z2i6K+V5a2Y5qGj6Lev5b6E77yI55So5LqO5Y6G5Y+y6K6w5b2V5rGH5oC777yJ77yM5Y676YeN5ZCO5L+d5a2YIiIiCiAgICAgICAgcGF0aHMgPSBsaXN0KHNlbGYuYWxsX2ludGVydmlld3NfcGF0aHMpCiAgICAgICAgaWYgcGF0aCBhbmQgb3MucGF0aC5pc2FicyhwYXRoKSBhbmQgcGF0aCBub3QgaW4gcGF0aHM6CiAgICAgICAgICAgIHBhdGhzLmFwcGVuZChwYXRoKQogICAgICAgICAgICBzZWxmLnNldCgiYWxsX2ludGVydmlld3NfcGF0aHMiLCBwYXRocykKCiAgICBAcHJvcGVydHkKICAgIGRlZiB0b3BfayhzZWxmKSAtPiBpbnQ6CiAgICAgICAgcmV0dXJuIHNlbGYuZ2V0KCJ0b3BfayIsIDUpCg==
+"""AI 面试助手配置管理模块"""
+
+import json
+import os
+from typing import Any, Dict, List, Optional
+
+
+class Config:
+    """配置管理器，读写 config.json"""
+
+    DEFAULT_CONFIG: Dict[str, Any] = {
+        "knowledge_base_path": "",
+        "interviews_path": "",
+        "providers": [
+            {
+                "id": "default",
+                "name": "DeepSeek",
+                "api_key": "",
+                "base_url": "https://api.deepseek.com",
+                "model": "deepseek-chat",
+                "enabled": True,
+            }
+        ],
+        "active_provider_id": "default",
+        "rag_mode": "tfidf",  # "tfidf" 或 "embedding"
+        "embedding_api": {
+            "url": "",
+            "api_key": "",
+            "model": "",
+        },
+        "max_follow_ups": 2,
+        "context_window": 3,
+        "top_k": 5,
+        "theme": "light",  # "light" / "dark" / "system"
+        "all_interviews_paths": [],  # 所有使用过的面试记录文件夹（历史记录汇总用）
+    }
+
+    def __init__(self, config_path: str) -> None:
+        self._config_path = config_path
+        self._data: Dict[str, Any] = {}
+        self.load()
+
+    def load(self) -> None:
+        """从文件加载配置，不存在则使用默认值"""
+        if os.path.exists(self._config_path):
+            with open(self._config_path, "r", encoding="utf-8") as f:
+                self._data = json.load(f)
+        else:
+            self._data = dict(self.DEFAULT_CONFIG)
+
+    def save(self) -> None:
+        """保存配置到文件"""
+        os.makedirs(os.path.dirname(self._config_path), exist_ok=True)
+        with open(self._config_path, "w", encoding="utf-8") as f:
+            json.dump(self._data, f, ensure_ascii=False, indent=2)
+
+    def get(self, key: str, default: Any = None) -> Any:
+        """获取配置项"""
+        return self._data.get(key, self.DEFAULT_CONFIG.get(key, default))
+
+    def set(self, key: str, value: Any) -> None:
+        """设置配置项并保存"""
+        self._data[key] = value
+        self.save()
+
+    def update(self, updates: Dict[str, Any]) -> None:
+        """批量更新配置项并保存"""
+        self._data.update(updates)
+        self.save()
+
+    @property
+    def knowledge_base_path(self) -> str:
+        return self.get("knowledge_base_path", "")
+
+    @property
+    def interviews_path(self) -> str:
+        return self.get("interviews_path", "")
+
+    @property
+    def active_provider(self) -> Optional[Dict[str, Any]]:
+        """获取当前激活的 LLM 供应商配置"""
+        active_id = self.get("active_provider_id", "default")
+        for provider in self.get("providers", []):
+            if provider.get("id") == active_id and provider.get("enabled", False):
+                return provider
+        return None
+
+    @property
+    def rag_mode(self) -> str:
+        return self.get("rag_mode", "tfidf")
+
+    @property
+    def embedding_config(self) -> Dict[str, str]:
+        return self.get("embedding_api", {})
+
+    @property
+    def max_follow_ups(self) -> int:
+        return self.get("max_follow_ups", 2)
+
+    @property
+    def context_window(self) -> int:
+        return self.get("context_window", 3)
+
+    @property
+    def all_interviews_paths(self) -> List[str]:
+        return self.get("all_interviews_paths", [])
+
+    def add_interviews_path(self, path: str) -> None:
+        """记录面试存档路径（用于历史记录汇总），去重后保存"""
+        paths = list(self.all_interviews_paths)
+        if path and os.path.isabs(path) and path not in paths:
+            paths.append(path)
+            self.set("all_interviews_paths", paths)
+
+    @property
+    def top_k(self) -> int:
+        return self.get("top_k", 5)

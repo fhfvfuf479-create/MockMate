@@ -1,1 +1,116 @@
-LS0tCmNhdGVnb3J5OiDnrpfms5UKdGFnczogW+mTvuihqCwgTFJV57yT5a2YLCDlk4jluIzooagsIOWPjOWQkemTvuihqCwg6K6+6K6h6aKYXQpkaWZmaWN1bHR5OiDpmr4KLS0tCgojIyBMUlUg57yT5a2Y5py65Yi277yITFJVIENhY2hl77yJCgrorr7orqHlkozlrp7njrDkuIDkuKogTFJV77yITGVhc3QgUmVjZW50bHkgVXNlZO+8jOacgOi/keacgOWwkeS9v+eUqO+8iee8k+WtmOacuuWItuOAguWug+W6lOivpeaUr+aMgeS7peS4i+aTjeS9nO+8mgotIGBnZXQoa2V5KWDvvJrlpoLmnpzlhbPplK7lrZcga2V5IOWtmOWcqOS6jue8k+WtmOS4re+8jOWImei/lOWbnuWFs+mUruWtl+eahOWAvO+8jOWQpuWImei/lOWbniAtMQotIGBwdXQoa2V5LCB2YWx1ZSlg77ya5aaC5p6c5YWz6ZSu5a2X5bey57uP5a2Y5Zyo77yM5YiZ5Y+Y5pu05YW25pWw5o2u5YC877yb5aaC5p6c5YWz6ZSu5a2X5LiN5a2Y5Zyo77yM5YiZ5o+S5YWl6K+l57uEIGtleS12YWx1ZeOAguW9k+e8k+WtmOWuuemHj+i+vuWIsOS4iumZkOaXtu+8jOW6lOivpeWcqOaPkuWFpeaWsOaVsOaNruS5i+WJjeWIoOmZpOacgOS5heacquS9v+eUqOeahOaVsOaNruWAvAoK6KaB5rGCIGdldCDlkowgcHV0IOaTjeS9nOeahOaXtumXtOWkjeadguW6puWdh+S4uiBPKDEp44CCCgoqKuekuuS+iyoq77yaCmBgYApMUlVDYWNoZSBjYWNoZSA9IG5ldyBMUlVDYWNoZSgyKTsgIC8vIOe8k+WtmOWuuemHj+S4uiAyCgpjYWNoZS5wdXQoMSwgMSk7CmNhY2hlLnB1dCgyLCAyKTsKY2FjaGUuZ2V0KDEpOyAgICAgICAvLyDov5Tlm54gMQpjYWNoZS5wdXQoMywgMyk7ICAgIC8vIOivpeaTjeS9nOS8muS9vyBrZXkgMiDkvZzlup8KY2FjaGUuZ2V0KDIpOyAgICAgICAvLyDov5Tlm54gLTEgKOacquaJvuWIsCkKY2FjaGUucHV0KDQsIDQpOyAgICAvLyDor6Xmk43kvZzkvJrkvb8ga2V5IDEg5L2c5bqfCmNhY2hlLmdldCgxKTsgICAgICAgLy8g6L+U5ZueIC0xICjmnKrmib7liLApCmNhY2hlLmdldCgzKTsgICAgICAgLy8g6L+U5ZueIDMKY2FjaGUuZ2V0KDQpOyAgICAgICAvLyDov5Tlm54gNApgYGAKCiMjIyDlj4LogIPnrZTmoYgKCkxSVSBDYWNoZSDmmK/pnaLor5XkuK3mnIDph43opoHnmoTorr7orqHpopjkuYvkuIDvvIzmoLjlv4PlnKjkuo7nu4TlkIjkvb/nlKjlk4jluIzooajlkozlj4zlkJHpk77ooajjgILlk4jluIzooajmj5DkvpsgTygxKSDnmoTplK7lgLzmn6Xmib7vvIzlj4zlkJHpk77ooajnu7TmiqTorr/pl67pobrluo/igJTigJTmnIDov5Horr/pl67nmoToioLngrnmlL7lnKjpk77ooajlpLTpg6jvvIzmnIDkuYXmnKrorr/pl67nmoTlnKjlsL7pg6jjgIIKCumcgOimgeiHquWumuS5ieWPjOWQkemTvuihqOiKgueCueexu++8jOWMheWQqyBrZXnjgIF2YWx1ZeOAgXByZXbjgIFuZXh0IOWbm+S4quWtl+auteOAgkxSVUNhY2hlIOWGhemDqOe7tOaKpCBoZWFkIOWTqOWFteiKgueCueWSjCB0YWlsIOWTqOWFteiKgueCue+8iOeugOWMlui+ueeVjOWkhOeQhu+8ie+8jOS7peWPiuWuuemHjyBjYXBhY2l0eSDlkozlk4jluIzooajjgIIKCnB1dCDmk43kvZzvvJroi6Uga2V5IOW3suWtmOWcqO+8jOabtOaWsCB2YWx1ZSDlubblsIboioLngrnnp7vliLDlpLTpg6jvvJvoi6Uga2V5IOS4jeWtmOWcqO+8jOWIm+W7uuaWsOiKgueCueWKoOWFpeWktOmDqO+8jOiLpei2heWHuuWuuemHj+WImeWIoOmZpOWwvumDqOiKgueCueW5tuS7juWTiOW4jOihqOS4reenu+mZpOOAgmdldCDmk43kvZzvvJrlnKjlk4jluIzooajkuK3mn6Xmib7vvIzmib7liLDliJnlsIblr7nlupToioLngrnnp7vliLDlpLTpg6jlubbov5Tlm54gdmFsdWXvvIzlkKbliJnov5Tlm54gLTHjgIIKCuWPjOWQkemTvuihqOeahOWinuWIoOaTjeS9nOmcgOimgeato+ehruWkhOeQhuWbm+S4quaMh+mSiOeahOihlOaOpeOAguS9v+eUqCByZWNlbnRseVVzZWTvvIjpk77ooajlpLTpg6jvvInlkowgbGVhc3RSZWNlbnRseVVzZWTvvIjpk77ooajlsL7pg6jvvInnmoTlkb3lkI3mnInliqnkuo7nkIbop6Porr7orqHmhI/lm77jgIJKYXZhIOS4reWPr+ebtOaOpeS9v+eUqCBMaW5rZWRIYXNoTWFwIOeugOWMluWunueOsO+8jOS9humdouivleS4remAmuW4uOimgeaxguaJi+WGmeOAggoKYGBgamF2YQpjbGFzcyBMUlVDYWNoZSB7CiAgICBjbGFzcyBOb2RlIHsKICAgICAgICBpbnQga2V5LCB2YWx1ZTsKICAgICAgICBOb2RlIHByZXYsIG5leHQ7CiAgICAgICAgTm9kZShpbnQgaywgaW50IHYpIHsga2V5ID0gazsgdmFsdWUgPSB2OyB9CiAgICB9CiAgICAKICAgIHByaXZhdGUgTWFwPEludGVnZXIsIE5vZGU+IGNhY2hlOwogICAgcHJpdmF0ZSBOb2RlIGhlYWQsIHRhaWw7CiAgICBwcml2YXRlIGludCBjYXBhY2l0eTsKICAgIAogICAgcHVibGljIExSVUNhY2hlKGludCBjYXBhY2l0eSkgewogICAgICAgIHRoaXMuY2FwYWNpdHkgPSBjYXBhY2l0eTsKICAgICAgICBjYWNoZSA9IG5ldyBIYXNoTWFwPD4oKTsKICAgICAgICBoZWFkID0gbmV3IE5vZGUoMCwgMCk7CiAgICAgICAgdGFpbCA9IG5ldyBOb2RlKDAsIDApOwogICAgICAgIGhlYWQubmV4dCA9IHRhaWw7CiAgICAgICAgdGFpbC5wcmV2ID0gaGVhZDsKICAgIH0KICAgIAogICAgcHVibGljIGludCBnZXQoaW50IGtleSkgewogICAgICAgIE5vZGUgbm9kZSA9IGNhY2hlLmdldChrZXkpOwogICAgICAgIGlmIChub2RlID09IG51bGwpIHJldHVybiAtMTsKICAgICAgICBtb3ZlVG9IZWFkKG5vZGUpOwogICAgICAgIHJldHVybiBub2RlLnZhbHVlOwogICAgfQogICAgCiAgICBwdWJsaWMgdm9pZCBwdXQoaW50IGtleSwgaW50IHZhbHVlKSB7CiAgICAgICAgTm9kZSBub2RlID0gY2FjaGUuZ2V0KGtleSk7CiAgICAgICAgaWYgKG5vZGUgIT0gbnVsbCkgewogICAgICAgICAgICBub2RlLnZhbHVlID0gdmFsdWU7CiAgICAgICAgICAgIG1vdmVUb0hlYWQobm9kZSk7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgTm9kZSBuZXdOb2RlID0gbmV3IE5vZGUoa2V5LCB2YWx1ZSk7CiAgICAgICAgICAgIGNhY2hlLnB1dChrZXksIG5ld05vZGUpOwogICAgICAgICAgICBhZGRUb0hlYWQobmV3Tm9kZSk7CiAgICAgICAgICAgIGlmIChjYWNoZS5zaXplKCkgPiBjYXBhY2l0eSkgewogICAgICAgICAgICAgICAgTm9kZSByZW1vdmVkID0gcmVtb3ZlVGFpbCgpOwogICAgICAgICAgICAgICAgY2FjaGUucmVtb3ZlKHJlbW92ZWQua2V5KTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KICAgIAogICAgcHJpdmF0ZSB2b2lkIGFkZFRvSGVhZChOb2RlIG5vZGUpIHsKICAgICAgICBub2RlLm5leHQgPSBoZWFkLm5leHQ7CiAgICAgICAgbm9kZS5wcmV2ID0gaGVhZDsKICAgICAgICBoZWFkLm5leHQucHJldiA9IG5vZGU7CiAgICAgICAgaGVhZC5uZXh0ID0gbm9kZTsKICAgIH0KICAgIAogICAgcHJpdmF0ZSB2b2lkIHJlbW92ZU5vZGUoTm9kZSBub2RlKSB7CiAgICAgICAgbm9kZS5wcmV2Lm5leHQgPSBub2RlLm5leHQ7CiAgICAgICAgbm9kZS5uZXh0LnByZXYgPSBub2RlLnByZXY7CiAgICB9CiAgICAKICAgIHByaXZhdGUgdm9pZCBtb3ZlVG9IZWFkKE5vZGUgbm9kZSkgewogICAgICAgIHJlbW92ZU5vZGUobm9kZSk7CiAgICAgICAgYWRkVG9IZWFkKG5vZGUpOwogICAgfQogICAgCiAgICBwcml2YXRlIE5vZGUgcmVtb3ZlVGFpbCgpIHsKICAgICAgICBOb2RlIG5vZGUgPSB0YWlsLnByZXY7CiAgICAgICAgcmVtb3ZlTm9kZShub2RlKTsKICAgICAgICByZXR1cm4gbm9kZTsKICAgIH0KfQpgYGAKCiMjIyDogIPmn6XopoHngrkKCi0g5ZOI5biM6KGoICsg5Y+M5ZCR6ZO+6KGo55qE57uE5ZCI6K6+6K6h5oCd5oOzCi0g5ZOo5YW16IqC54K577yIaGVhZC90YWlsIGR1bW1577yJ566A5YyW6L6555WM5aSE55CG55qE5oqA5benCi0g5Y+M5ZCR6ZO+6KGo55qE5aKe5Yig5pON5L2c5Lit5oyH6ZKI5L+u5pS56aG65bqPCi0gZ2V0L3B1dCDlnYfkuLogTygxKSDml7bpl7TnmoTlrp7njrDkv53or4EKLSDorr7orqHpopjnmoTku6PnoIHnu4Tnu4fvvJrlhoXpg6jnsbvjgIHnp4HmnInovoXliqnmlrnms5XjgIHmuIXmmbDnmoTlkb3lkI0KLSDmianlsZXvvJpMRlUg57yT5a2Y77yI5oyJ6K6/6Zeu6aKR546H5reY5rGw77yJ44CB5bim6L+H5pyf5pe26Ze055qEIExSVQo=
+---
+category: 算法
+tags: [链表, LRU缓存, 哈希表, 双向链表, 设计题]
+difficulty: 难
+---
+
+## LRU 缓存机制（LRU Cache）
+
+设计和实现一个 LRU（Least Recently Used，最近最少使用）缓存机制。它应该支持以下操作：
+- `get(key)`：如果关键字 key 存在于缓存中，则返回关键字的值，否则返回 -1
+- `put(key, value)`：如果关键字已经存在，则变更其数据值；如果关键字不存在，则插入该组 key-value。当缓存容量达到上限时，应该在插入新数据之前删除最久未使用的数据值
+
+要求 get 和 put 操作的时间复杂度均为 O(1)。
+
+**示例**：
+```
+LRUCache cache = new LRUCache(2);  // 缓存容量为 2
+
+cache.put(1, 1);
+cache.put(2, 2);
+cache.get(1);       // 返回 1
+cache.put(3, 3);    // 该操作会使 key 2 作废
+cache.get(2);       // 返回 -1 (未找到)
+cache.put(4, 4);    // 该操作会使 key 1 作废
+cache.get(1);       // 返回 -1 (未找到)
+cache.get(3);       // 返回 3
+cache.get(4);       // 返回 4
+```
+
+### 参考答案
+
+LRU Cache 是面试中最重要的设计题之一，核心在于组合使用哈希表和双向链表。哈希表提供 O(1) 的键值查找，双向链表维护访问顺序——最近访问的节点放在链表头部，最久未访问的在尾部。
+
+需要自定义双向链表节点类，包含 key、value、prev、next 四个字段。LRUCache 内部维护 head 哨兵节点和 tail 哨兵节点（简化边界处理），以及容量 capacity 和哈希表。
+
+put 操作：若 key 已存在，更新 value 并将节点移到头部；若 key 不存在，创建新节点加入头部，若超出容量则删除尾部节点并从哈希表中移除。get 操作：在哈希表中查找，找到则将对应节点移到头部并返回 value，否则返回 -1。
+
+双向链表的增删操作需要正确处理四个指针的衔接。使用 recentlyUsed（链表头部）和 leastRecentlyUsed（链表尾部）的命名有助于理解设计意图。Java 中可直接使用 LinkedHashMap 简化实现，但面试中通常要求手写。
+
+```java
+class LRUCache {
+    class Node {
+        int key, value;
+        Node prev, next;
+        Node(int k, int v) { key = k; value = v; }
+    }
+    
+    private Map<Integer, Node> cache;
+    private Node head, tail;
+    private int capacity;
+    
+    public LRUCache(int capacity) {
+        this.capacity = capacity;
+        cache = new HashMap<>();
+        head = new Node(0, 0);
+        tail = new Node(0, 0);
+        head.next = tail;
+        tail.prev = head;
+    }
+    
+    public int get(int key) {
+        Node node = cache.get(key);
+        if (node == null) return -1;
+        moveToHead(node);
+        return node.value;
+    }
+    
+    public void put(int key, int value) {
+        Node node = cache.get(key);
+        if (node != null) {
+            node.value = value;
+            moveToHead(node);
+        } else {
+            Node newNode = new Node(key, value);
+            cache.put(key, newNode);
+            addToHead(newNode);
+            if (cache.size() > capacity) {
+                Node removed = removeTail();
+                cache.remove(removed.key);
+            }
+        }
+    }
+    
+    private void addToHead(Node node) {
+        node.next = head.next;
+        node.prev = head;
+        head.next.prev = node;
+        head.next = node;
+    }
+    
+    private void removeNode(Node node) {
+        node.prev.next = node.next;
+        node.next.prev = node.prev;
+    }
+    
+    private void moveToHead(Node node) {
+        removeNode(node);
+        addToHead(node);
+    }
+    
+    private Node removeTail() {
+        Node node = tail.prev;
+        removeNode(node);
+        return node;
+    }
+}
+```
+
+### 考查要点
+
+- 哈希表 + 双向链表的组合设计思想
+- 哨兵节点（head/tail dummy）简化边界处理的技巧
+- 双向链表的增删操作中指针修改顺序
+- get/put 均为 O(1) 时间的实现保证
+- 设计题的代码组织：内部类、私有辅助方法、清晰的命名
+- 扩展：LFU 缓存（按访问频率淘汰）、带过期时间的 LRU

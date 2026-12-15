@@ -1,1 +1,43 @@
-LS0tCmNhdGVnb3J5OiDmlbDmja7lupMKdGFnczogW015U1FMLCDntKLlvJXlpLHmlYgsIOacgOW3puWJjee8gCwgU1FM5LyY5YyWXQpkaWZmaWN1bHR5OiDpmr4KLS0tCgojIyDlk6rkupvmg4XlhrXkvJrlr7zoh7TntKLlvJXlpLHmlYjvvJ/or7for6bnu4bor7TmmI7mnIDlt6bliY3nvIDljp/liJnlj4rlhbblnKjogZTlkIjntKLlvJXkuK3nmoTlupTnlKjjgIIKCuivt+WIl+S4vuiHs+WwkSA2IOenjeW4uOingeeahOe0ouW8leWkseaViOWcuuaZr++8jOW5tuWvueavj+enjeWcuuaZr+ino+mHiuWOn+WboOOAguWQjOaXtua3seWFpemYkOi/sOacgOW3puWJjee8gOWOn+WImeeahOW3peS9nOWOn+eQhu+8jOe7k+WQiOiBlOWQiOe0ouW8lSBgKGEsIGIsIGMpYCDnu5nlh7rlhbfkvZPnmoQgU1FMIOekuuS+i++8jOWIhuaekOWTquS6m+afpeivouiDveWRveS4ree0ouW8leOAgeWTquS6m+S4jeiDveOAggoKIyMjIOWPguiAg+etlOahiAoKKirluLjop4HntKLlvJXlpLHmlYjlnLrmma/vvJoqKgoKMS4gKirlnKjntKLlvJXliJfkuIrkvb/nlKjlh73mlbDmiJbooajovr7lvI8qKu+8mmBXSEVSRSBZRUFSKGNyZWF0ZV90aW1lKSA9IDIwMjRgIOS8muWvvOiHtCBjcmVhdGVfdGltZSDntKLlvJXlpLHmlYjvvIzlm6DkuLogTXlTUUwg5peg5rOV5a+55Ye95pWw5aSE55CG5ZCO55qE5YC85L2/55So57Si5byV44CC5bqU5pS55Li6IGBXSEVSRSBjcmVhdGVfdGltZSA+PSAnMjAyNC0wMS0wMScgQU5EIGNyZWF0ZV90aW1lIDwgJzIwMjUtMDEtMDEnYOOAggoKMi4gKirpmpDlvI/nsbvlnovovazmjaIqKu+8muW9k+e0ouW8leWIl+aYryBWQVJDSEFSIOexu+Wei+S9huafpeivouS4reS9v+eUqOaVtOaVsOWAvOaXtu+8jOWmgiBgV0hFUkUgcGhvbmUgPSAxMzgwMDEzODAwMGDvvIhwaG9uZSDkuLogVkFSQ0hBUu+8ie+8jE15U1FMIOS8muWvueavj+ihjOWBmumakOW8j+i9rOaNou+8jOWvvOiHtOe0ouW8leWkseaViOOAguW6lOS9v+eUqOW8leWPt++8mmBXSEVSRSBwaG9uZSA9ICcxMzgwMDEzODAwMCdg44CCCgozLiAqKuaooeeziuafpeivouS7pemAmumFjeespuW8gOWktCoq77yaYFdIRVJFIG5hbWUgTElLRSAnJeW8oOS4iSdgIOaXoOazleS9v+eUqOe0ouW8le+8jOWboOS4uiBCK1RyZWUg5oyJ5YmN57yA5Yy56YWN77yM56ys5LiA5Liq5a2X56ym5LiN56Gu5a6a5pe25peg5rOV5a6a5L2N44CCYExJS0UgJ+W8oCUnYCDliJnlj6/ku6Xkvb/nlKjntKLlvJXjgIIKCjQuICoqV0hFUkUg5a2Q5Y+l5Lit5L2/55SoIE9SIOi/nuaOpemdnue0ouW8leWIlyoq77ya5aaC5p6cIE9SIOS4pOi+ueeahOWIl+S4reacieS4gOS4quayoeaciee0ouW8le+8jOWImeaVtOS4quafpeivouWPr+iDvemAgOWMluS4uuWFqOihqOaJq+aPj+OAguW7uuiuruS9v+eUqCBVTklPTiDmm7/ku6PjgIIKCjUuICoq6IGU5ZCI57Si5byV5LiN5ruh6Laz5pyA5bem5YmN57yA5Y6f5YiZKirvvJrov53lj43mnIDlt6bljLnphY3op4TliJnml7bntKLlvJXlpLHmlYjjgIIKCjYuICoq5p+l6K+i5Lit5L2/55SoIE5PVOOAgTw+IOaIliAhPSDmk43kvZznrKYqKu+8mui/meS6m+aTjeS9nOmAmuW4uOWvvOiHtOe0ouW8leWkseaViO+8jOWboOS4uuS8mOWMluWZqOiupOS4uumcgOimgeaJq+aPj+eahOaVsOaNrumHj+WPr+iDveW+iOWkp+OAggoKNy4gKirntKLlvJXliJflj4LkuI7orqHnrpcqKu+8mmBXSEVSRSBpZCArIDEgPSAxMGAg5Lya5a+86Ie0IGlkIOe0ouW8leWkseaViOOAguW6lOWGmeS4uiBgV0hFUkUgaWQgPSA5YOOAggoKOC4gKirmlbDmja7ph4/lpKrlsJHmiJbmn6Xor6LojIPlm7Tov4flpKcqKu+8muS8mOWMluWZqOWPr+iDveiupOS4uuWFqOihqOaJq+aPj+abtOmrmOaViOiAjOaUvuW8g+e0ouW8leOAggoKKirmnIDlt6bliY3nvIDljp/liJkqKu+8muWvueS6juiBlOWQiOe0ouW8lSBgaWR4X2FfYl9jIChhLCBiLCBjKWDvvJoKLSDog73lkb3kuK3ntKLlvJXnmoTmn6Xor6LvvJpgV0hFUkUgYSA9IDFg44CBYFdIRVJFIGEgPSAxIEFORCBiID0gMmDjgIFgV0hFUkUgYSA9IDEgQU5EIGIgPSAyIEFORCBjID0gM2DjgIFgV0hFUkUgYSA9IDEgQU5EIGMgPSAzYO+8iOS7hSBhIOWIl+WRveS4re+8iQotIOS4jeiDveWRveS4ree0ouW8leeahOafpeivou+8mmBXSEVSRSBiID0gMmDjgIFgV0hFUkUgYyA9IDNg44CBYFdIRVJFIGIgPSAyIEFORCBjID0gM2AKLSDljp/nkIbvvJrogZTlkIjntKLlvJXmjInlrprkuYnpobrluo/mnoTlu7ogQitUcmVl77yM5YWI5oyJIGEg5o6S5bqP77yMYSDnm7jlkIzml7bmjIkgYiDmjpLluo/vvIzku6XmraTnsbvmjqjjgILot7Pov4fmnIDlt6bliJfliJnml6Dms5XliKnnlKjntKLlvJXnmoTmnInluo/mgKfov5vooYzkuozliIbmn6Xmib7jgIIKCiMjIyDogIPmn6XopoHngrkKCi0g5Ye95pWwL+ihqOi+vuW8j+WvvOiHtOe0ouW8leWkseaViAotIOmakOW8j+exu+Wei+i9rOaNoueahOmjjumZqQotIOiBlOWQiOe0ouW8leeahOacgOW3puWJjee8gOWMuemFjeinhOWImQotIExJS0Ug6K+t5Y+l57Si5byV5L2/55So5p2h5Lu2Ci0gT1Ig5p2h5Lu255qE57Si5byV5Y+L5aW95YaZ5rOVCi0g5LyY5YyW5Zmo5Yaz562W5a+557Si5byV5L2/55So55qE5b2x5ZONCg==
+---
+category: 数据库
+tags: [MySQL, 索引失效, 最左前缀, SQL优化]
+difficulty: 难
+---
+
+## 哪些情况会导致索引失效？请详细说明最左前缀原则及其在联合索引中的应用。
+
+请列举至少 6 种常见的索引失效场景，并对每种场景解释原因。同时深入阐述最左前缀原则的工作原理，结合联合索引 `(a, b, c)` 给出具体的 SQL 示例，分析哪些查询能命中索引、哪些不能。
+
+### 参考答案
+
+**常见索引失效场景：**
+
+1. **在索引列上使用函数或表达式**：`WHERE YEAR(create_time) = 2024` 会导致 create_time 索引失效，因为 MySQL 无法对函数处理后的值使用索引。应改为 `WHERE create_time >= '2024-01-01' AND create_time < '2025-01-01'`。
+
+2. **隐式类型转换**：当索引列是 VARCHAR 类型但查询中使用整数值时，如 `WHERE phone = 13800138000`（phone 为 VARCHAR），MySQL 会对每行做隐式转换，导致索引失效。应使用引号：`WHERE phone = '13800138000'`。
+
+3. **模糊查询以通配符开头**：`WHERE name LIKE '%张三'` 无法使用索引，因为 B+Tree 按前缀匹配，第一个字符不确定时无法定位。`LIKE '张%'` 则可以使用索引。
+
+4. **WHERE 子句中使用 OR 连接非索引列**：如果 OR 两边的列中有一个没有索引，则整个查询可能退化为全表扫描。建议使用 UNION 替代。
+
+5. **联合索引不满足最左前缀原则**：违反最左匹配规则时索引失效。
+
+6. **查询中使用 NOT、<> 或 != 操作符**：这些操作通常导致索引失效，因为优化器认为需要扫描的数据量可能很大。
+
+7. **索引列参与计算**：`WHERE id + 1 = 10` 会导致 id 索引失效。应写为 `WHERE id = 9`。
+
+8. **数据量太少或查询范围过大**：优化器可能认为全表扫描更高效而放弃索引。
+
+**最左前缀原则**：对于联合索引 `idx_a_b_c (a, b, c)`：
+- 能命中索引的查询：`WHERE a = 1`、`WHERE a = 1 AND b = 2`、`WHERE a = 1 AND b = 2 AND c = 3`、`WHERE a = 1 AND c = 3`（仅 a 列命中）
+- 不能命中索引的查询：`WHERE b = 2`、`WHERE c = 3`、`WHERE b = 2 AND c = 3`
+- 原理：联合索引按定义顺序构建 B+Tree，先按 a 排序，a 相同时按 b 排序，以此类推。跳过最左列则无法利用索引的有序性进行二分查找。
+
+### 考查要点
+
+- 函数/表达式导致索引失效
+- 隐式类型转换的风险
+- 联合索引的最左前缀匹配规则
+- LIKE 语句索引使用条件
+- OR 条件的索引友好写法
+- 优化器决策对索引使用的影响

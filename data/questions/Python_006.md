@@ -1,1 +1,60 @@
-LS0tCmNhdGVnb3J5OiBQeXRob24KdGFnczogW+ijhemlsOWZqCwg6Zet5YyFLCDpq5jpmLblh73mlbBdCmRpZmZpY3VsdHk6IOS4rQotLS0KCiMjIOivt+ivpue7huino+mHilB5dGhvbuijhemlsOWZqOeahOWOn+eQhu+8jOW5tuWunueOsOS4gOS4quW4puaXpeW/l+WKn+iDveeahOijhemlsOWZqAoK6KOF6aWw5Zmo5pivUHl0aG9u5Lit6Z2e5bi45by65aSn55qE6K+t5rOV54m55oCn44CC6K+36Kej6YeK6KOF6aWw5Zmo55qE5pys6LSo5ZKM5bel5L2c5Y6f55CG77yM5bm25omL5YaZ5LiA5Liq5bim5pel5b+X5Yqf6IO955qE6KOF6aWw5Zmo77yM6KaB5rGC5pSv5oyB5pmu6YCa5Ye95pWw5ZKM5bim5Y+C5pWw55qE6KOF6aWw5Zmo5Lik56eN5b2i5byP44CCCgojIyMg5Y+C6ICD562U5qGICgroo4XppbDlmajmnKzotKjkuIrmmK/kuIDkuKrpq5jpmLblh73mlbDvvIzlroPmjqXmlLbkuIDkuKrlh73mlbDkvZzkuLrlj4LmlbDvvIzov5Tlm57kuIDkuKrmlrDnmoTlh73mlbDvvIjpgJrluLjmmK/ljIXoo4XlkI7nmoTlh73mlbDvvInjgILoo4XppbDlmajnmoTkvZznlKjmmK/lnKjkuI3kv67mlLnljp/lh73mlbDku6PnoIHnmoTliY3mj5DkuIvvvIzkuLrlh73mlbDmt7vliqDpop3lpJbnmoTlip/og73jgIJQeXRob27kuK3kvb/nlKggYEBkZWNvcmF0b3JgIOivreazleezluadpeW6lOeUqOijhemlsOWZqO+8jGBAZGVjb3JhdG9yYCDnrYnku7fkuo4gYGZ1bmMgPSBkZWNvcmF0b3IoZnVuYylg44CCCgrkuIDkuKrln7rmnKznmoToo4XppbDlmajlrp7njrDlpoLkuIvvvJoKCmBgYHB5dGhvbgppbXBvcnQgZnVuY3Rvb2xzCgpkZWYgbG9nKGZ1bmMpOgogICAgQGZ1bmN0b29scy53cmFwcyhmdW5jKQogICAgZGVmIHdyYXBwZXIoKmFyZ3MsICoqa3dhcmdzKToKICAgICAgICBwcmludChmIltMT0ddIOiwg+eUqOWHveaVsDoge2Z1bmMuX19uYW1lX199LCDlj4LmlbA6IHthcmdzfSwge2t3YXJnc30iKQogICAgICAgIHJlc3VsdCA9IGZ1bmMoKmFyZ3MsICoqa3dhcmdzKQogICAgICAgIHByaW50KGYiW0xPR10g5Ye95pWwIHtmdW5jLl9fbmFtZV9ffSDov5Tlm546IHtyZXN1bHR9IikKICAgICAgICByZXR1cm4gcmVzdWx0CiAgICByZXR1cm4gd3JhcHBlcgoKQGxvZwpkZWYgYWRkKGEsIGIpOgogICAgcmV0dXJuIGEgKyBiCgphZGQoMSwgMikKIyDovpPlh7o6CiMgW0xPR10g6LCD55So5Ye95pWwOiBhZGQsIOWPguaVsDogKDEsIDIpLCB7fQojIFtMT0ddIOWHveaVsCBhZGQg6L+U5ZueOiAzCmBgYAoK6KOF6aWw5Zmo55qE5bel5L2c5Y6f55CG5Z+65LqO6Zet5YyF44CCYHdyYXBwZXJgIOWHveaVsOW8leeUqOS6huWklumDqOS9nOeUqOWfn+S4reeahCBgZnVuY2Ag5Y+Y6YeP77yM5b2i5oiQ5LqG6Zet5YyF44CCYEBsb2dgIOivreazleWwhiBgYWRkYCDph43mlrDnu5HlrprliLAgYHdyYXBwZXJgIOWHveaVsO+8jOS5i+WQjuaJgOacieWvuSBgYWRkYCDnmoTosIPnlKjlrp7pmYXkuIrosIPnlKjnmoTpg73mmK8gYHdyYXBwZXJg44CCCgrkvb/nlKggYGZ1bmN0b29scy53cmFwc2Ag5piv5LiA5Liq6YeN6KaB55qE5pyA5L2z5a6e6Le144CC5a6D55qE5L2c55So5piv5bCG5Y6f5Ye95pWw55qE5YWD5L+h5oGv77yI5aaCIGBfX25hbWVfX2DjgIFgX19kb2NfX2DjgIFgX19tb2R1bGVfX2DjgIFgX193cmFwcGVkX19gIOetie+8ieWkjeWItuWIsOWMheijheWHveaVsOS4iu+8jOi/meagt+ijhemlsOWZqOS4jeS8muS4ouWkseWOn+WHveaVsOeahOS/oeaBr++8jOS5n+S+v+S6juWPjeWwhOWSjOiwg+ivleOAggoK5aSa5Liq6KOF6aWw5Zmo5Y+v5Lul5Y+g5Yqg5L2/55So77yM5omn6KGM6aG65bqP5piv5LuO5LiL5Yiw5LiK77yI5pyA6Z2g6L+R5Ye95pWw55qE6KOF6aWw5Zmo5YWI5omn6KGM77yJ77yM5L6L5aaC77yaCgpgYGBweXRob24KQGRlY29yYXRvcl9hCkBkZWNvcmF0b3JfYgpkZWYgZnVuYygpOiAuLi4KIyDnrYnku7fkuo4gZnVuYyA9IGRlY29yYXRvcl9hKGRlY29yYXRvcl9iKGZ1bmMpKQpgYGAKCuijhemlsOWZqOW5v+azm+W6lOeUqOS6juaXpeW/l+iusOW9leOAgeaAp+iDveiuoeaXtuOAgeadg+mZkOmqjOivgeOAgee8k+WtmOOAgei+k+WFpemqjOivgeOAgemHjeivleacuuWItuetieWcuuaZr++8jOaYr1B5dGhvbuS4reacgOW4uOeUqOeahOWFg+e8lueoi+W3peWFt+S5i+S4gOOAggoKIyMjIOiAg+afpeimgeeCuQoKLSDoo4XppbDlmajmnKzotKjmmK/pq5jpmLblh73mlbDvvIxgQGAg6K+t5rOV57OW55qE562J5Lu36L2s5o2iCi0g6Zet5YyF5py65Yi25Zyo6KOF6aWw5Zmo5Lit55qE5qC45b+D5L2c55SoCi0gYGZ1bmN0b29scy53cmFwc2Ag5L+d5oyB5Ye95pWw5YWD5L+h5oGv55qE6YeN6KaB5oCnCi0g5aSa5Liq6KOF6aWw5Zmo55qE5Y+g5Yqg6aG65bqP77yI5LuO5LiL5Yiw5LiK6KOF6aWw77yJCi0g6KOF6aWw5Zmo5Zyo5pel5b+X44CB57yT5a2Y44CB5p2D6ZmQ562J5Zy65pmv55qE5a6e6ZmF5bqU55SoCg==
+---
+category: Python
+tags: [装饰器, 闭包, 高阶函数]
+difficulty: 中
+---
+
+## 请详细解释Python装饰器的原理，并实现一个带日志功能的装饰器
+
+装饰器是Python中非常强大的语法特性。请解释装饰器的本质和工作原理，并手写一个带日志功能的装饰器，要求支持普通函数和带参数的装饰器两种形式。
+
+### 参考答案
+
+装饰器本质上是一个高阶函数，它接收一个函数作为参数，返回一个新的函数（通常是包装后的函数）。装饰器的作用是在不修改原函数代码的前提下，为函数添加额外的功能。Python中使用 `@decorator` 语法糖来应用装饰器，`@decorator` 等价于 `func = decorator(func)`。
+
+一个基本的装饰器实现如下：
+
+```python
+import functools
+
+def log(func):
+    @functools.wraps(func)
+    def wrapper(*args, **kwargs):
+        print(f"[LOG] 调用函数: {func.__name__}, 参数: {args}, {kwargs}")
+        result = func(*args, **kwargs)
+        print(f"[LOG] 函数 {func.__name__} 返回: {result}")
+        return result
+    return wrapper
+
+@log
+def add(a, b):
+    return a + b
+
+add(1, 2)
+# 输出:
+# [LOG] 调用函数: add, 参数: (1, 2), {}
+# [LOG] 函数 add 返回: 3
+```
+
+装饰器的工作原理基于闭包。`wrapper` 函数引用了外部作用域中的 `func` 变量，形成了闭包。`@log` 语法将 `add` 重新绑定到 `wrapper` 函数，之后所有对 `add` 的调用实际上调用的都是 `wrapper`。
+
+使用 `functools.wraps` 是一个重要的最佳实践。它的作用是将原函数的元信息（如 `__name__`、`__doc__`、`__module__`、`__wrapped__` 等）复制到包装函数上，这样装饰器不会丢失原函数的信息，也便于反射和调试。
+
+多个装饰器可以叠加使用，执行顺序是从下到上（最靠近函数的装饰器先执行），例如：
+
+```python
+@decorator_a
+@decorator_b
+def func(): ...
+# 等价于 func = decorator_a(decorator_b(func))
+```
+
+装饰器广泛应用于日志记录、性能计时、权限验证、缓存、输入验证、重试机制等场景，是Python中最常用的元编程工具之一。
+
+### 考查要点
+
+- 装饰器本质是高阶函数，`@` 语法糖的等价转换
+- 闭包机制在装饰器中的核心作用
+- `functools.wraps` 保持函数元信息的重要性
+- 多个装饰器的叠加顺序（从下到上装饰）
+- 装饰器在日志、缓存、权限等场景的实际应用

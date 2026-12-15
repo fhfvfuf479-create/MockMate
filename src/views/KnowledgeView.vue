@@ -1,1 +1,248 @@
-PHRlbXBsYXRlPgogIDxkaXYgY2xhc3M9Imtub3dsZWRnZS12aWV3Ij4KICAgIDwhLS0g6aG26YOo57uf6K6h5Y2h54mHIC0tPgogICAgPGRpdiBjbGFzcz0ic3RhdHMtcm93Ij4KICAgICAgPGRpdiBjbGFzcz0ic3RhdC1jYXJkIj4KICAgICAgICA8ZGl2IGNsYXNzPSJzdGF0LW51bWJlciI+e3sgc3RvcmUua25vd2xlZGdlU3RhdHMudG90YWwgfX08L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzPSJzdGF0LWxhYmVsIj7mgLvmnaHnm648L2Rpdj4KICAgICAgPC9kaXY+CiAgICAgIDxkaXYgY2xhc3M9InN0YXQtY2FyZCIgdi1mb3I9Iihjb3VudCwgY2F0KSBpbiBzdG9yZS5rbm93bGVkZ2VTdGF0cy5jYXRlZ29yaWVzIiA6a2V5PSJjYXQiPgogICAgICAgIDxkaXYgY2xhc3M9InN0YXQtbnVtYmVyIj57eyBjb3VudCB9fTwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9InN0YXQtbGFiZWwiPnt7IGNhdCB9fTwvZGl2PgogICAgICA8L2Rpdj4KICAgIDwvZGl2PgoKICAgIDwhLS0g5pCc57Si5ZKM562b6YCJIC0tPgogICAgPGRpdiBjbGFzcz0idG9vbGJhciBjYXJkLXdyYXBwZXIiPgogICAgICA8ZWwtaW5wdXQKICAgICAgICB2LW1vZGVsPSJzZWFyY2hRdWVyeSIKICAgICAgICBwbGFjZWhvbGRlcj0i5pCc57Si55+l6K+G5p2h55uuLi4uIgogICAgICAgIDpwcmVmaXgtaWNvbj0iU2VhcmNoIgogICAgICAgIGNsZWFyYWJsZQogICAgICAgIHN0eWxlPSJ3aWR0aDogMzAwcHgiCiAgICAgICAgQGlucHV0PSJkb1NlYXJjaCIKICAgICAgLz4KICAgICAgPGVsLXNlbGVjdCB2LW1vZGVsPSJmaWx0ZXJDYXRlZ29yeSIgcGxhY2Vob2xkZXI9IuWIhuexu+etm+mAiSIgY2xlYXJhYmxlIHN0eWxlPSJ3aWR0aDogMTYwcHgiPgogICAgICAgIDxlbC1vcHRpb24gbGFiZWw9IuWFqOmDqCIgdmFsdWU9IiIgLz4KICAgICAgICA8ZWwtb3B0aW9uIHYtZm9yPSJjYXQgaW4gY2F0ZWdvcmllcyIgOmtleT0iY2F0IiA6bGFiZWw9ImNhdCIgOnZhbHVlPSJjYXQiIC8+CiAgICAgIDwvZWwtc2VsZWN0PgogICAgICA8ZWwtc2VsZWN0IHYtbW9kZWw9ImZpbHRlclNvdXJjZSIgcGxhY2Vob2xkZXI9Iuadpea6kOetm+mAiSIgY2xlYXJhYmxlIHN0eWxlPSJ3aWR0aDogMTQwcHgiPgogICAgICAgIDxlbC1vcHRpb24gbGFiZWw9IuWFqOmDqCIgdmFsdWU9IiIgLz4KICAgICAgICA8ZWwtb3B0aW9uIGxhYmVsPSLpopjlupMiIHZhbHVlPSLpopjlupMiIC8+CiAgICAgICAgPGVsLW9wdGlvbiBsYWJlbD0i55+l6K+G5bqTIiB2YWx1ZT0i55+l6K+G5bqTIiAvPgogICAgICAgIDxlbC1vcHRpb24gbGFiZWw9IlF1aWxsIEtCIiB2YWx1ZT0iUXVpbGwgS0IiIC8+CiAgICAgIDwvZWwtc2VsZWN0PgogICAgICA8ZWwtYnV0dG9uIHR5cGU9InByaW1hcnkiIDppY29uPSJSZWZyZXNoIiBAY2xpY2s9InJlZnJlc2hEYXRhIj4KICAgICAgICDliLfmlrAKICAgICAgPC9lbC1idXR0b24+CiAgICA8L2Rpdj4KCiAgICA8IS0tIOefpeivhuadoeebruWIl+ihqCAtLT4KICAgIDxkaXYgY2xhc3M9Imxpc3QtY29udGFpbmVyIGNhcmQtd3JhcHBlciI+CiAgICAgIDxlbC10YWJsZQogICAgICAgIDpkYXRhPSJmaWx0ZXJlZEl0ZW1zIgogICAgICAgIHN0eWxlPSJ3aWR0aDogMTAwJSIKICAgICAgICBoZWlnaHQ9IjEwMCUiCiAgICAgICAgc3RyaXBlCiAgICAgICAgQHJvdy1jbGljaz0ic2hvd0RldGFpbCIKICAgICAgICBoaWdobGlnaHQtY3VycmVudC1yb3cKICAgICAgPgogICAgICAgIDxlbC10YWJsZS1jb2x1bW4gcHJvcD0idGl0bGUiIGxhYmVsPSLmoIfpopgiIG1pbi13aWR0aD0iMjUwIj4KICAgICAgICAgIDx0ZW1wbGF0ZSAjZGVmYXVsdD0ieyByb3cgfSI+CiAgICAgICAgICAgIDxkaXYgY2xhc3M9Iml0ZW0tdGl0bGUiPnt7IHJvdy50aXRsZSB9fTwvZGl2PgogICAgICAgICAgPC90ZW1wbGF0ZT4KICAgICAgICA8L2VsLXRhYmxlLWNvbHVtbj4KICAgICAgICA8ZWwtdGFibGUtY29sdW1uIHByb3A9ImNhdGVnb3J5IiBsYWJlbD0i5YiG57G7IiB3aWR0aD0iMTIwIj4KICAgICAgICAgIDx0ZW1wbGF0ZSAjZGVmYXVsdD0ieyByb3cgfSI+CiAgICAgICAgICAgIDxlbC10YWcgc2l6ZT0ic21hbGwiIHYtaWY9InJvdy5jYXRlZ29yeSI+e3sgcm93LmNhdGVnb3J5IH19PC9lbC10YWc+CiAgICAgICAgICA8L3RlbXBsYXRlPgogICAgICAgIDwvZWwtdGFibGUtY29sdW1uPgogICAgICAgIDxlbC10YWJsZS1jb2x1bW4gcHJvcD0iZGlmZmljdWx0eSIgbGFiZWw9IumavuW6piIgd2lkdGg9IjgwIj4KICAgICAgICAgIDx0ZW1wbGF0ZSAjZGVmYXVsdD0ieyByb3cgfSI+CiAgICAgICAgICAgIDxlbC10YWcKICAgICAgICAgICAgICBzaXplPSJzbWFsbCIKICAgICAgICAgICAgICA6dHlwZT0icm93LmRpZmZpY3VsdHkgPT09ICfpmr4nID8gJ2RhbmdlcicgOiByb3cuZGlmZmljdWx0eSA9PT0gJ+S4rScgPyAnd2FybmluZycgOiAnc3VjY2VzcyciCiAgICAgICAgICAgID4KICAgICAgICAgICAgICB7eyByb3cuZGlmZmljdWx0eSB8fCAn5LitJyB9fQogICAgICAgICAgICA8L2VsLXRhZz4KICAgICAgICAgIDwvdGVtcGxhdGU+CiAgICAgICAgPC9lbC10YWJsZS1jb2x1bW4+CiAgICAgICAgPGVsLXRhYmxlLWNvbHVtbiBwcm9wPSJzb3VyY2UiIGxhYmVsPSLmnaXmupAiIHdpZHRoPSIxMDAiIC8+CiAgICAgICAgPGVsLXRhYmxlLWNvbHVtbiBsYWJlbD0i5qCH562+IiB3aWR0aD0iMjAwIj4KICAgICAgICAgIDx0ZW1wbGF0ZSAjZGVmYXVsdD0ieyByb3cgfSI+CiAgICAgICAgICAgIDxlbC10YWcKICAgICAgICAgICAgICB2LWZvcj0idGFnIGluIChyb3cudGFncyB8fCBbXSkiCiAgICAgICAgICAgICAgOmtleT0idGFnIgogICAgICAgICAgICAgIHNpemU9InNtYWxsIgogICAgICAgICAgICAgIHN0eWxlPSJtYXJnaW4tcmlnaHQ6IDRweCIKICAgICAgICAgICAgPgogICAgICAgICAgICAgIHt7IHRhZyB9fQogICAgICAgICAgICA8L2VsLXRhZz4KICAgICAgICAgIDwvdGVtcGxhdGU+CiAgICAgICAgPC9lbC10YWJsZS1jb2x1bW4+CiAgICAgIDwvZWwtdGFibGU+CiAgICA8L2Rpdj4KCiAgICA8IS0tIOivpuaDheW8ueeqlyAtLT4KICAgIDxlbC1kaWFsb2cgdi1tb2RlbD0iZGV0YWlsVmlzaWJsZSIgOnRpdGxlPSJkZXRhaWxJdGVtPy50aXRsZSIgd2lkdGg9IjcwMHB4IiB0b3A9IjV2aCI+CiAgICAgIDxkaXYgdi1pZj0iZGV0YWlsSXRlbSIgY2xhc3M9ImRldGFpbC1jb250ZW50Ij4KICAgICAgICA8ZGl2IGNsYXNzPSJkZXRhaWwtbWV0YSI+CiAgICAgICAgICA8ZWwtdGFnPnt7IGRldGFpbEl0ZW0uY2F0ZWdvcnkgfX08L2VsLXRhZz4KICAgICAgICAgIDxlbC10YWcgOnR5cGU9ImRldGFpbEl0ZW0uZGlmZmljdWx0eSA9PT0gJ+mavicgPyAnZGFuZ2VyJyA6ICd3YXJuaW5nJyI+CiAgICAgICAgICAgIHt7IGRldGFpbEl0ZW0uZGlmZmljdWx0eSB9fQogICAgICAgICAgPC9lbC10YWc+CiAgICAgICAgICA8ZWwtdGFnIHR5cGU9ImluZm8iPnt7IGRldGFpbEl0ZW0uc291cmNlIH19PC9lbC10YWc+CiAgICAgICAgICA8c3BhbiBjbGFzcz0iZGV0YWlsLXRpbWUiPuabtOaWsO+8mnt7IGRldGFpbEl0ZW0udXBkYXRlZF9hdCB9fTwvc3Bhbj4KICAgICAgICA8L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzPSJkZXRhaWwtYm9keSIgdi1odG1sPSJmb3JtYXRDb250ZW50KGRldGFpbEl0ZW0uY29udGVudCkiPjwvZGl2PgogICAgICA8L2Rpdj4KICAgIDwvZWwtZGlhbG9nPgogIDwvZGl2Pgo8L3RlbXBsYXRlPgoKPHNjcmlwdCBzZXR1cCBsYW5nPSJ0cyI+CmltcG9ydCB7IHJlZiwgcmVhY3RpdmUsIGNvbXB1dGVkLCBvbk1vdW50ZWQgfSBmcm9tICd2dWUnCmltcG9ydCB7IFNlYXJjaCwgUmVmcmVzaCB9IGZyb20gJ0BlbGVtZW50LXBsdXMvaWNvbnMtdnVlJwppbXBvcnQgeyB1c2VBcHBTdG9yZSB9IGZyb20gJ0Avc3RvcmVzJwppbXBvcnQgeyBjYWxsU3luYyB9IGZyb20gJ0AvdXRpbHMvYnJpZGdlJwoKY29uc3Qgc3RvcmUgPSB1c2VBcHBTdG9yZSgpCgpjb25zdCBzZWFyY2hRdWVyeSA9IHJlZignJykKY29uc3QgZmlsdGVyQ2F0ZWdvcnkgPSByZWYoJycpCmNvbnN0IGZpbHRlclNvdXJjZSA9IHJlZignJykKY29uc3QgYWxsSXRlbXMgPSByZWY8YW55W10+KFtdKQpjb25zdCBkZXRhaWxWaXNpYmxlID0gcmVmKGZhbHNlKQpjb25zdCBkZXRhaWxJdGVtID0gcmVmPGFueT4obnVsbCkKCmNvbnN0IGNhdGVnb3JpZXMgPSBjb21wdXRlZCgoKSA9PiBPYmplY3Qua2V5cyhzdG9yZS5rbm93bGVkZ2VTdGF0cy5jYXRlZ29yaWVzKSkKCmNvbnN0IGZpbHRlcmVkSXRlbXMgPSBjb21wdXRlZCgoKSA9PiB7CiAgbGV0IGl0ZW1zID0gYWxsSXRlbXMudmFsdWUKICBpZiAoc2VhcmNoUXVlcnkudmFsdWUpIHsKICAgIGNvbnN0IHEgPSBzZWFyY2hRdWVyeS52YWx1ZS50b0xvd2VyQ2FzZSgpCiAgICBpdGVtcyA9IGl0ZW1zLmZpbHRlcigKICAgICAgKGkpID0+CiAgICAgICAgaS50aXRsZS50b0xvd2VyQ2FzZSgpLmluY2x1ZGVzKHEpIHx8CiAgICAgICAgKGkudGFncyB8fCBbXSkuc29tZSgodDogc3RyaW5nKSA9PiB0LnRvTG93ZXJDYXNlKCkuaW5jbHVkZXMocSkpCiAgICApCiAgfQogIGlmIChmaWx0ZXJDYXRlZ29yeS52YWx1ZSkgewogICAgaXRlbXMgPSBpdGVtcy5maWx0ZXIoKGkpID0+IGkuY2F0ZWdvcnkgPT09IGZpbHRlckNhdGVnb3J5LnZhbHVlKQogIH0KICBpZiAoZmlsdGVyU291cmNlLnZhbHVlKSB7CiAgICBpdGVtcyA9IGl0ZW1zLmZpbHRlcigoaSkgPT4gaS5zb3VyY2UgPT09IGZpbHRlclNvdXJjZS52YWx1ZSkKICB9CiAgcmV0dXJuIGl0ZW1zCn0pCgphc3luYyBmdW5jdGlvbiByZWZyZXNoRGF0YSgpIHsKICB0cnkgewogICAgY29uc3QgaXRlbXMgPSBhd2FpdCBjYWxsU3luYygnZ2V0X2tub3dsZWRnZV9saXN0JykKICAgIGFsbEl0ZW1zLnZhbHVlID0gQXJyYXkuaXNBcnJheShpdGVtcykgPyBpdGVtcyA6IFtdCiAgfSBjYXRjaCAoZSkgewogICAgLy8g5byA5Y+R5qih5byP5L2/55So5qih5ouf5pWw5o2uCiAgICBhbGxJdGVtcy52YWx1ZSA9IFsKICAgICAgeyBpZDogJzEnLCB0aXRsZTogJ1B5dGhvbuijhemlsOWZqOWOn+eQhicsIGNhdGVnb3J5OiAnUHl0aG9uJywgZGlmZmljdWx0eTogJ+S4rScsIHNvdXJjZTogJ+mimOW6kycsIHRhZ3M6IFsnUHl0aG9uJywgJ+ijhemlsOWZqCddIH0sCiAgICAgIHsgaWQ6ICcyJywgdGl0bGU6ICdSQUfmo4DntKLlop7lvLrnlJ/miJAnLCBjYXRlZ29yeTogJ0FJL0xMTScsIGRpZmZpY3VsdHk6ICfkuK0nLCBzb3VyY2U6ICfpopjlupMnLCB0YWdzOiBbJ1JBRycsICdMTE0nLCAnQWdlbnQnXSB9LAogICAgICB7IGlkOiAnMycsIHRpdGxlOiAnVENQ5LiJ5qyh5o+h5omL6K+m6KejJywgY2F0ZWdvcnk6ICforqHnrpfmnLrnvZHnu5wnLCBkaWZmaWN1bHR5OiAn5LitJywgc291cmNlOiAn55+l6K+G5bqTJywgdGFnczogWydUQ1AnLCAn572R57ucJ10gfSwKICAgICAgeyBpZDogJzQnLCB0aXRsZTogJ+W/q+mAn+aOkuW6j+eul+azleWunueOsCcsIGNhdGVnb3J5OiAn566X5rOVJywgZGlmZmljdWx0eTogJ+S4rScsIHNvdXJjZTogJ1F1aWxsIEtCJywgdGFnczogWyfnrpfms5UnLCAn5o6S5bqPJ10gfSwKICAgIF0KICB9Cn0KCmZ1bmN0aW9uIGRvU2VhcmNoKCkgewogIC8vIOaQnOe0oueUsSBjb21wdXRlZCDoh6rliqjlpITnkIYKfQoKYXN5bmMgZnVuY3Rpb24gc2hvd0RldGFpbChyb3c6IGFueSkgewogIHRyeSB7CiAgICBjb25zdCBkZXRhaWwgPSBhd2FpdCBjYWxsU3luYygnZ2V0X2tub3dsZWRnZV9kZXRhaWwnLCByb3cuaWQpCiAgICBkZXRhaWxJdGVtLnZhbHVlID0gZGV0YWlsCiAgICBkZXRhaWxWaXNpYmxlLnZhbHVlID0gdHJ1ZQogIH0gY2F0Y2ggKGUpIHsKICAgIGRldGFpbEl0ZW0udmFsdWUgPSByb3cKICAgIGRldGFpbFZpc2libGUudmFsdWUgPSB0cnVlCiAgfQp9CgpmdW5jdGlvbiBmb3JtYXRDb250ZW50KHRleHQ6IHN0cmluZykgewogIGlmICghdGV4dCkgcmV0dXJuICcnCiAgcmV0dXJuIHRleHQKICAgIC5yZXBsYWNlKC9cbi9nLCAnPGJyPicpCiAgICAucmVwbGFjZSgvYChbXmBdKylgL2csICc8Y29kZSBzdHlsZT0iYmFja2dyb3VuZDojZjBmMGYwO3BhZGRpbmc6MnB4IDZweDtib3JkZXItcmFkaXVzOjRweDsiPiQxPC9jb2RlPicpCn0KCm9uTW91bnRlZChyZWZyZXNoRGF0YSkKPC9zY3JpcHQ+Cgo8c3R5bGUgc2NvcGVkPgoua25vd2xlZGdlLXZpZXcgewogIGhlaWdodDogMTAwJTsKICBkaXNwbGF5OiBmbGV4OwogIGZsZXgtZGlyZWN0aW9uOiBjb2x1bW47CiAgZ2FwOiAxMnB4OwogIHBhZGRpbmc6IDE2cHg7Cn0KCi5zdGF0cy1yb3cgewogIGRpc3BsYXk6IGZsZXg7CiAgZ2FwOiAxMnB4OwogIGZsZXgtd3JhcDogd3JhcDsKfQoKLnN0YXQtY2FyZCB7CiAgYmFja2dyb3VuZDogdmFyKC0tY2FyZC1iZyk7CiAgYm9yZGVyLXJhZGl1czogMTBweDsKICBwYWRkaW5nOiAxNnB4IDI0cHg7CiAgbWluLXdpZHRoOiAxMDBweDsKICB0ZXh0LWFsaWduOiBjZW50ZXI7CiAgYm94LXNoYWRvdzogMCAycHggOHB4IHJnYmEoMCwwLDAsMC4wNCk7Cn0KCi5zdGF0LW51bWJlciB7CiAgZm9udC1zaXplOiAyOHB4OwogIGZvbnQtd2VpZ2h0OiA3MDA7CiAgY29sb3I6IHZhcigtLXByaW1hcnktY29sb3IpOwp9Cgouc3RhdC1sYWJlbCB7CiAgZm9udC1zaXplOiAxMnB4OwogIGNvbG9yOiB2YXIoLS10ZXh0LXNlY29uZGFyeSk7CiAgbWFyZ2luLXRvcDogNHB4Owp9CgoudG9vbGJhciB7CiAgZGlzcGxheTogZmxleDsKICBnYXA6IDEycHg7CiAgYWxpZ24taXRlbXM6IGNlbnRlcjsKfQoKLmxpc3QtY29udGFpbmVyIHsKICBmbGV4OiAxOwogIG92ZXJmbG93OiBoaWRkZW47Cn0KCi5pdGVtLXRpdGxlIHsKICBmb250LXdlaWdodDogNTAwOwogIGN1cnNvcjogcG9pbnRlcjsKfQoKLmRldGFpbC1tZXRhIHsKICBkaXNwbGF5OiBmbGV4OwogIGdhcDogOHB4OwogIGFsaWduLWl0ZW1zOiBjZW50ZXI7CiAgbWFyZ2luLWJvdHRvbTogMTZweDsKICBmbGV4LXdyYXA6IHdyYXA7Cn0KCi5kZXRhaWwtdGltZSB7CiAgZm9udC1zaXplOiAxMnB4OwogIGNvbG9yOiB2YXIoLS10ZXh0LXNlY29uZGFyeSk7Cn0KCi5kZXRhaWwtYm9keSB7CiAgbGluZS1oZWlnaHQ6IDEuODsKICBmb250LXNpemU6IDE0cHg7Cn0KPC9zdHlsZT4K
+<template>
+  <div class="knowledge-view">
+    <!-- 顶部统计卡片 -->
+    <div class="stats-row">
+      <div class="stat-card">
+        <div class="stat-number">{{ store.knowledgeStats.total }}</div>
+        <div class="stat-label">总条目</div>
+      </div>
+      <div class="stat-card" v-for="(count, cat) in store.knowledgeStats.categories" :key="cat">
+        <div class="stat-number">{{ count }}</div>
+        <div class="stat-label">{{ cat }}</div>
+      </div>
+    </div>
+
+    <!-- 搜索和筛选 -->
+    <div class="toolbar card-wrapper">
+      <el-input
+        v-model="searchQuery"
+        placeholder="搜索知识条目..."
+        :prefix-icon="Search"
+        clearable
+        style="width: 300px"
+        @input="doSearch"
+      />
+      <el-select v-model="filterCategory" placeholder="分类筛选" clearable style="width: 160px">
+        <el-option label="全部" value="" />
+        <el-option v-for="cat in categories" :key="cat" :label="cat" :value="cat" />
+      </el-select>
+      <el-select v-model="filterSource" placeholder="来源筛选" clearable style="width: 140px">
+        <el-option label="全部" value="" />
+        <el-option label="题库" value="题库" />
+        <el-option label="知识库" value="知识库" />
+        <el-option label="Quill KB" value="Quill KB" />
+      </el-select>
+      <el-button type="primary" :icon="Refresh" @click="refreshData">
+        刷新
+      </el-button>
+    </div>
+
+    <!-- 知识条目列表 -->
+    <div class="list-container card-wrapper">
+      <el-table
+        :data="filteredItems"
+        style="width: 100%"
+        height="100%"
+        stripe
+        @row-click="showDetail"
+        highlight-current-row
+      >
+        <el-table-column prop="title" label="标题" min-width="250">
+          <template #default="{ row }">
+            <div class="item-title">{{ row.title }}</div>
+          </template>
+        </el-table-column>
+        <el-table-column prop="category" label="分类" width="120">
+          <template #default="{ row }">
+            <el-tag size="small" v-if="row.category">{{ row.category }}</el-tag>
+          </template>
+        </el-table-column>
+        <el-table-column prop="difficulty" label="难度" width="80">
+          <template #default="{ row }">
+            <el-tag
+              size="small"
+              :type="row.difficulty === '难' ? 'danger' : row.difficulty === '中' ? 'warning' : 'success'"
+            >
+              {{ row.difficulty || '中' }}
+            </el-tag>
+          </template>
+        </el-table-column>
+        <el-table-column prop="source" label="来源" width="100" />
+        <el-table-column label="标签" width="200">
+          <template #default="{ row }">
+            <el-tag
+              v-for="tag in (row.tags || [])"
+              :key="tag"
+              size="small"
+              style="margin-right: 4px"
+            >
+              {{ tag }}
+            </el-tag>
+          </template>
+        </el-table-column>
+      </el-table>
+    </div>
+
+    <!-- 详情弹窗 -->
+    <el-dialog v-model="detailVisible" :title="detailItem?.title" width="700px" top="5vh">
+      <div v-if="detailItem" class="detail-content">
+        <div class="detail-meta">
+          <el-tag>{{ detailItem.category }}</el-tag>
+          <el-tag :type="detailItem.difficulty === '难' ? 'danger' : 'warning'">
+            {{ detailItem.difficulty }}
+          </el-tag>
+          <el-tag type="info">{{ detailItem.source }}</el-tag>
+          <span class="detail-time">更新：{{ detailItem.updated_at }}</span>
+        </div>
+        <div class="detail-body" v-html="formatContent(detailItem.content)"></div>
+      </div>
+    </el-dialog>
+  </div>
+</template>
+
+<script setup lang="ts">
+import { ref, reactive, computed, onMounted } from 'vue'
+import { Search, Refresh } from '@element-plus/icons-vue'
+import { useAppStore } from '@/stores'
+import { callSync } from '@/utils/bridge'
+
+const store = useAppStore()
+
+const searchQuery = ref('')
+const filterCategory = ref('')
+const filterSource = ref('')
+const allItems = ref<any[]>([])
+const detailVisible = ref(false)
+const detailItem = ref<any>(null)
+
+const categories = computed(() => Object.keys(store.knowledgeStats.categories))
+
+const filteredItems = computed(() => {
+  let items = allItems.value
+  if (searchQuery.value) {
+    const q = searchQuery.value.toLowerCase()
+    items = items.filter(
+      (i) =>
+        i.title.toLowerCase().includes(q) ||
+        (i.tags || []).some((t: string) => t.toLowerCase().includes(q))
+    )
+  }
+  if (filterCategory.value) {
+    items = items.filter((i) => i.category === filterCategory.value)
+  }
+  if (filterSource.value) {
+    items = items.filter((i) => i.source === filterSource.value)
+  }
+  return items
+})
+
+async function refreshData() {
+  try {
+    const items = await callSync('get_knowledge_list')
+    allItems.value = Array.isArray(items) ? items : []
+  } catch (e) {
+    // 开发模式使用模拟数据
+    allItems.value = [
+      { id: '1', title: 'Python装饰器原理', category: 'Python', difficulty: '中', source: '题库', tags: ['Python', '装饰器'] },
+      { id: '2', title: 'RAG检索增强生成', category: 'AI/LLM', difficulty: '中', source: '题库', tags: ['RAG', 'LLM', 'Agent'] },
+      { id: '3', title: 'TCP三次握手详解', category: '计算机网络', difficulty: '中', source: '知识库', tags: ['TCP', '网络'] },
+      { id: '4', title: '快速排序算法实现', category: '算法', difficulty: '中', source: 'Quill KB', tags: ['算法', '排序'] },
+    ]
+  }
+}
+
+function doSearch() {
+  // 搜索由 computed 自动处理
+}
+
+async function showDetail(row: any) {
+  try {
+    const detail = await callSync('get_knowledge_detail', row.id)
+    detailItem.value = detail
+    detailVisible.value = true
+  } catch (e) {
+    detailItem.value = row
+    detailVisible.value = true
+  }
+}
+
+function formatContent(text: string) {
+  if (!text) return ''
+  return text
+    .replace(/\n/g, '<br>')
+    .replace(/`([^`]+)`/g, '<code style="background:#f0f0f0;padding:2px 6px;border-radius:4px;">$1</code>')
+}
+
+onMounted(refreshData)
+</script>
+
+<style scoped>
+.knowledge-view {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+}
+
+.stats-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.stat-card {
+  background: var(--card-bg);
+  border-radius: 10px;
+  padding: 16px 24px;
+  min-width: 100px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.stat-number {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--primary-color);
+}
+
+.stat-label {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+
+.toolbar {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.list-container {
+  flex: 1;
+  overflow: hidden;
+}
+
+.item-title {
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.detail-meta {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.detail-time {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.detail-body {
+  line-height: 1.8;
+  font-size: 14px;
+}
+</style>

@@ -1,1 +1,97 @@
-LS0tCmNhdGVnb3J5OiBQeXRob24KdGFnczogW+iwg+ivlSwgcGRiLCBsb2dnaW5nLCDlvILluLjlpITnkIZdCmRpZmZpY3VsdHk6IOS4rQotLS0KCiMjIFB5dGhvbuS4reacieWTquS6m+iwg+ivleaKgOW3p++8n+WmguS9leS9v+eUqHBkYui/m+ihjOS6pOS6kuW8j+iwg+ivle+8nwoK5ZyoUHl0aG9u5byA5Y+R5Lit77yM6LCD6K+V5piv5pel5bi45bel5L2c5Lit5LiN5Y+v5oiW57y655qE546v6IqC44CC6K+36K+05piOUHl0aG9u5Lit5bi455So55qE6LCD6K+V5pa55rOV5ZKM5bel5YW377yM6YeN54K55LuL57uNIGBwZGJgIOeahOS9v+eUqOOAggoKIyMjIOWPguiAg+etlOahiAoKUHl0aG9u5o+Q5L6b5LqG5aSa56eN6LCD6K+V5omL5q6177yM5LuO566A5Y2V55qEcHJpbnTosIPor5XliLDkuJPkuJrnmoTkuqTkupLlvI/osIPor5XlmajvvIzlkITmnInpgILnlKjlnLrmma/jgIIKCioqcHJpbnTosIPor5XkuI5sb2dnaW5n77yaKiog5pyA5Z+656GA55qE6LCD6K+V5pa55byP5pivIGBwcmludCgpYO+8jOmAguWQiOW/q+mAn+mqjOivgeOAguS9hueUn+S6p+S7o+eggeS4reW6lOS9v+eUqCBgbG9nZ2luZ2Ag5qih5Z2X77yM5a6D5pSv5oyB5pel5b+X57qn5Yir77yIREVCVUfjgIFJTkZP44CBV0FSTklOR+OAgUVSUk9S44CBQ1JJVElDQUzvvInjgIHovpPlh7rliLDkuI3lkIznm67moIfvvIjmlofku7bjgIHmjqfliLblj7DvvInjgIHmoLzlvI/ljJblkozml7bpl7TmiLPnrYnjgIIKCmBgYHB5dGhvbgppbXBvcnQgbG9nZ2luZwoKbG9nZ2luZy5iYXNpY0NvbmZpZygKICAgIGxldmVsPWxvZ2dpbmcuREVCVUcsCiAgICBmb3JtYXQ9JyUoYXNjdGltZSlzIFslKGxldmVsbmFtZSlzXSAlKG5hbWUpczogJShtZXNzYWdlKXMnCikKbG9nZ2VyID0gbG9nZ2luZy5nZXRMb2dnZXIoX19uYW1lX18pCgpkZWYgcHJvY2Vzc19kYXRhKGRhdGEpOgogICAgbG9nZ2VyLmRlYnVnKGYi5byA5aeL5aSE55CGOiB7ZGF0YX0iKQogICAgIyAuLi4g5aSE55CG6YC76L6RCiAgICBsb2dnZXIuaW5mbygi5aSE55CG5a6M5oiQIikKYGBgCgoqKnBkYuS6pOS6kuW8j+iwg+ivleWZqO+8mioqIGBwZGJgIOaYr1B5dGhvbuagh+WHhuW6k+WGhee9rueahOiwg+ivleWZqO+8jOWPr+S7peWcqOeoi+W6j+i/kOihjOaXtuiuvue9ruaWreeCueOAgeajgOafpeWPmOmHj+OAgeWNleatpeaJp+ihjOOAgeWKqOaAgeS/ruaUueWPmOmHj+OAguS9v+eUqOaWueW8j+acieS4ieenje+8mgoKYGBgcHl0aG9uCiMg5pa55byPMTog5Luj56CB5Lit5o+S5YWl5pat54K5CmltcG9ydCBwZGI7IHBkYi5zZXRfdHJhY2UoKQojIFB5dGhvbiAzLjcrIOabtOeugOa0gToKYnJlYWtwb2ludCgpCgojIOaWueW8jzI6IOWRveS7pOihjOWQr+WKqAojIHB5dGhvbiAtbSBwZGIgc2NyaXB0LnB5CgojIOaWueW8jzM6IOS6i+WQjuiwg+ivle+8iOeoi+W6j+W0qea6g+WQju+8iQppbXBvcnQgcGRiCnRyeToKICAgICMg5Y+v6IO95Ye66ZSZ55qE5Luj56CBCiAgICByZXN1bHQgPSAxIC8gMApleGNlcHQgRXhjZXB0aW9uOgogICAgcGRiLnBvc3RfbW9ydGVtKCkKYGBgCgpwZGLov5vlhaXkuqTkupLmqKHlvI/lkI7vvIzluLjnlKjlkb3ku6TljIXmi6zvvJoKCi0gYG5gIChuZXh0Ke+8muaJp+ihjOS4i+S4gOihjO+8jOS4jei/m+WFpeWHveaVsAotIGBzYCAoc3RlcCnvvJrmiafooYzkuIvkuIDooYzvvIzov5vlhaXlh73mlbDlhoXpg6gKLSBgY2AgKGNvbnRpbnVlKe+8mue7p+e7reaJp+ihjOebtOWIsOS4i+S4gOS4quaWreeCuQotIGBiYCAoYnJlYWsp77ya6K6+572u5pat54K577yM5aaCIGBiIDIwYCDmiJYgYGIgbXlfZnVuY2AKLSBgcGAgKHByaW50Ke+8muaJk+WNsOihqOi+vuW8j+WAvO+8jOWmgiBgcCB2YXJpYWJsZWAKLSBgcHBg77ya576O5YyW5omT5Y2w77yIcHJldHR5IHByaW5077yJCi0gYGxgIChsaXN0Ke+8muaYvuekuuW9k+WJjeS7o+eggeS4iuS4i+aWhwotIGB3YCAod2hlcmUp77ya5pi+56S66LCD55So5qCICi0gYHVgL2BkYO+8muWcqOiwg+eUqOagiOS4reS4iuS4i+enu+WKqAotIGBhYCAoYXJncynvvJrmmL7npLrlvZPliY3lh73mlbDnmoTlj4LmlbAKLSBgcWAgKHF1aXQp77ya6YCA5Ye66LCD6K+V5ZmoCi0gYCFg77ya5omn6KGMUHl0aG9u6K+t5Y+l77yM5aaCIGAheCA9IDEwYCDkv67mlLnlj5jph4/lgLwKCmBgYHB5dGhvbgpkZWYgY2FsY3VsYXRlKHgsIHkpOgogICAgcmVzdWx0ID0geCAqIHkKICAgIGJyZWFrcG9pbnQoKSAgIyDnqIvluo/lnKjmraTmmoLlgZwKICAgIHJlc3VsdCArPSAxMDAKICAgIHJldHVybiByZXN1bHQKCmNhbGN1bGF0ZSg1LCAzKQojIOi/m+WFpSBwZGIg5ZCOOgojID4gcmVzdWx0ID0geCAqIHkg5bey5omn6KGMLCByZXN1bHQ9MTUKIyAoUGRiKSBwIHgKIyA1CiMgKFBkYikgcCByZXN1bHQKIyAxNQojIChQZGIpICFyZXN1bHQgPSAwICAjIOWKqOaAgeS/ruaUuQojIChQZGIpIGMKYGBgCgoqKuesrOS4ieaWueiwg+ivleW3peWFt++8mioqIElQeXRob27nmoQgYCVkZWJ1Z2Ag6a2U5rOV5ZG95Luk5Zyo5byC5bi45ZCO6Ieq5Yqo6L+b5YWl6LCD6K+V5Zmo44CCYGlwZGJgIOaYryBgcGRiYCDnmoTlop7lvLrniYjvvIzmj5Dkvpvor63ms5Xpq5jkuq7lkozoh6rliqjooaXlhajjgIJWU0NvZGXlkoxQeUNoYXJt6ZuG5oiQ5LqG5Y+v6KeG5YyW6LCD6K+V5Zmo77yM5pSv5oyB5pat54K544CB5p2h5Lu25pat54K544CB5pel5b+X5pat54K544CBd2F0Y2jooajovr7lvI/nrYnjgIIKCioq5byC5bi46L+96Liq77yaKiog5b2T56iL5bqP5bSp5rqD5pe277yMdHJhY2ViYWNr5L+h5oGv5piv5a6a5L2N6Zeu6aKY55qE5YWz6ZSu44CCYHRyYWNlYmFja2Ag5qih5Z2X5Y+v5Lul5qC85byP5YyW5byC5bi45L+h5oGv44CCUHl0aG9uIDMuMTEr5pS56L+b5LqG5byC5bi46ZO+6L+96Liq77yM6IO957K+56Gu5a6a5L2N5a+86Ie05byC5bi455qE57K+56Gu6KGo6L6+5byP5L2N572u44CCCgrosIPor5XnrZbnlaXvvJrlhYjnvKnlsI/ojIPlm7TvvIjkuozliIbms6jph4rms5XjgIHml6Xlv5fliIbmrrXvvInjgIHlho3mt7HlhaXnu4boioLvvIjmlq3ngrnljZXmraXvvInjgILlr7nkuo7lgbblj5HmgKdidWfvvIzmo4Dmn6XlpJrnur/nqIvnq57mgIHjgIHml7bljLov5pe26Ze05L6d6LWW44CB6ZqP5py65pWw56eN5a2Q562J44CC5a+55LqO5oCn6IO96Zeu6aKY77yM5L2/55SoIGBjUHJvZmlsZWAg5a6a5L2N55O26aKI6ICM6Z2e54yc5rWL44CCCgojIyMg6ICD5p+l6KaB54K5CgotIGBsb2dnaW5nYCDmqKHlnZfmm7/ku6MgYHByaW50YCDnlKjkuo7nlJ/kuqfml6Xlv5forrDlvZUKLSBgcGRiYCDkuInnp43kvb/nlKjmlrnlvI/vvIjku6PnoIHmlq3ngrnjgIHlkb3ku6TooYzjgIHkuovlkI7osIPor5XvvIkKLSBwZGLmoLjlv4Plkb3ku6TvvIhgbmAvYHNgL2BjYC9gYmAvYHBgL2BsYC9gd2AvYCFg77yJCi0gYGJyZWFrcG9pbnQoKWDvvIgzLjcr77yJ5L2c5Li65qCH5YeG5pat54K55Ye95pWwCi0g6LCD6K+V562W55Wl77ya57yp5bCP6IyD5Zu04oaS5rex5YWl57uG6IqC4oaS5YG25Y+RYnVn5o6S5p+lCg==
+---
+category: Python
+tags: [调试, pdb, logging, 异常处理]
+difficulty: 中
+---
+
+## Python中有哪些调试技巧？如何使用pdb进行交互式调试？
+
+在Python开发中，调试是日常工作中不可或缺的环节。请说明Python中常用的调试方法和工具，重点介绍 `pdb` 的使用。
+
+### 参考答案
+
+Python提供了多种调试手段，从简单的print调试到专业的交互式调试器，各有适用场景。
+
+**print调试与logging：** 最基础的调试方式是 `print()`，适合快速验证。但生产代码中应使用 `logging` 模块，它支持日志级别（DEBUG、INFO、WARNING、ERROR、CRITICAL）、输出到不同目标（文件、控制台）、格式化和时间戳等。
+
+```python
+import logging
+
+logging.basicConfig(
+    level=logging.DEBUG,
+    format='%(asctime)s [%(levelname)s] %(name)s: %(message)s'
+)
+logger = logging.getLogger(__name__)
+
+def process_data(data):
+    logger.debug(f"开始处理: {data}")
+    # ... 处理逻辑
+    logger.info("处理完成")
+```
+
+**pdb交互式调试器：** `pdb` 是Python标准库内置的调试器，可以在程序运行时设置断点、检查变量、单步执行、动态修改变量。使用方式有三种：
+
+```python
+# 方式1: 代码中插入断点
+import pdb; pdb.set_trace()
+# Python 3.7+ 更简洁:
+breakpoint()
+
+# 方式2: 命令行启动
+# python -m pdb script.py
+
+# 方式3: 事后调试（程序崩溃后）
+import pdb
+try:
+    # 可能出错的代码
+    result = 1 / 0
+except Exception:
+    pdb.post_mortem()
+```
+
+pdb进入交互模式后，常用命令包括：
+
+- `n` (next)：执行下一行，不进入函数
+- `s` (step)：执行下一行，进入函数内部
+- `c` (continue)：继续执行直到下一个断点
+- `b` (break)：设置断点，如 `b 20` 或 `b my_func`
+- `p` (print)：打印表达式值，如 `p variable`
+- `pp`：美化打印（pretty print）
+- `l` (list)：显示当前代码上下文
+- `w` (where)：显示调用栈
+- `u`/`d`：在调用栈中上下移动
+- `a` (args)：显示当前函数的参数
+- `q` (quit)：退出调试器
+- `!`：执行Python语句，如 `!x = 10` 修改变量值
+
+```python
+def calculate(x, y):
+    result = x * y
+    breakpoint()  # 程序在此暂停
+    result += 100
+    return result
+
+calculate(5, 3)
+# 进入 pdb 后:
+# > result = x * y 已执行, result=15
+# (Pdb) p x
+# 5
+# (Pdb) p result
+# 15
+# (Pdb) !result = 0  # 动态修改
+# (Pdb) c
+```
+
+**第三方调试工具：** IPython的 `%debug` 魔法命令在异常后自动进入调试器。`ipdb` 是 `pdb` 的增强版，提供语法高亮和自动补全。VSCode和PyCharm集成了可视化调试器，支持断点、条件断点、日志断点、watch表达式等。
+
+**异常追踪：** 当程序崩溃时，traceback信息是定位问题的关键。`traceback` 模块可以格式化异常信息。Python 3.11+改进了异常链追踪，能精确定位导致异常的精确表达式位置。
+
+调试策略：先缩小范围（二分注释法、日志分段）、再深入细节（断点单步）。对于偶发性bug，检查多线程竞态、时区/时间依赖、随机数种子等。对于性能问题，使用 `cProfile` 定位瓶颈而非猜测。
+
+### 考查要点
+
+- `logging` 模块替代 `print` 用于生产日志记录
+- `pdb` 三种使用方式（代码断点、命令行、事后调试）
+- pdb核心命令（`n`/`s`/`c`/`b`/`p`/`l`/`w`/`!`）
+- `breakpoint()`（3.7+）作为标准断点函数
+- 调试策略：缩小范围→深入细节→偶发bug排查

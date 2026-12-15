@@ -1,1 +1,124 @@
-IiIiUkFHIOeuoee6v+aooeWdlwoK5Y+M5rqQ5qOA57Si77ya5ZCM5pe25LuO6aKY5bqT5ZKM55+l6K+G5bqT5qOA57Si77yM5ZCI5bm25Y676YeN5ZCO6LCD55SoIExMTSDnlJ/miJDlop7lvLrlm57nrZTjgIIKIiIiCgpmcm9tIHR5cGluZyBpbXBvcnQgTGlzdCwgVHVwbGUsIE9wdGlvbmFsCgpmcm9tIC52ZWN0b3Jfc3RvcmUgaW1wb3J0IFZlY3RvclN0b3JlCmZyb20gLnByb21wdHMgaW1wb3J0IFJBR19RVUVSWV9QUk9NUFQKZnJvbSAuY29zdF90cmFja2VyIGltcG9ydCBDb3N0VHJhY2tlcgoKCmNsYXNzIFJBR1BpcGVsaW5lOgogICAgIiIiUkFHIOajgOe0ouWinuW8uueUn+aIkOeuoee6vyIiIgoKICAgIGRlZiBfX2luaXRfXygKICAgICAgICBzZWxmLAogICAgICAgIHZlY3Rvcl9zdG9yZTogVmVjdG9yU3RvcmUsCiAgICAgICAgY29zdF90cmFja2VyOiBDb3N0VHJhY2tlciwKICAgICAgICBsbG1fY2FsbDogT3B0aW9uYWxbY2FsbGFibGVdID0gTm9uZSwKICAgICkgLT4gTm9uZToKICAgICAgICAiIiIKICAgICAgICBBcmdzOgogICAgICAgICAgICB2ZWN0b3Jfc3RvcmU6IOWQkemHj+WtmOWCqOWSjOajgOe0ouW8leaTjgogICAgICAgICAgICBjb3N0X3RyYWNrZXI6IOaIkOacrOi/vei4quWZqAogICAgICAgICAgICBsbG1fY2FsbDogTExNIOiwg+eUqOWHveaVsO+8jOetvuWQjeS4uiAobWVzc2FnZXM6IGxpc3QpIC0+IChyZXNwb25zZV90ZXh0LCB1c2FnZV9kaWN0KQogICAgICAgICIiIgogICAgICAgIHNlbGYuX3ZlY3Rvcl9zdG9yZSA9IHZlY3Rvcl9zdG9yZQogICAgICAgIHNlbGYuX2Nvc3RfdHJhY2tlciA9IGNvc3RfdHJhY2tlcgogICAgICAgIHNlbGYuX2xsbV9jYWxsID0gbGxtX2NhbGwKCiAgICBkZWYgc2VhcmNoKHNlbGYsIHF1ZXJ5OiBzdHIsIHRvcF9rOiBpbnQgPSA1KSAtPiBsaXN0OgogICAgICAgICIiIuajgOe0ouebuOWFs+efpeivhgoKICAgICAgICBBcmdzOgogICAgICAgICAgICBxdWVyeTog5p+l6K+i5paH5pysCiAgICAgICAgICAgIHRvcF9rOiDov5Tlm57nu5PmnpzmlbAKCiAgICAgICAgUmV0dXJuczoKICAgICAgICAgICAgWyhkb2NfaWQsIHNjb3JlLCBjb250ZW50X3ByZXZpZXcsIHNvdXJjZSksIC4uLl0KICAgICAgICAiIiIKICAgICAgICByZXR1cm4gc2VsZi5fdmVjdG9yX3N0b3JlLnNlYXJjaChxdWVyeSwgdG9wX2spCgogICAgZGVmIHF1ZXJ5KHNlbGYsIHF1ZXJ5OiBzdHIsIHRvcF9rOiBpbnQgPSA1KSAtPiBkaWN0OgogICAgICAgICIiIuaJp+ihjCBSQUcg6Zeu562UCgogICAgICAgIEFyZ3M6CiAgICAgICAgICAgIHF1ZXJ5OiDnlKjmiLfpl67popgKICAgICAgICAgICAgdG9wX2s6IOajgOe0oue7k+aenOaVsAoKICAgICAgICBSZXR1cm5zOgogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAiYW5zd2VyIjogc3RyLAogICAgICAgICAgICAgICAgInNvdXJjZXMiOiBbKGRvY19pZCwgc2NvcmUsIHNvdXJjZSksIC4uLl0sCiAgICAgICAgICAgICAgICAiY29zdCI6IHsidG9rZW5zIjogaW50LCAieXVhbiI6IGZsb2F0fQogICAgICAgICAgICB9CiAgICAgICAgIiIiCiAgICAgICAgIyAxLiDmo4DntKIKICAgICAgICByZXN1bHRzID0gc2VsZi5fdmVjdG9yX3N0b3JlLnNlYXJjaChxdWVyeSwgdG9wX2spCgogICAgICAgICMgMi4g5p6E5bu65LiK5LiL5paHCiAgICAgICAgY29udGV4dF9wYXJ0cyA9IFtdCiAgICAgICAgc291cmNlcyA9IFtdCiAgICAgICAgZm9yIGRvY19pZCwgc2NvcmUsIHByZXZpZXcgaW4gcmVzdWx0czoKICAgICAgICAgICAgY29udGV4dF9wYXJ0cy5hcHBlbmQoZiJb5p2l5rqQOiB7ZG9jX2lkfV0gKOebuOS8vOW6pjoge3Njb3JlOi4yZn0pXG57cHJldmlld30iKQogICAgICAgICAgICBzb3VyY2VzLmFwcGVuZCgKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAiZG9jX2lkIjogZG9jX2lkLAogICAgICAgICAgICAgICAgICAgICJzY29yZSI6IHJvdW5kKHNjb3JlLCAzKSwKICAgICAgICAgICAgICAgICAgICAicHJldmlldyI6IHByZXZpZXcsCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICkKCiAgICAgICAgY29udGV4dCA9ICJcblxuLS0tXG5cbiIuam9pbihjb250ZXh0X3BhcnRzKSBpZiBjb250ZXh0X3BhcnRzIGVsc2UgIuaaguaXoOebuOWFs+efpeivhuOAgiIKCiAgICAgICAgIyAzLiDnu4Too4UgUHJvbXB0CiAgICAgICAgcHJvbXB0ID0gUkFHX1FVRVJZX1BST01QVC5mb3JtYXQoY29udGV4dD1jb250ZXh0LCBxdWVyeT1xdWVyeSkKICAgICAgICBtZXNzYWdlcyA9IFt7InJvbGUiOiAidXNlciIsICJjb250ZW50IjogcHJvbXB0fV0KCiAgICAgICAgIyA0LiDosIPnlKggTExNCiAgICAgICAgaWYgc2VsZi5fbGxtX2NhbGw6CiAgICAgICAgICAgIHJlc3BvbnNlLCB1c2FnZSA9IHNlbGYuX2xsbV9jYWxsKG1lc3NhZ2VzKQogICAgICAgICAgICBhbnN3ZXIgPSByZXNwb25zZQogICAgICAgICAgICBwcm9tcHRfdG9rZW5zID0gdXNhZ2UuZ2V0KCJwcm9tcHRfdG9rZW5zIiwgMCkKICAgICAgICAgICAgY29tcGxldGlvbl90b2tlbnMgPSB1c2FnZS5nZXQoImNvbXBsZXRpb25fdG9rZW5zIiwgMCkKICAgICAgICBlbHNlOgogICAgICAgICAgICAjIOaXoCBMTE0g5pe26L+U5Zue5qOA57Si57uT5p6c5L2c5Li6IuetlOahiCIKICAgICAgICAgICAgYW5zd2VyID0gZiLmib7liLAge2xlbihyZXN1bHRzKX0g5p2h55u45YWz55+l6K+G77yM6K+36YWN572uIExMTSBBUEkgS2V5IOS7peiOt+WPluaZuuiDveWbnuetlOOAglxuXG4iICsgY29udGV4dAogICAgICAgICAgICBwcm9tcHRfdG9rZW5zID0gMAogICAgICAgICAgICBjb21wbGV0aW9uX3Rva2VucyA9IDAKCiAgICAgICAgIyA1LiDorrDlvZXmiJDmnKwKICAgICAgICBjb3N0X3JlY29yZCA9IE5vbmUKICAgICAgICBpZiBwcm9tcHRfdG9rZW5zID4gMCBvciBjb21wbGV0aW9uX3Rva2VucyA+IDA6CiAgICAgICAgICAgIGNvc3RfcmVjb3JkID0gc2VsZi5fY29zdF90cmFja2VyLnJlY29yZCgKICAgICAgICAgICAgICAgICJyYWdfcXVlcnkiLCBwcm9tcHRfdG9rZW5zLCBjb21wbGV0aW9uX3Rva2VucwogICAgICAgICAgICApCgogICAgICAgIHJldHVybiB7CiAgICAgICAgICAgICJhbnN3ZXIiOiBhbnN3ZXIsCiAgICAgICAgICAgICJzb3VyY2VzIjogc291cmNlcywKICAgICAgICAgICAgImNvc3QiOiB7CiAgICAgICAgICAgICAgICAicHJvbXB0X3Rva2VucyI6IHByb21wdF90b2tlbnMsCiAgICAgICAgICAgICAgICAiY29tcGxldGlvbl90b2tlbnMiOiBjb21wbGV0aW9uX3Rva2VucywKICAgICAgICAgICAgICAgICJ0b3RhbF90b2tlbnMiOiBwcm9tcHRfdG9rZW5zICsgY29tcGxldGlvbl90b2tlbnMsCiAgICAgICAgICAgICAgICAieXVhbiI6ICgKICAgICAgICAgICAgICAgICAgICBjb3N0X3JlY29yZFsiY29zdF95dWFuIl0gaWYgY29zdF9yZWNvcmQgZWxzZSAwCiAgICAgICAgICAgICAgICApLAogICAgICAgICAgICB9LAogICAgICAgIH0KCiAgICBkZWYgZ2V0X3JlbGV2YW50X3F1ZXN0aW9ucygKICAgICAgICBzZWxmLCBxdWVyeTogc3RyLCB0b3BfazogaW50ID0gNQogICAgKSAtPiBsaXN0OgogICAgICAgICIiIuiOt+WPluebuOWFs+mdouivlemimO+8iOS7heajgOe0ou+8jOS4jeeUn+aIkOWbnuetlO+8iSIiIgogICAgICAgIHJlc3VsdHMgPSBzZWxmLl92ZWN0b3Jfc3RvcmUuc2VhcmNoKHF1ZXJ5LCB0b3BfaykKICAgICAgICByZXR1cm4gWwogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAiZG9jX2lkIjogZG9jX2lkLAogICAgICAgICAgICAgICAgInNjb3JlIjogcm91bmQoc2NvcmUsIDMpLAogICAgICAgICAgICAgICAgInByZXZpZXciOiBwcmV2aWV3LAogICAgICAgICAgICB9CiAgICAgICAgICAgIGZvciBkb2NfaWQsIHNjb3JlLCBwcmV2aWV3IGluIHJlc3VsdHMKICAgICAgICBdCg==
+"""RAG 管线模块
+
+双源检索：同时从题库和知识库检索，合并去重后调用 LLM 生成增强回答。
+"""
+
+from typing import List, Tuple, Optional
+
+from .vector_store import VectorStore
+from .prompts import RAG_QUERY_PROMPT
+from .cost_tracker import CostTracker
+
+
+class RAGPipeline:
+    """RAG 检索增强生成管线"""
+
+    def __init__(
+        self,
+        vector_store: VectorStore,
+        cost_tracker: CostTracker,
+        llm_call: Optional[callable] = None,
+    ) -> None:
+        """
+        Args:
+            vector_store: 向量存储和检索引擎
+            cost_tracker: 成本追踪器
+            llm_call: LLM 调用函数，签名为 (messages: list) -> (response_text, usage_dict)
+        """
+        self._vector_store = vector_store
+        self._cost_tracker = cost_tracker
+        self._llm_call = llm_call
+
+    def search(self, query: str, top_k: int = 5) -> list:
+        """检索相关知识
+
+        Args:
+            query: 查询文本
+            top_k: 返回结果数
+
+        Returns:
+            [(doc_id, score, content_preview, source), ...]
+        """
+        return self._vector_store.search(query, top_k)
+
+    def query(self, query: str, top_k: int = 5) -> dict:
+        """执行 RAG 问答
+
+        Args:
+            query: 用户问题
+            top_k: 检索结果数
+
+        Returns:
+            {
+                "answer": str,
+                "sources": [(doc_id, score, source), ...],
+                "cost": {"tokens": int, "yuan": float}
+            }
+        """
+        # 1. 检索
+        results = self._vector_store.search(query, top_k)
+
+        # 2. 构建上下文
+        context_parts = []
+        sources = []
+        for doc_id, score, preview in results:
+            context_parts.append(f"[来源: {doc_id}] (相似度: {score:.2f})\n{preview}")
+            sources.append(
+                {
+                    "doc_id": doc_id,
+                    "score": round(score, 3),
+                    "preview": preview,
+                }
+            )
+
+        context = "\n\n---\n\n".join(context_parts) if context_parts else "暂无相关知识。"
+
+        # 3. 组装 Prompt
+        prompt = RAG_QUERY_PROMPT.format(context=context, query=query)
+        messages = [{"role": "user", "content": prompt}]
+
+        # 4. 调用 LLM
+        if self._llm_call:
+            response, usage = self._llm_call(messages)
+            answer = response
+            prompt_tokens = usage.get("prompt_tokens", 0)
+            completion_tokens = usage.get("completion_tokens", 0)
+        else:
+            # 无 LLM 时返回检索结果作为"答案"
+            answer = f"找到 {len(results)} 条相关知识，请配置 LLM API Key 以获取智能回答。\n\n" + context
+            prompt_tokens = 0
+            completion_tokens = 0
+
+        # 5. 记录成本
+        cost_record = None
+        if prompt_tokens > 0 or completion_tokens > 0:
+            cost_record = self._cost_tracker.record(
+                "rag_query", prompt_tokens, completion_tokens
+            )
+
+        return {
+            "answer": answer,
+            "sources": sources,
+            "cost": {
+                "prompt_tokens": prompt_tokens,
+                "completion_tokens": completion_tokens,
+                "total_tokens": prompt_tokens + completion_tokens,
+                "yuan": (
+                    cost_record["cost_yuan"] if cost_record else 0
+                ),
+            },
+        }
+
+    def get_relevant_questions(
+        self, query: str, top_k: int = 5
+    ) -> list:
+        """获取相关面试题（仅检索，不生成回答）"""
+        results = self._vector_store.search(query, top_k)
+        return [
+            {
+                "doc_id": doc_id,
+                "score": round(score, 3),
+                "preview": preview,
+            }
+            for doc_id, score, preview in results
+        ]

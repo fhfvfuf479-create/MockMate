@@ -1,1 +1,42 @@
-LS0tCmNhdGVnb3J5OiDmlbDmja7lupMKdGFnczogW1JlZGlzLCDmlbDmja7nu5PmnoQsIOe8k+WtmF0KZGlmZmljdWx0eTog5LitCi0tLQoKIyMgUmVkaXMg5pyJ5ZOq5Lqb5Z+65pys5pWw5o2u57G75Z6L77yf5YiG5Yir6YCC55So5LqO5LuA5LmI5Zy65pmv77yfCgror7fliJfkuL4gUmVkaXMg55qE5Z+65pys5pWw5o2u57G75Z6L77yM5bm26K+05piO5q+P56eN57G75Z6L55qE5bqV5bGC5a6e546w5pWw5o2u57uT5p6E5ZKM5YW45Z6L5bqU55So5Zy65pmv77yM5aaCIFN0cmluZyDnmoTnroDljZXplK7lgLznvJPlrZjjgIFIYXNoIOeahOWvueixoeWtmOWCqOOAgUxpc3Qg55qE5raI5oGv6Zif5YiX44CBU2V0IOeahOWOu+mHjeWSjOS6pOmbhui/kOeul+OAgVNvcnRlZCBTZXQg55qE5o6S6KGM5qac562J44CCCgojIyMg5Y+C6ICD562U5qGICgoqKlJlZGlzIOS6lOWkp+WfuuacrOaVsOaNruexu+Wei++8mioqCgoxLiAqKlN0cmluZ++8iOWtl+espuS4su+8iSoq77ya5pyA5Z+656GA55qE57G75Z6L77yM5bqV5bGC5Li6IFNEU++8iFNpbXBsZSBEeW5hbWljIFN0cmluZ++8ie+8jOWPr+WtmOWCqOWtl+espuS4suOAgeaVtOaVsOOAgea1rueCueaVsOOAguaUr+aMgeiHquWinuiHquWHj+OAgeS9jeaTjeS9nOetieOAggogICAtIOWcuuaZr++8mue8k+WtmCBKU09OIOW6j+WIl+WMluWvueixoeOAgeiuoeaVsOWZqO+8iElOQ1LvvInjgIHliIbluIPlvI/plIHvvIhTRVQgTlggRVjvvInjgIFTZXNzaW9uIOWFseS6q+OAgemZkOa1geWZqOOAggoKMi4gKipIYXNo77yI5ZOI5biM77yJKirvvJrplK7lgLzlr7npm4blkIjvvIzlupXlsYLlnKjmlbDmja7ph4/lsI/ml7bkvb/nlKggemlwbGlzdO+8iOWOi+e8qeWIl+ihqO+8ie+8jOWkp+aXtuS9v+eUqCBoYXNodGFibGXjgIIKICAgLSDlnLrmma/vvJrlrZjlgqjnlKjmiLflr7nosaHvvIjnlKjmiLcgSUQg5Li6IEtlee+8jOWQhOWtl+auteS4uiBGaWVsZC1WYWx1ZSDlr7nvvIzlpoIgYEhTRVQgdXNlcjoxMDAxIG5hbWUgIuW8oOS4iSIgYWdlIDI1YO+8ie+8jOebuOavlCBTdHJpbmcg5a2Y5YKo5pW05LiqIEpTT07vvIxIYXNoIOWPr+S7peWNleeLrOabtOaWsOafkOS4quWtl+aute+8jOiKguecgee9kee7nOW8gOmUgOOAggoKMy4gKipMaXN077yI5YiX6KGo77yJKirvvJrmnInluo/lj6/ph43lpI3nmoTlj4zlkJHpk77ooajvvIzlupXlsYLlnKjmlbDmja7ph4/lsI/ml7bkvb/nlKggemlwbGlzdO+8iOWQjuaUueS4uiBxdWlja2xpc3Qg5Y2zIHppcGxpc3Qg57uE5oiQ55qE5Y+M5ZCR6ZO+6KGo77yJ44CCCiAgIC0g5Zy65pmv77ya5raI5oGv6Zif5YiX77yITFBVU0ggKyBSUE9QIOaIliBCTFBPUCDpmLvloZ7mtojotLnvvInjgIHmnIDmlrDmtojmga/liJfooajjgIHml7bpl7Tnur/jgIHmoIjmk43kvZzjgIIKCjQuICoqU2V077yI6ZuG5ZCI77yJKirvvJrml6Dluo/kuI3ph43lpI3pm4blkIjvvIzlupXlsYLlnKjmlbDmja7ph4/lsI/kuJTlhYPntKDkuLrmlbTmlbDml7bkvb/nlKggaW50c2V077yM5aSn5pe25L2/55SoIGhhc2h0YWJsZeOAggogICAtIOWcuuaZr++8mueUqOaIt+agh+etvuWOu+mHjeOAgeWFseWQjOWlveWPi++8iFNJTlRFUiDkuqTpm4bvvInjgIHmir3lpZbljrvph43jgIHngrnotZ7nlKjmiLfpm4blkIjjgIIKCjUuICoqU29ydGVkIFNldO+8iOacieW6j+mbhuWQiO+8iSoq77ya5q+P5Liq5YWD57Sg5YWz6IGU5LiA5LiqIHNjb3Jl77yM5oyJIHNjb3JlIOaOkuW6j+OAguW6leWxguS9v+eUqCBza2lwbGlzdO+8iOi3s+ihqO+8iSsgaGFzaHRhYmxl44CCCiAgIC0g5Zy65pmv77ya5o6S6KGM5qac77yIWkFERCDmt7vliqDliIbmlbDvvIxaUkFOR0Ug5oyJ5o6S5ZCN6I635Y+W77yJ44CB5bu25pe26Zif5YiX77yIc2NvcmUg5Li65omn6KGM5pe26Ze05oiz77yMWlJBTkdFQllTQ09SRSDojrflj5bliLDmnJ/ku7vliqHvvInjgIHluKbmnYPph43nmoTmoIfnrb7ns7vnu5/jgIIKCioq6auY57qn57G75Z6L77yaKioKLSAqKkJpdG1hcCoq77ya5Z+65LqOIFN0cmluZyDnmoTkvY3lm77vvIzpgILlkIjnrb7liLDnu5/orqHjgIHmtLvot4PnlKjmiLfnu5/orqEKLSAqKkh5cGVyTG9nTG9nKirvvJrln7rmlbDnu5/orqHvvIzpgILlkIggVVYg57uf6K6hCi0gKipHRU8qKu+8muWcsOeQhuS9jee9ru+8jOWfuuS6jiBTb3J0ZWQgU2V0IOWunueOsO+8jOmAguWQiOmZhOi/keeahOS6uuOAgei3neemu+iuoeeulwotICoqU3RyZWFtKirvvJrmtojmga/mtYHvvIzmlK/mjIHmtojotLnogIXnu4TvvIzpgILlkIjlj6/pnaDmtojmga/pmJ/liJcKCiMjIyDogIPmn6XopoHngrkKCi0g5LqU56eN5Z+65pys5pWw5o2u57G75Z6L5LiO5bqV5bGC5pWw5o2u57uT5p6ECi0g5q+P56eN57G75Z6L55qE5YW45Z6L5bqU55So5Zy65pmvCi0gSGFzaCDkuI4gU3RyaW5nIOWtmOWCqOWvueixoeeahOmAieaLqeadg+ihoQotIFNvcnRlZCBTZXQg55qE5o6S6KGM5ZKM5bu25pe26Zif5YiX5bqU55SoCi0g6auY57qn5pWw5o2u57uT5p6E5ZKM6YCC55So5Zy65pmvCg==
+---
+category: 数据库
+tags: [Redis, 数据结构, 缓存]
+difficulty: 中
+---
+
+## Redis 有哪些基本数据类型？分别适用于什么场景？
+
+请列举 Redis 的基本数据类型，并说明每种类型的底层实现数据结构和典型应用场景，如 String 的简单键值缓存、Hash 的对象存储、List 的消息队列、Set 的去重和交集运算、Sorted Set 的排行榜等。
+
+### 参考答案
+
+**Redis 五大基本数据类型：**
+
+1. **String（字符串）**：最基础的类型，底层为 SDS（Simple Dynamic String），可存储字符串、整数、浮点数。支持自增自减、位操作等。
+   - 场景：缓存 JSON 序列化对象、计数器（INCR）、分布式锁（SET NX EX）、Session 共享、限流器。
+
+2. **Hash（哈希）**：键值对集合，底层在数据量小时使用 ziplist（压缩列表），大时使用 hashtable。
+   - 场景：存储用户对象（用户 ID 为 Key，各字段为 Field-Value 对，如 `HSET user:1001 name "张三" age 25`），相比 String 存储整个 JSON，Hash 可以单独更新某个字段，节省网络开销。
+
+3. **List（列表）**：有序可重复的双向链表，底层在数据量小时使用 ziplist（后改为 quicklist 即 ziplist 组成的双向链表）。
+   - 场景：消息队列（LPUSH + RPOP 或 BLPOP 阻塞消费）、最新消息列表、时间线、栈操作。
+
+4. **Set（集合）**：无序不重复集合，底层在数据量小且元素为整数时使用 intset，大时使用 hashtable。
+   - 场景：用户标签去重、共同好友（SINTER 交集）、抽奖去重、点赞用户集合。
+
+5. **Sorted Set（有序集合）**：每个元素关联一个 score，按 score 排序。底层使用 skiplist（跳表）+ hashtable。
+   - 场景：排行榜（ZADD 添加分数，ZRANGE 按排名获取）、延时队列（score 为执行时间戳，ZRANGEBYSCORE 获取到期任务）、带权重的标签系统。
+
+**高级类型：**
+- **Bitmap**：基于 String 的位图，适合签到统计、活跃用户统计
+- **HyperLogLog**：基数统计，适合 UV 统计
+- **GEO**：地理位置，基于 Sorted Set 实现，适合附近的人、距离计算
+- **Stream**：消息流，支持消费者组，适合可靠消息队列
+
+### 考查要点
+
+- 五种基本数据类型与底层数据结构
+- 每种类型的典型应用场景
+- Hash 与 String 存储对象的选择权衡
+- Sorted Set 的排行和延时队列应用
+- 高级数据结构和适用场景

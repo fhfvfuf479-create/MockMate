@@ -1,1 +1,72 @@
-LS0tCmNhdGVnb3J5OiBQeXRob24KdGFnczogW+a1i+ivlSwgdW5pdHRlc3QsIHB5dGVzdCwg5Y2V5YWD5rWL6K+VXQpkaWZmaWN1bHR5OiDmmJMKLS0tCgojIyB1bml0dGVzdOWSjHB5dGVzdOacieS7gOS5iOWMuuWIq++8n+WmguS9lee8luWGmeWlveeahOWNleWFg+a1i+ivle+8nwoKUHl0aG9u5Lit5pyJ5Lik56eN5Li75rWB55qE5rWL6K+V5qGG5p6277ya5qCH5YeG5bqT55qEIGB1bml0dGVzdGAg5ZKM56ys5LiJ5pa555qEIGBweXRlc3Rg44CC6K+35a+55q+U5Lik6ICF55qE5Yy65Yir77yM5bm26K+05piO5aaC5L2V57yW5YaZ6auY6LSo6YeP55qE5Y2V5YWD5rWL6K+V44CCCgojIyMg5Y+C6ICD562U5qGICgpgdW5pdHRlc3RgIOWSjCBgcHl0ZXN0YCDmmK9QeXRob27kuK3mnIDluLjnlKjnmoTkuKTnp43mtYvor5XmoYbmnrbvvIzlroPku6zlnKjor63ms5Xpo47moLzjgIHlip/og73lkoznlJ/mgIHkuIrmnInmmL7okZfljLrliKvjgIIKCmB1bml0dGVzdGAg5pivUHl0aG9u5qCH5YeG5bqT6Ieq5bim55qE5rWL6K+V5qGG5p6277yM6YeH55So6Z2i5ZCR5a+56LGh6aOO5qC844CC5rWL6K+V57G75b+F6aG757un5om/IGB1bml0dGVzdC5UZXN0Q2FzZWDvvIzmtYvor5Xmlrnms5Xku6UgYHRlc3RfYCDlvIDlpLTvvIzmlq3oqIDkvb/nlKggYHNlbGYuYXNzZXJ0RXF1YWwoKWDjgIFgc2VsZi5hc3NlcnRUcnVlKClgIOetieaWueazleOAguS8mOeCueaYr+aXoOmcgOWuieijheesrOS4ieaWueS+nei1lu+8jOmAguWQiOeugOWNlemhueebruaIluWvueS+nei1luacieS4peagvOmZkOWItueahOeOr+Wig+OAggoKYGBgcHl0aG9uCmltcG9ydCB1bml0dGVzdAoKY2xhc3MgVGVzdFN0cmluZ01ldGhvZHModW5pdHRlc3QuVGVzdENhc2UpOgogICAgZGVmIHRlc3RfdXBwZXIoc2VsZik6CiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbCgiaGVsbG8iLnVwcGVyKCksICJIRUxMTyIpCgogICAgZGVmIHRlc3Rfc3BsaXQoc2VsZik6CiAgICAgICAgcyA9ICJoZWxsbyB3b3JsZCIKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHMuc3BsaXQoKSwgWyJoZWxsbyIsICJ3b3JsZCJdKQoKaWYgX19uYW1lX18gPT0gJ19fbWFpbl9fJzoKICAgIHVuaXR0ZXN0Lm1haW4oKQpgYGAKCmBweXRlc3RgIOaYr+esrOS4ieaWuea1i+ivleahhuaetu+8jOmHh+eUqOWHveaVsOW8j+mjjuagvO+8jOS4jemcgOimgee7p+aJv+eJueWumuexu++8jOS9v+eUqFB5dGhvbuWOn+eUn+eahCBgYXNzZXJ0YCDor63lj6XvvIzoh6rliqjlj5HnjrDmtYvor5Xmlofku7blkozmtYvor5Xlh73mlbDjgIJweXRlc3TmlK/mjIHmm7TkuLDlr4znmoTmlq3oqIDlpLHotKXkv6Hmga/vvIjoh6rliqjmmL7npLrlj5jph4/lgLzvvInjgIHlj4LmlbDljJbmtYvor5XjgIFmaXh0dXJlc++8iOabtOeBtea0u+eahHNldHVwL3RlYXJkb3du77yJ44CB5Liw5a+M55qE5o+S5Lu255Sf5oCB562J44CCCgpgYGBweXRob24KIyB0ZXN0X3N0cmluZy5weSDigJQgcHl0ZXN0IOmjjuagvApkZWYgdGVzdF91cHBlcigpOgogICAgYXNzZXJ0ICJoZWxsbyIudXBwZXIoKSA9PSAiSEVMTE8iCgpkZWYgdGVzdF9zcGxpdCgpOgogICAgYXNzZXJ0ICJoZWxsbyB3b3JsZCIuc3BsaXQoKSA9PSBbImhlbGxvIiwgIndvcmxkIl0KYGBgCgpweXRlc3TnmoTmoLjlv4PkvJjlir/ljIXmi6zvvJrnrKzkuIDvvIznroDmtIHnmoTor63ms5XigJTigJTnm7TmjqXnlKggYGFzc2VydGDvvIzml6DpnIDorrDlv4bmlq3oqIDmlrnms5XlkI3vvIzmlq3oqIDlpLHotKXml7boh6rliqjmmL7npLror6bnu4blr7nmr5Tkv6Hmga/jgILnrKzkuozvvIzlj4LmlbDljJbmtYvor5XigJTigJTpgJrov4cgYEBweXRlc3QubWFyay5wYXJhbWV0cml6ZWAg5LiA5qyh5oCn5rWL6K+V5aSa57uE5pWw5o2u44CC56ys5LiJ77yMZml4dHVyZXPigJTigJTmr5QgYHNldFVwYC9gdGVhckRvd25gIOabtOeBtea0u+eahOa1i+ivleWkueWFt++8jOaUr+aMgeS+nei1luazqOWFpeWSjOS9nOeUqOWfn+aOp+WItuOAguesrOWbm++8jOaPkuS7tueUn+aAgeKAlOKAlGBweXRlc3QtY292YO+8iOimhueblueOh++8ieOAgWBweXRlc3QtbW9ja2DvvIhtb2Nr77yJ44CBYHB5dGVzdC1hc3luY2lvYO+8iOW8guatpea1i+ivle+8ieetieS4sOWvjOaPkuS7tuOAggoKYGBgcHl0aG9uCmltcG9ydCBweXRlc3QKCkBweXRlc3QubWFyay5wYXJhbWV0cml6ZSgiaW5wdXQsZXhwZWN0ZWQiLCBbCiAgICAoImhlbGxvIiwgIkhFTExPIiksCiAgICAoIndvcmxkIiwgIldPUkxEIiksCiAgICAoIiIsICIiKSwKXSkKZGVmIHRlc3RfdXBwZXIoaW5wdXQsIGV4cGVjdGVkKToKICAgIGFzc2VydCBpbnB1dC51cHBlcigpID09IGV4cGVjdGVkCgpAcHl0ZXN0LmZpeHR1cmUKZGVmIHNhbXBsZV9saXN0KCk6CiAgICByZXR1cm4gWzMsIDEsIDJdCgpkZWYgdGVzdF9zb3J0ZWQoc2FtcGxlX2xpc3QpOgogICAgYXNzZXJ0IHNvcnRlZChzYW1wbGVfbGlzdCkgPT0gWzEsIDIsIDNdCmBgYAoK57yW5YaZ6auY6LSo6YeP5Y2V5YWD5rWL6K+V55qE5Y6f5YiZ77ya56ys5LiA77yM5LiA5Liq5rWL6K+V5Y+q6aqM6K+B5LiA5Liq6KGM5Li677yI5Y2V5LiA6IGM6LSj77yJ77yM5rWL6K+V5aSx6LSl5pe26IO95b+r6YCf5a6a5L2N5Y6f5Zug44CC56ys5LqM77yM6YG15b6qQUFB5qih5byP4oCU4oCUQXJyYW5nZe+8iOWHhuWkh+aVsOaNru+8ieOAgUFjdO+8iOaJp+ihjOaTjeS9nO+8ieOAgUFzc2VydO+8iOmqjOivgee7k+aenO+8ieOAguesrOS4ie+8jOa1i+ivleW6lOivpeaYr+ehruWumuaAp+eahOKAlOKAlOS4jeS+nei1luWklumDqOeKtuaAge+8iOe9kee7nOOAgeaXtumXtOOAgemaj+acuuaVsO+8ie+8jOW/heimgeaXtuS9v+eUqG1vY2vjgILnrKzlm5vvvIzmtYvor5Xlkb3lkI3muIXmmbDigJTigJTlpoIgYHRlc3RfZW1wdHlfbGlzdF9yYWlzZXNfZXJyb3JgIOiAjOmdniBgdGVzdDFg44CC56ys5LqU77yM5YWz5rOo6L6555WM5p2h5Lu24oCU4oCU56m65YC844CB6L6555WM5YC844CB5byC5bi46Lev5b6E6YO96ZyA6KaB6KaG55uW44CC56ys5YWt77yM5L+d5oyB5rWL6K+V5Luj56CB5LiO55Sf5Lqn5Luj56CB5ZCM562J6LSo6YeP4oCU4oCU5Y+v6K+744CB5Y+v57u05oqk44CB5peg6YeN5aSN44CCCgojIyMg6ICD5p+l6KaB54K5CgotIGB1bml0dGVzdGAg6Z2i5ZCR5a+56LGh6aOO5qC85LiOIGBweXRlc3RgIOWHveaVsOW8j+mjjuagvOeahOWvueavlAotIGBweXRlc3RgIOeahCBgYXNzZXJ0YCDljp/nlJ/mlq3oqIDkuI7lj4LmlbDljJbmtYvor5UKLSBgcHl0ZXN0YCBmaXh0dXJlcyDmr5QgYHNldFVwYC9gdGVhckRvd25gIOeahOS8mOWKvwotIEFBQea1i+ivleaooeW8j+WSjOWNleS4gOiBjOi0o+WOn+WImQotIOa1i+ivleWRveWQjeinhOiMg+WSjOi+ueeVjOadoeS7tuimhueblgo=
+---
+category: Python
+tags: [测试, unittest, pytest, 单元测试]
+difficulty: 易
+---
+
+## unittest和pytest有什么区别？如何编写好的单元测试？
+
+Python中有两种主流的测试框架：标准库的 `unittest` 和第三方的 `pytest`。请对比两者的区别，并说明如何编写高质量的单元测试。
+
+### 参考答案
+
+`unittest` 和 `pytest` 是Python中最常用的两种测试框架，它们在语法风格、功能和生态上有显著区别。
+
+`unittest` 是Python标准库自带的测试框架，采用面向对象风格。测试类必须继承 `unittest.TestCase`，测试方法以 `test_` 开头，断言使用 `self.assertEqual()`、`self.assertTrue()` 等方法。优点是无需安装第三方依赖，适合简单项目或对依赖有严格限制的环境。
+
+```python
+import unittest
+
+class TestStringMethods(unittest.TestCase):
+    def test_upper(self):
+        self.assertEqual("hello".upper(), "HELLO")
+
+    def test_split(self):
+        s = "hello world"
+        self.assertEqual(s.split(), ["hello", "world"])
+
+if __name__ == '__main__':
+    unittest.main()
+```
+
+`pytest` 是第三方测试框架，采用函数式风格，不需要继承特定类，使用Python原生的 `assert` 语句，自动发现测试文件和测试函数。pytest支持更丰富的断言失败信息（自动显示变量值）、参数化测试、fixtures（更灵活的setup/teardown）、丰富的插件生态等。
+
+```python
+# test_string.py — pytest 风格
+def test_upper():
+    assert "hello".upper() == "HELLO"
+
+def test_split():
+    assert "hello world".split() == ["hello", "world"]
+```
+
+pytest的核心优势包括：第一，简洁的语法——直接用 `assert`，无需记忆断言方法名，断言失败时自动显示详细对比信息。第二，参数化测试——通过 `@pytest.mark.parametrize` 一次性测试多组数据。第三，fixtures——比 `setUp`/`tearDown` 更灵活的测试夹具，支持依赖注入和作用域控制。第四，插件生态——`pytest-cov`（覆盖率）、`pytest-mock`（mock）、`pytest-asyncio`（异步测试）等丰富插件。
+
+```python
+import pytest
+
+@pytest.mark.parametrize("input,expected", [
+    ("hello", "HELLO"),
+    ("world", "WORLD"),
+    ("", ""),
+])
+def test_upper(input, expected):
+    assert input.upper() == expected
+
+@pytest.fixture
+def sample_list():
+    return [3, 1, 2]
+
+def test_sorted(sample_list):
+    assert sorted(sample_list) == [1, 2, 3]
+```
+
+编写高质量单元测试的原则：第一，一个测试只验证一个行为（单一职责），测试失败时能快速定位原因。第二，遵循AAA模式——Arrange（准备数据）、Act（执行操作）、Assert（验证结果）。第三，测试应该是确定性的——不依赖外部状态（网络、时间、随机数），必要时使用mock。第四，测试命名清晰——如 `test_empty_list_raises_error` 而非 `test1`。第五，关注边界条件——空值、边界值、异常路径都需要覆盖。第六，保持测试代码与生产代码同等质量——可读、可维护、无重复。
+
+### 考查要点
+
+- `unittest` 面向对象风格与 `pytest` 函数式风格的对比
+- `pytest` 的 `assert` 原生断言与参数化测试
+- `pytest` fixtures 比 `setUp`/`tearDown` 的优势
+- AAA测试模式和单一职责原则
+- 测试命名规范和边界条件覆盖

@@ -1,1 +1,36 @@
-LS0tCmNhdGVnb3J5OiDorqHnrpfmnLrnvZHnu5wKdGFnczogW0hUVFBTLCBUTFMsIFNTTCwg5Yqg5a+GLCDlronlhahdCmRpZmZpY3VsdHk6IOS4rQotLS0KCiMjIOivt+ivpue7huaPj+i/sCBIVFRQUyDkuK3nmoQgVExTIOaPoeaJi+i/h+eoi++8jOS7peWPiiBIVFRQUyDlpoLkvZXkv53or4HpgJrkv6HlronlhagKCkhUVFBTID0gSFRUUCArIFRMUy9TU0zvvIzpgJrov4fliqDlr4bkv53or4HpgJrkv6HnmoTlronlhajmgKfjgILor7fku44gVExTIDEuMiDlkowgVExTIDEuMyDnmoTljLrliKvlh7rlj5HvvIzor7TmmI7lrozmlbTnmoTlr4bpkqXljY/llYbmtYHnqIvjgIHor4Hkuabpqozor4HmnLrliLbvvIzlubbop6Pph4ogSFRUUFMg5aaC5L2V5a6e546w5py65a+G5oCn44CB5a6M5pW05oCn5ZKM6Lqr5Lu96K6k6K+B44CCCgojIyMg5Y+C6ICD562U5qGICgoqKlRMUyAxLjIg5o+h5omL6L+H56iL77yI5Zub5qyh5b6A6L+U77yMMi1SVFTvvIkqKu+8mgoKMS4gKipDbGllbnQgSGVsbG8qKu+8muWuouaIt+err+WPkemAgeaUr+aMgeeahCBUTFMg54mI5pys44CB5a+G56CB5aWX5Lu25YiX6KGo44CB6ZqP5py65pWw77yIQ2xpZW50IFJhbmRvbe+8ieOAggoyLiAqKlNlcnZlciBIZWxsbyoq77ya5pyN5Yqh5Zmo6YCJ5a6aIFRMUyDniYjmnKzlkozlr4bnoIHlpZfku7bvvIzlj5HpgIHpmo/mnLrmlbDvvIhTZXJ2ZXIgUmFuZG9t77yJ44CB5pWw5a2X6K+B5Lmm77yI5ZCr5YWs6ZKl77yJ44CC5Y+v6YCJ55qEIFNlcnZlciBLZXkgRXhjaGFuZ2Ug55So5LqOIERIIOetieWvhumSpeS6pOaNoueul+azleOAggozLiAqKuWuouaIt+err+mqjOivgeivgeS5pioq77ya6aqM6K+B6K+B5Lmm6ZO+55qE5ZCI5rOV5oCn77yIQ0Eg562+5ZCN44CB5pyJ5pWI5pyf44CB5Z+f5ZCN5Yy56YWN44CB5ZCK6ZSA54q25oCB77yJ44CC6aqM6K+B6YCa6L+H5ZCO55Sf5oiQIFByZS1NYXN0ZXIgU2VjcmV077yM55So5pyN5Yqh5Zmo5YWs6ZKl5Yqg5a+G5Y+R6YCB57uZ5pyN5Yqh5Zmo44CCCjQuICoq55Sf5oiQ5Lya6K+d5a+G6ZKlKirvvJrlj4zmlrnpgJrov4cgQ2xpZW50IFJhbmRvbSArIFNlcnZlciBSYW5kb20gKyBQcmUtTWFzdGVyIFNlY3JldCDkvb/nlKggUFJG77yI5Lyq6ZqP5py65Ye95pWw77yJ55Sf5oiQ5a+556ew5Yqg5a+G55qE5Lya6K+d5a+G6ZKl44CCCjUuICoqRmluaXNoZWQg5oql5paHKirvvJrlj4zmlrnlj5HpgIEgRmluaXNoZWQg5raI5oGv77yM5L2/55So5Lya6K+d5a+G6ZKl5Yqg5a+G77yM6aqM6K+B5o+h5omL5a6M5pW05oCn44CCCgoqKlRMUyAxLjMg5pS56L+b77yI5LiA5qyh5b6A6L+U77yMMS1SVFTvvIzmlK/mjIEgMC1SVFTvvIkqKu+8mgotIOS7heaUr+aMgeWJjeWQkeWuieWFqOeahOWvhumSpeS6pOaNoueul+azle+8iEVDREhF77yJ77yM56e76Zmk5LqGIFJTQSDlr4bpkqXkuqTmjaLjgIIKLSDlsIYgQ2xpZW50IEhlbGxvIOWQjueahOWvhumSpeWNj+WVhuaPkOWJje+8jOacjeWKoeWZqOWcqCBTZXJ2ZXIgSGVsbG8g5Lit55u05o6l5pC65bim5a+G6ZKl5Lqk5o2i5Y+C5pWw77yM5YeP5YiwIDEtUlRU44CCCi0g5pSv5oyBIDAtUlRUIOaooeW8j++8muS9v+eUqOS5i+WJjeS8muivneeahCBQU0vvvIhQcmUtU2hhcmVkIEtlee+8ieaBouWkjeS8muivne+8jENsaWVudCBIZWxsbyDkuK3pmYTluKYgUFNLIOWQjuWNs+WPr+WPkemAgeW6lOeUqOaVsOaNruOAggoKKipIVFRQUyDlronlhajkuInopoHntKAqKu+8mgotICoq5py65a+G5oCn77yIQ29uZmlkZW50aWFsaXR577yJKirvvJrlr7nnp7DliqDlr4bvvIjlpoIgQUVTLUdDTe+8ieS/neaKpOaVsOaNruWGheWuueS4jeiiq+eqg+WQrOOAggotICoq5a6M5pW05oCn77yISW50ZWdyaXR577yJKirvvJpNQUPvvIjmtojmga/orqTor4HnoIHvvInmiJYgQUVBRO+8iOiupOivgeWKoOWvhu+8iemYsuatouaVsOaNruiiq+evoeaUueOAggotICoq6Lqr5Lu96K6k6K+B77yIQXV0aGVudGljYXRpb27vvIkqKu+8muaVsOWtl+ivgeS5puWSjCBDQSDkv6Hku7vpk77pqozor4HmnI3liqHlmajouqvku73vvIzpmLLmraLkuK3pl7TkurrmlLvlh7vjgIIKCiMjIyDogIPmn6XopoHngrkKCi0g5a+556ew5Yqg5a+G5LiO6Z2e5a+556ew5Yqg5a+G5ZyoIEhUVFBTIOS4reeahOWIhuW3pQotIOivgeS5pumTvumqjOivgeWSjCBDQSDkv6Hku7vmqKHlnosKLSBFQ0RIRSDlr4bpkqXkuqTmjaLnmoTliY3lkJHlronlhajmgKfljp/nkIYKLSBUTFMgMS4yIOS4jiBUTFMgMS4zIOeahOaPoeaJi+i9ruasoeW3ruW8ggo=
+---
+category: 计算机网络
+tags: [HTTPS, TLS, SSL, 加密, 安全]
+difficulty: 中
+---
+
+## 请详细描述 HTTPS 中的 TLS 握手过程，以及 HTTPS 如何保证通信安全
+
+HTTPS = HTTP + TLS/SSL，通过加密保证通信的安全性。请从 TLS 1.2 和 TLS 1.3 的区别出发，说明完整的密钥协商流程、证书验证机制，并解释 HTTPS 如何实现机密性、完整性和身份认证。
+
+### 参考答案
+
+**TLS 1.2 握手过程（四次往返，2-RTT）**：
+
+1. **Client Hello**：客户端发送支持的 TLS 版本、密码套件列表、随机数（Client Random）。
+2. **Server Hello**：服务器选定 TLS 版本和密码套件，发送随机数（Server Random）、数字证书（含公钥）。可选的 Server Key Exchange 用于 DH 等密钥交换算法。
+3. **客户端验证证书**：验证证书链的合法性（CA 签名、有效期、域名匹配、吊销状态）。验证通过后生成 Pre-Master Secret，用服务器公钥加密发送给服务器。
+4. **生成会话密钥**：双方通过 Client Random + Server Random + Pre-Master Secret 使用 PRF（伪随机函数）生成对称加密的会话密钥。
+5. **Finished 报文**：双方发送 Finished 消息，使用会话密钥加密，验证握手完整性。
+
+**TLS 1.3 改进（一次往返，1-RTT，支持 0-RTT）**：
+- 仅支持前向安全的密钥交换算法（ECDHE），移除了 RSA 密钥交换。
+- 将 Client Hello 后的密钥协商提前，服务器在 Server Hello 中直接携带密钥交换参数，减到 1-RTT。
+- 支持 0-RTT 模式：使用之前会话的 PSK（Pre-Shared Key）恢复会话，Client Hello 中附带 PSK 后即可发送应用数据。
+
+**HTTPS 安全三要素**：
+- **机密性（Confidentiality）**：对称加密（如 AES-GCM）保护数据内容不被窃听。
+- **完整性（Integrity）**：MAC（消息认证码）或 AEAD（认证加密）防止数据被篡改。
+- **身份认证（Authentication）**：数字证书和 CA 信任链验证服务器身份，防止中间人攻击。
+
+### 考查要点
+
+- 对称加密与非对称加密在 HTTPS 中的分工
+- 证书链验证和 CA 信任模型
+- ECDHE 密钥交换的前向安全性原理
+- TLS 1.2 与 TLS 1.3 的握手轮次差异

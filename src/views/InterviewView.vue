@@ -1,1 +1,416 @@
-PHRlbXBsYXRlPgogIDxkaXYgY2xhc3M9ImludGVydmlldy12aWV3Ij4KICAgIDwhLS0g6Z2i6K+V5pyq5byA5aeL77ya6YWN572u5Yy6IC0tPgogICAgPGRpdiB2LWlmPSIhc3RvcmUuaW50ZXJ2aWV3QWN0aXZlICYmICFpbnRlcnZpZXdFbmRlZCIgY2xhc3M9ImludGVydmlldy1zZXR1cCI+CiAgICAgIDxkaXYgY2xhc3M9ImNhcmQtd3JhcHBlciBzZXR1cC1jYXJkIj4KICAgICAgICA8aDI+CiAgICAgICAgICA8ZWwtaWNvbj48VmlkZW9DYW1lcmEgLz48L2VsLWljb24+CiAgICAgICAgICDmqKHmi5/pnaLor5UKICAgICAgICA8L2gyPgogICAgICAgIDxwIGNsYXNzPSJzZXR1cC1kZXNjIj5BSSDpnaLor5XlrpjlsIbmoLnmja7kvaDnmoTpgInmi6nvvIzov5vooYzlpJrova7mqKHmi5/pnaLor5XjgILmlK/mjIHov73pl67lkoznuqDplJnjgII8L3A+CgogICAgICAgIDxlbC1mb3JtIDptb2RlbD0iaW50ZXJ2aWV3Q29uZmlnIiBsYWJlbC13aWR0aD0iMTAwcHgiIGNsYXNzPSJzZXR1cC1mb3JtIj4KICAgICAgICAgIDxlbC1mb3JtLWl0ZW0gbGFiZWw9IumdouivleaWueWQkSI+CiAgICAgICAgICAgIDxlbC1zZWxlY3Qgdi1tb2RlbD0iaW50ZXJ2aWV3Q29uZmlnLmRpcmVjdGlvbiIgc3R5bGU9IndpZHRoOiAyNDBweCI+CiAgICAgICAgICAgICAgPGVsLW9wdGlvbgogICAgICAgICAgICAgICAgdi1mb3I9ImQgaW4gZGlyZWN0aW9ucyIKICAgICAgICAgICAgICAgIDprZXk9ImQiCiAgICAgICAgICAgICAgICA6bGFiZWw9ImQiCiAgICAgICAgICAgICAgICA6dmFsdWU9ImQiCiAgICAgICAgICAgICAgLz4KICAgICAgICAgICAgPC9lbC1zZWxlY3Q+CiAgICAgICAgICA8L2VsLWZvcm0taXRlbT4KICAgICAgICAgIDxlbC1mb3JtLWl0ZW0gbGFiZWw9IumavuW6piI+CiAgICAgICAgICAgIDxlbC1yYWRpby1ncm91cCB2LW1vZGVsPSJpbnRlcnZpZXdDb25maWcuZGlmZmljdWx0eSI+CiAgICAgICAgICAgICAgPGVsLXJhZGlvLWJ1dHRvbiB2YWx1ZT0i5piTIj7mmJM8L2VsLXJhZGlvLWJ1dHRvbj4KICAgICAgICAgICAgICA8ZWwtcmFkaW8tYnV0dG9uIHZhbHVlPSLkuK0iPuS4rTwvZWwtcmFkaW8tYnV0dG9uPgogICAgICAgICAgICAgIDxlbC1yYWRpby1idXR0b24gdmFsdWU9IumaviI+6Zq+PC9lbC1yYWRpby1idXR0b24+CiAgICAgICAgICAgIDwvZWwtcmFkaW8tZ3JvdXA+CiAgICAgICAgICA8L2VsLWZvcm0taXRlbT4KICAgICAgICAgIDxlbC1mb3JtLWl0ZW0gbGFiZWw9IumimOebruaVsOmHjyI+CiAgICAgICAgICAgIDxlbC1zbGlkZXIKICAgICAgICAgICAgICB2LW1vZGVsPSJpbnRlcnZpZXdDb25maWcudG90YWxfcXVlc3Rpb25zIgogICAgICAgICAgICAgIDptaW49IjUiCiAgICAgICAgICAgICAgOm1heD0iMjAiCiAgICAgICAgICAgICAgOnN0ZXA9IjEiCiAgICAgICAgICAgICAgc2hvdy1zdG9wcwogICAgICAgICAgICAgIHN0eWxlPSJ3aWR0aDogMjQwcHgiCiAgICAgICAgICAgIC8+CiAgICAgICAgICAgIDxzcGFuIGNsYXNzPSJzbGlkZXItdmFsdWUiPnt7IGludGVydmlld0NvbmZpZy50b3RhbF9xdWVzdGlvbnMgfX0g6YGTPC9zcGFuPgogICAgICAgICAgPC9lbC1mb3JtLWl0ZW0+CiAgICAgICAgICA8ZWwtZm9ybS1pdGVtIGxhYmVsPSLov73pl67kuIrpmZAiPgogICAgICAgICAgICA8ZWwtaW5wdXQtbnVtYmVyCiAgICAgICAgICAgICAgdi1tb2RlbD0iaW50ZXJ2aWV3Q29uZmlnLm1heF9mb2xsb3dfdXBzIgogICAgICAgICAgICAgIDptaW49IjAiCiAgICAgICAgICAgICAgOm1heD0iNSIKICAgICAgICAgICAgICBzaXplPSJzbWFsbCIKICAgICAgICAgICAgLz4KICAgICAgICAgICAgPHNwYW4gY2xhc3M9ImZvcm0taGludCI+5qyhL+mimDwvc3Bhbj4KICAgICAgICAgIDwvZWwtZm9ybS1pdGVtPgogICAgICAgICAgPGVsLWZvcm0taXRlbSBsYWJlbD0i6Ieq5oiR5LuL57uNIj4KICAgICAgICAgICAgPGVsLXN3aXRjaCB2LW1vZGVsPSJpbnRlcnZpZXdDb25maWcuc2tpcF9pbnRybyIgYWN0aXZlLXRleHQ9Iui3s+i/hyIgaW5hY3RpdmUtdGV4dD0i5L+d55WZIiAvPgogICAgICAgICAgPC9lbC1mb3JtLWl0ZW0+CiAgICAgICAgICA8ZWwtZm9ybS1pdGVtPgogICAgICAgICAgICA8ZWwtYnV0dG9uIHR5cGU9InByaW1hcnkiIHNpemU9ImxhcmdlIiBAY2xpY2s9InN0YXJ0SW50ZXJ2aWV3KGludGVydmlld0NvbmZpZykiPgogICAgICAgICAgICAgIDxlbC1pY29uPjxWaWRlb1BsYXkgLz48L2VsLWljb24+CiAgICAgICAgICAgICAg5byA5aeL6Z2i6K+VCiAgICAgICAgICAgIDwvZWwtYnV0dG9uPgogICAgICAgICAgPC9lbC1mb3JtLWl0ZW0+CiAgICAgICAgPC9lbC1mb3JtPgogICAgICA8L2Rpdj4KICAgIDwvZGl2PgoKICAgIDwhLS0g6Z2i6K+V6L+b6KGM5LitIC0tPgogICAgPGRpdiB2LWVsc2UtaWY9InN0b3JlLmludGVydmlld0FjdGl2ZSIgY2xhc3M9ImludGVydmlldy1hY3RpdmUiPgogICAgICA8IS0tIOmhtumDqOeKtuaAgeagjyAtLT4KICAgICAgPGRpdiBjbGFzcz0iaW50ZXJ2aWV3LXRvcGJhciBjYXJkLXdyYXBwZXIiPgogICAgICAgIDxkaXYgY2xhc3M9InN0YXR1cy1zZWN0aW9uIj4KICAgICAgICAgIDxzcGFuIGNsYXNzPSJzdGF0dXMtZG90IiA6Y2xhc3M9IidzdGF0dXMtJyArIHN0b3JlLmludGVydmlld1N0YXRlLnRvTG93ZXJDYXNlKCkiPjwvc3Bhbj4KICAgICAgICAgIDxzcGFuIGNsYXNzPSJzdGF0dXMtdGV4dCI+e3sgc3RhdGVMYWJlbCB9fTwvc3Bhbj4KICAgICAgICA8L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzPSJwcm9ncmVzcy1zZWN0aW9uIj4KICAgICAgICAgIDxlbC1wcm9ncmVzcwogICAgICAgICAgICA6cGVyY2VudGFnZT0icHJvZ3Jlc3NQZXJjZW50IgogICAgICAgICAgICA6Y29sb3I9IicjNDA5ZWZmJyIKICAgICAgICAgICAgOnN0cm9rZS13aWR0aD0iOCIKICAgICAgICAgIC8+CiAgICAgICAgICA8c3BhbiBjbGFzcz0icHJvZ3Jlc3MtbGFiZWwiPuesrCB7eyBjdXJyZW50SW5kZXggfX0ve3sgaW50ZXJ2aWV3Q29uZmlnLnRvdGFsX3F1ZXN0aW9ucyB9fSDpopg8L3NwYW4+CiAgICAgICAgPC9kaXY+CiAgICAgICAgPGRpdiBjbGFzcz0iYWN0aW9ucy1zZWN0aW9uIj4KICAgICAgICAgIDxlbC1idXR0b24gc2l6ZT0ic21hbGwiIHR5cGU9Indhcm5pbmciIEBjbGljaz0iaGFuZGxlRXhpdCI+CiAgICAgICAgICAgIOmAgOWHuumdouivlQogICAgICAgICAgPC9lbC1idXR0b24+CiAgICAgICAgPC9kaXY+CiAgICAgIDwvZGl2PgoKICAgICAgPCEtLSDlr7nor53ljLogLS0+CiAgICAgIDxkaXYgY2xhc3M9ImludGVydmlldy1jaGF0IiByZWY9ImNoYXRDb250YWluZXIiPgogICAgICAgIDxkaXYKICAgICAgICAgIHYtZm9yPSIobXNnLCBpZHgpIGluIHN0b3JlLmludGVydmlld01lc3NhZ2VzIgogICAgICAgICAgOmtleT0iaWR4IgogICAgICAgICAgY2xhc3M9Im1lc3NhZ2UtYnViYmxlIgogICAgICAgICAgOmNsYXNzPSJtc2cucm9sZSA9PT0gJ3VzZXInID8gJ21lc3NhZ2UtdXNlcicgOiAnbWVzc2FnZS1haSciCiAgICAgICAgPgogICAgICAgICAgPGRpdiBjbGFzcz0ibXNnLWNvbnRlbnQiIHYtaHRtbD0iZm9ybWF0TWVzc2FnZShtc2cuY29udGVudCkiPjwvZGl2PgogICAgICAgICAgPGRpdiBjbGFzcz0ibXNnLXRpbWUiPnt7IGZvcm1hdFRpbWUobXNnLnRpbWUpIH19PC9kaXY+CiAgICAgICAgPC9kaXY+CiAgICAgIDwvZGl2PgoKICAgICAgPCEtLSDovpPlhaXljLogLS0+CiAgICAgIDxkaXYgY2xhc3M9ImludGVydmlldy1pbnB1dCI+CiAgICAgICAgPGVsLWlucHV0CiAgICAgICAgICB2LW1vZGVsPSJ1c2VyQW5zd2VyIgogICAgICAgICAgdHlwZT0idGV4dGFyZWEiCiAgICAgICAgICA6cm93cz0iMyIKICAgICAgICAgIHBsYWNlaG9sZGVyPSLovpPlhaXkvaDnmoTlm57nrZQuLi4iCiAgICAgICAgICA6ZGlzYWJsZWQ9ImlzVGhpbmtpbmciCiAgICAgICAgICBAa2V5ZG93bi5lbnRlcj0iaGFuZGxlRW50ZXJLZXkiCiAgICAgICAgICByZXNpemU9Im5vbmUiCiAgICAgICAgLz4KICAgICAgICA8ZWwtYnV0dG9uCiAgICAgICAgICB0eXBlPSJwcmltYXJ5IgogICAgICAgICAgOmxvYWRpbmc9ImlzVGhpbmtpbmciCiAgICAgICAgICA6ZGlzYWJsZWQ9IiF1c2VyQW5zd2VyLnRyaW0oKSIKICAgICAgICAgIEBjbGljaz0iaGFuZGxlU3VibWl0IgogICAgICAgICAgc3R5bGU9Im1hcmdpbi10b3A6IDhweDsgYWxpZ24tc2VsZjogZmxleC1lbmQ7IgogICAgICAgID4KICAgICAgICAgIHt7IGlzVGhpbmtpbmcgPyAnQUkg6K+E5Yik5LitLi4uJyA6ICfmj5DkuqTlm57nrZQnIH19CiAgICAgICAgPC9lbC1idXR0b24+CiAgICAgIDwvZGl2PgogICAgPC9kaXY+CgogICAgPCEtLSDpnaLor5Xnu5PmnZ8gLS0+CiAgICA8ZGl2IHYtaWY9ImludGVydmlld0VuZGVkIiBjbGFzcz0iaW50ZXJ2aWV3LWVuZGVkIGNhcmQtd3JhcHBlciI+CiAgICAgIDxoMj7pnaLor5Xnu5PmnZ88L2gyPgogICAgICA8ZGl2IGNsYXNzPSJzY29yZS1kaXNwbGF5Ij4KICAgICAgICA8ZGl2IGNsYXNzPSJzY29yZS1jaXJjbGUiPgogICAgICAgICAgPHNwYW4gY2xhc3M9InNjb3JlLW51bWJlciI+e3sgc3RvcmUuaW50ZXJ2aWV3U2NvcmUgfX08L3NwYW4+CiAgICAgICAgICA8c3BhbiBjbGFzcz0ic2NvcmUtdW5pdCI+5YiGPC9zcGFuPgogICAgICAgIDwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9ImNvbXBsZXRpb24tcmF0ZSI+CiAgICAgICAgICDlrozmiJDnjofvvJp7eyBzdG9yZS5pbnRlcnZpZXdDb21wbGV0aW9uUmF0ZSB9fSUKICAgICAgICA8L2Rpdj4KICAgICAgPC9kaXY+CiAgICAgIDxkaXYgY2xhc3M9ImVuZC1hY3Rpb25zIj4KICAgICAgICA8ZWwtYnV0dG9uIHR5cGU9InByaW1hcnkiIEBjbGljaz0iaGFuZGxlQXJjaGl2ZSI+5b2S5qGj6Z2i6K+V57uT5p6cPC9lbC1idXR0b24+CiAgICAgICAgPGVsLWJ1dHRvbiBAY2xpY2s9ImhhbmRsZVJlc3RhcnQiPumHjeaWsOW8gOWnizwvZWwtYnV0dG9uPgogICAgICA8L2Rpdj4KICAgIDwvZGl2PgoKCiAgPC9kaXY+CjwvdGVtcGxhdGU+Cgo8c2NyaXB0IHNldHVwIGxhbmc9InRzIj4KaW1wb3J0IHsgcmVmLCByZWFjdGl2ZSwgY29tcHV0ZWQsIG5leHRUaWNrLCBvbk1vdW50ZWQgfSBmcm9tICd2dWUnCmltcG9ydCB7IFZpZGVvQ2FtZXJhLCBWaWRlb1BsYXkgfSBmcm9tICdAZWxlbWVudC1wbHVzL2ljb25zLXZ1ZScKaW1wb3J0IHsgRWxNZXNzYWdlLCBFbE1lc3NhZ2VCb3ggfSBmcm9tICdlbGVtZW50LXBsdXMnCmltcG9ydCB7IHVzZUFwcFN0b3JlIH0gZnJvbSAnQC9zdG9yZXMnCmltcG9ydCB7IHN0YXJ0SW50ZXJ2aWV3LCBzdWJtaXRBbnN3ZXIgfSBmcm9tICdAL3V0aWxzL2JyaWRnZScKCmNvbnN0IHN0b3JlID0gdXNlQXBwU3RvcmUoKQoKY29uc3QgZGlyZWN0aW9ucyA9IFsn57u85ZCIJywgJ0FJL0xMTScsICdQeXRob24nLCAn5pWw5o2u5bqTJywgJ+eul+azlScsICforqHnrpfmnLrnvZHnu5wnLCAn5pON5L2c57O757ufJ10KCmNvbnN0IGludGVydmlld0NvbmZpZyA9IHJlYWN0aXZlKHsKICBkaXJlY3Rpb246ICdBSS9MTE0nLAogIGRpZmZpY3VsdHk6ICfkuK0nLAogIHRvdGFsX3F1ZXN0aW9uczogMTAsCiAgbWF4X2ZvbGxvd191cHM6IDIsCiAgY29udGV4dF93aW5kb3c6IDMsCiAgc2tpcF9pbnRybzogZmFsc2UsCn0pCgpjb25zdCB1c2VyQW5zd2VyID0gcmVmKCcnKQpjb25zdCBpc1RoaW5raW5nID0gcmVmKGZhbHNlKQpjb25zdCBpbnRlcnZpZXdFbmRlZCA9IHJlZihmYWxzZSkKY29uc3QgY2hhdENvbnRhaW5lciA9IHJlZjxIVE1MRWxlbWVudD4oKQoKY29uc3QgY3VycmVudEluZGV4ID0gY29tcHV0ZWQoKCkgPT4gewogIC8vIOS7jua2iOaBr+S4reaOqOaWreW9k+WJjemimOWPtwogIHJldHVybiBNYXRoLmNlaWwoc3RvcmUuaW50ZXJ2aWV3TWVzc2FnZXMuZmlsdGVyKChtOiBhbnkpID0+IG0ucm9sZSA9PT0gJ2FpJykubGVuZ3RoIC8gMikKfSkKCmNvbnN0IHByb2dyZXNzUGVyY2VudCA9IGNvbXB1dGVkKCgpID0+IHsKICByZXR1cm4gTWF0aC5taW4oTWF0aC5yb3VuZCgoY3VycmVudEluZGV4LnZhbHVlIC8gaW50ZXJ2aWV3Q29uZmlnLnRvdGFsX3F1ZXN0aW9ucykgKiAxMDApLCAxMDApCn0pCgpjb25zdCBzdGF0ZUxhYmVsID0gY29tcHV0ZWQoKCkgPT4gewogIGNvbnN0IGxhYmVsczogUmVjb3JkPHN0cmluZywgc3RyaW5nPiA9IHsKICAgIElETEU6ICfnqbrpl7InLAogICAgUVVFU1RJT046ICflh7rpopjkuK0nLAogICAgSlVER0U6ICfor4TliKTkuK0nLAogICAgRk9MTE9XX1VQOiAn6L+96Zeu5LitJywKICAgIENPUlJFQ1Q6ICfnuqDplJnkuK0nLAogICAgU0NPUklORzogJ+ivhOWIhuS4rScsCiAgICBGSU5JU0hFRDogJ+mdouivlee7k+adnycsCiAgfQogIHJldHVybiBsYWJlbHNbc3RvcmUuaW50ZXJ2aWV3U3RhdGVdIHx8IHN0b3JlLmludGVydmlld1N0YXRlCn0pCgpmdW5jdGlvbiBoYW5kbGVFbnRlcktleShlOiBLZXlib2FyZEV2ZW50KSB7CiAgaWYgKGUua2V5ID09PSAnRW50ZXInICYmICFlLnNoaWZ0S2V5KSB7CiAgICBlLnByZXZlbnREZWZhdWx0KCkKICAgIGhhbmRsZVN1Ym1pdCgpCiAgfQogIC8vIFNoaWZ0K0VudGVyIOKGkiDorqnpu5jorqTooYzkuLrvvIjmjaLooYzvvInpgJrov4cKfQoKZnVuY3Rpb24gaGFuZGxlU3VibWl0KCkgewogIGlmICghdXNlckFuc3dlci52YWx1ZS50cmltKCkgfHwgaXNUaGlua2luZy52YWx1ZSkgcmV0dXJuCiAgaXNUaGlua2luZy52YWx1ZSA9IHRydWUKICBzdG9yZS5pbnRlcnZpZXdTdGF0ZSA9ICdKVURHRScKICBzdWJtaXRBbnN3ZXIodXNlckFuc3dlci52YWx1ZS50cmltKCkpCiAgdXNlckFuc3dlci52YWx1ZSA9ICcnCiAgc2Nyb2xsVG9Cb3R0b20oKQoKICAvLyDova7or6LnirbmgIEKICBjb25zdCBjaGVja0ludGVydmFsID0gc2V0SW50ZXJ2YWwoKCkgPT4gewogICAgaWYgKHN0b3JlLmludGVydmlld1N0YXRlID09PSAnRklOSVNIRUQnKSB7CiAgICAgIGNsZWFySW50ZXJ2YWwoY2hlY2tJbnRlcnZhbCkKICAgICAgaXNUaGlua2luZy52YWx1ZSA9IGZhbHNlCiAgICAgIGludGVydmlld0VuZGVkLnZhbHVlID0gdHJ1ZQogICAgfSBlbHNlIGlmIChzdG9yZS5pbnRlcnZpZXdTdGF0ZSA9PT0gJ1FVRVNUSU9OJyB8fCBzdG9yZS5pbnRlcnZpZXdTdGF0ZSA9PT0gJ0ZPTExPV19VUCcgfHwgc3RvcmUuaW50ZXJ2aWV3U3RhdGUgPT09ICdDT1JSRUNUJykgewogICAgICBjbGVhckludGVydmFsKGNoZWNrSW50ZXJ2YWwpCiAgICAgIGlzVGhpbmtpbmcudmFsdWUgPSBmYWxzZQogICAgICBzY3JvbGxUb0JvdHRvbSgpCiAgICB9CiAgfSwgMzAwKQp9CgpmdW5jdGlvbiBoYW5kbGVFeGl0KCkgewogIC8vIOWkjeeUqCBBcHAudnVlIOS4reeahOWFqOWxgCBFbGVtZW50IFBsdXMg6aOO5qC86YCA5Ye656Gu6K6k5by556qXCiAgc3RvcmUuc2hvd0V4aXRDb25maXJtKCkKfQoKZnVuY3Rpb24gaGFuZGxlQXJjaGl2ZSgpIHsKICBFbE1lc3NhZ2Uuc3VjY2Vzcygn6Z2i6K+V57uT5p6c5bey6Ieq5Yqo5L+d5a2YJykKICBzdG9yZS5yZXNldEludGVydmlldygpCiAgaW50ZXJ2aWV3RW5kZWQudmFsdWUgPSBmYWxzZQp9CgpmdW5jdGlvbiBoYW5kbGVSZXN0YXJ0KCkgewogIHN0b3JlLnJlc2V0SW50ZXJ2aWV3KCkKICBpbnRlcnZpZXdFbmRlZC52YWx1ZSA9IGZhbHNlCn0KCmZ1bmN0aW9uIHNjcm9sbFRvQm90dG9tKCkgewogIG5leHRUaWNrKCgpID0+IHsKICAgIGlmIChjaGF0Q29udGFpbmVyLnZhbHVlKSB7CiAgICAgIGNoYXRDb250YWluZXIudmFsdWUuc2Nyb2xsVG9wID0gY2hhdENvbnRhaW5lci52YWx1ZS5zY3JvbGxIZWlnaHQKICAgIH0KICB9KQp9CgpmdW5jdGlvbiBmb3JtYXRUaW1lKHRpbWU6IHN0cmluZykgewogIHRyeSB7CiAgICByZXR1cm4gbmV3IERhdGUodGltZSkudG9Mb2NhbGVUaW1lU3RyaW5nKCd6aC1DTicsIHsgaG91cjogJzItZGlnaXQnLCBtaW51dGU6ICcyLWRpZ2l0JyB9KQogIH0gY2F0Y2ggewogICAgcmV0dXJuICcnCiAgfQp9CgpmdW5jdGlvbiBmb3JtYXRNZXNzYWdlKHRleHQ6IHN0cmluZykgewogIHJldHVybiB0ZXh0LnJlcGxhY2UoL1xuL2csICc8YnI+JykKfQo8L3NjcmlwdD4KCjxzdHlsZSBzY29wZWQ+Ci5pbnRlcnZpZXctdmlldyB7CiAgaGVpZ2h0OiAxMDAlOwogIHBhZGRpbmc6IDE2cHg7Cn0KCi5pbnRlcnZpZXctc2V0dXAgewogIGRpc3BsYXk6IGZsZXg7CiAgYWxpZ24taXRlbXM6IGNlbnRlcjsKICBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjsKICBoZWlnaHQ6IDEwMCU7Cn0KCi5zZXR1cC1jYXJkIHsKICBtYXgtd2lkdGg6IDUwMHB4OwogIHdpZHRoOiAxMDAlOwp9Cgouc2V0dXAtY2FyZCBoMiB7CiAgZGlzcGxheTogZmxleDsKICBhbGlnbi1pdGVtczogY2VudGVyOwogIGdhcDogOHB4OwogIG1hcmdpbi1ib3R0b206IDhweDsKfQoKLnNldHVwLWRlc2MgewogIGNvbG9yOiB2YXIoLS10ZXh0LXNlY29uZGFyeSk7CiAgZm9udC1zaXplOiAxNHB4OwogIG1hcmdpbi1ib3R0b206IDI0cHg7Cn0KCi5zZXR1cC1mb3JtIHsKICBtYXJnaW4tdG9wOiAyMHB4Owp9Cgouc2xpZGVyLXZhbHVlIHsKICBtYXJnaW4tbGVmdDogMTJweDsKICBmb250LXdlaWdodDogNjAwOwogIGNvbG9yOiB2YXIoLS1wcmltYXJ5LWNvbG9yKTsKfQoKLmZvcm0taGludCB7CiAgbWFyZ2luLWxlZnQ6IDhweDsKICBjb2xvcjogdmFyKC0tdGV4dC1zZWNvbmRhcnkpOwogIGZvbnQtc2l6ZTogMTNweDsKfQoKLyog6Z2i6K+V6L+b6KGM5LitICovCi5pbnRlcnZpZXctYWN0aXZlIHsKICBkaXNwbGF5OiBmbGV4OwogIGZsZXgtZGlyZWN0aW9uOiBjb2x1bW47CiAgaGVpZ2h0OiAxMDAlOwp9CgouaW50ZXJ2aWV3LXRvcGJhciB7CiAgZGlzcGxheTogZmxleDsKICBhbGlnbi1pdGVtczogY2VudGVyOwogIGp1c3RpZnktY29udGVudDogc3BhY2UtYmV0d2VlbjsKICBnYXA6IDE2cHg7CiAgbWFyZ2luLWJvdHRvbTogMTJweDsKICBwYWRkaW5nOiAxMnB4IDIwcHg7Cn0KCi5zdGF0dXMtc2VjdGlvbiB7CiAgZGlzcGxheTogZmxleDsKICBhbGlnbi1pdGVtczogY2VudGVyOwogIGdhcDogOHB4OwogIGZvbnQtd2VpZ2h0OiA2MDA7Cn0KCi5wcm9ncmVzcy1zZWN0aW9uIHsKICBmbGV4OiAxOwogIG1heC13aWR0aDogMzAwcHg7CiAgZGlzcGxheTogZmxleDsKICBhbGlnbi1pdGVtczogY2VudGVyOwogIGdhcDogMTBweDsKfQoKLnByb2dyZXNzLWxhYmVsIHsKICBmb250LXNpemU6IDEycHg7CiAgY29sb3I6IHZhcigtLXRleHQtc2Vjb25kYXJ5KTsKICB3aGl0ZS1zcGFjZTogbm93cmFwOwp9CgouaW50ZXJ2aWV3LWNoYXQgewogIGZsZXg6IDE7CiAgb3ZlcmZsb3cteTogYXV0bzsKICBwYWRkaW5nLXJpZ2h0OiA4cHg7CiAgbWFyZ2luLWJvdHRvbTogMTJweDsKfQoKLm1zZy1jb250ZW50IHsKICB3aGl0ZS1zcGFjZTogcHJlLXdyYXA7Cn0KCi5tc2ctdGltZSB7CiAgZm9udC1zaXplOiAxMXB4OwogIGNvbG9yOiB2YXIoLS10ZXh0LXNlY29uZGFyeSk7CiAgbWFyZ2luLXRvcDogNHB4Owp9CgouaW50ZXJ2aWV3LWlucHV0IHsKICBiYWNrZ3JvdW5kOiB2YXIoLS1jYXJkLWJnKTsKICBib3JkZXItcmFkaXVzOiAxMnB4OwogIHBhZGRpbmc6IDEycHg7CiAgZGlzcGxheTogZmxleDsKICBmbGV4LWRpcmVjdGlvbjogY29sdW1uOwogIGJveC1zaGFkb3c6IDAgLTJweCAxMnB4IHJnYmEoMCwgMCwgMCwgMC4wNCk7Cn0KCi8qIOmdouivlee7k+adnyAqLwouaW50ZXJ2aWV3LWVuZGVkIHsKICBkaXNwbGF5OiBmbGV4OwogIGZsZXgtZGlyZWN0aW9uOiBjb2x1bW47CiAgYWxpZ24taXRlbXM6IGNlbnRlcjsKICBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjsKICBoZWlnaHQ6IDEwMCU7CiAgZ2FwOiAyNHB4Owp9Cgouc2NvcmUtZGlzcGxheSB7CiAgZGlzcGxheTogZmxleDsKICBmbGV4LWRpcmVjdGlvbjogY29sdW1uOwogIGFsaWduLWl0ZW1zOiBjZW50ZXI7CiAgZ2FwOiA4cHg7Cn0KCi5zY29yZS1jaXJjbGUgewogIHdpZHRoOiAxMjBweDsKICBoZWlnaHQ6IDEyMHB4OwogIGJvcmRlci1yYWRpdXM6IDUwJTsKICBiYWNrZ3JvdW5kOiBsaW5lYXItZ3JhZGllbnQoMTM1ZGVnLCAjNjY3ZWVhLCAjNzY0YmEyKTsKICBkaXNwbGF5OiBmbGV4OwogIGZsZXgtZGlyZWN0aW9uOiBjb2x1bW47CiAgYWxpZ24taXRlbXM6IGNlbnRlcjsKICBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjsKICBjb2xvcjogI2ZmZjsKfQoKLnNjb3JlLW51bWJlciB7CiAgZm9udC1zaXplOiA0OHB4OwogIGZvbnQtd2VpZ2h0OiA3MDA7Cn0KCi5zY29yZS11bml0IHsKICBmb250LXNpemU6IDE2cHg7Cn0KCi5jb21wbGV0aW9uLXJhdGUgewogIGZvbnQtc2l6ZTogMTZweDsKICBjb2xvcjogdmFyKC0tcHJpbWFyeS1jb2xvcik7CiAgZm9udC13ZWlnaHQ6IDYwMDsKfQoKLmVuZC1hY3Rpb25zIHsKICBkaXNwbGF5OiBmbGV4OwogIGdhcDogMTJweDsKfQo8L3N0eWxlPgo=
+<template>
+  <div class="interview-view">
+    <!-- 面试未开始：配置区 -->
+    <div v-if="!store.interviewActive && !interviewEnded" class="interview-setup">
+      <div class="card-wrapper setup-card">
+        <h2>
+          <el-icon><VideoCamera /></el-icon>
+          模拟面试
+        </h2>
+        <p class="setup-desc">AI 面试官将根据你的选择，进行多轮模拟面试。支持追问和纠错。</p>
+
+        <el-form :model="interviewConfig" label-width="100px" class="setup-form">
+          <el-form-item label="面试方向">
+            <el-select v-model="interviewConfig.direction" style="width: 240px">
+              <el-option
+                v-for="d in directions"
+                :key="d"
+                :label="d"
+                :value="d"
+              />
+            </el-select>
+          </el-form-item>
+          <el-form-item label="难度">
+            <el-radio-group v-model="interviewConfig.difficulty">
+              <el-radio-button value="易">易</el-radio-button>
+              <el-radio-button value="中">中</el-radio-button>
+              <el-radio-button value="难">难</el-radio-button>
+            </el-radio-group>
+          </el-form-item>
+          <el-form-item label="题目数量">
+            <el-slider
+              v-model="interviewConfig.total_questions"
+              :min="5"
+              :max="20"
+              :step="1"
+              show-stops
+              style="width: 240px"
+            />
+            <span class="slider-value">{{ interviewConfig.total_questions }} 道</span>
+          </el-form-item>
+          <el-form-item label="追问上限">
+            <el-input-number
+              v-model="interviewConfig.max_follow_ups"
+              :min="0"
+              :max="5"
+              size="small"
+            />
+            <span class="form-hint">次/题</span>
+          </el-form-item>
+          <el-form-item label="自我介绍">
+            <el-switch v-model="interviewConfig.skip_intro" active-text="跳过" inactive-text="保留" />
+          </el-form-item>
+          <el-form-item>
+            <el-button type="primary" size="large" @click="startInterview(interviewConfig)">
+              <el-icon><VideoPlay /></el-icon>
+              开始面试
+            </el-button>
+          </el-form-item>
+        </el-form>
+      </div>
+    </div>
+
+    <!-- 面试进行中 -->
+    <div v-else-if="store.interviewActive" class="interview-active">
+      <!-- 顶部状态栏 -->
+      <div class="interview-topbar card-wrapper">
+        <div class="status-section">
+          <span class="status-dot" :class="'status-' + store.interviewState.toLowerCase()"></span>
+          <span class="status-text">{{ stateLabel }}</span>
+        </div>
+        <div class="progress-section">
+          <el-progress
+            :percentage="progressPercent"
+            :color="'#409eff'"
+            :stroke-width="8"
+          />
+          <span class="progress-label">第 {{ currentIndex }}/{{ interviewConfig.total_questions }} 题</span>
+        </div>
+        <div class="actions-section">
+          <el-button size="small" type="warning" @click="handleExit">
+            退出面试
+          </el-button>
+        </div>
+      </div>
+
+      <!-- 对话区 -->
+      <div class="interview-chat" ref="chatContainer">
+        <div
+          v-for="(msg, idx) in store.interviewMessages"
+          :key="idx"
+          class="message-bubble"
+          :class="msg.role === 'user' ? 'message-user' : 'message-ai'"
+        >
+          <div class="msg-content" v-html="formatMessage(msg.content)"></div>
+          <div class="msg-time">{{ formatTime(msg.time) }}</div>
+        </div>
+      </div>
+
+      <!-- 输入区 -->
+      <div class="interview-input">
+        <el-input
+          v-model="userAnswer"
+          type="textarea"
+          :rows="3"
+          placeholder="输入你的回答..."
+          :disabled="isThinking"
+          @keydown.enter="handleEnterKey"
+          resize="none"
+        />
+        <el-button
+          type="primary"
+          :loading="isThinking"
+          :disabled="!userAnswer.trim()"
+          @click="handleSubmit"
+          style="margin-top: 8px; align-self: flex-end;"
+        >
+          {{ isThinking ? 'AI 评判中...' : '提交回答' }}
+        </el-button>
+      </div>
+    </div>
+
+    <!-- 面试结束 -->
+    <div v-if="interviewEnded" class="interview-ended card-wrapper">
+      <h2>面试结束</h2>
+      <div class="score-display">
+        <div class="score-circle">
+          <span class="score-number">{{ store.interviewScore }}</span>
+          <span class="score-unit">分</span>
+        </div>
+        <div class="completion-rate">
+          完成率：{{ store.interviewCompletionRate }}%
+        </div>
+      </div>
+      <div class="end-actions">
+        <el-button type="primary" @click="handleArchive">归档面试结果</el-button>
+        <el-button @click="handleRestart">重新开始</el-button>
+      </div>
+    </div>
+
+
+  </div>
+</template>
+
+<script setup lang="ts">
+import { ref, reactive, computed, nextTick, onMounted } from 'vue'
+import { VideoCamera, VideoPlay } from '@element-plus/icons-vue'
+import { ElMessage, ElMessageBox } from 'element-plus'
+import { useAppStore } from '@/stores'
+import { startInterview, submitAnswer } from '@/utils/bridge'
+
+const store = useAppStore()
+
+const directions = ['综合', 'AI/LLM', 'Python', '数据库', '算法', '计算机网络', '操作系统']
+
+const interviewConfig = reactive({
+  direction: 'AI/LLM',
+  difficulty: '中',
+  total_questions: 10,
+  max_follow_ups: 2,
+  context_window: 3,
+  skip_intro: false,
+})
+
+const userAnswer = ref('')
+const isThinking = ref(false)
+const interviewEnded = ref(false)
+const chatContainer = ref<HTMLElement>()
+
+const currentIndex = computed(() => {
+  // 从消息中推断当前题号
+  return Math.ceil(store.interviewMessages.filter((m: any) => m.role === 'ai').length / 2)
+})
+
+const progressPercent = computed(() => {
+  return Math.min(Math.round((currentIndex.value / interviewConfig.total_questions) * 100), 100)
+})
+
+const stateLabel = computed(() => {
+  const labels: Record<string, string> = {
+    IDLE: '空闲',
+    QUESTION: '出题中',
+    JUDGE: '评判中',
+    FOLLOW_UP: '追问中',
+    CORRECT: '纠错中',
+    SCORING: '评分中',
+    FINISHED: '面试结束',
+  }
+  return labels[store.interviewState] || store.interviewState
+})
+
+function handleEnterKey(e: KeyboardEvent) {
+  if (e.key === 'Enter' && !e.shiftKey) {
+    e.preventDefault()
+    handleSubmit()
+  }
+  // Shift+Enter → 让默认行为（换行）通过
+}
+
+function handleSubmit() {
+  if (!userAnswer.value.trim() || isThinking.value) return
+  isThinking.value = true
+  store.interviewState = 'JUDGE'
+  submitAnswer(userAnswer.value.trim())
+  userAnswer.value = ''
+  scrollToBottom()
+
+  // 轮询状态
+  const checkInterval = setInterval(() => {
+    if (store.interviewState === 'FINISHED') {
+      clearInterval(checkInterval)
+      isThinking.value = false
+      interviewEnded.value = true
+    } else if (store.interviewState === 'QUESTION' || store.interviewState === 'FOLLOW_UP' || store.interviewState === 'CORRECT') {
+      clearInterval(checkInterval)
+      isThinking.value = false
+      scrollToBottom()
+    }
+  }, 300)
+}
+
+function handleExit() {
+  // 复用 App.vue 中的全局 Element Plus 风格退出确认弹窗
+  store.showExitConfirm()
+}
+
+function handleArchive() {
+  ElMessage.success('面试结果已自动保存')
+  store.resetInterview()
+  interviewEnded.value = false
+}
+
+function handleRestart() {
+  store.resetInterview()
+  interviewEnded.value = false
+}
+
+function scrollToBottom() {
+  nextTick(() => {
+    if (chatContainer.value) {
+      chatContainer.value.scrollTop = chatContainer.value.scrollHeight
+    }
+  })
+}
+
+function formatTime(time: string) {
+  try {
+    return new Date(time).toLocaleTimeString('zh-CN', { hour: '2-digit', minute: '2-digit' })
+  } catch {
+    return ''
+  }
+}
+
+function formatMessage(text: string) {
+  return text.replace(/\n/g, '<br>')
+}
+</script>
+
+<style scoped>
+.interview-view {
+  height: 100%;
+  padding: 16px;
+}
+
+.interview-setup {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.setup-card {
+  max-width: 500px;
+  width: 100%;
+}
+
+.setup-card h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.setup-desc {
+  color: var(--text-secondary);
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+
+.setup-form {
+  margin-top: 20px;
+}
+
+.slider-value {
+  margin-left: 12px;
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+.form-hint {
+  margin-left: 8px;
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+/* 面试进行中 */
+.interview-active {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.interview-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 12px;
+  padding: 12px 20px;
+}
+
+.status-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.progress-section {
+  flex: 1;
+  max-width: 300px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.progress-label {
+  font-size: 12px;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.interview-chat {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 8px;
+  margin-bottom: 12px;
+}
+
+.msg-content {
+  white-space: pre-wrap;
+}
+
+.msg-time {
+  font-size: 11px;
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+
+.interview-input {
+  background: var(--card-bg);
+  border-radius: 12px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 -2px 12px rgba(0, 0, 0, 0.04);
+}
+
+/* 面试结束 */
+.interview-ended {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  gap: 24px;
+}
+
+.score-display {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.score-circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.score-number {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.score-unit {
+  font-size: 16px;
+}
+
+.completion-rate {
+  font-size: 16px;
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+.end-actions {
+  display: flex;
+  gap: 12px;
+}
+</style>

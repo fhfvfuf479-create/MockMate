@@ -1,1 +1,42 @@
-LS0tCmNhdGVnb3J5OiDorqHnrpfmnLrnvZHnu5wKdGFnczogW0hUVFAsIOivt+axguaWueazlSwg54q25oCB56CBLCBSRVNULCDlupTnlKjlsYJdCmRpZmZpY3VsdHk6IOaYkwotLS0KCiMjIOivt+WIl+S4viBIVFRQIOW4uOeUqOeahOivt+axguaWueazleWPiuWFtuivreS5ie+8jOW5tuivtOaYjuW4uOingeeahCBIVFRQIOeKtuaAgeeggeWIhuexu+WPiuWFuOWei+ekuuS+iwoKSFRUUCDor7fmsYLmlrnms5XlrprkuYnkuoblrqLmiLfnq6/lr7notYTmupDnmoTmk43kvZzmhI/lm77vvIznirbmgIHnoIHliJnlj43mmKDkuobmnI3liqHlmajlpITnkIbor7fmsYLnmoTnu5PmnpzjgILor7for6bnu4bor7TmmI4gR0VU44CBUE9TVOOAgVBVVOOAgURFTEVUReOAgVBBVENI44CBSEVBROOAgU9QVElPTlMg562J5pa55rOV55qE5L2/55So5Zy65pmv5LiO5Yy65Yir77yM5bm257uT5ZCIIFJFU1RmdWwg6K6+6K6h55CG5b+16Kej6YeK5bmC562J5oCn5ZKM5a6J5YWo5oCn44CC5ZCM5pe26K+05piOIDJ4eOOAgTN4eOOAgTR4eOOAgTV4eCDnirbmgIHnoIHnmoTlkKvkuYnlkozlhbjlnovnoIHlgLzjgIIKCiMjIyDlj4LogIPnrZTmoYgKCioq5bi455SoIEhUVFAg6K+35rGC5pa55rOVKirvvJoKCnwg5pa55rOVIHwg6K+t5LmJIHwg5bmC562J5oCnIHwg5a6J5YWo5oCnIHwg5YW45Z6L5Zy65pmvIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLXwKfCBHRVQgfCDojrflj5botYTmupAgfCDmmK8gfCDmmK8gfCDmn6Xor6LmlbDmja4gfAp8IFBPU1QgfCDliJvlu7rotYTmupAgfCDlkKYgfCDlkKYgfCDmj5DkuqTooajljZXjgIHkuIrkvKDmlofku7YgfAp8IFBVVCB8IOWFqOmHj+abv+aNoui1hOa6kCB8IOaYryB8IOWQpiB8IOabtOaWsOeUqOaIt+WFqOmDqOS/oeaBryB8CnwgREVMRVRFIHwg5Yig6Zmk6LWE5rqQIHwg5pivIHwg5ZCmIHwg5Yig6Zmk6K6w5b2VIHwKfCBQQVRDSCB8IOmDqOWIhuabtOaWsOi1hOa6kCB8IOWQpiB8IOWQpiB8IOS/ruaUueeUqOaIt+mCrueusSB8CnwgSEVBRCB8IOiOt+WPluWTjeW6lOWktO+8iOaXoOWTjeW6lOS9k++8iSB8IOaYryB8IOaYryB8IOajgOafpei1hOa6kOaYr+WQpuWtmOWcqCB8CnwgT1BUSU9OUyB8IOafpeivouacjeWKoeWZqOaUr+aMgeeahOaWueazlSB8IOaYryB8IOaYryB8IENPUlMg6aKE5qOA6K+35rGCIHwKCioq5bmC562J5oCnKirvvJrlpJrmrKHmiafooYzlkIzkuIDor7fmsYLvvIznu5Pmnpznm7jlkIzvvIhHRVTjgIFQVVTjgIFERUxFVEUg5bmC562J77ybUE9TVCDkuI3luYLnrYnvvInjgIIKKirlronlhajmgKcqKu+8muS4jeS8muS/ruaUueacjeWKoeWZqOi1hOa6kO+8iEdFVOOAgUhFQUTjgIFPUFRJT05TIOWuieWFqO+8ieOAggoKKipIVFRQIOeKtuaAgeeggeWIhuexuyoq77yaCi0gKioxeHjvvIjkv6Hmga/mgKfvvIkqKu+8muivt+axguW3suaOpeaUtu+8jOe7p+e7reWkhOeQhuOAguWmgiAxMDEgU3dpdGNoaW5nIFByb3RvY29sc++8iFdlYlNvY2tldCDljYfnuqfvvInjgIIKLSAqKjJ4eO+8iOaIkOWKn++8iSoq77yaMjAwIE9L77ybMjAxIENyZWF0ZWTvvIjotYTmupDliJvlu7rmiJDlip/vvInvvJsyMDQgTm8gQ29udGVudO+8iOaXoOWTjeW6lOS9k++8ieOAggotICoqM3h477yI6YeN5a6a5ZCR77yJKirvvJozMDEg5rC45LmF6YeN5a6a5ZCR77ybMzAyIOS4tOaXtumHjeWumuWQke+8mzMwNCBOb3QgTW9kaWZpZWTvvIjnvJPlrZjlkb3kuK3vvInjgIIKLSAqKjR4eO+8iOWuouaIt+err+mUmeivr++8iSoq77yaNDAwIEJhZCBSZXF1ZXN077ybNDAxIFVuYXV0aG9yaXplZO+8mzQwMyBGb3JiaWRkZW7vvJs0MDQgTm90IEZvdW5k77ybNDA1IE1ldGhvZCBOb3QgQWxsb3dlZO+8mzQyOSBUb28gTWFueSBSZXF1ZXN0c++8iOmZkOa1ge+8ieOAggotICoqNXh477yI5pyN5Yqh56uv6ZSZ6K+v77yJKirvvJo1MDAgSW50ZXJuYWwgU2VydmVyIEVycm9y77ybNTAyIEJhZCBHYXRld2F577ybNTAzIFNlcnZpY2UgVW5hdmFpbGFibGXvvJs1MDQgR2F0ZXdheSBUaW1lb3V044CCCgojIyMg6ICD5p+l6KaB54K5CgotIEdFVCDkuI4gUE9TVCDnmoTor63kuYnljLrliKvlkozpgILnlKjlnLrmma8KLSBQVVQg5LiOIFBBVENIIOeahOW3ruW8gu+8iOWFqOmHjyB2cyDpg6jliIbmm7TmlrDvvIkKLSDluYLnrYnmgKflkozlronlhajmgKfnmoTmpoLlv7XljLrliIYKLSAzMDEgdnMgMzAyIOmHjeWumuWQkeeahOWMuuWIq+S4jiBTRU8g5b2x5ZONCi0gNDAxIHZzIDQwMyDnmoTor63kuYnlt67lvIIKLSBDT1JTIOmihOajgOivt+axgu+8iE9QVElPTlPvvInnmoTkvZznlKgK
+---
+category: 计算机网络
+tags: [HTTP, 请求方法, 状态码, REST, 应用层]
+difficulty: 易
+---
+
+## 请列举 HTTP 常用的请求方法及其语义，并说明常见的 HTTP 状态码分类及典型示例
+
+HTTP 请求方法定义了客户端对资源的操作意图，状态码则反映了服务器处理请求的结果。请详细说明 GET、POST、PUT、DELETE、PATCH、HEAD、OPTIONS 等方法的使用场景与区别，并结合 RESTful 设计理念解释幂等性和安全性。同时说明 2xx、3xx、4xx、5xx 状态码的含义和典型码值。
+
+### 参考答案
+
+**常用 HTTP 请求方法**：
+
+| 方法 | 语义 | 幂等性 | 安全性 | 典型场景 |
+|------|------|--------|--------|----------|
+| GET | 获取资源 | 是 | 是 | 查询数据 |
+| POST | 创建资源 | 否 | 否 | 提交表单、上传文件 |
+| PUT | 全量替换资源 | 是 | 否 | 更新用户全部信息 |
+| DELETE | 删除资源 | 是 | 否 | 删除记录 |
+| PATCH | 部分更新资源 | 否 | 否 | 修改用户邮箱 |
+| HEAD | 获取响应头（无响应体） | 是 | 是 | 检查资源是否存在 |
+| OPTIONS | 查询服务器支持的方法 | 是 | 是 | CORS 预检请求 |
+
+**幂等性**：多次执行同一请求，结果相同（GET、PUT、DELETE 幂等；POST 不幂等）。
+**安全性**：不会修改服务器资源（GET、HEAD、OPTIONS 安全）。
+
+**HTTP 状态码分类**：
+- **1xx（信息性）**：请求已接收，继续处理。如 101 Switching Protocols（WebSocket 升级）。
+- **2xx（成功）**：200 OK；201 Created（资源创建成功）；204 No Content（无响应体）。
+- **3xx（重定向）**：301 永久重定向；302 临时重定向；304 Not Modified（缓存命中）。
+- **4xx（客户端错误）**：400 Bad Request；401 Unauthorized；403 Forbidden；404 Not Found；405 Method Not Allowed；429 Too Many Requests（限流）。
+- **5xx（服务端错误）**：500 Internal Server Error；502 Bad Gateway；503 Service Unavailable；504 Gateway Timeout。
+
+### 考查要点
+
+- GET 与 POST 的语义区别和适用场景
+- PUT 与 PATCH 的差异（全量 vs 部分更新）
+- 幂等性和安全性的概念区分
+- 301 vs 302 重定向的区别与 SEO 影响
+- 401 vs 403 的语义差异
+- CORS 预检请求（OPTIONS）的作用

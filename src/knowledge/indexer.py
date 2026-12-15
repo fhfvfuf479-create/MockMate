@@ -1,1 +1,96 @@
-IiIi6Ieq5Yqo57Si5byV5pu05paw5qih5Z2XCgrnm5HlkKznn6Xor4blupPnm67lvZXlkozpopjlupPnm67lvZXnmoTmlofku7blj5jljJbvvIzoh6rliqjmm7TmlrDntKLlvJXjgIIKIiIiCgppbXBvcnQgb3MKaW1wb3J0IHRpbWUKZnJvbSB0eXBpbmcgaW1wb3J0IENhbGxhYmxlLCBPcHRpb25hbAoKCmNsYXNzIEluZGV4ZXI6CiAgICAiIiLmlofku7bns7vnu5/nm5HlkKzlmajvvIzmo4DmtYvnm67lvZXlj5jljJblubbop6blj5HntKLlvJXph43lu7oiIiIKCiAgICBkZWYgX19pbml0X18oc2VsZikgLT4gTm9uZToKICAgICAgICBzZWxmLl93YXRjaF9wYXRoczogbGlzdFtzdHJdID0gW10KICAgICAgICBzZWxmLl9maWxlX3N0YXRlczogZGljdFtzdHIsIGZsb2F0XSA9IHt9ICAjIHtmaWxlX3BhdGg6IG10aW1lfQogICAgICAgIHNlbGYuX29uX2NoYW5nZTogT3B0aW9uYWxbQ2FsbGFibGVdID0gTm9uZQogICAgICAgIHNlbGYuX3J1bm5pbmcgPSBGYWxzZQoKICAgIGRlZiB3YXRjaChzZWxmLCBwYXRoOiBzdHIpIC0+IE5vbmU6CiAgICAgICAgIiIi5re75Yqg55uR5ZCs6Lev5b6ECgogICAgICAgIEFyZ3M6CiAgICAgICAgICAgIHBhdGg6IOimgeebkeWQrOeahOebruW9leaIluaWh+S7tui3r+W+hAogICAgICAgICIiIgogICAgICAgIGlmIG9zLnBhdGguZXhpc3RzKHBhdGgpOgogICAgICAgICAgICBzZWxmLl93YXRjaF9wYXRocy5hcHBlbmQocGF0aCkKICAgICAgICAgICAgc2VsZi5fc2Nhbl9wYXRoKHBhdGgpCgogICAgZGVmIF9zY2FuX3BhdGgoc2VsZiwgcGF0aDogc3RyKSAtPiBOb25lOgogICAgICAgICIiIuaJq+aPj+i3r+W+hOS4i+aJgOacieaWh+S7tu+8jOiusOW9leaXtumXtOaIsyIiIgogICAgICAgIGlmIG9zLnBhdGguaXNmaWxlKHBhdGgpOgogICAgICAgICAgICBzZWxmLl9maWxlX3N0YXRlc1twYXRoXSA9IG9zLnBhdGguZ2V0bXRpbWUocGF0aCkKICAgICAgICBlbGlmIG9zLnBhdGguaXNkaXIocGF0aCk6CiAgICAgICAgICAgIGZvciByb290LCBfLCBmaWxlcyBpbiBvcy53YWxrKHBhdGgpOgogICAgICAgICAgICAgICAgZm9yIGYgaW4gZmlsZXM6CiAgICAgICAgICAgICAgICAgICAgZnAgPSBvcy5wYXRoLmpvaW4ocm9vdCwgZikKICAgICAgICAgICAgICAgICAgICBzZWxmLl9maWxlX3N0YXRlc1tmcF0gPSBvcy5wYXRoLmdldG10aW1lKGZwKQoKICAgIGRlZiBzZXRfY2FsbGJhY2soc2VsZiwgY2FsbGJhY2s6IENhbGxhYmxlKSAtPiBOb25lOgogICAgICAgICIiIuiuvue9ruaWh+S7tuWPmOWMluWbnuiwgwoKICAgICAgICBBcmdzOgogICAgICAgICAgICBjYWxsYmFjazog57Si5byV6YeN5bu65Zue6LCD5Ye95pWwCiAgICAgICAgIiIiCiAgICAgICAgc2VsZi5fb25fY2hhbmdlID0gY2FsbGJhY2sKCiAgICBkZWYgY2hlY2tfYW5kX3JlYnVpbGQoc2VsZikgLT4gYm9vbDoKICAgICAgICAiIiLmo4Dmn6Xmlofku7blj5jljJbvvIzlpoLmnInlj5jljJbliJnop6blj5Hph43lu7oKCiAgICAgICAgUmV0dXJuczoKICAgICAgICAgICAg5piv5ZCm5pyJ5Y+Y5YyW6ZyA6KaB6YeN5bu6CiAgICAgICAgIiIiCiAgICAgICAgY2hhbmdlZCA9IEZhbHNlCiAgICAgICAgZm9yIHBhdGggaW4gc2VsZi5fd2F0Y2hfcGF0aHM6CiAgICAgICAgICAgIGlmIHNlbGYuX2NoZWNrX3BhdGhfY2hhbmdlZChwYXRoKToKICAgICAgICAgICAgICAgIGNoYW5nZWQgPSBUcnVlCgogICAgICAgIGlmIGNoYW5nZWQgYW5kIHNlbGYuX29uX2NoYW5nZToKICAgICAgICAgICAgc2VsZi5fb25fY2hhbmdlKCkKICAgICAgICAgICAgIyDph43mlrDmiavmj4/orrDlvZXmnIDmlrDnirbmgIEKICAgICAgICAgICAgZm9yIHBhdGggaW4gc2VsZi5fd2F0Y2hfcGF0aHM6CiAgICAgICAgICAgICAgICBzZWxmLl9zY2FuX3BhdGgocGF0aCkKCiAgICAgICAgcmV0dXJuIGNoYW5nZWQKCiAgICBkZWYgX2NoZWNrX3BhdGhfY2hhbmdlZChzZWxmLCBwYXRoOiBzdHIpIC0+IGJvb2w6CiAgICAgICAgIiIi5qOA5p+l6Lev5b6E5piv5ZCm5pyJ5paH5Lu25Y+Y5YyWIiIiCiAgICAgICAgaWYgbm90IG9zLnBhdGguZXhpc3RzKHBhdGgpOgogICAgICAgICAgICByZXR1cm4gRmFsc2UKCiAgICAgICAgaWYgb3MucGF0aC5pc2ZpbGUocGF0aCk6CiAgICAgICAgICAgIGN1cnJlbnRfbXRpbWUgPSBvcy5wYXRoLmdldG10aW1lKHBhdGgpCiAgICAgICAgICAgIGlmIHBhdGggbm90IGluIHNlbGYuX2ZpbGVfc3RhdGVzOgogICAgICAgICAgICAgICAgcmV0dXJuIFRydWUKICAgICAgICAgICAgcmV0dXJuIGN1cnJlbnRfbXRpbWUgIT0gc2VsZi5fZmlsZV9zdGF0ZXNbcGF0aF0KCiAgICAgICAgY3VycmVudF9maWxlcyA9IHNldCgpCiAgICAgICAgZm9yIHJvb3QsIF8sIGZpbGVzIGluIG9zLndhbGsocGF0aCk6CiAgICAgICAgICAgIGZvciBmIGluIGZpbGVzOgogICAgICAgICAgICAgICAgY3VycmVudF9maWxlcy5hZGQob3MucGF0aC5qb2luKHJvb3QsIGYpKQoKICAgICAgICAjIOajgOafpeaWsOWini/kv67mlLkKICAgICAgICBmb3IgZnAgaW4gY3VycmVudF9maWxlczoKICAgICAgICAgICAgY3VycmVudF9tdGltZSA9IG9zLnBhdGguZ2V0bXRpbWUoZnApCiAgICAgICAgICAgIGlmIGZwIG5vdCBpbiBzZWxmLl9maWxlX3N0YXRlczoKICAgICAgICAgICAgICAgIHJldHVybiBUcnVlCiAgICAgICAgICAgIGlmIGN1cnJlbnRfbXRpbWUgIT0gc2VsZi5fZmlsZV9zdGF0ZXNbZnBdOgogICAgICAgICAgICAgICAgcmV0dXJuIFRydWUKCiAgICAgICAgIyDmo4Dmn6XliKDpmaQKICAgICAgICBmb3IgZnAgaW4gc2VsZi5fZmlsZV9zdGF0ZXM6CiAgICAgICAgICAgIGlmIGZwIG5vdCBpbiBjdXJyZW50X2ZpbGVzIGFuZCBvcy5wYXRoLmRpcm5hbWUoZnApLnN0YXJ0c3dpdGgocGF0aCk6CiAgICAgICAgICAgICAgICByZXR1cm4gVHJ1ZQoKICAgICAgICByZXR1cm4gRmFsc2UK
+"""自动索引更新模块
+
+监听知识库目录和题库目录的文件变化，自动更新索引。
+"""
+
+import os
+import time
+from typing import Callable, Optional
+
+
+class Indexer:
+    """文件系统监听器，检测目录变化并触发索引重建"""
+
+    def __init__(self) -> None:
+        self._watch_paths: list[str] = []
+        self._file_states: dict[str, float] = {}  # {file_path: mtime}
+        self._on_change: Optional[Callable] = None
+        self._running = False
+
+    def watch(self, path: str) -> None:
+        """添加监听路径
+
+        Args:
+            path: 要监听的目录或文件路径
+        """
+        if os.path.exists(path):
+            self._watch_paths.append(path)
+            self._scan_path(path)
+
+    def _scan_path(self, path: str) -> None:
+        """扫描路径下所有文件，记录时间戳"""
+        if os.path.isfile(path):
+            self._file_states[path] = os.path.getmtime(path)
+        elif os.path.isdir(path):
+            for root, _, files in os.walk(path):
+                for f in files:
+                    fp = os.path.join(root, f)
+                    self._file_states[fp] = os.path.getmtime(fp)
+
+    def set_callback(self, callback: Callable) -> None:
+        """设置文件变化回调
+
+        Args:
+            callback: 索引重建回调函数
+        """
+        self._on_change = callback
+
+    def check_and_rebuild(self) -> bool:
+        """检查文件变化，如有变化则触发重建
+
+        Returns:
+            是否有变化需要重建
+        """
+        changed = False
+        for path in self._watch_paths:
+            if self._check_path_changed(path):
+                changed = True
+
+        if changed and self._on_change:
+            self._on_change()
+            # 重新扫描记录最新状态
+            for path in self._watch_paths:
+                self._scan_path(path)
+
+        return changed
+
+    def _check_path_changed(self, path: str) -> bool:
+        """检查路径是否有文件变化"""
+        if not os.path.exists(path):
+            return False
+
+        if os.path.isfile(path):
+            current_mtime = os.path.getmtime(path)
+            if path not in self._file_states:
+                return True
+            return current_mtime != self._file_states[path]
+
+        current_files = set()
+        for root, _, files in os.walk(path):
+            for f in files:
+                current_files.add(os.path.join(root, f))
+
+        # 检查新增/修改
+        for fp in current_files:
+            current_mtime = os.path.getmtime(fp)
+            if fp not in self._file_states:
+                return True
+            if current_mtime != self._file_states[fp]:
+                return True
+
+        # 检查删除
+        for fp in self._file_states:
+            if fp not in current_files and os.path.dirname(fp).startswith(path):
+                return True
+
+        return False

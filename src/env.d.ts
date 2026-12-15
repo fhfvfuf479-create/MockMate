@@ -1,1 +1,67 @@
-Ly8vIDxyZWZlcmVuY2UgdHlwZXM9InZpdGUvY2xpZW50IiAvPgoKZGVjbGFyZSBtb2R1bGUgJyoudnVlJyB7CiAgaW1wb3J0IHR5cGUgeyBEZWZpbmVDb21wb25lbnQgfSBmcm9tICd2dWUnCiAgY29uc3QgY29tcG9uZW50OiBEZWZpbmVDb21wb25lbnQ8e30sIHt9LCBhbnk+CiAgZXhwb3J0IGRlZmF1bHQgY29tcG9uZW50Cn0KCi8vIFFXZWJDaGFubmVsIOWFqOWxgOWjsOaYjgpkZWNsYXJlIGdsb2JhbCB7CiAgaW50ZXJmYWNlIFdpbmRvdyB7CiAgICBiYWNrZW5kOiBCYWNrZW5kQnJpZGdlCiAgICBRV2ViQ2hhbm5lbDogYW55CiAgICBxdDogYW55CiAgfQp9CgppbnRlcmZhY2UgUVdlYkNoYW5uZWxUcmFuc3BvcnQgewogIHNlbmQ6IChkYXRhOiBzdHJpbmcpID0+IHZvaWQKICBvbm1lc3NhZ2U6IChjYWxsYmFjazogKG1zZzogYW55KSA9PiB2b2lkKSA9PiB2b2lkCn0KCmludGVyZmFjZSBCYWNrZW5kQnJpZGdlIHsKICAvLyDphY3nva4KICBnZXRfY29uZmlnKGNhbGxiYWNrOiAocmVzdWx0OiBzdHJpbmcpID0+IHZvaWQpOiB2b2lkCiAgZ2V0X3ZlcnNpb24oY2FsbGJhY2s6IChyZXN1bHQ6IHN0cmluZykgPT4gdm9pZCk6IHZvaWQKICB1cGRhdGVfY29uZmlnKHVwZGF0ZXNfanNvbjogc3RyaW5nKTogdm9pZAogIGNoZWNrX3VwZGF0ZSgpOiB2b2lkCgogIC8vIOefpeivhuW6kwogIGdldF9rbm93bGVkZ2Vfc3RhdHMoY2FsbGJhY2s6IChyZXN1bHQ6IHN0cmluZykgPT4gdm9pZCk6IHZvaWQKICBnZXRfa25vd2xlZGdlX2xpc3QoY2FsbGJhY2s6IChyZXN1bHQ6IHN0cmluZykgPT4gdm9pZCk6IHZvaWQKICBnZXRfa25vd2xlZGdlX2RldGFpbChpdGVtX2lkOiBzdHJpbmcsIGNhbGxiYWNrOiAocmVzdWx0OiBzdHJpbmcpID0+IHZvaWQpOiB2b2lkCiAgc2VhcmNoX2tub3dsZWRnZShxdWVyeTogc3RyaW5nLCBjYWxsYmFjazogKHJlc3VsdDogc3RyaW5nKSA9PiB2b2lkKTogdm9pZAoKICAvLyBSQUcg6Zeu562UCiAgcmFnX3F1ZXJ5KHF1ZXJ5OiBzdHJpbmcpOiB2b2lkCgogIC8vIOaIkOacrOe7n+iuoQogIGdldF9jb3N0X3N0YXRzKGNhbGxiYWNrOiAocmVzdWx0OiBzdHJpbmcpID0+IHZvaWQpOiB2b2lkCgogIC8vIOmdouivlQogIHN0YXJ0X2ludGVydmlldyhjb25maWdfanNvbjogc3RyaW5nKTogdm9pZAogIHN1Ym1pdF9hbnN3ZXIoYW5zd2VyOiBzdHJpbmcpOiB2b2lkCiAgc2F2ZV9taWR3YXkoKTogdm9pZAogIGFyY2hpdmVfaW50ZXJ2aWV3KHJlc3VsdF9qc29uOiBzdHJpbmcpOiB2b2lkCiAgZ2V0X2ludGVydmlld19oaXN0b3J5KGNhbGxiYWNrOiAocmVzdWx0OiBzdHJpbmcpID0+IHZvaWQpOiB2b2lkCiAgZ2V0X2RpcmVjdGlvbnMoY2FsbGJhY2s6IChyZXN1bHQ6IHN0cmluZykgPT4gdm9pZCk6IHZvaWQKCiAgLy8g5L+h5Y+36L+e5o6lCiAgcmFnX3Jlc3VsdDogU2lnbmFsPHN0cmluZz4KICByYWdfZXJyb3I6IFNpZ25hbDxzdHJpbmc+CiAgaW50ZXJ2aWV3X3Byb2dyZXNzOiBTaWduYWw8c3RyaW5nLCBzdHJpbmc+CiAgaW50ZXJ2aWV3X2Vycm9yOiBTaWduYWw8c3RyaW5nPgogIGluZGV4X3Byb2dyZXNzOiBTaWduYWw8c3RyaW5nLCBudW1iZXI+CiAgdXBkYXRlX2NoZWNrX3Jlc3VsdDogU2lnbmFsPHN0cmluZz4KfQoKaW50ZXJmYWNlIFNpZ25hbDxUPiB7CiAgY29ubmVjdChjYWxsYmFjazogKGRhdGE6IFQpID0+IHZvaWQpOiB2b2lkCiAgZGlzY29ubmVjdCgpOiB2b2lkCn0KCmludGVyZmFjZSBTaWduYWwyPFQxLCBUMj4gewogIGNvbm5lY3QoY2FsbGJhY2s6IChkYXRhMTogVDEsIGRhdGEyOiBUMikgPT4gdm9pZCk6IHZvaWQKICBkaXNjb25uZWN0KCk6IHZvaWQKfQo=
+/// <reference types="vite/client" />
+
+declare module '*.vue' {
+  import type { DefineComponent } from 'vue'
+  const component: DefineComponent<{}, {}, any>
+  export default component
+}
+
+// QWebChannel 全局声明
+declare global {
+  interface Window {
+    backend: BackendBridge
+    QWebChannel: any
+    qt: any
+  }
+}
+
+interface QWebChannelTransport {
+  send: (data: string) => void
+  onmessage: (callback: (msg: any) => void) => void
+}
+
+interface BackendBridge {
+  // 配置
+  get_config(callback: (result: string) => void): void
+  get_version(callback: (result: string) => void): void
+  update_config(updates_json: string): void
+  check_update(): void
+
+  // 知识库
+  get_knowledge_stats(callback: (result: string) => void): void
+  get_knowledge_list(callback: (result: string) => void): void
+  get_knowledge_detail(item_id: string, callback: (result: string) => void): void
+  search_knowledge(query: string, callback: (result: string) => void): void
+
+  // RAG 问答
+  rag_query(query: string): void
+
+  // 成本统计
+  get_cost_stats(callback: (result: string) => void): void
+
+  // 面试
+  start_interview(config_json: string): void
+  submit_answer(answer: string): void
+  save_midway(): void
+  archive_interview(result_json: string): void
+  get_interview_history(callback: (result: string) => void): void
+  get_directions(callback: (result: string) => void): void
+
+  // 信号连接
+  rag_result: Signal<string>
+  rag_error: Signal<string>
+  interview_progress: Signal<string, string>
+  interview_error: Signal<string>
+  index_progress: Signal<string, number>
+  update_check_result: Signal<string>
+}
+
+interface Signal<T> {
+  connect(callback: (data: T) => void): void
+  disconnect(): void
+}
+
+interface Signal2<T1, T2> {
+  connect(callback: (data1: T1, data2: T2) => void): void
+  disconnect(): void
+}

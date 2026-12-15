@@ -1,1 +1,36 @@
-LS0tCmNhdGVnb3J5OiDmlbDmja7lupMKdGFnczogW1JlZGlzLCDmjIHkuYXljJYsIFJEQiwgQU9GXQpkaWZmaWN1bHR5OiDkuK0KLS0tCgojIyBSZWRpcyDnmoTmjIHkuYXljJbmnLrliLbmnInlk6rkupvvvJ9SREIg5ZKMIEFPRiDnmoTljLrliKvku6Xlj4rlkIToh6rkvJjnvLrngrnmmK/ku4DkuYjvvJ8KCuivt+ivpue7huS7i+e7jSBSRELvvIjlv6vnhafmjIHkuYXljJbvvInlkowgQU9G77yI6L+95Yqg5paH5Lu25oyB5LmF5YyW77yJ55qE5bel5L2c5Y6f55CG44CB6YWN572u5pa55byP44CB6Kem5Y+R562W55Wl77yM5Lul5Y+K5Zyo55Sf5Lqn546v5aKD5Lit5aaC5L2V6YCJ5oup5ZCI6YCC55qE5oyB5LmF5YyW5pa55qGI44CC5ZCM5pe26K+05piOIFJlZGlzIDQuMCDlvJXlhaXnmoTmt7flkIjmjIHkuYXljJbmnLrliLbjgIIKCiMjIyDlj4LogIPnrZTmoYgKCioqUkRC77yIUmVkaXMgRGF0YUJhc2XvvInlv6vnhafmjIHkuYXljJbvvJoqKgotIOWOn+eQhu+8muWcqOaMh+WumuaXtumXtOmXtOmalOWGhe+8jOWwhuWGheWtmOS4reeahOaVsOaNruW/q+eFp+WGmeWFpeejgeebmO+8jOeUn+aIkCBgLnJkYmAg5LqM6L+b5Yi25paH5Lu244CCUmVkaXMgZm9yayDlh7rkuIDkuKrlrZDov5vnqIvmiafooYzlrp7pmYXnmoTmjIHkuYXljJblt6XkvZzvvIzkuLvov5vnqIvnu6fnu63lpITnkIbor7fmsYLvvIhDb3B5LU9uLVdyaXRlIOacuuWItu+8ieOAggotIOinpuWPkeaWueW8j++8mlNBVkXvvIjpmLvloZ7kuLvov5vnqIvvvInjgIFCR1NBVkXvvIhmb3JrIOWtkOi/m+eoi+W8guatpeaJp+ihjO+8ieOAgemFjee9ruaWh+S7tuS4rSBgc2F2ZSA8c2Vjb25kcz4gPGNoYW5nZXM+YCDop4TliJnoh6rliqjop6blj5HjgIIKLSDkvJjngrnvvJrmlofku7bntKflh5HvvIzpgILlkIjlhajph4/lpIfku73lkozngb7pmr7mgaLlpI3vvJtmb3JrIOWtkOi/m+eoi+WkhOeQhu+8jOWvueS4u+i/m+eoi+W9seWTjeWwj++8m+Wkp+aVsOaNrumbhuaBouWkjemAn+W6puW/q+OAggotIOe8uueCue+8muWcqOS4pOasoeW/q+eFp+S5i+mXtOWPkeeUn+WuleacuuS8muS4ouWkseacgOi/keS4gOasoeW/q+eFp+S5i+WQjueahOaJgOacieaVsOaNru+8m2Zvcmsg5a2Q6L+b56iL5Zyo5aSn5pWw5o2u6ZuG5LiL5Y+v6IO96ICX5pe26L6D6ZW/77yM6YCg5oiQ55+t5pqC55qE5pyN5Yqh5LiN5Y+v55So44CCCgoqKkFPRu+8iEFwcGVuZCBPbmx5IEZpbGXvvInov73liqDmlofku7bmjIHkuYXljJbvvJoqKgotIOWOn+eQhu+8muWwhuavj+S4quWGmeaTjeS9nOWRveS7pOi/veWKoOiusOW9leWIsCBBT0Yg5paH5Lu25Lit77yM6YeN5ZCv5pe26YCa6L+H6YeN5pS+IEFPRiDmlofku7bkuK3nmoTlkb3ku6TmgaLlpI3mlbDmja7jgIJBT0Yg5paH5Lu25Lya6ZqP5pe26Ze05aKe5aSn77yMUmVkaXMg5o+Q5L6bIEFPRiByZXdyaXRlIOacuuWItu+8iEJHUkVXUklURUFPRu+8iemHjeaWsOeUn+aIkOe0p+WHkeeahCBBT0Yg5paH5Lu244CCCi0g5ZCM5q2l562W55Wl77yaYGFwcGVuZGZzeW5jIGFsd2F5c2DvvIjmr4/mrKHlhpnpg73lkIzmraXvvIzmnIDlronlhajkvYbmhaLvvInjgIFgZXZlcnlzZWNg77yI5q+P56eS5ZCM5q2l5LiA5qyh77yM5o6o6I2Q77yJ44CBYG5vYO+8iOeUseaTjeS9nOezu+e7n+WGs+Wumu+8jOS4jeWuieWFqO+8ieOAggotIOS8mOeCue+8muaVsOaNruWuieWFqOaAp+abtOmrmO+8jGBldmVyeXNlY2Ag6YWN572u5LiL5pyA5aSa5Lii5aSxIDEg56eS5pWw5o2u77ybQU9GIOaWh+S7tuWPr+ivu+aAp+W8uu+8iFJFU1Ag5Y2P6K6u5qC85byP77yJ77ybcmV3cml0ZSDmnLrliLbmjqfliLbmlofku7blpKflsI/jgIIKLSDnvLrngrnvvJpBT0Yg5paH5Lu26YCa5bi45q+UIFJEQiDlpKfvvJvmgaLlpI3pgJ/luqbmr5QgUkRCIOaFou+8m+mikee5geWGmeWFpeaAp+iDveeVpeS9juS6jiBSRELjgIIKCioqUmVkaXMgNC4wIOa3t+WQiOaMgeS5heWMlu+8mioqClJEQiDkvZzkuLrlhajph4/mlbDmja7lv6vnhaflhpnlhaUgQU9GIOaWh+S7tuWktOmDqO+8jOS5i+WQjueahOWinumHj+WGmeWFpeS7pSBBT0Yg5qC85byP6L+95Yqg44CC6YeN5ZCv5pe25YWI5Yqg6L29IFJEQiDpg6jliIbvvIjmgaLlpI3lv6vvvInvvIzlho3ph43mlL7lkI7nu60gQU9GIOWRveS7pO+8iOaVsOaNruWujOaVtO+8ie+8jOWFvOmhvuS6huaBouWkjemAn+W6puWSjOaVsOaNruWuieWFqOaAp+OAgumFjee9ru+8mmBhb2YtdXNlLXJkYi1wcmVhbWJsZSB5ZXNg44CCCgoqKueUn+S6p+eOr+Wig+W7uuiuru+8mioqIOWQjOaXtuW8gOWQryBSREIg5ZKMIEFPRu+8iOa3t+WQiOaMgeS5heWMlu+8ie+8jFJEQiDnlKjkuo7lrprmnJ/lhrflpIfvvIxBT0Yg5L+d6K+B5pWw5o2u5LiN5Lii5aSx44CCYGFwcGVuZGZzeW5jIGV2ZXJ5c2VjYCDmmK/mgKfog73kuI7lronlhajnmoTmnIDkvbPlubPooaHjgIIKCiMjIyDogIPmn6XopoHngrkKCi0gUkRCIOeahCBmb3JrICsgQ09XIOW3peS9nOWOn+eQhgotIEFPRiDnmoTlop7ph4/ov73liqDlkowgcmV3cml0ZSDmnLrliLYKLSDkuKTnp43mjIHkuYXljJbnmoTkvJjnvLrngrnlr7nmr5QKLSDmt7flkIjmjIHkuYXljJbnmoTorr7orqHmgJ3ot68KLSBhcHBlbmRmc3luYyDkuInnp43nrZbnlaXnmoTmnYPooaEK
+---
+category: 数据库
+tags: [Redis, 持久化, RDB, AOF]
+difficulty: 中
+---
+
+## Redis 的持久化机制有哪些？RDB 和 AOF 的区别以及各自优缺点是什么？
+
+请详细介绍 RDB（快照持久化）和 AOF（追加文件持久化）的工作原理、配置方式、触发策略，以及在生产环境中如何选择合适的持久化方案。同时说明 Redis 4.0 引入的混合持久化机制。
+
+### 参考答案
+
+**RDB（Redis DataBase）快照持久化：**
+- 原理：在指定时间间隔内，将内存中的数据快照写入磁盘，生成 `.rdb` 二进制文件。Redis fork 出一个子进程执行实际的持久化工作，主进程继续处理请求（Copy-On-Write 机制）。
+- 触发方式：SAVE（阻塞主进程）、BGSAVE（fork 子进程异步执行）、配置文件中 `save <seconds> <changes>` 规则自动触发。
+- 优点：文件紧凑，适合全量备份和灾难恢复；fork 子进程处理，对主进程影响小；大数据集恢复速度快。
+- 缺点：在两次快照之间发生宕机会丢失最近一次快照之后的所有数据；fork 子进程在大数据集下可能耗时较长，造成短暂的服务不可用。
+
+**AOF（Append Only File）追加文件持久化：**
+- 原理：将每个写操作命令追加记录到 AOF 文件中，重启时通过重放 AOF 文件中的命令恢复数据。AOF 文件会随时间增大，Redis 提供 AOF rewrite 机制（BGREWRITEAOF）重新生成紧凑的 AOF 文件。
+- 同步策略：`appendfsync always`（每次写都同步，最安全但慢）、`everysec`（每秒同步一次，推荐）、`no`（由操作系统决定，不安全）。
+- 优点：数据安全性更高，`everysec` 配置下最多丢失 1 秒数据；AOF 文件可读性强（RESP 协议格式）；rewrite 机制控制文件大小。
+- 缺点：AOF 文件通常比 RDB 大；恢复速度比 RDB 慢；频繁写入性能略低于 RDB。
+
+**Redis 4.0 混合持久化：**
+RDB 作为全量数据快照写入 AOF 文件头部，之后的增量写入以 AOF 格式追加。重启时先加载 RDB 部分（恢复快），再重放后续 AOF 命令（数据完整），兼顾了恢复速度和数据安全性。配置：`aof-use-rdb-preamble yes`。
+
+**生产环境建议：** 同时开启 RDB 和 AOF（混合持久化），RDB 用于定期冷备，AOF 保证数据不丢失。`appendfsync everysec` 是性能与安全的最佳平衡。
+
+### 考查要点
+
+- RDB 的 fork + COW 工作原理
+- AOF 的增量追加和 rewrite 机制
+- 两种持久化的优缺点对比
+- 混合持久化的设计思路
+- appendfsync 三种策略的权衡

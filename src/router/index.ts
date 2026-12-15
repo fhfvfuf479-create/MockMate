@@ -1,1 +1,25 @@
-aW1wb3J0IHsgY3JlYXRlUm91dGVyLCBjcmVhdGVXZWJIYXNoSGlzdG9yeSB9IGZyb20gJ3Z1ZS1yb3V0ZXInCmltcG9ydCBDaGF0VmlldyBmcm9tICdAL3ZpZXdzL0NoYXRWaWV3LnZ1ZScKaW1wb3J0IEludGVydmlld1ZpZXcgZnJvbSAnQC92aWV3cy9JbnRlcnZpZXdWaWV3LnZ1ZScKaW1wb3J0IEtub3dsZWRnZVZpZXcgZnJvbSAnQC92aWV3cy9Lbm93bGVkZ2VWaWV3LnZ1ZScKaW1wb3J0IEhpc3RvcnlWaWV3IGZyb20gJ0Avdmlld3MvSGlzdG9yeVZpZXcudnVlJwppbXBvcnQgU3RhdHNWaWV3IGZyb20gJ0Avdmlld3MvU3RhdHNWaWV3LnZ1ZScKaW1wb3J0IFNldHRpbmdzVmlldyBmcm9tICdAL3ZpZXdzL1NldHRpbmdzVmlldy52dWUnCmltcG9ydCBBYm91dFZpZXcgZnJvbSAnQC92aWV3cy9BYm91dFZpZXcudnVlJwoKY29uc3Qgcm91dGVzID0gWwogIHsgcGF0aDogJy8nLCBuYW1lOiAnY2hhdCcsIGNvbXBvbmVudDogQ2hhdFZpZXcsIG1ldGE6IHsgdGl0bGU6ICflr7nor50nLCBpY29uOiAnY2hhdCcgfSB9LAogIHsgcGF0aDogJy9pbnRlcnZpZXcnLCBuYW1lOiAnaW50ZXJ2aWV3JywgY29tcG9uZW50OiBJbnRlcnZpZXdWaWV3LCBtZXRhOiB7IHRpdGxlOiAn6Z2i6K+VJywgaWNvbjogJ2ludGVydmlldycgfSB9LAogIHsgcGF0aDogJy9rbm93bGVkZ2UnLCBuYW1lOiAna25vd2xlZGdlJywgY29tcG9uZW50OiBLbm93bGVkZ2VWaWV3LCBtZXRhOiB7IHRpdGxlOiAn55+l6K+G5bqTJywgaWNvbjogJ2tub3dsZWRnZScgfSB9LAogIHsgcGF0aDogJy9oaXN0b3J5JywgbmFtZTogJ2hpc3RvcnknLCBjb21wb25lbnQ6IEhpc3RvcnlWaWV3LCBtZXRhOiB7IHRpdGxlOiAn5Y6G5Y+yJywgaWNvbjogJ2hpc3RvcnknIH0gfSwKICB7IHBhdGg6ICcvc3RhdHMnLCBuYW1lOiAnc3RhdHMnLCBjb21wb25lbnQ6IFN0YXRzVmlldywgbWV0YTogeyB0aXRsZTogJ+aIkOacrOe7n+iuoScsIGljb246ICdzdGF0cycgfSB9LAogIHsgcGF0aDogJy9zZXR0aW5ncycsIG5hbWU6ICdzZXR0aW5ncycsIGNvbXBvbmVudDogU2V0dGluZ3NWaWV3LCBtZXRhOiB7IHRpdGxlOiAn6K6+572uJywgaWNvbjogJ3NldHRpbmdzJyB9IH0sCiAgeyBwYXRoOiAnL2Fib3V0JywgbmFtZTogJ2Fib3V0JywgY29tcG9uZW50OiBBYm91dFZpZXcsIG1ldGE6IHsgdGl0bGU6ICflhbPkuo4nLCBpY29uOiAnYWJvdXQnIH0gfSwKXQoKY29uc3Qgcm91dGVyID0gY3JlYXRlUm91dGVyKHsKICBoaXN0b3J5OiBjcmVhdGVXZWJIYXNoSGlzdG9yeSgpLAogIHJvdXRlcywKfSkKCmV4cG9ydCBkZWZhdWx0IHJvdXRlcgo=
+import { createRouter, createWebHashHistory } from 'vue-router'
+import ChatView from '@/views/ChatView.vue'
+import InterviewView from '@/views/InterviewView.vue'
+import KnowledgeView from '@/views/KnowledgeView.vue'
+import HistoryView from '@/views/HistoryView.vue'
+import StatsView from '@/views/StatsView.vue'
+import SettingsView from '@/views/SettingsView.vue'
+import AboutView from '@/views/AboutView.vue'
+
+const routes = [
+  { path: '/', name: 'chat', component: ChatView, meta: { title: '对话', icon: 'chat' } },
+  { path: '/interview', name: 'interview', component: InterviewView, meta: { title: '面试', icon: 'interview' } },
+  { path: '/knowledge', name: 'knowledge', component: KnowledgeView, meta: { title: '知识库', icon: 'knowledge' } },
+  { path: '/history', name: 'history', component: HistoryView, meta: { title: '历史', icon: 'history' } },
+  { path: '/stats', name: 'stats', component: StatsView, meta: { title: '成本统计', icon: 'stats' } },
+  { path: '/settings', name: 'settings', component: SettingsView, meta: { title: '设置', icon: 'settings' } },
+  { path: '/about', name: 'about', component: AboutView, meta: { title: '关于', icon: 'about' } },
+]
+
+const router = createRouter({
+  history: createWebHashHistory(),
+  routes,
+})
+
+export default router

@@ -1,1 +1,82 @@
-LS0tCmNhdGVnb3J5OiBQeXRob24KdGFnczogW21vY2ssIHBhdGNoLCDmtYvor5UsIOWNleWFg+a1i+ivlV0KZGlmZmljdWx0eTog5LitCi0tLQoKIyMg5aaC5L2V5L2/55SodW5pdHRlc3QubW9ja+i/m+ihjOaooeaLn+WSjOaJk+ahqe+8nwoK5Zyo57yW5YaZ5Y2V5YWD5rWL6K+V5pe277yM57uP5bi46ZyA6KaB5qih5ouf5aSW6YOo5L6d6LWW77yI5aaCQVBJ6LCD55So44CB5pWw5o2u5bqT5p+l6K+i44CB5paH5Lu25pON5L2c77yJ44CC6K+36K+05piOIGB1bml0dGVzdC5tb2NrYCDkuK3nmoQgYE1vY2tg44CBYE1hZ2ljTW9ja2DjgIFgcGF0Y2hgIOeahOeUqOazleOAggoKIyMjIOWPguiAg+etlOahiAoKYHVuaXR0ZXN0Lm1vY2tgIOaYr1B5dGhvbuagh+WHhuW6k+S4reeUqOS6jua1i+ivleS4reaooeaLn++8iG1vY2vvvInlkozmiZPmoanvvIhzdHVi77yJ55qE5qih5Z2X44CC5a6D5YWB6K6455So5qih5ouf5a+56LGh5pu/5o2i6KKr5rWL5Luj56CB55qE5aSW6YOo5L6d6LWW77yM5L2/5rWL6K+V5b+r6YCf44CB54us56uL44CB5Y+v6YeN5aSN44CCCgpgTW9ja2Ag5piv5qC45b+D5qih5ouf57G777yM5Y+v5Lul5Yib5bu65Lu75oSP6KGM5Li655qE5qih5ouf5a+56LGh44CC5a6D5Lya6Ieq5Yqo6K6w5b2V5omA5pyJ5bGe5oCn6K6/6Zeu5ZKM5pa55rOV6LCD55So77yM5pSv5oyB6YWN572u6L+U5Zue5YC844CB5Ymv5L2c55So5ZKM5pat6KiA6LCD55So44CCCgpgTWFnaWNNb2NrYCDmmK8gYE1vY2tgIOeahOWtkOexu++8jOmihOWFiOWunueOsOS6huaJgOaciemtlOacr+aWueazle+8iOWmgiBgX19sZW5fX2DjgIFgX19pdGVyX19g44CBYF9fZ2V0aXRlbV9fYCDnrYnvvInjgILpnIDopoHmqKHmi5/nmoTlr7nosaHlj4LkuI7prZTmnK/mlrnms5Xov5Dnrpfml7bvvIzkvb/nlKggYE1hZ2ljTW9ja2Ag6ICM6Z2eIGBNb2NrYOOAggoKYGBgcHl0aG9uCmZyb20gdW5pdHRlc3QubW9jayBpbXBvcnQgTW9jaywgTWFnaWNNb2NrCgojIOmFjee9rui/lOWbnuWAvAptb2NrX2NsaWVudCA9IE1vY2soKQptb2NrX2NsaWVudC5nZXRfdXNlci5yZXR1cm5fdmFsdWUgPSB7Im5hbWUiOiAiQWxpY2UiLCAiYWdlIjogMzB9CnByaW50KG1vY2tfY2xpZW50LmdldF91c2VyKDEpKSAgIyB7Im5hbWUiOiAiQWxpY2UiLCAiYWdlIjogMzB9CgojIOmqjOivgeiwg+eUqAptb2NrX2NsaWVudC5nZXRfdXNlci5hc3NlcnRfY2FsbGVkX29uY2Vfd2l0aCgxKQoKIyDphY3nva7lvILluLgKbW9ja19jbGllbnQuZGVsZXRlX3VzZXIuc2lkZV9lZmZlY3QgPSBDb25uZWN0aW9uRXJyb3IoIue9kee7nOmUmeivryIpCiMgbW9ja19jbGllbnQuZGVsZXRlX3VzZXIoMSkgICMg5oqb5Ye6IENvbm5lY3Rpb25FcnJvcgoKIyBNYWdpY01vY2sg5pSv5oyB6a2U5pyv5pa55rOVCm1vY2tfbGlzdCA9IE1hZ2ljTW9jaygpCm1vY2tfbGlzdC5fX2xlbl9fLnJldHVybl92YWx1ZSA9IDMKcHJpbnQobGVuKG1vY2tfbGlzdCkpICAjIDMKYGBgCgpgcGF0Y2hgIOaYr+acgOW4uOeUqOeahOW3peWFt++8jOeUqOS6juWcqOa1i+ivleacn+mXtOS4tOaXtuabv+aNouebruagh+Wvueixoe+8iOWmguaooeWdl+S4reeahOWHveaVsOOAgeexu+eahOaWueazle+8ie+8jOa1i+ivlee7k+adn+WQjuiHquWKqOaBouWkjeOAgmBwYXRjaGAg5Y+v5Lul5L2c5Li66KOF6aWw5Zmo5oiW5LiK5LiL5paH566h55CG5Zmo5L2/55So77yM5pSv5oyB5oyH5a6a5pu/5o2i55uu5qCH5ZKM5pu/5o2i5a+56LGh44CCCgpgYGBweXRob24KZnJvbSB1bml0dGVzdC5tb2NrIGltcG9ydCBwYXRjaCwgTW9jawppbXBvcnQgbXlfbW9kdWxlICAjIOWBh+iuvuWFtuS4reiwg+eUqOS6hiByZXF1ZXN0cy5nZXQKCiMg5L2c5Li66KOF6aWw5ZmoCkBwYXRjaCgncmVxdWVzdHMuZ2V0JykKZGVmIHRlc3RfZmV0Y2hfZGF0YShtb2NrX2dldCk6CiAgICBtb2NrX2dldC5yZXR1cm5fdmFsdWUuc3RhdHVzX2NvZGUgPSAyMDAKICAgIG1vY2tfZ2V0LnJldHVybl92YWx1ZS5qc29uLnJldHVybl92YWx1ZSA9IHsiZGF0YSI6ICJ0ZXN0In0KCiAgICByZXN1bHQgPSBteV9tb2R1bGUuZmV0Y2hfZGF0YSgiaHR0cDovL2V4YW1wbGUuY29tIikKICAgIGFzc2VydCByZXN1bHQgPT0geyJkYXRhIjogInRlc3QifQogICAgbW9ja19nZXQuYXNzZXJ0X2NhbGxlZF9vbmNlX3dpdGgoImh0dHA6Ly9leGFtcGxlLmNvbSIpCgojIOS9nOS4uuS4iuS4i+aWh+euoeeQhuWZqApkZWYgdGVzdF93aXRoX2NvbnRleHQoKToKICAgIHdpdGggcGF0Y2goJ3JlcXVlc3RzLmdldCcpIGFzIG1vY2tfZ2V0OgogICAgICAgIG1vY2tfZ2V0LnJldHVybl92YWx1ZS5qc29uLnJldHVybl92YWx1ZSA9IHsiZGF0YSI6ICJ0ZXN0In0KICAgICAgICByZXN1bHQgPSBteV9tb2R1bGUuZmV0Y2hfZGF0YSgiaHR0cDovL2V4YW1wbGUuY29tIikKICAgICAgICBhc3NlcnQgcmVzdWx0ID09IHsiZGF0YSI6ICJ0ZXN0In0KCiMg6Ieq5Yqo55Sf5oiQbW9ja+W5tuazqOWFpQpAcGF0Y2goJ3JlcXVlc3RzLmdldCcpCkBwYXRjaCgndGltZS5zbGVlcCcpICAjIOWkmuS4qnBhdGNo77yM5Y+C5pWw5LuO5LiL5Yiw5LiK5rOo5YWlCmRlZiB0ZXN0X211bHRpcGxlX3BhdGNoZXMobW9ja19zbGVlcCwgbW9ja19nZXQpOgogICAgbXlfbW9kdWxlLmZldGNoX3dpdGhfcmV0cnkoImh0dHA6Ly9leGFtcGxlLmNvbSIpCiAgICBhc3NlcnQgbW9ja19nZXQuY2FsbF9jb3VudCA9PSAxCiAgICBhc3NlcnQgbW9ja19zbGVlcC5jYWxsX2NvdW50ID09IDAgICMg5oiQ5Yqf5YiZ5LiNc2xlZXAKYGBgCgpgcGF0Y2hgIOeahOebruagh+i3r+W+hOW+iOmHjeimge+8mnBhdGNo55qE5piv5a+56LGh6KKrKirkvb/nlKgqKueahOS9jee9ru+8jOiAjOmdnuWumuS5ieS9jee9ruOAguS+i+Wmgu+8jOWmguaenOaooeWdl0HkuK3lhpnkuoYgYGZyb20gcmVxdWVzdHMgaW1wb3J0IGdldGDvvIzpgqPkuYjlupTor6VwYXRjaCBgQS5nZXRgIOiAjOmdniBgcmVxdWVzdHMuZ2V0YOOAgui/meaYr+WboOS4uiBgZnJvbSAuLi4gaW1wb3J0YCDliJvlu7rnmoTmmK/mlrDnmoTlvJXnlKjvvIxwYXRjaOWOn+Wni+S9jee9ruS4jeS8muW9seWTjeW3suWvvOWFpeeahOW8leeUqOOAggoKYHNpZGVfZWZmZWN0YCDmmK/mr5QgYHJldHVybl92YWx1ZWAg5pu054G15rS755qE54m55oCn77yM5Y+v5Lul5oyH5a6a5LiA5Liq5Y+v6L+t5Luj5a+56LGh77yI5q+P5qyh6LCD55So6L+U5Zue5LiN5ZCM5YC877yJ44CB5LiA5Liq5byC5bi477yI6LCD55So5pe25oqb5Ye677yJ5oiW5LiA5Liq5Ye95pWw77yI5Yqo5oCB6K6h566X6L+U5Zue5YC877yJ44CC6L+Z5L2/5b6X5Y+v5Lul5qih5ouf5aSN5p2C55qE6KGM5Li65bqP5YiX77yM5aaCIuWJjeS4pOasoeWksei0peesrOS4ieasoeaIkOWKnyLnmoTph43or5XlnLrmma/jgIIKCiMjIyDogIPmn6XopoHngrkKCi0gYE1vY2tgIOS4jiBgTWFnaWNNb2NrYCDnmoTljLrliKvvvIjprZTmnK/mlrnms5XmlK/mjIHvvIkKLSBgcmV0dXJuX3ZhbHVlYCDlkowgYHNpZGVfZWZmZWN0YCDnmoTphY3nva7mlrnlvI8KLSBgcGF0Y2hgIOijhemlsOWZqC/kuIrkuIvmlofnrqHnkIblmajnmoTkvb/nlKjlj4rlj4LmlbDms6jlhaXpobrluo8KLSBwYXRjaOebruagh+i3r+W+hOW6lOaYr+iiq+S9v+eUqOS9jee9ruiAjOmdnuWumuS5ieS9jee9rueahOWOn+WImQotIGBhc3NlcnRfY2FsbGVkX29uY2Vfd2l0aGAg562J6LCD55So6aqM6K+B5pa55rOVCg==
+---
+category: Python
+tags: [mock, patch, 测试, 单元测试]
+difficulty: 中
+---
+
+## 如何使用unittest.mock进行模拟和打桩？
+
+在编写单元测试时，经常需要模拟外部依赖（如API调用、数据库查询、文件操作）。请说明 `unittest.mock` 中的 `Mock`、`MagicMock`、`patch` 的用法。
+
+### 参考答案
+
+`unittest.mock` 是Python标准库中用于测试中模拟（mock）和打桩（stub）的模块。它允许用模拟对象替换被测代码的外部依赖，使测试快速、独立、可重复。
+
+`Mock` 是核心模拟类，可以创建任意行为的模拟对象。它会自动记录所有属性访问和方法调用，支持配置返回值、副作用和断言调用。
+
+`MagicMock` 是 `Mock` 的子类，预先实现了所有魔术方法（如 `__len__`、`__iter__`、`__getitem__` 等）。需要模拟的对象参与魔术方法运算时，使用 `MagicMock` 而非 `Mock`。
+
+```python
+from unittest.mock import Mock, MagicMock
+
+# 配置返回值
+mock_client = Mock()
+mock_client.get_user.return_value = {"name": "Alice", "age": 30}
+print(mock_client.get_user(1))  # {"name": "Alice", "age": 30}
+
+# 验证调用
+mock_client.get_user.assert_called_once_with(1)
+
+# 配置异常
+mock_client.delete_user.side_effect = ConnectionError("网络错误")
+# mock_client.delete_user(1)  # 抛出 ConnectionError
+
+# MagicMock 支持魔术方法
+mock_list = MagicMock()
+mock_list.__len__.return_value = 3
+print(len(mock_list))  # 3
+```
+
+`patch` 是最常用的工具，用于在测试期间临时替换目标对象（如模块中的函数、类的方法），测试结束后自动恢复。`patch` 可以作为装饰器或上下文管理器使用，支持指定替换目标和替换对象。
+
+```python
+from unittest.mock import patch, Mock
+import my_module  # 假设其中调用了 requests.get
+
+# 作为装饰器
+@patch('requests.get')
+def test_fetch_data(mock_get):
+    mock_get.return_value.status_code = 200
+    mock_get.return_value.json.return_value = {"data": "test"}
+
+    result = my_module.fetch_data("http://example.com")
+    assert result == {"data": "test"}
+    mock_get.assert_called_once_with("http://example.com")
+
+# 作为上下文管理器
+def test_with_context():
+    with patch('requests.get') as mock_get:
+        mock_get.return_value.json.return_value = {"data": "test"}
+        result = my_module.fetch_data("http://example.com")
+        assert result == {"data": "test"}
+
+# 自动生成mock并注入
+@patch('requests.get')
+@patch('time.sleep')  # 多个patch，参数从下到上注入
+def test_multiple_patches(mock_sleep, mock_get):
+    my_module.fetch_with_retry("http://example.com")
+    assert mock_get.call_count == 1
+    assert mock_sleep.call_count == 0  # 成功则不sleep
+```
+
+`patch` 的目标路径很重要：patch的是对象被**使用**的位置，而非定义位置。例如，如果模块A中写了 `from requests import get`，那么应该patch `A.get` 而非 `requests.get`。这是因为 `from ... import` 创建的是新的引用，patch原始位置不会影响已导入的引用。
+
+`side_effect` 是比 `return_value` 更灵活的特性，可以指定一个可迭代对象（每次调用返回不同值）、一个异常（调用时抛出）或一个函数（动态计算返回值）。这使得可以模拟复杂的行为序列，如"前两次失败第三次成功"的重试场景。
+
+### 考查要点
+
+- `Mock` 与 `MagicMock` 的区别（魔术方法支持）
+- `return_value` 和 `side_effect` 的配置方式
+- `patch` 装饰器/上下文管理器的使用及参数注入顺序
+- patch目标路径应是被使用位置而非定义位置的原则
+- `assert_called_once_with` 等调用验证方法

@@ -1,1 +1,78 @@
-LS0tCmNhdGVnb3J5OiDmlbDmja7lupMKdGFnczogW1NRTOS8mOWMliwg5oWi5p+l6K+iLCDmgKfog73liIbmnpBdCmRpZmZpY3VsdHk6IOmavgotLS0KCiMjIOWmguS9leezu+e7n+WMluWcsOi/m+ihjOaFouafpeivouWIhuaekOWSjOS8mOWMlu+8n+ivt+aPj+i/sOWujOaVtOeahOaOkuafpea1geeoi+OAggoK5YGH6K6+57q/5LiK5pWw5o2u5bqT5Ye6546w5oCn6IO96Zeu6aKY77yM5aSn6YeP5p+l6K+i5Y+Y5oWi44CC6K+35o+P6L+w5L2g55qE5o6S5p+l5oCd6Lev5ZKM5bel5YW35L2/55So77yM5YyF5ous5oWi5p+l6K+i5pel5b+X6YWN572u44CBRVhQTEFJTiDmiafooYzorqHliJLliIbmnpDjgIFQcm9maWxpbmcg5bel5YW35L2/55So44CB57Si5byV5LyY5YyW44CBU1FMIOaUueWGmeetieatpemqpO+8jOW5tue7meWHuuWFt+S9k+eahOS8mOWMluW7uuiuruOAggoKIyMjIOWPguiAg+etlOahiAoKKirlrozmlbTmjpLmn6XkuI7kvJjljJbmtYHnqIvvvJoqKgoKKirnrKzkuIDmraXvvJrlvIDlkK/lubbliIbmnpDmhaLmn6Xor6Lml6Xlv5cqKgpgYGBzcWwKLS0g5byA5ZCv5oWi5p+l6K+i5pel5b+XClNFVCBHTE9CQUwgc2xvd19xdWVyeV9sb2cgPSBPTjsKU0VUIEdMT0JBTCBsb25nX3F1ZXJ5X3RpbWUgPSAxOyAgICAgICAgICAtLSDotoXov4cgMSDnp5LorrDlvZUKU0VUIEdMT0JBTCBsb2dfcXVlcmllc19ub3RfdXNpbmdfaW5kZXhlcyA9IE9OOyAgLS0g6K6w5b2V5pyq5L2/55So57Si5byV55qE5p+l6K+iClNFVCBHTE9CQUwgbG9nX3Nsb3dfYWRtaW5fc3RhdGVtZW50cyA9IE9OOwpgYGAK5L2/55SoIGBteXNxbGR1bXBzbG93YCDmiJYgYHB0LXF1ZXJ5LWRpZ2VzdGDvvIhQZXJjb25hIFRvb2xraXTvvInlt6XlhbfliIbmnpDmhaLmn6Xor6Lml6Xlv5fvvIzmjInmiafooYzml7bpl7TjgIHmiafooYzmrKHmlbDmjpLluo/vvIzmib7lh7ogVG9wIE4g5oWiIFNRTOOAggoKYGBgYmFzaApteXNxbGR1bXBzbG93IC1zIHQgLXQgMTAgc2xvdy5sb2cgICAgICAgICAjIOaMieaXtumXtOaOkuW6jyBUb3AgMTAKcHQtcXVlcnktZGlnZXN0IHNsb3cubG9nID4gcmVwb3J0LnR4dCAgICAgICMg55Sf5oiQ6K+m57uG5YiG5p6Q5oql5ZGKCmBgYAoKKirnrKzkuozmraXvvJrliIbmnpDljZXkuKogU1FMIOeahOaJp+ihjOiuoeWIku+8iEVYUExBSU7vvIkqKgpgYGBzcWwKRVhQTEFJTiBTRUxFQ1QgKiBGUk9NIG9yZGVycyBXSEVSRSB1c2VyX2lkID0gMTAwMSBBTkQgc3RhdHVzID0gJ3BhaWQnOwpgYGAK5YWz6ZSu5a2X5q616Kej6K+777yaCi0gYHR5cGVg77ya6L+e5o6l57G75Z6L77yM5LuO5LyY5Yiw5beu77yac3lzdGVtID4gY29uc3QgPiBlcV9yZWYgPiByZWYgPiByYW5nZSA+IGluZGV4ID4gQUxM44CC6Iez5bCR5bqU6L6+5YiwIGByYW5nZWAg57qn5Yir44CCCi0gYGtleWDvvJrlrp7pmYXkvb/nlKjnmoTntKLlvJXvvIzlupTnnIvmmK/lkKbkvb/nlKjkuobpooTmnJ/nmoTntKLlvJXjgIIKLSBgcm93c2DvvJrkvLDorqHmiavmj4/ooYzmlbDvvIzotorlsI/otorlpb3jgIIKLSBgRXh0cmFg77ya6aKd5aSW5L+h5oGv77yMYFVzaW5nIGZpbGVzb3J0YO+8iOmcgOimgeaWh+S7tuaOkuW6j+S8mOWMlu+8ieOAgWBVc2luZyB0ZW1wb3Jhcnlg77yI6ZyA6KaB5Li05pe26KGo5LyY5YyW77yJ44CBYFVzaW5nIGluZGV4YO+8iOimhueblue0ouW8le+8jOWlve+8ieOAgWBVc2luZyB3aGVyZWDvvIjkvb/nlKjkuoYgV0hFUkUg6L+H5ruk77yJ44CCCi0gYGtleV9sZW5g77ya57Si5byV5Lit5L2/55So55qE5a2X6IqC5pWw77yM5biu5Yqp5Yik5pat6IGU5ZCI57Si5byV5ZG95Lit5LqG5ZOq5Lqb5YiX44CCCgoqKuesrOS4ieatpe+8mue0ouW8leS8mOWMlioqCi0g5Li6IFdIRVJF44CBSk9JTuOAgU9SREVSIEJZ44CBR1JPVVAgQlkg5raJ5Y+K55qE5YiX5Yib5bu657Si5byV44CCCi0g5a+56IGU5ZCI57Si5byV5qOA5p+l5piv5ZCm5ruh6Laz5pyA5bem5YmN57yA5Y6f5YiZ44CCCi0g5L2/55So6KaG55uW57Si5byV6YG/5YWN5Zue6KGo77ya5bCGIFNFTEVDVCDpopHnuYHmn6Xor6LnmoTliJfliqDlhaXogZTlkIjntKLlvJXjgIIKLSDlr7nkuo7mjpLluo/lrZfmrrXvvIzliKnnlKjntKLlvJXmnInluo/mgKfpgb/lhY0gZmlsZXNvcnTvvJrnoa7kv53ntKLlvJXliJfpobrluo/kuI4gT1JERVIgQlkg5LiA6Ie044CCCi0g5L2/55SoIGBTSE9XIFBST0ZJTEVTYCDmiJYgYHBlcmZvcm1hbmNlX3NjaGVtYWAg5YiG5p6QIFNRTCDlkITpmLbmrrXogJfml7bjgIIKCioq56ys5Zub5q2l77yaU1FMIOaUueWGmeS8mOWMlioqCi0gTElNSVQg5aSn5YGP56e76YeP5LyY5YyW77yaYExJTUlUIDEwMDAwMDAsIDEwYCDmlLnkuLrln7rkuo7ntKLlvJXmnaHku7bnmoTlrZDmn6Xor6IgYFdIRVJFIGlkID4gbGFzdF9pZCBPUkRFUiBCWSBpZCBMSU1JVCAxMGDvvIjln7rkuo7muLjmoIfnmoTliIbpobXvvInjgIIKLSBDT1VOVCDkvJjljJbvvJpgU0VMRUNUIENPVU5UKCopYCDlnKggTXlJU0FNIOS4rSBPKDEpIOi/lOWbnu+8jElubm9EQiDkuK3pnIDlhajntKLlvJXmiavmj4/jgILlr7nkuI3opoHmsYLnsr7noa7lgLznmoQgQ09VTlQg5Y+v55SoIEVYUExBSU4g55qE6L+R5Ly85YC85oiW5a6a5pyf5rGH5oC757uf6K6h44CCCi0g6YG/5YWNIFNFTEVDVCAq77yM5Y+q5p+l6K+i6ZyA6KaB55qE5YiX77yM5YeP5bCR5pWw5o2u5Lyg6L6T5ZKM5YaF5a2Y5Y2g55So44CCCi0g5bCG5a2Q5p+l6K+i5pS55YaZ5Li6IEpPSU7vvIjmnInml7YgSU4g5a2Q5p+l6K+i5oCn6IO95beu77yM5LyY5YyW5Zmo5Y+v6IO96L2s5o2i5Li65Y2K6L+e5o6l77yJ44CCCi0g5L2/55So5om56YeP5pON5L2c5Luj5pu/6YCQ5p2h5pON5L2c77yaYElOU0VSVCBJTlRPIC4uLiBWQUxVRVMgKDEpLCgyKSwoMylgIOiAjOmdnuWkmuasoSBJTlNFUlTjgIIKLSDpgb/lhY3lnKggV0hFUkUg5a2Q5Y+l5Lit5a+55a2X5q616L+b6KGMIE5VTEwg5YC85Yik5pat77yM5ZCI55CG5L2/55So6buY6K6k5YC844CCCgoqKuesrOS6lOatpe+8muaVsOaNruW6k+WxguS8mOWMlioqCi0g5qOA5p+l6KGo5pWw5o2u6YeP5ZKM56KO54mH546H77yaYE9QVElNSVpFIFRBQkxFYCDmuIXnkIbnoo7niYfjgIIKLSDosIPkvJggSW5ub0RCIOe8k+WGsuaxoOWkp+Wwj++8iGBpbm5vZGJfYnVmZmVyX3Bvb2xfc2l6ZWDvvIzlu7rorq7orr7kuLrniannkIblhoXlrZjnmoQgNTAlLTgwJe+8ieOAggotIOWIhuaekOmUgeetieW+he+8mumAmui/hyBgU0hPVyBFTkdJTkUgSU5OT0RCIFNUQVRVU2Ag5ZKMIGBpbmZvcm1hdGlvbl9zY2hlbWEuaW5ub2RiX2xvY2tzYCDmo4Dmn6XplIHnq57kuonjgIIKCioq5bel5YW35oC757uT77yaKioKfCDlt6XlhbcgfCDnlKjpgJQgfAp8LS0tLS0tfC0tLS0tLXwKfCBgbXlzcWxkdW1wc2xvd2AgfCDmhaLmn6Xor6Lml6Xlv5fliIbmnpAgfAp8IGBwdC1xdWVyeS1kaWdlc3RgIHwg5LiT5Lia5oWi5p+l6K+i5YiG5p6Q77yIUGVyY29uYe+8iSB8CnwgYEVYUExBSU4gLyBFWFBMQUlOIEZPUk1BVD1KU09OYCB8IOaJp+ihjOiuoeWIkuWIhuaekCB8CnwgYFNIT1cgUFJPRklMRVNgIHwgU1FMIOaJp+ihjOWQhOmYtuauteaXtumXtOWIhuaekCB8CnwgYFNIT1cgUFJPQ0VTU0xJU1RgIHwg5b2T5YmN6L+Q6KGM5p+l6K+i5p+l55yLIHwKfCBgcGVyZm9ybWFuY2Vfc2NoZW1hYCB8IOivpue7huaAp+iDveebkeaOpyB8CgojIyMg6ICD5p+l6KaB54K5CgotIOaFouafpeivouaXpeW/l+mFjee9ruWSjOWIhuaekOW3peWFtwotIEVYUExBSU4g5ZCE5a2X5q6155qE5ZCr5LmJ5ZKM5LyY5YyW5Yik5patCi0g6KaG55uW57Si5byV44CB57Si5byV5o6S5bqP5LyY5YyWCi0gTElNSVQg5aSn5YGP56e76YeP5rex5YiG6aG15LyY5YyWCi0g5a2Q5p+l6K+i6L2sIEpPSU7jgIHmibnph4/mk43kvZznrYkgU1FMIOaUueWGmeaKgOW3pwotIElubm9EQiDnvJPlhrLmsaDnrYnlj4LmlbDosIPkvJgK
+---
+category: 数据库
+tags: [SQL优化, 慢查询, 性能分析]
+difficulty: 难
+---
+
+## 如何系统化地进行慢查询分析和优化？请描述完整的排查流程。
+
+假设线上数据库出现性能问题，大量查询变慢。请描述你的排查思路和工具使用，包括慢查询日志配置、EXPLAIN 执行计划分析、Profiling 工具使用、索引优化、SQL 改写等步骤，并给出具体的优化建议。
+
+### 参考答案
+
+**完整排查与优化流程：**
+
+**第一步：开启并分析慢查询日志**
+```sql
+-- 开启慢查询日志
+SET GLOBAL slow_query_log = ON;
+SET GLOBAL long_query_time = 1;          -- 超过 1 秒记录
+SET GLOBAL log_queries_not_using_indexes = ON;  -- 记录未使用索引的查询
+SET GLOBAL log_slow_admin_statements = ON;
+```
+使用 `mysqldumpslow` 或 `pt-query-digest`（Percona Toolkit）工具分析慢查询日志，按执行时间、执行次数排序，找出 Top N 慢 SQL。
+
+```bash
+mysqldumpslow -s t -t 10 slow.log         # 按时间排序 Top 10
+pt-query-digest slow.log > report.txt      # 生成详细分析报告
+```
+
+**第二步：分析单个 SQL 的执行计划（EXPLAIN）**
+```sql
+EXPLAIN SELECT * FROM orders WHERE user_id = 1001 AND status = 'paid';
+```
+关键字段解读：
+- `type`：连接类型，从优到差：system > const > eq_ref > ref > range > index > ALL。至少应达到 `range` 级别。
+- `key`：实际使用的索引，应看是否使用了预期的索引。
+- `rows`：估计扫描行数，越小越好。
+- `Extra`：额外信息，`Using filesort`（需要文件排序优化）、`Using temporary`（需要临时表优化）、`Using index`（覆盖索引，好）、`Using where`（使用了 WHERE 过滤）。
+- `key_len`：索引中使用的字节数，帮助判断联合索引命中了哪些列。
+
+**第三步：索引优化**
+- 为 WHERE、JOIN、ORDER BY、GROUP BY 涉及的列创建索引。
+- 对联合索引检查是否满足最左前缀原则。
+- 使用覆盖索引避免回表：将 SELECT 频繁查询的列加入联合索引。
+- 对于排序字段，利用索引有序性避免 filesort：确保索引列顺序与 ORDER BY 一致。
+- 使用 `SHOW PROFILES` 或 `performance_schema` 分析 SQL 各阶段耗时。
+
+**第四步：SQL 改写优化**
+- LIMIT 大偏移量优化：`LIMIT 1000000, 10` 改为基于索引条件的子查询 `WHERE id > last_id ORDER BY id LIMIT 10`（基于游标的分页）。
+- COUNT 优化：`SELECT COUNT(*)` 在 MyISAM 中 O(1) 返回，InnoDB 中需全索引扫描。对不要求精确值的 COUNT 可用 EXPLAIN 的近似值或定期汇总统计。
+- 避免 SELECT *，只查询需要的列，减少数据传输和内存占用。
+- 将子查询改写为 JOIN（有时 IN 子查询性能差，优化器可能转换为半连接）。
+- 使用批量操作代替逐条操作：`INSERT INTO ... VALUES (1),(2),(3)` 而非多次 INSERT。
+- 避免在 WHERE 子句中对字段进行 NULL 值判断，合理使用默认值。
+
+**第五步：数据库层优化**
+- 检查表数据量和碎片率：`OPTIMIZE TABLE` 清理碎片。
+- 调优 InnoDB 缓冲池大小（`innodb_buffer_pool_size`，建议设为物理内存的 50%-80%）。
+- 分析锁等待：通过 `SHOW ENGINE INNODB STATUS` 和 `information_schema.innodb_locks` 检查锁竞争。
+
+**工具总结：**
+| 工具 | 用途 |
+|------|------|
+| `mysqldumpslow` | 慢查询日志分析 |
+| `pt-query-digest` | 专业慢查询分析（Percona） |
+| `EXPLAIN / EXPLAIN FORMAT=JSON` | 执行计划分析 |
+| `SHOW PROFILES` | SQL 执行各阶段时间分析 |
+| `SHOW PROCESSLIST` | 当前运行查询查看 |
+| `performance_schema` | 详细性能监控 |
+
+### 考查要点
+
+- 慢查询日志配置和分析工具
+- EXPLAIN 各字段的含义和优化判断
+- 覆盖索引、索引排序优化
+- LIMIT 大偏移量深分页优化
+- 子查询转 JOIN、批量操作等 SQL 改写技巧
+- InnoDB 缓冲池等参数调优

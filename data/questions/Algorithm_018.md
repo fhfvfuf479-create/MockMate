@@ -1,1 +1,88 @@
-LS0tCmNhdGVnb3J5OiDnrpfms5UKdGFnczogW+i0quW/g+eul+azlSwg5rS75Yqo6YCJ5oupLCDljLrpl7TosIPluqYsIOacgOS8mOWtkOe7k+aehF0KZGlmZmljdWx0eTog5LitCi0tLQoKIyMg6LSq5b+D566X5rOV77ya5rS75Yqo6YCJ5oup6Zeu6aKY77yIQWN0aXZpdHkgU2VsZWN0aW9u77yJCgrnu5nlrpogbiDkuKrmtLvliqjvvIzmr4/kuKrmtLvliqjmnInkuIDkuKrlvIDlp4vml7bpl7Qgc3RhcnRfaSDlkoznu5PmnZ/ml7bpl7QgZW5kX2njgILlkIzkuIDml7bpl7Tlj6rog73ov5vooYzkuIDkuKrmtLvliqjjgILor7forr7orqHnrpfms5Xmib7lh7rmnIDlpJrlj6/ku6Xlj4LliqDnmoTmtLvliqjmlbDph4/vvIzlubbovpPlh7rlhbfkvZPnmoTmtLvliqjpgInmi6nmlrnmoYjjgIIKCioq6L+b6Zi26Zeu6aKYKirvvJoKMS4g5Li65LuA5LmI5oyJ57uT5p2f5pe26Ze05o6S5bqP55qE6LSq5b+D562W55Wl6IO95L+d6K+B5pyA5LyY6Kej77yf6K+357uZ5Ye66K+B5piO44CCCjIuIOWmguaenOavj+S4qua0u+WKqOacieadg+mHje+8iOaUtuebiu+8ie+8jOimgeaxguaAu+aUtuebiuacgOWkp+WMlu+8jOi0quW/g+aYr+WQpuS7jeeEtumAgueUqO+8n+W6lOS9v+eUqOS7gOS5iOeul+azle+8nwoKKirnpLrkvosqKu+8mgpgYGAK6L6T5YWlOiBzdGFydCA9IFsxLCAzLCAwLCA1LCA4LCA1XQogICAgICAgZW5kICA9IFsyLCA0LCA2LCA3LCA5LCA5XQoK5oyJ57uT5p2f5pe26Ze05o6S5bqP5ZCOOgrmtLvliqgxOiBbMSwgMikgIOa0u+WKqDI6IFszLCA0KSAg5rS75YqoMzogWzAsIDYpCua0u+WKqDQ6IFs1LCA3KSAg5rS75YqoNTogWzUsIDkpICDmtLvliqg2OiBbOCwgOSkKCui0quW/g+mAieaLqTog5rS75YqoMSDihpIg5rS75YqoMiDihpIg5rS75YqoNCDihpIg5rS75YqoNgrovpPlh7o6IDQKYGBgCgojIyMg5Y+C6ICD562U5qGICgrmtLvliqjpgInmi6npl67popjmmK/otKrlv4Pnrpfms5XnmoTnu4/lhbjlhaXpl6jpl67popjjgILotKrlv4PnrZbnlaXvvJrmr4/mrKHpgInmi6nnu5PmnZ/ml7bpl7TmnIDml6nkuJTkuI3kuI7lt7LpgInmtLvliqjlhrLnqoHnmoTmtLvliqjjgILnrpfms5XmraXpqqTvvJooMSkg5oyJ57uT5p2f5pe26Ze05o6S5bqP77ybKDIpIOmBjeWOhuaOkuW6j+WQjueahOa0u+WKqO+8jOiLpeW9k+WJjea0u+WKqOeahOW8gOWni+aXtumXtCA+PSDkuIrkuIDkuKrpgInmi6nmtLvliqjnmoTnu5PmnZ/ml7bpl7TvvIzliJnpgInmi6nor6XmtLvliqjjgILml7bpl7TlpI3mnYLluqYgTyhuIGxvZyBuKe+8iOaOkuW6j+W8gOmUgO+8ieOAggoKKirotKrlv4PmraPnoa7mgKfor4HmmI4qKu+8iOS6pOaNouiuuuivgeazle+8ie+8muiuvui0quW/g+ino+S4uiBHID0ge2figoEsIGfigoIsIC4uLiwgZ19rfe+8jOacgOS8mOino+S4uiBPID0ge2/igoEsIG/igoIsIC4uLiwgb19tfe+8iOWdh+aMiee7k+adn+aXtumXtOaOkuW6j++8ieOAguWPr+S7peivgeaYjui0quW/g+ino+WSjOacgOS8mOino+eahOa0u+WKqOaVsOebuOWQjOOAguivgeaYjuaAnei3r++8migxKei0quW/g+mAieaLqeeahOesrOS4gOS4qua0u+WKqCBn4oKBIOe7k+adn+aXtumXtOS4gOWumiDiiaQgb+KCgSDnmoTnu5PmnZ/ml7bpl7TvvIjlm6DkuLrotKrlv4PpgInmi6nnu5PmnZ/mnIDml6nnmoTmtLvliqjvvInvvJsoMinlj6/lsIYgb+KCgSDmm7/mjaLkuLogZ+KCge+8jOaWsOino+S7jeS4uuWPr+ihjOino++8mygzKemAkuW9kuWcsOW6lOeUqOatpOabv+aNou+8jOacgOe7iOW+l+WIsOi0quW/g+ino+S4juacgOS8mOino+Wkp+Wwj+ebuOWQjOOAggoKKirliqDmnYPmtLvliqjpgInmi6npl67popgqKu+8muWmguaenOavj+S4qua0u+WKqOacieadg+mHje+8jOimgeaxguaAu+aUtuebiuacgOWkp+WMlu+8jOi0quW/g+etlueVpeS4jeWGjemAgueUqOOAguS+i+Wmgu+8mua0u+WKqCBBIFsxLCAzLCDmlLbnm4ogMV3vvIzmtLvliqggQiBbMiwgNSwg5pS255uKIDEwMF3vvIzotKrlv4PkvJrpgInmi6kgQe+8iOe7k+adn+aXqe+8ie+8jOS9huacgOS8mOino+aYryBC44CC5bqU5pS555So5Yqo5oCB6KeE5YiS77yaZHBbaV0gPSBtYXgoZHBbaS0xXSwgd2VpZ2h0W2ldICsgZHBbcFtpXV0p77yM5YW25LitIHBbaV0g5piv5LiO5rS75YqoIGkg5LiN5Yay56qB55qE5pyA6L+R5rS75Yqo44CCCgrotKrlv4Pnrpfms5XnmoTpgILnlKjmnaHku7bvvJrpl67popjlhbfmnInmnIDkvJjlrZDnu5PmnoTlkozotKrlv4PpgInmi6nmgKfotKjvvIjlsYDpg6jmnIDkvJjpgInmi6nog73lr7zoh7TlhajlsYDmnIDkvJjvvInjgILpqozor4HotKrlv4PpgInmi6nmgKfotKjpgJrluLjpnIDopoHlvZLnurPms5XmiJbkuqTmjaLorrror4Hms5XjgIIKCmBgYGphdmEKcHVibGljIGludCBtYXhBY3Rpdml0aWVzKGludFtdIHN0YXJ0LCBpbnRbXSBlbmQpIHsKICAgIGludCBuID0gc3RhcnQubGVuZ3RoOwogICAgaW50W11bXSBhY3Rpdml0aWVzID0gbmV3IGludFtuXVsyXTsKICAgIGZvciAoaW50IGkgPSAwOyBpIDwgbjsgaSsrKSB7CiAgICAgICAgYWN0aXZpdGllc1tpXVswXSA9IHN0YXJ0W2ldOwogICAgICAgIGFjdGl2aXRpZXNbaV1bMV0gPSBlbmRbaV07CiAgICB9CiAgICAvLyDmjInnu5PmnZ/ml7bpl7TmjpLluo8KICAgIEFycmF5cy5zb3J0KGFjdGl2aXRpZXMsIChhLCBiKSAtPiBJbnRlZ2VyLmNvbXBhcmUoYVsxXSwgYlsxXSkpOwogICAgCiAgICBpbnQgY291bnQgPSAxOwogICAgaW50IGxhc3RFbmQgPSBhY3Rpdml0aWVzWzBdWzFdOwogICAgZm9yIChpbnQgaSA9IDE7IGkgPCBuOyBpKyspIHsKICAgICAgICBpZiAoYWN0aXZpdGllc1tpXVswXSA+PSBsYXN0RW5kKSB7CiAgICAgICAgICAgIGNvdW50Kys7CiAgICAgICAgICAgIGxhc3RFbmQgPSBhY3Rpdml0aWVzW2ldWzFdOwogICAgICAgIH0KICAgIH0KICAgIHJldHVybiBjb3VudDsKfQoKLy8g6L6T5Ye65YW35L2T6YCJ5oup5pa55qGICnB1YmxpYyBMaXN0PGludFtdPiBzZWxlY3RBY3Rpdml0aWVzKGludFtdIHN0YXJ0LCBpbnRbXSBlbmQpIHsKICAgIGludCBuID0gc3RhcnQubGVuZ3RoOwogICAgaW50W11bXSBhY3RzID0gbmV3IGludFtuXVszXTsgLy8gW3N0YXJ0LCBlbmQsIG9yaWdpbmFsSW5kZXhdCiAgICBmb3IgKGludCBpID0gMDsgaSA8IG47IGkrKykgewogICAgICAgIGFjdHNbaV1bMF0gPSBzdGFydFtpXTsgYWN0c1tpXVsxXSA9IGVuZFtpXTsgYWN0c1tpXVsyXSA9IGk7CiAgICB9CiAgICBBcnJheXMuc29ydChhY3RzLCAoYSwgYikgLT4gSW50ZWdlci5jb21wYXJlKGFbMV0sIGJbMV0pKTsKICAgIAogICAgTGlzdDxpbnRbXT4gcmVzdWx0ID0gbmV3IEFycmF5TGlzdDw+KCk7CiAgICBpbnQgbGFzdEVuZCA9IC0xOwogICAgZm9yIChpbnRbXSBhY3QgOiBhY3RzKSB7CiAgICAgICAgaWYgKGFjdFswXSA+PSBsYXN0RW5kKSB7CiAgICAgICAgICAgIHJlc3VsdC5hZGQobmV3IGludFtde2FjdFswXSwgYWN0WzFdLCBhY3RbMl19KTsKICAgICAgICAgICAgbGFzdEVuZCA9IGFjdFsxXTsKICAgICAgICB9CiAgICB9CiAgICByZXR1cm4gcmVzdWx0Owp9CmBgYAoKIyMjIOiAg+afpeimgeeCuQoKLSDotKrlv4PnrZbnlaXnmoTmoLjlv4PvvJrmjInnu5PmnZ/ml7bpl7TmjpLluo8gKyDpgJDkuKrpgInmi6nkuI3lhrLnqoHnmoTmtLvliqgKLSDotKrlv4PmraPnoa7mgKfnmoTor4HmmI7mlrnms5XvvIjkuqTmjaLorrror4Hms5XvvIkKLSDotKrlv4PkuI7liqjmgIHop4TliJLnmoTlhbPns7vvvJrluKbmnYPph43ml7botKrlv4PlpLHmlYjvvIzlv4XpobvnlKggRFAg5aSE55CGCi0g5YW25LuW57uP5YW46LSq5b+D6Zeu6aKY77ya5YiG5pWw6IOM5YyF44CB6ZyN5aSr5pu857yW56CB44CB5pyA5bCP55Sf5oiQ5qCR77yIUHJpbS9LcnVza2Fs77yJ44CB5Yy66Ze06KaG55uWCi0g6LSq5b+D6YCJ5oup5oCn6LSo77yIR3JlZWR5IENob2ljZSBQcm9wZXJ0ee+8ieeahOWQq+S5ieWSjOmqjOivgQotIOWMuumXtOexu+mXrumimOeahOmAmueUqOWkhOeQhuaooeW8j++8muaOkuW6jyArIOi0quW/gy/loIYvRFAK
+---
+category: 算法
+tags: [贪心算法, 活动选择, 区间调度, 最优子结构]
+difficulty: 中
+---
+
+## 贪心算法：活动选择问题（Activity Selection）
+
+给定 n 个活动，每个活动有一个开始时间 start_i 和结束时间 end_i。同一时间只能进行一个活动。请设计算法找出最多可以参加的活动数量，并输出具体的活动选择方案。
+
+**进阶问题**：
+1. 为什么按结束时间排序的贪心策略能保证最优解？请给出证明。
+2. 如果每个活动有权重（收益），要求总收益最大化，贪心是否仍然适用？应使用什么算法？
+
+**示例**：
+```
+输入: start = [1, 3, 0, 5, 8, 5]
+       end  = [2, 4, 6, 7, 9, 9]
+
+按结束时间排序后:
+活动1: [1, 2)  活动2: [3, 4)  活动3: [0, 6)
+活动4: [5, 7)  活动5: [5, 9)  活动6: [8, 9)
+
+贪心选择: 活动1 → 活动2 → 活动4 → 活动6
+输出: 4
+```
+
+### 参考答案
+
+活动选择问题是贪心算法的经典入门问题。贪心策略：每次选择结束时间最早且不与已选活动冲突的活动。算法步骤：(1) 按结束时间排序；(2) 遍历排序后的活动，若当前活动的开始时间 >= 上一个选择活动的结束时间，则选择该活动。时间复杂度 O(n log n)（排序开销）。
+
+**贪心正确性证明**（交换论证法）：设贪心解为 G = {g₁, g₂, ..., g_k}，最优解为 O = {o₁, o₂, ..., o_m}（均按结束时间排序）。可以证明贪心解和最优解的活动数相同。证明思路：(1)贪心选择的第一个活动 g₁ 结束时间一定 ≤ o₁ 的结束时间（因为贪心选择结束最早的活动）；(2)可将 o₁ 替换为 g₁，新解仍为可行解；(3)递归地应用此替换，最终得到贪心解与最优解大小相同。
+
+**加权活动选择问题**：如果每个活动有权重，要求总收益最大化，贪心策略不再适用。例如：活动 A [1, 3, 收益 1]，活动 B [2, 5, 收益 100]，贪心会选择 A（结束早），但最优解是 B。应改用动态规划：dp[i] = max(dp[i-1], weight[i] + dp[p[i]])，其中 p[i] 是与活动 i 不冲突的最近活动。
+
+贪心算法的适用条件：问题具有最优子结构和贪心选择性质（局部最优选择能导致全局最优）。验证贪心选择性质通常需要归纳法或交换论证法。
+
+```java
+public int maxActivities(int[] start, int[] end) {
+    int n = start.length;
+    int[][] activities = new int[n][2];
+    for (int i = 0; i < n; i++) {
+        activities[i][0] = start[i];
+        activities[i][1] = end[i];
+    }
+    // 按结束时间排序
+    Arrays.sort(activities, (a, b) -> Integer.compare(a[1], b[1]));
+    
+    int count = 1;
+    int lastEnd = activities[0][1];
+    for (int i = 1; i < n; i++) {
+        if (activities[i][0] >= lastEnd) {
+            count++;
+            lastEnd = activities[i][1];
+        }
+    }
+    return count;
+}
+
+// 输出具体选择方案
+public List<int[]> selectActivities(int[] start, int[] end) {
+    int n = start.length;
+    int[][] acts = new int[n][3]; // [start, end, originalIndex]
+    for (int i = 0; i < n; i++) {
+        acts[i][0] = start[i]; acts[i][1] = end[i]; acts[i][2] = i;
+    }
+    Arrays.sort(acts, (a, b) -> Integer.compare(a[1], b[1]));
+    
+    List<int[]> result = new ArrayList<>();
+    int lastEnd = -1;
+    for (int[] act : acts) {
+        if (act[0] >= lastEnd) {
+            result.add(new int[]{act[0], act[1], act[2]});
+            lastEnd = act[1];
+        }
+    }
+    return result;
+}
+```
+
+### 考查要点
+
+- 贪心策略的核心：按结束时间排序 + 逐个选择不冲突的活动
+- 贪心正确性的证明方法（交换论证法）
+- 贪心与动态规划的关系：带权重时贪心失效，必须用 DP 处理
+- 其他经典贪心问题：分数背包、霍夫曼编码、最小生成树（Prim/Kruskal）、区间覆盖
+- 贪心选择性质（Greedy Choice Property）的含义和验证
+- 区间类问题的通用处理模式：排序 + 贪心/堆/DP

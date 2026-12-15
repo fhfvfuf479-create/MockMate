@@ -1,1 +1,22 @@
-aW1wb3J0IHsgY3JlYXRlQXBwIH0gZnJvbSAndnVlJwppbXBvcnQgeyBjcmVhdGVQaW5pYSB9IGZyb20gJ3BpbmlhJwppbXBvcnQgRWxlbWVudFBsdXMgZnJvbSAnZWxlbWVudC1wbHVzJwppbXBvcnQgJ2VsZW1lbnQtcGx1cy9kaXN0L2luZGV4LmNzcycKaW1wb3J0ICogYXMgRWxlbWVudFBsdXNJY29uc1Z1ZSBmcm9tICdAZWxlbWVudC1wbHVzL2ljb25zLXZ1ZScKCmltcG9ydCBBcHAgZnJvbSAnLi9BcHAudnVlJwppbXBvcnQgcm91dGVyIGZyb20gJy4vcm91dGVyJwppbXBvcnQgJy4vc3R5bGVzL2dsb2JhbC5jc3MnCgpjb25zdCBhcHAgPSBjcmVhdGVBcHAoQXBwKQoKLy8g5rOo5YaM5omA5pyJIEVsZW1lbnQgUGx1cyDlm77moIcKZm9yIChjb25zdCBba2V5LCBjb21wb25lbnRdIG9mIE9iamVjdC5lbnRyaWVzKEVsZW1lbnRQbHVzSWNvbnNWdWUpKSB7CiAgYXBwLmNvbXBvbmVudChrZXksIGNvbXBvbmVudCkKfQoKYXBwLnVzZShjcmVhdGVQaW5pYSgpKQphcHAudXNlKHJvdXRlcikKYXBwLnVzZShFbGVtZW50UGx1cykKCmFwcC5tb3VudCgnI2FwcCcpCg==
+import { createApp } from 'vue'
+import { createPinia } from 'pinia'
+import ElementPlus from 'element-plus'
+import 'element-plus/dist/index.css'
+import * as ElementPlusIconsVue from '@element-plus/icons-vue'
+
+import App from './App.vue'
+import router from './router'
+import './styles/global.css'
+
+const app = createApp(App)
+
+// 注册所有 Element Plus 图标
+for (const [key, component] of Object.entries(ElementPlusIconsVue)) {
+  app.component(key, component)
+}
+
+app.use(createPinia())
+app.use(router)
+app.use(ElementPlus)
+
+app.mount('#app')

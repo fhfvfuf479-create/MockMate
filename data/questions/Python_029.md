@@ -1,1 +1,99 @@
-LS0tCmNhdGVnb3J5OiBQeXRob24KdGFnczogW2NvbGxlY3Rpb25zLCBuYW1lZHR1cGxlLCBkZWZhdWx0ZGljdCwgQ291bnRlcl0KZGlmZmljdWx0eTog5piTCi0tLQoKIyMgY29sbGVjdGlvbnPmqKHlnZfkuK3mnInlk6rkupvluLjnlKjmlbDmja7nu5PmnoTvvJ/or7fkuL7kvovor7TmmI4KCmBjb2xsZWN0aW9uc2Ag5qih5Z2X5o+Q5L6b5LqGUHl0aG9u5YaF572u5pWw5o2u57G75Z6L55qE6auY5oCn6IO95omp5bGV44CC6K+35YiX5Li+5bm26K+05piOIGBuYW1lZHR1cGxlYOOAgWBkZWZhdWx0ZGljdGDjgIFgQ291bnRlcmDjgIFgZGVxdWVgIOWSjCBgT3JkZXJlZERpY3RgIOeahOeUqOazleOAggoKIyMjIOWPguiAg+etlOahiAoKYGNvbGxlY3Rpb25zYCDmmK9QeXRob27moIflh4blupPkuK3mnIDlrp7nlKjnmoTmqKHlnZfkuYvkuIDvvIzmj5DkvpvkuoblpJrnp43lop7lvLrmlbDmja7nu5PmnoTvvIzlvKXooaXkuoblhoXnva4gYGRpY3Rg44CBYGxpc3Rg44CBYHR1cGxlYCDnmoTkuI3otrPjgIIKCioqbmFtZWR0dXBsZe+8mioqIOW4puWRveWQjeWtl+auteeahOWFg+e7hO+8jOWFvOWFt+WFg+e7hOeahOS4jeWPr+WPmOaAp+WSjOWvueixoeWxnuaAp+iuv+mXrueahOS+v+WIqeaAp+OAguavlOaZrumAmuexu+abtOi9u+mHj++8jOavlOaZrumAmuWFg+e7hOabtOWPr+ivu+OAguWGheWtmOWNoOeUqOS4juaZrumAmuWFg+e7hOebuOWQjO+8jOmAguWQiOabv+S7o+eugOWNleeahOaVsOaNruexu+OAggoKYGBgcHl0aG9uCmZyb20gY29sbGVjdGlvbnMgaW1wb3J0IG5hbWVkdHVwbGUKClBvaW50ID0gbmFtZWR0dXBsZSgnUG9pbnQnLCBbJ3gnLCAneSddKQpwID0gUG9pbnQoMSwgMikKcHJpbnQocC54LCBwLnkpICAgICAgICMgMSAyICjlsZ7mgKforr/pl64pCnByaW50KHBbMF0sIHBbMV0pICAgICAjIDEgMiAo57Si5byV6K6/6ZeuKQp4LCB5ID0gcCAgICAgICAgICAgICAgIyDop6PljIUKYGBgCgpQeXRob24gMy42KyDnmoQgYHR5cGluZy5OYW1lZFR1cGxlYCDmj5Dkvpvkuobmm7TnjrDku6PnmoTnsbvor63ms5XlrprkuYnmlrnlvI/vvIzmlK/mjIHnsbvlnovms6jop6PjgIIKCioqZGVmYXVsdGRpY3TvvJoqKiDluKbpu5jorqTlgLznmoTlrZflhbjvvIzorr/pl67kuI3lrZjlnKjnmoTplK7ml7boh6rliqjliJvlu7rpu5jorqTlgLzvvIzpgb/lhY0gYEtleUVycm9yYCDlkozmiYvliqggYHNldGRlZmF1bHRgIOeahOe5geeQkOOAguW4uOeUqOS6juWIhue7hOOAgeiuoeaVsOOAgeWkmuWAvOWtl+WFuOetieWcuuaZr+OAggoKYGBgcHl0aG9uCmZyb20gY29sbGVjdGlvbnMgaW1wb3J0IGRlZmF1bHRkaWN0CgojIOWIhue7hApncm91cHMgPSBkZWZhdWx0ZGljdChsaXN0KQpmb3Igd29yZCBpbiBbJ2FwcGxlJywgJ2JhbmFuYScsICdhdm9jYWRvJywgJ2NoZXJyeSddOgogICAgZ3JvdXBzW3dvcmRbMF1dLmFwcGVuZCh3b3JkKQojIHsnYSc6IFsnYXBwbGUnLCAnYXZvY2FkbyddLCAnYic6IFsnYmFuYW5hJ10sICdjJzogWydjaGVycnknXX0KCiMg6K6h5pWwCmNvdW50cyA9IGRlZmF1bHRkaWN0KGludCkKZm9yIHdvcmQgaW4gWydhJywgJ2InLCAnYScsICdjJywgJ2EnXToKICAgIGNvdW50c1t3b3JkXSArPSAxCiMgeydhJzogMywgJ2InOiAxLCAnYyc6IDF9CmBgYAoKKipDb3VudGVy77yaKiog6K6h5pWw5Zmo77yM5LiT6Zeo55So5LqO57uf6K6h5YWD57Sg5Ye6546w5qyh5pWw77yM5pivIGBkaWN0YCDnmoTlrZDnsbvjgILmj5DkvpvkuoYgYG1vc3RfY29tbW9uKG4pYCDojrflj5bliY1O6auY6aKR5YWD57Sg77yM5Lul5Y+K6ZuG5ZCI6L+Q566X77yIYCtg44CBYC1g44CBYCZg44CBYHxg77yJ5p2l5ZCI5bm25oiW5Y+W5Lqk6ZuG44CCCgpgYGBweXRob24KZnJvbSBjb2xsZWN0aW9ucyBpbXBvcnQgQ291bnRlcgoKYyA9IENvdW50ZXIoJ2FicmFjYWRhYnJhJykKcHJpbnQoYykgICMgQ291bnRlcih7J2EnOiA1LCAnYic6IDIsICdyJzogMiwgJ2MnOiAxLCAnZCc6IDF9KQpwcmludChjLm1vc3RfY29tbW9uKDIpKSAgIyBbKCdhJywgNSksICgnYicsIDIpXQpgYGAKCioqZGVxdWXvvJoqKiDlj4znq6/pmJ/liJfvvIzmlK/mjIHkuKTnq69PKDEp5pe26Ze05aSN5p2C5bqm55qE5re75Yqg5ZKM5Yig6Zmk5pON5L2c44CC5q+U5YiX6KGo5Zyo5aS06YOo5o+S5YWlL+WIoOmZpOabtOmrmOaViO+8iOWIl+ihqOWktOmDqOaTjeS9nOS4uk8obinvvInjgILnur/nqIvlronlhajvvIzpgILlkIjlrp7njrDpmJ/liJfjgIHmoIjjgIHmu5Hliqjnqpflj6PnrYnjgIIKCmBgYHB5dGhvbgpmcm9tIGNvbGxlY3Rpb25zIGltcG9ydCBkZXF1ZQoKZHEgPSBkZXF1ZShbMSwgMiwgM10sIG1heGxlbj01KSAgIyBtYXhsZW4g6ZmQ5Yi25pyA5aSn6ZW/5bqmCmRxLmFwcGVuZGxlZnQoMCkgICAjIOW3puerr+a3u+WKoDogZGVxdWUoWzAsIDEsIDIsIDNdKQpkcS5hcHBlbmQoNCkgICAgICAgIyDlj7Pnq6/mt7vliqA6IGRlcXVlKFswLCAxLCAyLCAzLCA0XSkKZHEuYXBwZW5kKDUpICAgICAgICMg6LaF5Ye6bWF4bGVuLCDlt6bnq6/oh6rliqjlvLnlh7o6IGRlcXVlKFsxLCAyLCAzLCA0LCA1XSkKZHEucG9wbGVmdCgpICAgICAgICMg5bem56uv5by55Ye6OiBkZXF1ZShbMiwgMywgNCwgNV0pCmBgYAoKKipPcmRlcmVkRGljdO+8mioqIOacieW6j+Wtl+WFuOOAguWcqFB5dGhvbiAzLjcr5pmu6YCa5a2X5YW45bey5L+d5oyB5o+S5YWl6aG65bqP55qE5oOF5Ya15LiL77yMYE9yZGVyZWREaWN0YCDnmoTni6znibnku7flgLzlnKjkuo7vvJrmlK/mjIEgYG1vdmVfdG9fZW5kKClgIOaWueazleiwg+aVtOmhuuW6j+OAgWBwb3BpdGVtKGxhc3Q9VHJ1ZSlgIOaMieaPkuWFpemhuuW6j+W8ueWHuu+8jOS7peWPiuebuOetieaAp+avlOi+g+aXtuiAg+iZkemhuuW6j+OAguW4uOeUqOS6juWunueOsExSVee8k+WtmOOAggoKYGBgcHl0aG9uCmZyb20gY29sbGVjdGlvbnMgaW1wb3J0IE9yZGVyZWREaWN0CgpjbGFzcyBMUlVDYWNoZToKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBjYXBhY2l0eSk6CiAgICAgICAgc2VsZi5jYWNoZSA9IE9yZGVyZWREaWN0KCkKICAgICAgICBzZWxmLmNhcGFjaXR5ID0gY2FwYWNpdHkKCiAgICBkZWYgZ2V0KHNlbGYsIGtleSk6CiAgICAgICAgaWYga2V5IG5vdCBpbiBzZWxmLmNhY2hlOgogICAgICAgICAgICByZXR1cm4gLTEKICAgICAgICBzZWxmLmNhY2hlLm1vdmVfdG9fZW5kKGtleSkgICMg56e75Yiw5pyr5bC+77yI5pyA6L+R5L2/55So77yJCiAgICAgICAgcmV0dXJuIHNlbGYuY2FjaGVba2V5XQoKICAgIGRlZiBwdXQoc2VsZiwga2V5LCB2YWx1ZSk6CiAgICAgICAgaWYga2V5IGluIHNlbGYuY2FjaGU6CiAgICAgICAgICAgIHNlbGYuY2FjaGUubW92ZV90b19lbmQoa2V5KQogICAgICAgIHNlbGYuY2FjaGVba2V5XSA9IHZhbHVlCiAgICAgICAgaWYgbGVuKHNlbGYuY2FjaGUpID4gc2VsZi5jYXBhY2l0eToKICAgICAgICAgICAgc2VsZi5jYWNoZS5wb3BpdGVtKGxhc3Q9RmFsc2UpICAjIOW8ueWHuuacgOS5heacquS9v+eUqApgYGAKCiMjIyDogIPmn6XopoHngrkKCi0gYG5hbWVkdHVwbGVgIOW4puWRveWQjeWtl+auteWFg+e7hOeahOi9u+mHj+aVsOaNrue7k+aehOeJueaApwotIGBkZWZhdWx0ZGljdGAg6Ieq5Yqo6buY6K6k5YC86YG/5YWNIGBLZXlFcnJvcmAg55qE5YiG57uEL+iuoeaVsOW6lOeUqAotIGBDb3VudGVyYCDnmoQgYG1vc3RfY29tbW9uYCDlkozpm4blkIjov5DnrpcKLSBgZGVxdWVgIOWPjOerr08oMSnmk43kvZzlkowgYG1heGxlbmAg6Ieq5Yqo6ZmQ6ZW/Ci0gYE9yZGVyZWREaWN0YCDkuI7mma7pgJpkaWN055qE5Yy65Yir5Y+KTFJV57yT5a2Y5a6e546wCg==
+---
+category: Python
+tags: [collections, namedtuple, defaultdict, Counter]
+difficulty: 易
+---
+
+## collections模块中有哪些常用数据结构？请举例说明
+
+`collections` 模块提供了Python内置数据类型的高性能扩展。请列举并说明 `namedtuple`、`defaultdict`、`Counter`、`deque` 和 `OrderedDict` 的用法。
+
+### 参考答案
+
+`collections` 是Python标准库中最实用的模块之一，提供了多种增强数据结构，弥补了内置 `dict`、`list`、`tuple` 的不足。
+
+**namedtuple：** 带命名字段的元组，兼具元组的不可变性和对象属性访问的便利性。比普通类更轻量，比普通元组更可读。内存占用与普通元组相同，适合替代简单的数据类。
+
+```python
+from collections import namedtuple
+
+Point = namedtuple('Point', ['x', 'y'])
+p = Point(1, 2)
+print(p.x, p.y)       # 1 2 (属性访问)
+print(p[0], p[1])     # 1 2 (索引访问)
+x, y = p              # 解包
+```
+
+Python 3.6+ 的 `typing.NamedTuple` 提供了更现代的类语法定义方式，支持类型注解。
+
+**defaultdict：** 带默认值的字典，访问不存在的键时自动创建默认值，避免 `KeyError` 和手动 `setdefault` 的繁琐。常用于分组、计数、多值字典等场景。
+
+```python
+from collections import defaultdict
+
+# 分组
+groups = defaultdict(list)
+for word in ['apple', 'banana', 'avocado', 'cherry']:
+    groups[word[0]].append(word)
+# {'a': ['apple', 'avocado'], 'b': ['banana'], 'c': ['cherry']}
+
+# 计数
+counts = defaultdict(int)
+for word in ['a', 'b', 'a', 'c', 'a']:
+    counts[word] += 1
+# {'a': 3, 'b': 1, 'c': 1}
+```
+
+**Counter：** 计数器，专门用于统计元素出现次数，是 `dict` 的子类。提供了 `most_common(n)` 获取前N高频元素，以及集合运算（`+`、`-`、`&`、`|`）来合并或取交集。
+
+```python
+from collections import Counter
+
+c = Counter('abracadabra')
+print(c)  # Counter({'a': 5, 'b': 2, 'r': 2, 'c': 1, 'd': 1})
+print(c.most_common(2))  # [('a', 5), ('b', 2)]
+```
+
+**deque：** 双端队列，支持两端O(1)时间复杂度的添加和删除操作。比列表在头部插入/删除更高效（列表头部操作为O(n)）。线程安全，适合实现队列、栈、滑动窗口等。
+
+```python
+from collections import deque
+
+dq = deque([1, 2, 3], maxlen=5)  # maxlen 限制最大长度
+dq.appendleft(0)   # 左端添加: deque([0, 1, 2, 3])
+dq.append(4)       # 右端添加: deque([0, 1, 2, 3, 4])
+dq.append(5)       # 超出maxlen, 左端自动弹出: deque([1, 2, 3, 4, 5])
+dq.popleft()       # 左端弹出: deque([2, 3, 4, 5])
+```
+
+**OrderedDict：** 有序字典。在Python 3.7+普通字典已保持插入顺序的情况下，`OrderedDict` 的独特价值在于：支持 `move_to_end()` 方法调整顺序、`popitem(last=True)` 按插入顺序弹出，以及相等性比较时考虑顺序。常用于实现LRU缓存。
+
+```python
+from collections import OrderedDict
+
+class LRUCache:
+    def __init__(self, capacity):
+        self.cache = OrderedDict()
+        self.capacity = capacity
+
+    def get(self, key):
+        if key not in self.cache:
+            return -1
+        self.cache.move_to_end(key)  # 移到末尾（最近使用）
+        return self.cache[key]
+
+    def put(self, key, value):
+        if key in self.cache:
+            self.cache.move_to_end(key)
+        self.cache[key] = value
+        if len(self.cache) > self.capacity:
+            self.cache.popitem(last=False)  # 弹出最久未使用
+```
+
+### 考查要点
+
+- `namedtuple` 带命名字段元组的轻量数据结构特性
+- `defaultdict` 自动默认值避免 `KeyError` 的分组/计数应用
+- `Counter` 的 `most_common` 和集合运算
+- `deque` 双端O(1)操作和 `maxlen` 自动限长
+- `OrderedDict` 与普通dict的区别及LRU缓存实现

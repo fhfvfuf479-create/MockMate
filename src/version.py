@@ -1,1 +1,7 @@
-IiIiQUkg6Z2i6K+V5Yqp5omL54mI5pys5Y+3566h55CGCgrniYjmnKzlj7fnoaznvJbnoIHlnKjmraTmlofku7bkuK3vvIzmo4Dmn6Xmm7TmlrDml7bkuI4gR2l0SHViIFJlbGVhc2Ug5a+55q+U44CCCuS4jeWtmOWCqOWcqCBjb25maWcuanNvbiDkuK3vvIzpgb/lhY3phY3nva7kuKLlpLHlr7zoh7TniYjmnKzlr7nmr5TlpLHotKXjgIIKIiIiCgpfX3ZlcnNpb25fXyA9ICIxLjAuMCIK
+"""AI 面试助手版本号管理
+
+版本号硬编码在此文件中，检查更新时与 GitHub Release 对比。
+不存储在 config.json 中，避免配置丢失导致版本对比失败。
+"""
+
+__version__ = "1.0.0"

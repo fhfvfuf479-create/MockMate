@@ -1,1 +1,51 @@
-LS0tCmNhdGVnb3J5OiBQeXRob24KdGFnczogW+eUn+aIkOWZqCwgeWllbGQsIOi/reS7o+WZqF0KZGlmZmljdWx0eTog5LitCi0tLQoKIyMg55Sf5oiQ5Zmo5ZKM6L+t5Luj5Zmo5pyJ5LuA5LmI5Yy65Yir77yfeWllbGTlhbPplK7lrZfnmoTlt6XkvZzljp/nkIbmmK/ku4DkuYjvvJ8KCuivt+ino+mHilB5dGhvbuS4reeUn+aIkOWZqO+8iGdlbmVyYXRvcu+8ieeahOamguW/te+8jOWvueavlOeUn+aIkOWZqOS4jui/reS7o+WZqO+8iGl0ZXJhdG9y77yJ55qE5YWz57O777yM5bm26K+05piOIGB5aWVsZGAg5YWz6ZSu5a2X55qE5bel5L2c5Y6f55CG5ZKM55Sf5oiQ5Zmo55qE5bqU55So5Zy65pmv44CCCgojIyMg5Y+C6ICD562U5qGICgrov63ku6PlmajlkoznlJ/miJDlmajpg73mmK9QeXRob27kuK3lpITnkIbluo/liJfmlbDmja7nmoTph43opoHmpoLlv7XvvIzkvYbkuKTogIXmnInlsYLmrKHlhbPns7vlkozlrp7njrDkuIrnmoTljLrliKvjgIIKCui/reS7o+WZqOaYr+WunueOsOS6hui/reS7o+WZqOWNj+iurueahOWvueixoe+8jOWNs+WunueOsOS6hiBgX19pdGVyX18oKWAg5ZKMIGBfX25leHRfXygpYCDkuKTkuKrmlrnms5XjgIJgX19pdGVyX19gIOi/lOWbnui/reS7o+WZqOiHqui6q++8jGBfX25leHRfX2Ag6L+U5Zue5LiL5LiA5Liq5YC877yM5b2T5rKh5pyJ5pu05aSa5YC85pe25oqb5Ye6IGBTdG9wSXRlcmF0aW9uYCDlvILluLjjgILku7vkvZXlrp7njrDkuobov5nkuKTkuKrmlrnms5XnmoTlr7nosaHpg73lj6/ku6XkvZzkuLrov63ku6Plmajkvb/nlKjvvIzkvovlpoLpgJrov4cgYGl0ZXIoKWAg6I635Y+W5YiX6KGo55qE6L+t5Luj5Zmo44CCCgrnlJ/miJDlmajmmK/kuIDnp43nibnmrornmoTov63ku6PlmajvvIzlroPkvb/nlKjmm7TnroDmtIHnmoTor63ms5Xlrp7njrDov63ku6PlmajljY/orq7jgILnlJ/miJDlmajlh73mlbDmmK/ljIXlkKsgYHlpZWxkYCDlhbPplK7lrZfnmoTlh73mlbDvvIzosIPnlKjnlJ/miJDlmajlh73mlbDkuI3kvJrmiafooYzlh73mlbDkvZPvvIzogIzmmK/ov5Tlm57kuIDkuKrnlJ/miJDlmajlr7nosaHjgILmr4/mrKHosIPnlKggYG5leHQoKWAg5pe277yM5Ye95pWw5LuO5LiK5qyhIGB5aWVsZGAg5pqC5YGc55qE5L2N572u57un57ut5omn6KGM77yM55u05Yiw6YGH5Yiw5LiL5LiA5LiqIGB5aWVsZGAg5oiW5Ye95pWw57uT5p2f44CCCgpgYGBweXRob24KZGVmIGZpYm9uYWNjaShuKToKICAgIGEsIGIgPSAwLCAxCiAgICBmb3IgXyBpbiByYW5nZShuKToKICAgICAgICB5aWVsZCBhCiAgICAgICAgYSwgYiA9IGIsIGEgKyBiCgpnZW4gPSBmaWJvbmFjY2koNSkKcHJpbnQobGlzdChnZW4pKSAgIyBbMCwgMSwgMSwgMiwgM10KYGBgCgpgeWllbGRgIOeahOW3peS9nOWOn+eQhua2ieWPilB5dGhvbueahOeUn+aIkOWZqOWNj+eoi+acuuWItuOAguW9k+eUn+aIkOWZqOWHveaVsOiiq+iwg+eUqOaXtu+8jENQeXRob27kvJrliJvlu7rkuIDkuKrnlJ/miJDlmajluKfvvIhmcmFtZe+8ieWvueixoe+8jOS/neWtmOWHveaVsOeahOWtl+iKgueggeOAgeWxgOmDqOWPmOmHj+WSjOaJp+ihjOeKtuaAgeOAguiwg+eUqCBgbmV4dCgpYCDml7bvvIzop6Pph4rlmajku47nlJ/miJDlmajluKfnmoTmmoLlgZzkvY3nva7mgaLlpI3miafooYzvvIzov5DooYzliLAgYHlpZWxkYCDml7blsIblgLzov5Tlm57nu5nosIPnlKjogIXvvIzlkIzml7bkv53lrZjlvZPliY3nmoTmiafooYzkuIrkuIvmlofvvIjnqIvluo/orqHmlbDlmajkvY3nva7jgIHlsYDpg6jlj5jph4/nrYnvvInvvIzmjILotbflh73mlbDnm7TliLDkuIvkuIDmrKHooqsgYG5leHQoKWAg5oiWIGBzZW5kKClgIOWUpOmGkuOAggoKYHlpZWxkYCDov5jmnInkuIDkuKrov5vpmLbnlKjms5UgYHlpZWxkIGZyb21g77yM55So5LqO5aeU5omY57uZ5a2Q55Sf5oiQ5Zmo77yM566A5YyW5bWM5aWX55Sf5oiQ5Zmo55qE5Luj56CB77yaCgpgYGBweXRob24KZGVmIGZsYXR0ZW4obmVzdGVkKToKICAgIGZvciBpdGVtIGluIG5lc3RlZDoKICAgICAgICBpZiBpc2luc3RhbmNlKGl0ZW0sIChsaXN0LCB0dXBsZSkpOgogICAgICAgICAgICB5aWVsZCBmcm9tIGZsYXR0ZW4oaXRlbSkKICAgICAgICBlbHNlOgogICAgICAgICAgICB5aWVsZCBpdGVtCmBgYAoK55Sf5oiQ5Zmo55qE5qC45b+D5LyY5Yq/5piv5oOw5oCn5rGC5YC877yIbGF6eSBldmFsdWF0aW9u77yJ44CC5a6D5LiN5Lya5LiA5qyh5oCn55Sf5oiQ5omA5pyJ5YC877yM6ICM5piv5oyJ6ZyA55Sf5oiQ77yM6L+Z5a+55LqO5aSE55CG5aSn5pWw5o2u6ZuG5oiW5peg6ZmQ5bqP5YiX54m55Yir5pyJ55So77yM6IO95aSf5aSn5bmF6IqC55yB5YaF5a2Y44CC5q2k5aSW77yM55Sf5oiQ5Zmo6L+Y5Y+v5Lul55So5LqO5a6e546w5Y2P56iL77yI6YCa6L+HIGBzZW5kKClgIOaWueazle+8ie+8jOi/meaYr1B5dGhvbuaXqeacn+WunueOsOWNj+eoi+eahOaWueW8j+S5i+S4gOOAggoKIyMjIOiAg+afpeimgeeCuQoKLSDov63ku6PlmajljY/orq7vvIhgX19pdGVyX19gIOWSjCBgX19uZXh0X19g77yJ5LiO55Sf5oiQ5Zmo55qE5YWz57O7Ci0gYHlpZWxkYCDmmoLlgZzkuI7mgaLlpI3miafooYznmoTlupXlsYLmnLrliLbvvIjnlJ/miJDlmajluKfvvIkKLSDnlJ/miJDlmajmg7DmgKfmsYLlgLzlr7nlhoXlrZjkvJjljJbnmoTkvJjlir8KLSBgeWllbGQgZnJvbWAg5aeU5omY5a2Q55Sf5oiQ5Zmo55qE55So5rOVCi0g55Sf5oiQ5Zmo5Zyo5aSE55CG5aSn5pWw5o2u6ZuG5ZKM5peg6ZmQ5bqP5YiX5Lit55qE5bqU55SoCg==
+---
+category: Python
+tags: [生成器, yield, 迭代器]
+difficulty: 中
+---
+
+## 生成器和迭代器有什么区别？yield关键字的工作原理是什么？
+
+请解释Python中生成器（generator）的概念，对比生成器与迭代器（iterator）的关系，并说明 `yield` 关键字的工作原理和生成器的应用场景。
+
+### 参考答案
+
+迭代器和生成器都是Python中处理序列数据的重要概念，但两者有层次关系和实现上的区别。
+
+迭代器是实现了迭代器协议的对象，即实现了 `__iter__()` 和 `__next__()` 两个方法。`__iter__` 返回迭代器自身，`__next__` 返回下一个值，当没有更多值时抛出 `StopIteration` 异常。任何实现了这两个方法的对象都可以作为迭代器使用，例如通过 `iter()` 获取列表的迭代器。
+
+生成器是一种特殊的迭代器，它使用更简洁的语法实现迭代器协议。生成器函数是包含 `yield` 关键字的函数，调用生成器函数不会执行函数体，而是返回一个生成器对象。每次调用 `next()` 时，函数从上次 `yield` 暂停的位置继续执行，直到遇到下一个 `yield` 或函数结束。
+
+```python
+def fibonacci(n):
+    a, b = 0, 1
+    for _ in range(n):
+        yield a
+        a, b = b, a + b
+
+gen = fibonacci(5)
+print(list(gen))  # [0, 1, 1, 2, 3]
+```
+
+`yield` 的工作原理涉及Python的生成器协程机制。当生成器函数被调用时，CPython会创建一个生成器帧（frame）对象，保存函数的字节码、局部变量和执行状态。调用 `next()` 时，解释器从生成器帧的暂停位置恢复执行，运行到 `yield` 时将值返回给调用者，同时保存当前的执行上下文（程序计数器位置、局部变量等），挂起函数直到下一次被 `next()` 或 `send()` 唤醒。
+
+`yield` 还有一个进阶用法 `yield from`，用于委托给子生成器，简化嵌套生成器的代码：
+
+```python
+def flatten(nested):
+    for item in nested:
+        if isinstance(item, (list, tuple)):
+            yield from flatten(item)
+        else:
+            yield item
+```
+
+生成器的核心优势是惰性求值（lazy evaluation）。它不会一次性生成所有值，而是按需生成，这对于处理大数据集或无限序列特别有用，能够大幅节省内存。此外，生成器还可以用于实现协程（通过 `send()` 方法），这是Python早期实现协程的方式之一。
+
+### 考查要点
+
+- 迭代器协议（`__iter__` 和 `__next__`）与生成器的关系
+- `yield` 暂停与恢复执行的底层机制（生成器帧）
+- 生成器惰性求值对内存优化的优势
+- `yield from` 委托子生成器的用法
+- 生成器在处理大数据集和无限序列中的应用

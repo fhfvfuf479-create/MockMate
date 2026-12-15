@@ -1,1 +1,129 @@
-IiIiVG9rZW4g5oiQ5pys6L+96Liq5qih5Z2XIiIiCgppbXBvcnQganNvbgppbXBvcnQgb3MKZnJvbSBkYXRldGltZSBpbXBvcnQgZGF0ZXRpbWUsIGRhdGUKZnJvbSB0eXBpbmcgaW1wb3J0IERpY3QsIExpc3QsIE9wdGlvbmFsCgoKY2xhc3MgQ29zdFRyYWNrZXI6CiAgICAiIiLov73ouKogQVBJIOiwg+eUqOeahCBUb2tlbiDmtojogJflkozotLnnlKgiIiIKCiAgICAjIERlZXBTZWVrIOS7t+agvO+8iOWNleS9je+8muWFgy/ljYNUb2tlbu+8ie+8jOS7peWunumZheS7t+agvOS4uuWHhgogICAgUFJJQ0lORyA9IHsKICAgICAgICAiZGVlcHNlZWstY2hhdCI6IHsicHJvbXB0IjogMC4wMDEsICJjb21wbGV0aW9uIjogMC4wMDJ9LAogICAgICAgICJkZWVwc2Vlay1yZWFzb25lciI6IHsicHJvbXB0IjogMC4wMDEsICJjb21wbGV0aW9uIjogMC4wMDJ9LAogICAgICAgICJkZWZhdWx0IjogeyJwcm9tcHQiOiAwLjAwMSwgImNvbXBsZXRpb24iOiAwLjAwMn0sCiAgICB9CgogICAgZGVmIF9faW5pdF9fKHNlbGYsIGRhdGFfZGlyOiBzdHIgPSAiZGF0YSIpIC0+IE5vbmU6CiAgICAgICAgc2VsZi5fZGF0YV9kaXIgPSBkYXRhX2RpcgogICAgICAgIHNlbGYuX3JlY29yZHNfZmlsZSA9IG9zLnBhdGguam9pbihkYXRhX2RpciwgImNvc3RfcmVjb3Jkcy5qc29uIikKICAgICAgICBzZWxmLl9yZWNvcmRzOiBMaXN0W2RpY3RdID0gW10KICAgICAgICBzZWxmLl9sb2FkKCkKCiAgICBkZWYgX2xvYWQoc2VsZikgLT4gTm9uZToKICAgICAgICAiIiLliqDovb3ljoblj7LorrDlvZUiIiIKICAgICAgICBpZiBvcy5wYXRoLmV4aXN0cyhzZWxmLl9yZWNvcmRzX2ZpbGUpOgogICAgICAgICAgICB3aXRoIG9wZW4oc2VsZi5fcmVjb3Jkc19maWxlLCAiciIsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGY6CiAgICAgICAgICAgICAgICBzZWxmLl9yZWNvcmRzID0ganNvbi5sb2FkKGYpCgogICAgZGVmIF9zYXZlKHNlbGYpIC0+IE5vbmU6CiAgICAgICAgIiIi5L+d5a2Y6K6w5b2V5Yiw5paH5Lu2IiIiCiAgICAgICAgb3MubWFrZWRpcnMoc2VsZi5fZGF0YV9kaXIsIGV4aXN0X29rPVRydWUpCiAgICAgICAgd2l0aCBvcGVuKHNlbGYuX3JlY29yZHNfZmlsZSwgInciLCBlbmNvZGluZz0idXRmLTgiKSBhcyBmOgogICAgICAgICAgICBqc29uLmR1bXAoc2VsZi5fcmVjb3JkcywgZiwgZW5zdXJlX2FzY2lpPUZhbHNlLCBpbmRlbnQ9MikKCiAgICBkZWYgcmVjb3JkKAogICAgICAgIHNlbGYsCiAgICAgICAgcmVjb3JkX3R5cGU6IHN0ciwKICAgICAgICBwcm9tcHRfdG9rZW5zOiBpbnQsCiAgICAgICAgY29tcGxldGlvbl90b2tlbnM6IGludCwKICAgICAgICBtb2RlbDogc3RyID0gImRlZXBzZWVrLWNoYXQiLAogICAgKSAtPiBkaWN0OgogICAgICAgICIiIuiusOW9leS4gOasoSBBUEkg6LCD55SoCgogICAgICAgIEFyZ3M6CiAgICAgICAgICAgIHJlY29yZF90eXBlOiDosIPnlKjnsbvlnovvvIhyYWdfcXVlcnkgLyBpbnRlcnZpZXdfcXVlc3Rpb24gLyBpbnRlcnZpZXdfanVkZ2UgLyBpbnRlcnZpZXdfc2NvcmXvvIkKICAgICAgICAgICAgcHJvbXB0X3Rva2Vuczog6L6T5YWlIFRva2VuIOaVsAogICAgICAgICAgICBjb21wbGV0aW9uX3Rva2Vuczog6L6T5Ye6IFRva2VuIOaVsAogICAgICAgICAgICBtb2RlbDog5qih5Z6L5ZCN56ewCgogICAgICAgIFJldHVybnM6CiAgICAgICAgICAgIOiusOW9leadoeebrgogICAgICAgICIiIgogICAgICAgIHByaWNpbmcgPSBzZWxmLlBSSUNJTkcuZ2V0KG1vZGVsLCBzZWxmLlBSSUNJTkdbImRlZmF1bHQiXSkKICAgICAgICBjb3N0ID0gKAogICAgICAgICAgICBwcm9tcHRfdG9rZW5zIC8gMTAwMCAqIHByaWNpbmdbInByb21wdCJdCiAgICAgICAgICAgICsgY29tcGxldGlvbl90b2tlbnMgLyAxMDAwICogcHJpY2luZ1siY29tcGxldGlvbiJdCiAgICAgICAgKQoKICAgICAgICByZWNvcmQgPSB7CiAgICAgICAgICAgICJ0aW1lc3RhbXAiOiBkYXRldGltZS5ub3coKS5pc29mb3JtYXQoKSwKICAgICAgICAgICAgInR5cGUiOiByZWNvcmRfdHlwZSwKICAgICAgICAgICAgInByb21wdF90b2tlbnMiOiBwcm9tcHRfdG9rZW5zLAogICAgICAgICAgICAiY29tcGxldGlvbl90b2tlbnMiOiBjb21wbGV0aW9uX3Rva2VucywKICAgICAgICAgICAgInRvdGFsX3Rva2VucyI6IHByb21wdF90b2tlbnMgKyBjb21wbGV0aW9uX3Rva2VucywKICAgICAgICAgICAgImNvc3RfeXVhbiI6IHJvdW5kKGNvc3QsIDYpLAogICAgICAgICAgICAibW9kZWwiOiBtb2RlbCwKICAgICAgICB9CiAgICAgICAgc2VsZi5fcmVjb3Jkcy5hcHBlbmQocmVjb3JkKQogICAgICAgIHNlbGYuX3NhdmUoKQogICAgICAgIHJldHVybiByZWNvcmQKCiAgICBkZWYgZ2V0X3RvZGF5X3N0YXRzKHNlbGYpIC0+IGRpY3Q6CiAgICAgICAgIiIi6I635Y+W5LuK5pel57uf6K6hIiIiCiAgICAgICAgdG9kYXkgPSBkYXRlLnRvZGF5KCkuaXNvZm9ybWF0KCkKICAgICAgICB0b2RheV9yZWNvcmRzID0gWwogICAgICAgICAgICByIGZvciByIGluIHNlbGYuX3JlY29yZHMgaWYgclsidGltZXN0YW1wIl0uc3RhcnRzd2l0aCh0b2RheSkKICAgICAgICBdCiAgICAgICAgcmV0dXJuIHNlbGYuX2FnZ3JlZ2F0ZSh0b2RheV9yZWNvcmRzKQoKICAgIGRlZiBnZXRfd2Vla19zdGF0cyhzZWxmKSAtPiBkaWN0OgogICAgICAgICIiIuiOt+WPluacrOWRqOe7n+iuoSIiIgogICAgICAgIGZyb20gZGF0ZXRpbWUgaW1wb3J0IHRpbWVkZWx0YQoKICAgICAgICB0b2RheSA9IGRhdGUudG9kYXkoKQogICAgICAgIHdlZWtfc3RhcnQgPSB0b2RheSAtIHRpbWVkZWx0YShkYXlzPXRvZGF5LndlZWtkYXkoKSkKICAgICAgICB3ZWVrX3JlY29yZHMgPSBbCiAgICAgICAgICAgIHIKICAgICAgICAgICAgZm9yIHIgaW4gc2VsZi5fcmVjb3JkcwogICAgICAgICAgICBpZiByWyJ0aW1lc3RhbXAiXVs6MTBdID49IHdlZWtfc3RhcnQuaXNvZm9ybWF0KCkKICAgICAgICBdCiAgICAgICAgcmV0dXJuIHNlbGYuX2FnZ3JlZ2F0ZSh3ZWVrX3JlY29yZHMpCgogICAgZGVmIGdldF9hbGxfc3RhdHMoc2VsZikgLT4gZGljdDoKICAgICAgICAiIiLojrflj5blhajpg6jnu5/orqEiIiIKICAgICAgICByZXR1cm4gc2VsZi5fYWdncmVnYXRlKHNlbGYuX3JlY29yZHMpCgogICAgZGVmIGdldF9kYWlseV9icmVha2Rvd24oc2VsZiwgZGF5czogaW50ID0gMzApIC0+IExpc3RbZGljdF06CiAgICAgICAgIiIi6I635Y+W5q+P5pel6LS555So5piO57uGIiIiCiAgICAgICAgZnJvbSBjb2xsZWN0aW9ucyBpbXBvcnQgZGVmYXVsdGRpY3QKCiAgICAgICAgZGFpbHk6IERpY3Rbc3RyLCBkZWZhdWx0ZGljdF0gPSB7fQogICAgICAgIGZvciByIGluIHNlbGYuX3JlY29yZHM6CiAgICAgICAgICAgIGRheSA9IHJbInRpbWVzdGFtcCJdWzoxMF0KICAgICAgICAgICAgaWYgZGF5IG5vdCBpbiBkYWlseToKICAgICAgICAgICAgICAgIGRhaWx5W2RheV0gPSBkZWZhdWx0ZGljdChmbG9hdCkKICAgICAgICAgICAgZGFpbHlbZGF5XVsiY29zdCJdICs9IHJbImNvc3RfeXVhbiJdCiAgICAgICAgICAgIGRhaWx5W2RheV1bInRva2VucyJdICs9IHJbInRvdGFsX3Rva2VucyJdCiAgICAgICAgICAgIGRhaWx5W2RheV1bImNvdW50Il0gKz0gMQoKICAgICAgICByZXN1bHQgPSBzb3J0ZWQoCiAgICAgICAgICAgIFt7ImRhdGUiOiBkLCAqKnN0YXRzfSBmb3IgZCwgc3RhdHMgaW4gZGFpbHkuaXRlbXMoKV0sCiAgICAgICAgICAgIGtleT1sYW1iZGEgeDogeFsiZGF0ZSJdLAogICAgICAgICkKICAgICAgICByZXR1cm4gcmVzdWx0Wy1kYXlzOl0KCiAgICBkZWYgX2FnZ3JlZ2F0ZShzZWxmLCByZWNvcmRzOiBMaXN0W2RpY3RdKSAtPiBkaWN0OgogICAgICAgICIiIuaxh+aAu+e7n+iuoSIiIgogICAgICAgIHRvdGFsX2Nvc3QgPSBzdW0oclsiY29zdF95dWFuIl0gZm9yIHIgaW4gcmVjb3JkcykKICAgICAgICB0b3RhbF90b2tlbnMgPSBzdW0oclsidG90YWxfdG9rZW5zIl0gZm9yIHIgaW4gcmVjb3JkcykKICAgICAgICByZXR1cm4gewogICAgICAgICAgICAidG90YWxfY29zdCI6IHJvdW5kKHRvdGFsX2Nvc3QsIDYpLAogICAgICAgICAgICAidG90YWxfdG9rZW5zIjogdG90YWxfdG9rZW5zLAogICAgICAgICAgICAidG90YWxfY2FsbHMiOiBsZW4ocmVjb3JkcyksCiAgICAgICAgICAgICJhdmdfY29zdF9wZXJfY2FsbCI6ICgKICAgICAgICAgICAgICAgIHJvdW5kKHRvdGFsX2Nvc3QgLyBsZW4ocmVjb3JkcyksIDYpIGlmIHJlY29yZHMgZWxzZSAwCiAgICAgICAgICAgICksCiAgICAgICAgfQo=
+"""Token 成本追踪模块"""
+
+import json
+import os
+from datetime import datetime, date
+from typing import Dict, List, Optional
+
+
+class CostTracker:
+    """追踪 API 调用的 Token 消耗和费用"""
+
+    # DeepSeek 价格（单位：元/千Token），以实际价格为准
+    PRICING = {
+        "deepseek-chat": {"prompt": 0.001, "completion": 0.002},
+        "deepseek-reasoner": {"prompt": 0.001, "completion": 0.002},
+        "default": {"prompt": 0.001, "completion": 0.002},
+    }
+
+    def __init__(self, data_dir: str = "data") -> None:
+        self._data_dir = data_dir
+        self._records_file = os.path.join(data_dir, "cost_records.json")
+        self._records: List[dict] = []
+        self._load()
+
+    def _load(self) -> None:
+        """加载历史记录"""
+        if os.path.exists(self._records_file):
+            with open(self._records_file, "r", encoding="utf-8") as f:
+                self._records = json.load(f)
+
+    def _save(self) -> None:
+        """保存记录到文件"""
+        os.makedirs(self._data_dir, exist_ok=True)
+        with open(self._records_file, "w", encoding="utf-8") as f:
+            json.dump(self._records, f, ensure_ascii=False, indent=2)
+
+    def record(
+        self,
+        record_type: str,
+        prompt_tokens: int,
+        completion_tokens: int,
+        model: str = "deepseek-chat",
+    ) -> dict:
+        """记录一次 API 调用
+
+        Args:
+            record_type: 调用类型（rag_query / interview_question / interview_judge / interview_score）
+            prompt_tokens: 输入 Token 数
+            completion_tokens: 输出 Token 数
+            model: 模型名称
+
+        Returns:
+            记录条目
+        """
+        pricing = self.PRICING.get(model, self.PRICING["default"])
+        cost = (
+            prompt_tokens / 1000 * pricing["prompt"]
+            + completion_tokens / 1000 * pricing["completion"]
+        )
+
+        record = {
+            "timestamp": datetime.now().isoformat(),
+            "type": record_type,
+            "prompt_tokens": prompt_tokens,
+            "completion_tokens": completion_tokens,
+            "total_tokens": prompt_tokens + completion_tokens,
+            "cost_yuan": round(cost, 6),
+            "model": model,
+        }
+        self._records.append(record)
+        self._save()
+        return record
+
+    def get_today_stats(self) -> dict:
+        """获取今日统计"""
+        today = date.today().isoformat()
+        today_records = [
+            r for r in self._records if r["timestamp"].startswith(today)
+        ]
+        return self._aggregate(today_records)
+
+    def get_week_stats(self) -> dict:
+        """获取本周统计"""
+        from datetime import timedelta
+
+        today = date.today()
+        week_start = today - timedelta(days=today.weekday())
+        week_records = [
+            r
+            for r in self._records
+            if r["timestamp"][:10] >= week_start.isoformat()
+        ]
+        return self._aggregate(week_records)
+
+    def get_all_stats(self) -> dict:
+        """获取全部统计"""
+        return self._aggregate(self._records)
+
+    def get_daily_breakdown(self, days: int = 30) -> List[dict]:
+        """获取每日费用明细"""
+        from collections import defaultdict
+
+        daily: Dict[str, defaultdict] = {}
+        for r in self._records:
+            day = r["timestamp"][:10]
+            if day not in daily:
+                daily[day] = defaultdict(float)
+            daily[day]["cost"] += r["cost_yuan"]
+            daily[day]["tokens"] += r["total_tokens"]
+            daily[day]["count"] += 1
+
+        result = sorted(
+            [{"date": d, **stats} for d, stats in daily.items()],
+            key=lambda x: x["date"],
+        )
+        return result[-days:]
+
+    def _aggregate(self, records: List[dict]) -> dict:
+        """汇总统计"""
+        total_cost = sum(r["cost_yuan"] for r in records)
+        total_tokens = sum(r["total_tokens"] for r in records)
+        return {
+            "total_cost": round(total_cost, 6),
+            "total_tokens": total_tokens,
+            "total_calls": len(records),
+            "avg_cost_per_call": (
+                round(total_cost / len(records), 6) if records else 0
+            ),
+        }

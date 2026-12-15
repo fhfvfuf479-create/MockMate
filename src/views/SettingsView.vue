@@ -1,1 +1,299 @@
-PHRlbXBsYXRlPgogIDxkaXYgY2xhc3M9InNldHRpbmdzLXZpZXciPgogICAgPGRpdiBjbGFzcz0icGFnZS1oZWFkZXIiPgogICAgICA8aDI+CiAgICAgICAgPGVsLWljb24+PFNldHRpbmcgLz48L2VsLWljb24+CiAgICAgICAg6K6+572uCiAgICAgIDwvaDI+CiAgICA8L2Rpdj4KCiAgICA8ZGl2IGNsYXNzPSJzZXR0aW5ncy1jb250ZW50Ij4KICAgICAgPCEtLSDnn6Xor4blupPorr7nva4gLS0+CiAgICAgIDxkaXYgY2xhc3M9ImNhcmQtd3JhcHBlciBzZXR0aW5ncy1zZWN0aW9uIj4KICAgICAgICA8aDM+55+l6K+G5bqT6K6+572uPC9oMz4KICAgICAgICA8ZWwtZm9ybSBsYWJlbC13aWR0aD0iMTQwcHgiIGxhYmVsLXBvc2l0aW9uPSJsZWZ0Ij4KICAgICAgICAgIDxlbC1mb3JtLWl0ZW0gbGFiZWw9IuefpeivhuW6k+i3r+W+hCI+CiAgICAgICAgICAgIDxlbC1pbnB1dAogICAgICAgICAgICAgIHYtbW9kZWw9InNldHRpbmdzLmtub3dsZWRnZV9iYXNlX3BhdGgiCiAgICAgICAgICAgICAgcGxhY2Vob2xkZXI9IkQ6XE9ic2lkaWFuIFZhdWx0XEtub3dsZWRnZSBCYXNlIgogICAgICAgICAgICAvPgogICAgICAgICAgPC9lbC1mb3JtLWl0ZW0+CiAgICAgICAgICA8ZWwtZm9ybS1pdGVtIGxhYmVsPSLpnaLor5Xnu5Pmnpzot6/lvoQiPgogICAgICAgICAgICA8ZGl2IGNsYXNzPSJwYXRoLXJvdyI+CiAgICAgICAgICAgICAgPGVsLWlucHV0CiAgICAgICAgICAgICAgICB2LW1vZGVsPSJzZXR0aW5ncy5pbnRlcnZpZXdzX3BhdGgiCiAgICAgICAgICAgICAgICBwbGFjZWhvbGRlcj0i55WZ56m65YiZ5L2/55So6buY6K6k77ya6L2v5Lu25ZCM55uu5b2V5LiLIGRhdGEvaW50ZXJ2aWV3cyIKICAgICAgICAgICAgICAvPgogICAgICAgICAgICAgIDxlbC1idXR0b24gQGNsaWNrPSJvblBpY2tEaXJlY3RvcnkiPumAieaLqeKApjwvZWwtYnV0dG9uPgogICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgPHNwYW4gY2xhc3M9ImZvcm0taGludCI+CiAgICAgICAgICAgICAg6Z2i6K+V5a6M5oiQ5ZCOIE1hcmtkb3duIOiusOW9leS8muS/neWtmOWIsOatpOebruW9leOAgueVmeepuuaXtuS9v+eUqOi9r+S7tuiHquW4pueahOm7mOiupOebruW9leOAggogICAgICAgICAgICA8L3NwYW4+CiAgICAgICAgICA8L2VsLWZvcm0taXRlbT4KICAgICAgICAgIDxlbC1mb3JtLWl0ZW0+CiAgICAgICAgICAgIDxlbC1idXR0b24gdHlwZT0icHJpbWFyeSIgQGNsaWNrPSJzYXZlU2VjdGlvbigna25vd2xlZGdlJykiPuS/neWtmOi3r+W+hOiuvue9rjwvZWwtYnV0dG9uPgogICAgICAgICAgPC9lbC1mb3JtLWl0ZW0+CiAgICAgICAgPC9lbC1mb3JtPgogICAgICA8L2Rpdj4KCiAgICAgIDwhLS0gQUkg5qih5Z6L6K6+572uIC0tPgogICAgICA8ZGl2IGNsYXNzPSJjYXJkLXdyYXBwZXIgc2V0dGluZ3Mtc2VjdGlvbiI+CiAgICAgICAgPGgzPkFJIOaooeWei+iuvue9rjwvaDM+CiAgICAgICAgPGVsLWZvcm0gbGFiZWwtd2lkdGg9IjE0MHB4IiBsYWJlbC1wb3NpdGlvbj0ibGVmdCI+CiAgICAgICAgICA8ZWwtZm9ybS1pdGVtIGxhYmVsPSLkvpvlupTllYblkI3np7AiPgogICAgICAgICAgICA8ZWwtaW5wdXQgdi1tb2RlbD0ic2V0dGluZ3MucHJvdmlkZXJfbmFtZSIgcGxhY2Vob2xkZXI9IkRlZXBTZWVrIiAvPgogICAgICAgICAgPC9lbC1mb3JtLWl0ZW0+CiAgICAgICAgICA8ZWwtZm9ybS1pdGVtIGxhYmVsPSJBUEkgS2V5Ij4KICAgICAgICAgICAgPGVsLWlucHV0CiAgICAgICAgICAgICAgdi1tb2RlbD0ic2V0dGluZ3MuYXBpX2tleSIKICAgICAgICAgICAgICB0eXBlPSJwYXNzd29yZCIKICAgICAgICAgICAgICBzaG93LXBhc3N3b3JkCiAgICAgICAgICAgICAgcGxhY2Vob2xkZXI9InNrLS4uLiIKICAgICAgICAgICAgLz4KICAgICAgICAgIDwvZWwtZm9ybS1pdGVtPgogICAgICAgICAgPGVsLWZvcm0taXRlbSBsYWJlbD0iQmFzZSBVUkwiPgogICAgICAgICAgICA8ZWwtaW5wdXQKICAgICAgICAgICAgICB2LW1vZGVsPSJzZXR0aW5ncy5iYXNlX3VybCIKICAgICAgICAgICAgICBwbGFjZWhvbGRlcj0iaHR0cHM6Ly9hcGkuZGVlcHNlZWsuY29tIgogICAgICAgICAgICAvPgogICAgICAgICAgPC9lbC1mb3JtLWl0ZW0+CiAgICAgICAgICA8ZWwtZm9ybS1pdGVtIGxhYmVsPSLmqKHlnosiPgogICAgICAgICAgICA8ZWwtc2VsZWN0IHYtbW9kZWw9InNldHRpbmdzLm1vZGVsIiBzdHlsZT0id2lkdGg6IDIwMHB4Ij4KICAgICAgICAgICAgICA8ZWwtb3B0aW9uIGxhYmVsPSJkZWVwc2Vlay1jaGF0IiB2YWx1ZT0iZGVlcHNlZWstY2hhdCIgLz4KICAgICAgICAgICAgICA8ZWwtb3B0aW9uIGxhYmVsPSJkZWVwc2Vlay1yZWFzb25lciIgdmFsdWU9ImRlZXBzZWVrLXJlYXNvbmVyIiAvPgogICAgICAgICAgICA8L2VsLXNlbGVjdD4KICAgICAgICAgIDwvZWwtZm9ybS1pdGVtPgogICAgICAgICAgPGVsLWZvcm0taXRlbT4KICAgICAgICAgICAgPGVsLWJ1dHRvbiB0eXBlPSJwcmltYXJ5IiBAY2xpY2s9InNhdmVTZWN0aW9uKCdhaScpIj7kv53lrZggQUkg6K6+572uPC9lbC1idXR0b24+CiAgICAgICAgICA8L2VsLWZvcm0taXRlbT4KICAgICAgICA8L2VsLWZvcm0+CiAgICAgIDwvZGl2PgoKICAgICAgPCEtLSBSQUcg6K6+572uIC0tPgogICAgICA8ZGl2IGNsYXNzPSJjYXJkLXdyYXBwZXIgc2V0dGluZ3Mtc2VjdGlvbiI+CiAgICAgICAgPGgzPlJBRyDmo4DntKLorr7nva48L2gzPgogICAgICAgIDxlbC1mb3JtIGxhYmVsLXdpZHRoPSIxNDBweCIgbGFiZWwtcG9zaXRpb249ImxlZnQiPgogICAgICAgICAgPGVsLWZvcm0taXRlbSBsYWJlbD0i5qOA57Si5qih5byPIj4KICAgICAgICAgICAgPGVsLXJhZGlvLWdyb3VwIHYtbW9kZWw9InNldHRpbmdzLnJhZ19tb2RlIj4KICAgICAgICAgICAgICA8ZWwtcmFkaW8gdmFsdWU9InRmaWRmIj5URi1JREbvvIjpu5jorqTvvIzpm7bmiJDmnKzvvIk8L2VsLXJhZGlvPgogICAgICAgICAgICAgIDxlbC1yYWRpbyB2YWx1ZT0iZW1iZWRkaW5nIj7lpJbpg6ggRW1iZWRkaW5nIEFQSTwvZWwtcmFkaW8+CiAgICAgICAgICAgIDwvZWwtcmFkaW8tZ3JvdXA+CiAgICAgICAgICA8L2VsLWZvcm0taXRlbT4KCiAgICAgICAgICA8dGVtcGxhdGUgdi1pZj0ic2V0dGluZ3MucmFnX21vZGUgPT09ICdlbWJlZGRpbmcnIj4KICAgICAgICAgICAgPGVsLWZvcm0taXRlbSBsYWJlbD0iRW1iZWRkaW5nIEFQSSBVUkwiPgogICAgICAgICAgICAgIDxlbC1pbnB1dCB2LW1vZGVsPSJzZXR0aW5ncy5lbWJlZGRpbmdfdXJsIiBwbGFjZWhvbGRlcj0iaHR0cHM6Ly9hcGkuZGVlcHNlZWsuY29tL3YxL2VtYmVkZGluZ3MiIC8+CiAgICAgICAgICAgIDwvZWwtZm9ybS1pdGVtPgogICAgICAgICAgICA8ZWwtZm9ybS1pdGVtIGxhYmVsPSJFbWJlZGRpbmcgQVBJIEtleSI+CiAgICAgICAgICAgICAgPGVsLWlucHV0IHYtbW9kZWw9InNldHRpbmdzLmVtYmVkZGluZ19rZXkiIHR5cGU9InBhc3N3b3JkIiBzaG93LXBhc3N3b3JkIHBsYWNlaG9sZGVyPSJBUEkgS2V5IiAvPgogICAgICAgICAgICA8L2VsLWZvcm0taXRlbT4KICAgICAgICAgICAgPGVsLWZvcm0taXRlbSBsYWJlbD0iRW1iZWRkaW5nIOaooeWeiyI+CiAgICAgICAgICAgICAgPGVsLWlucHV0IHYtbW9kZWw9InNldHRpbmdzLmVtYmVkZGluZ19tb2RlbCIgcGxhY2Vob2xkZXI9InRleHQtZW1iZWRkaW5nLWFkYS0wMDIiIC8+CiAgICAgICAgICAgIDwvZWwtZm9ybS1pdGVtPgogICAgICAgICAgPC90ZW1wbGF0ZT4KCiAgICAgICAgICA8ZWwtZm9ybS1pdGVtIGxhYmVsPSJUb3AtSyDlgLwiPgogICAgICAgICAgICA8ZWwtaW5wdXQtbnVtYmVyIHYtbW9kZWw9InNldHRpbmdzLnRvcF9rIiA6bWluPSIxIiA6bWF4PSIyMCIgLz4KICAgICAgICAgICAgPHNwYW4gY2xhc3M9ImZvcm0taGludCI+5qOA57Si57uT5p6c5pWw6YePPC9zcGFuPgogICAgICAgICAgPC9lbC1mb3JtLWl0ZW0+CiAgICAgICAgICA8ZWwtZm9ybS1pdGVtPgogICAgICAgICAgICA8ZWwtYnV0dG9uIHR5cGU9InByaW1hcnkiIEBjbGljaz0ic2F2ZVNlY3Rpb24oJ3JhZycpIj7kv53lrZggUkFHIOiuvue9rjwvZWwtYnV0dG9uPgogICAgICAgICAgPC9lbC1mb3JtLWl0ZW0+CiAgICAgICAgPC9lbC1mb3JtPgogICAgICA8L2Rpdj4KCiAgICAgIDwhLS0g6Z2i6K+V6K6+572uIC0tPgogICAgICA8ZGl2IGNsYXNzPSJjYXJkLXdyYXBwZXIgc2V0dGluZ3Mtc2VjdGlvbiI+CiAgICAgICAgPGgzPumdouivleiuvue9rjwvaDM+CiAgICAgICAgPGVsLWZvcm0gbGFiZWwtd2lkdGg9IjE0MHB4IiBsYWJlbC1wb3NpdGlvbj0ibGVmdCI+CiAgICAgICAgICA8ZWwtZm9ybS1pdGVtIGxhYmVsPSLov73pl67mnIDlpKfmrKHmlbAiPgogICAgICAgICAgICA8ZWwtaW5wdXQtbnVtYmVyIHYtbW9kZWw9InNldHRpbmdzLm1heF9mb2xsb3dfdXBzIiA6bWluPSIwIiA6bWF4PSIxMCIgLz4KICAgICAgICAgICAgPHNwYW4gY2xhc3M9ImZvcm0taGludCI+5q+P6aKY5pyA5aSn6L+96Zeu5qyh5pWwPC9zcGFuPgogICAgICAgICAgPC9lbC1mb3JtLWl0ZW0+CiAgICAgICAgICA8ZWwtZm9ybS1pdGVtIGxhYmVsPSLkuIrkuIvmlofnqpflj6Pova7mlbAiPgogICAgICAgICAgICA8ZWwtaW5wdXQtbnVtYmVyIHYtbW9kZWw9InNldHRpbmdzLmNvbnRleHRfd2luZG93IiA6bWluPSIxIiA6bWF4PSIxMCIgLz4KICAgICAgICAgICAgPHNwYW4gY2xhc3M9ImZvcm0taGludCI+5a+56K+d5ruR5Yqo56qX5Y+j6L2u5pWwPC9zcGFuPgogICAgICAgICAgPC9lbC1mb3JtLWl0ZW0+CiAgICAgICAgICA8ZWwtZm9ybS1pdGVtPgogICAgICAgICAgICA8ZWwtYnV0dG9uIHR5cGU9InByaW1hcnkiIEBjbGljaz0ic2F2ZVNlY3Rpb24oJ2ludGVydmlldycpIj7kv53lrZjpnaLor5Xorr7nva48L2VsLWJ1dHRvbj4KICAgICAgICAgIDwvZWwtZm9ybS1pdGVtPgogICAgICAgIDwvZWwtZm9ybT4KICAgICAgPC9kaXY+CgogICAgICA8IS0tIOWkluinguiuvue9riAtLT4KICAgICAgPGRpdiBjbGFzcz0iY2FyZC13cmFwcGVyIHNldHRpbmdzLXNlY3Rpb24iPgogICAgICAgIDxoMz7lpJbop4Lorr7nva48L2gzPgogICAgICAgIDxlbC1mb3JtIGxhYmVsLXdpZHRoPSIxNDBweCIgbGFiZWwtcG9zaXRpb249ImxlZnQiPgogICAgICAgICAgPGVsLWZvcm0taXRlbSBsYWJlbD0i5Li76aKYIj4KICAgICAgICAgICAgPGVsLXJhZGlvLWdyb3VwIHYtbW9kZWw9InNldHRpbmdzLnRoZW1lIj4KICAgICAgICAgICAgICA8ZWwtcmFkaW8tYnV0dG9uIHZhbHVlPSJsaWdodCI+5Lqu6ImyPC9lbC1yYWRpby1idXR0b24+CiAgICAgICAgICAgICAgPGVsLXJhZGlvLWJ1dHRvbiB2YWx1ZT0iZGFyayI+5pqX6ImyPC9lbC1yYWRpby1idXR0b24+CiAgICAgICAgICAgICAgPGVsLXJhZGlvLWJ1dHRvbiB2YWx1ZT0ic3lzdGVtIj7ot5/pmo/ns7vnu588L2VsLXJhZGlvLWJ1dHRvbj4KICAgICAgICAgICAgPC9lbC1yYWRpby1ncm91cD4KICAgICAgICAgIDwvZWwtZm9ybS1pdGVtPgogICAgICAgICAgPGVsLWZvcm0taXRlbT4KICAgICAgICAgICAgPGVsLWJ1dHRvbiB0eXBlPSJwcmltYXJ5IiBAY2xpY2s9InNhdmVTZWN0aW9uKCdhcHBlYXJhbmNlJykiPuS/neWtmOWkluinguiuvue9rjwvZWwtYnV0dG9uPgogICAgICAgICAgPC9lbC1mb3JtLWl0ZW0+CiAgICAgICAgPC9lbC1mb3JtPgogICAgICA8L2Rpdj4KICAgIDwvZGl2PgogIDwvZGl2Pgo8L3RlbXBsYXRlPgoKPHNjcmlwdCBzZXR1cCBsYW5nPSJ0cyI+CmltcG9ydCB7IHJlZiwgcmVhY3RpdmUsIG9uTW91bnRlZCB9IGZyb20gJ3Z1ZScKaW1wb3J0IHsgU2V0dGluZyB9IGZyb20gJ0BlbGVtZW50LXBsdXMvaWNvbnMtdnVlJwppbXBvcnQgeyBFbE1lc3NhZ2UgfSBmcm9tICdlbGVtZW50LXBsdXMnCmltcG9ydCB7IHVzZUFwcFN0b3JlIH0gZnJvbSAnQC9zdG9yZXMnCmltcG9ydCB7IHVwZGF0ZUNvbmZpZywgc2VsZWN0RGlyZWN0b3J5LCBvcGVuUGF0aCB9IGZyb20gJ0AvdXRpbHMvYnJpZGdlJwoKY29uc3Qgc3RvcmUgPSB1c2VBcHBTdG9yZSgpCgpjb25zdCBzZXR0aW5ncyA9IHJlYWN0aXZlKHsKICBrbm93bGVkZ2VfYmFzZV9wYXRoOiAnJywKICBpbnRlcnZpZXdzX3BhdGg6ICcnLAogIHByb3ZpZGVyX25hbWU6ICdEZWVwU2VlaycsCiAgYXBpX2tleTogJycsCiAgYmFzZV91cmw6ICdodHRwczovL2FwaS5kZWVwc2Vlay5jb20nLAogIG1vZGVsOiAnZGVlcHNlZWstY2hhdCcsCiAgcmFnX21vZGU6ICd0ZmlkZicsCiAgZW1iZWRkaW5nX3VybDogJycsCiAgZW1iZWRkaW5nX2tleTogJycsCiAgZW1iZWRkaW5nX21vZGVsOiAnJywKICB0b3BfazogNSwKICBtYXhfZm9sbG93X3VwczogMiwKICBjb250ZXh0X3dpbmRvdzogMywKICB0aGVtZTogJ2xpZ2h0JywKfSkKCm9uTW91bnRlZCgoKSA9PiB7CiAgLy8g5LuOIHN0b3JlIOWKoOi9veW9k+WJjemFjee9rgogIGlmIChzdG9yZS5jb25maWcpIHsKICAgIHNldHRpbmdzLmtub3dsZWRnZV9iYXNlX3BhdGggPSBzdG9yZS5jb25maWcua25vd2xlZGdlX2Jhc2VfcGF0aCB8fCAnRDpcXE9ic2lkaWFuIFZhdWx0XFxLbm93bGVkZ2UgQmFzZScKICAgIHNldHRpbmdzLmludGVydmlld3NfcGF0aCA9IHN0b3JlLmNvbmZpZy5pbnRlcnZpZXdzX3BhdGggfHwgJ0Q6XFxPYnNpZGlhbiBWYXVsdFxcSW50ZXJ2aWV3cycKICAgIHNldHRpbmdzLnJhZ19tb2RlID0gc3RvcmUuY29uZmlnLnJhZ19tb2RlIHx8ICd0ZmlkZicKICAgIHNldHRpbmdzLnRvcF9rID0gc3RvcmUuY29uZmlnLnRvcF9rIHx8IDUKICAgIHNldHRpbmdzLm1heF9mb2xsb3dfdXBzID0gc3RvcmUuY29uZmlnLm1heF9mb2xsb3dfdXBzIHx8IDIKICAgIHNldHRpbmdzLmNvbnRleHRfd2luZG93ID0gc3RvcmUuY29uZmlnLmNvbnRleHRfd2luZG93IHx8IDMKICAgIHNldHRpbmdzLnRoZW1lID0gc3RvcmUuY29uZmlnLnRoZW1lIHx8ICdsaWdodCcKCiAgICBjb25zdCBwcm92aWRlciA9IChzdG9yZS5jb25maWcucHJvdmlkZXJzIHx8IFt7fV0pWzBdCiAgICBzZXR0aW5ncy5hcGlfa2V5ID0gcHJvdmlkZXIuYXBpX2tleSB8fCAnJwogICAgc2V0dGluZ3MuYmFzZV91cmwgPSBwcm92aWRlci5iYXNlX3VybCB8fCAnaHR0cHM6Ly9hcGkuZGVlcHNlZWsuY29tJwogICAgc2V0dGluZ3MubW9kZWwgPSBwcm92aWRlci5tb2RlbCB8fCAnZGVlcHNlZWstY2hhdCcKICB9Cn0pCgphc3luYyBmdW5jdGlvbiBvblBpY2tEaXJlY3RvcnkoKSB7CiAgY29uc3QgcmVzdWx0ID0gYXdhaXQgc2VsZWN0RGlyZWN0b3J5KHNldHRpbmdzLmludGVydmlld3NfcGF0aCB8fCAnJykKICBpZiAocmVzdWx0LmNhbmNlbGxlZCkgcmV0dXJuCiAgaWYgKCFyZXN1bHQub2sgfHwgIXJlc3VsdC5wYXRoKSB7CiAgICBFbE1lc3NhZ2UuZXJyb3IocmVzdWx0LmVycm9yIHx8ICfpgInmi6nnm67lvZXlpLHotKUnKQogICAgcmV0dXJuCiAgfQogIHNldHRpbmdzLmludGVydmlld3NfcGF0aCA9IHJlc3VsdC5wYXRoCiAgRWxNZXNzYWdlLnN1Y2Nlc3MoYOW3sumAieaLqeebruW9le+8miR7cmVzdWx0LnBhdGh9YCkKICAvLyDpobrmiYvlhpnlhaXphY3nva7vvIjkuI7kuIvmlrki5L+d5a2Y6Lev5b6E6K6+572uIuaMiemSruihjOS4uuS4gOiHtO+8iQogIHVwZGF0ZUNvbmZpZyh7IGludGVydmlld3NfcGF0aDogcmVzdWx0LnBhdGggfSkKfQoKZnVuY3Rpb24gc2F2ZVNlY3Rpb24oc2VjdGlvbjogc3RyaW5nKSB7CiAgc3dpdGNoIChzZWN0aW9uKSB7CiAgICBjYXNlICdrbm93bGVkZ2UnOgogICAgICB1cGRhdGVDb25maWcoewogICAgICAgIGtub3dsZWRnZV9iYXNlX3BhdGg6IHNldHRpbmdzLmtub3dsZWRnZV9iYXNlX3BhdGgsCiAgICAgICAgaW50ZXJ2aWV3c19wYXRoOiBzZXR0aW5ncy5pbnRlcnZpZXdzX3BhdGgsCiAgICAgIH0pCiAgICAgIEVsTWVzc2FnZS5zdWNjZXNzKCfot6/lvoTorr7nva7lt7Lkv53lrZgnKQogICAgICBicmVhawogICAgY2FzZSAnYWknOgogICAgICB1cGRhdGVDb25maWcoewogICAgICAgIHByb3ZpZGVyczogW3sKICAgICAgICAgIGlkOiAnZGVmYXVsdCcsCiAgICAgICAgICBuYW1lOiBzZXR0aW5ncy5wcm92aWRlcl9uYW1lLAogICAgICAgICAgYXBpX2tleTogc2V0dGluZ3MuYXBpX2tleSwKICAgICAgICAgIGJhc2VfdXJsOiBzZXR0aW5ncy5iYXNlX3VybCwKICAgICAgICAgIG1vZGVsOiBzZXR0aW5ncy5tb2RlbCwKICAgICAgICAgIGVuYWJsZWQ6IHRydWUsCiAgICAgICAgfV0sCiAgICAgIH0pCiAgICAgIGJyZWFrCiAgICBjYXNlICdyYWcnOgogICAgICB1cGRhdGVDb25maWcoewogICAgICAgIHJhZ19tb2RlOiBzZXR0aW5ncy5yYWdfbW9kZSwKICAgICAgICBlbWJlZGRpbmdfYXBpOiB7CiAgICAgICAgICB1cmw6IHNldHRpbmdzLmVtYmVkZGluZ191cmwsCiAgICAgICAgICBhcGlfa2V5OiBzZXR0aW5ncy5lbWJlZGRpbmdfa2V5LAogICAgICAgICAgbW9kZWw6IHNldHRpbmdzLmVtYmVkZGluZ19tb2RlbCwKICAgICAgICB9LAogICAgICAgIHRvcF9rOiBzZXR0aW5ncy50b3BfaywKICAgICAgfSkKICAgICAgYnJlYWsKICAgIGNhc2UgJ2ludGVydmlldyc6CiAgICAgIHVwZGF0ZUNvbmZpZyh7CiAgICAgICAgbWF4X2ZvbGxvd191cHM6IHNldHRpbmdzLm1heF9mb2xsb3dfdXBzLAogICAgICAgIGNvbnRleHRfd2luZG93OiBzZXR0aW5ncy5jb250ZXh0X3dpbmRvdywKICAgICAgfSkKICAgICAgYnJlYWsKICAgIGNhc2UgJ2FwcGVhcmFuY2UnOgogICAgICB1cGRhdGVDb25maWcoeyB0aGVtZTogc2V0dGluZ3MudGhlbWUgfSkKICAgICAgZG9jdW1lbnQuZG9jdW1lbnRFbGVtZW50LnNldEF0dHJpYnV0ZSgnZGF0YS10aGVtZScsIHNldHRpbmdzLnRoZW1lKQogICAgICBicmVhawogIH0KICBFbE1lc3NhZ2Uuc3VjY2VzcyhgJHtzZWN0aW9ufSDorr7nva7lt7Lkv53lrZhgKQp9Cjwvc2NyaXB0PgoKPHN0eWxlIHNjb3BlZD4KLnNldHRpbmdzLXZpZXcgewogIGhlaWdodDogMTAwJTsKICBkaXNwbGF5OiBmbGV4OwogIGZsZXgtZGlyZWN0aW9uOiBjb2x1bW47CiAgcGFkZGluZzogMTZweDsKfQoKLnBhZ2UtaGVhZGVyIHsKICBtYXJnaW4tYm90dG9tOiAxNnB4Owp9CgoucGFnZS1oZWFkZXIgaDIgewogIGRpc3BsYXk6IGZsZXg7CiAgYWxpZ24taXRlbXM6IGNlbnRlcjsKICBnYXA6IDhweDsKfQoKLnNldHRpbmdzLWNvbnRlbnQgewogIGZsZXg6IDE7CiAgb3ZlcmZsb3cteTogYXV0bzsKICBkaXNwbGF5OiBmbGV4OwogIGZsZXgtZGlyZWN0aW9uOiBjb2x1bW47CiAgZ2FwOiAxMnB4OwogIHBhZGRpbmctcmlnaHQ6IDRweDsKfQoKLnNldHRpbmdzLXNlY3Rpb24gaDMgewogIGZvbnQtc2l6ZTogMTZweDsKICBtYXJnaW4tYm90dG9tOiAxNnB4OwogIHBhZGRpbmctYm90dG9tOiAxMnB4OwogIGJvcmRlci1ib3R0b206IDFweCBzb2xpZCB2YXIoLS1ib3JkZXItY29sb3IpOwp9CgoucGF0aC1yb3cgewogIGRpc3BsYXk6IGZsZXg7CiAgZ2FwOiA4cHg7CiAgYWxpZ24taXRlbXM6IGNlbnRlcjsKICB3aWR0aDogMTAwJTsKfQoKLnBhdGgtcm93IC5lbC1pbnB1dCB7CiAgZmxleDogMTsKfQoKLmZvcm0taGludCB7CiAgZGlzcGxheTogaW5saW5lLWJsb2NrOwogIG1hcmdpbi10b3A6IDRweDsKICBtYXJnaW4tbGVmdDogMDsKICBjb2xvcjogdmFyKC0tdGV4dC1zZWNvbmRhcnkpOwogIGZvbnQtc2l6ZTogMTNweDsKfQo8L3N0eWxlPgo=
+<template>
+  <div class="settings-view">
+    <div class="page-header">
+      <h2>
+        <el-icon><Setting /></el-icon>
+        设置
+      </h2>
+    </div>
+
+    <div class="settings-content">
+      <!-- 知识库设置 -->
+      <div class="card-wrapper settings-section">
+        <h3>知识库设置</h3>
+        <el-form label-width="140px" label-position="left">
+          <el-form-item label="知识库路径">
+            <el-input
+              v-model="settings.knowledge_base_path"
+              placeholder="D:\Obsidian Vault\Knowledge Base"
+            />
+          </el-form-item>
+          <el-form-item label="面试结果路径">
+            <div class="path-row">
+              <el-input
+                v-model="settings.interviews_path"
+                placeholder="留空则使用默认：软件同目录下 data/interviews"
+              />
+              <el-button @click="onPickDirectory">选择…</el-button>
+            </div>
+            <span class="form-hint">
+              面试完成后 Markdown 记录会保存到此目录。留空时使用软件自带的默认目录。
+            </span>
+          </el-form-item>
+          <el-form-item>
+            <el-button type="primary" @click="saveSection('knowledge')">保存路径设置</el-button>
+          </el-form-item>
+        </el-form>
+      </div>
+
+      <!-- AI 模型设置 -->
+      <div class="card-wrapper settings-section">
+        <h3>AI 模型设置</h3>
+        <el-form label-width="140px" label-position="left">
+          <el-form-item label="供应商名称">
+            <el-input v-model="settings.provider_name" placeholder="DeepSeek" />
+          </el-form-item>
+          <el-form-item label="API Key">
+            <el-input
+              v-model="settings.api_key"
+              type="password"
+              show-password
+              placeholder="sk-..."
+            />
+          </el-form-item>
+          <el-form-item label="Base URL">
+            <el-input
+              v-model="settings.base_url"
+              placeholder="https://api.deepseek.com"
+            />
+          </el-form-item>
+          <el-form-item label="模型">
+            <el-select v-model="settings.model" style="width: 200px">
+              <el-option label="deepseek-chat" value="deepseek-chat" />
+              <el-option label="deepseek-reasoner" value="deepseek-reasoner" />
+            </el-select>
+          </el-form-item>
+          <el-form-item>
+            <el-button type="primary" @click="saveSection('ai')">保存 AI 设置</el-button>
+          </el-form-item>
+        </el-form>
+      </div>
+
+      <!-- RAG 设置 -->
+      <div class="card-wrapper settings-section">
+        <h3>RAG 检索设置</h3>
+        <el-form label-width="140px" label-position="left">
+          <el-form-item label="检索模式">
+            <el-radio-group v-model="settings.rag_mode">
+              <el-radio value="tfidf">TF-IDF（默认，零成本）</el-radio>
+              <el-radio value="embedding">外部 Embedding API</el-radio>
+            </el-radio-group>
+          </el-form-item>
+
+          <template v-if="settings.rag_mode === 'embedding'">
+            <el-form-item label="Embedding API URL">
+              <el-input v-model="settings.embedding_url" placeholder="https://api.deepseek.com/v1/embeddings" />
+            </el-form-item>
+            <el-form-item label="Embedding API Key">
+              <el-input v-model="settings.embedding_key" type="password" show-password placeholder="API Key" />
+            </el-form-item>
+            <el-form-item label="Embedding 模型">
+              <el-input v-model="settings.embedding_model" placeholder="text-embedding-ada-002" />
+            </el-form-item>
+          </template>
+
+          <el-form-item label="Top-K 值">
+            <el-input-number v-model="settings.top_k" :min="1" :max="20" />
+            <span class="form-hint">检索结果数量</span>
+          </el-form-item>
+          <el-form-item>
+            <el-button type="primary" @click="saveSection('rag')">保存 RAG 设置</el-button>
+          </el-form-item>
+        </el-form>
+      </div>
+
+      <!-- 面试设置 -->
+      <div class="card-wrapper settings-section">
+        <h3>面试设置</h3>
+        <el-form label-width="140px" label-position="left">
+          <el-form-item label="追问最大次数">
+            <el-input-number v-model="settings.max_follow_ups" :min="0" :max="10" />
+            <span class="form-hint">每题最大追问次数</span>
+          </el-form-item>
+          <el-form-item label="上下文窗口轮数">
+            <el-input-number v-model="settings.context_window" :min="1" :max="10" />
+            <span class="form-hint">对话滑动窗口轮数</span>
+          </el-form-item>
+          <el-form-item>
+            <el-button type="primary" @click="saveSection('interview')">保存面试设置</el-button>
+          </el-form-item>
+        </el-form>
+      </div>
+
+      <!-- 外观设置 -->
+      <div class="card-wrapper settings-section">
+        <h3>外观设置</h3>
+        <el-form label-width="140px" label-position="left">
+          <el-form-item label="主题">
+            <el-radio-group v-model="settings.theme">
+              <el-radio-button value="light">亮色</el-radio-button>
+              <el-radio-button value="dark">暗色</el-radio-button>
+              <el-radio-button value="system">跟随系统</el-radio-button>
+            </el-radio-group>
+          </el-form-item>
+          <el-form-item>
+            <el-button type="primary" @click="saveSection('appearance')">保存外观设置</el-button>
+          </el-form-item>
+        </el-form>
+      </div>
+    </div>
+  </div>
+</template>
+
+<script setup lang="ts">
+import { ref, reactive, onMounted } from 'vue'
+import { Setting } from '@element-plus/icons-vue'
+import { ElMessage } from 'element-plus'
+import { useAppStore } from '@/stores'
+import { updateConfig, selectDirectory, openPath } from '@/utils/bridge'
+
+const store = useAppStore()
+
+const settings = reactive({
+  knowledge_base_path: '',
+  interviews_path: '',
+  provider_name: 'DeepSeek',
+  api_key: '',
+  base_url: 'https://api.deepseek.com',
+  model: 'deepseek-chat',
+  rag_mode: 'tfidf',
+  embedding_url: '',
+  embedding_key: '',
+  embedding_model: '',
+  top_k: 5,
+  max_follow_ups: 2,
+  context_window: 3,
+  theme: 'light',
+})
+
+onMounted(() => {
+  // 从 store 加载当前配置
+  if (store.config) {
+    settings.knowledge_base_path = store.config.knowledge_base_path || 'D:\\Obsidian Vault\\Knowledge Base'
+    settings.interviews_path = store.config.interviews_path || 'D:\\Obsidian Vault\\Interviews'
+    settings.rag_mode = store.config.rag_mode || 'tfidf'
+    settings.top_k = store.config.top_k || 5
+    settings.max_follow_ups = store.config.max_follow_ups || 2
+    settings.context_window = store.config.context_window || 3
+    settings.theme = store.config.theme || 'light'
+
+    const provider = (store.config.providers || [{}])[0]
+    settings.api_key = provider.api_key || ''
+    settings.base_url = provider.base_url || 'https://api.deepseek.com'
+    settings.model = provider.model || 'deepseek-chat'
+  }
+})
+
+async function onPickDirectory() {
+  const result = await selectDirectory(settings.interviews_path || '')
+  if (result.cancelled) return
+  if (!result.ok || !result.path) {
+    ElMessage.error(result.error || '选择目录失败')
+    return
+  }
+  settings.interviews_path = result.path
+  ElMessage.success(`已选择目录：${result.path}`)
+  // 顺手写入配置（与下方"保存路径设置"按钮行为一致）
+  updateConfig({ interviews_path: result.path })
+}
+
+function saveSection(section: string) {
+  switch (section) {
+    case 'knowledge':
+      updateConfig({
+        knowledge_base_path: settings.knowledge_base_path,
+        interviews_path: settings.interviews_path,
+      })
+      ElMessage.success('路径设置已保存')
+      break
+    case 'ai':
+      updateConfig({
+        providers: [{
+          id: 'default',
+          name: settings.provider_name,
+          api_key: settings.api_key,
+          base_url: settings.base_url,
+          model: settings.model,
+          enabled: true,
+        }],
+      })
+      break
+    case 'rag':
+      updateConfig({
+        rag_mode: settings.rag_mode,
+        embedding_api: {
+          url: settings.embedding_url,
+          api_key: settings.embedding_key,
+          model: settings.embedding_model,
+        },
+        top_k: settings.top_k,
+      })
+      break
+    case 'interview':
+      updateConfig({
+        max_follow_ups: settings.max_follow_ups,
+        context_window: settings.context_window,
+      })
+      break
+    case 'appearance':
+      updateConfig({ theme: settings.theme })
+      document.documentElement.setAttribute('data-theme', settings.theme)
+      break
+  }
+  ElMessage.success(`${section} 设置已保存`)
+}
+</script>
+
+<style scoped>
+.settings-view {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+}
+
+.page-header {
+  margin-bottom: 16px;
+}
+
+.page-header h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.settings-content {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-right: 4px;
+}
+
+.settings-section h3 {
+  font-size: 16px;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.path-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  width: 100%;
+}
+
+.path-row .el-input {
+  flex: 1;
+}
+
+.form-hint {
+  display: inline-block;
+  margin-top: 4px;
+  margin-left: 0;
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+</style>

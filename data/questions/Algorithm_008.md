@@ -1,1 +1,81 @@
-LS0tCmNhdGVnb3J5OiDnrpfms5UKdGFnczogW+WKqOaAgeinhOWIkiwgTENTLCDlrZfnrKbkuLLljLnphY0sIOS6jOe7tERQXQpkaWZmaWN1bHR5OiDkuK0KLS0tCgojIyDmnIDplb/lhazlhbHlrZDluo/liJfvvIhMb25nZXN0IENvbW1vbiBTdWJzZXF1ZW5jZe+8iQoK57uZ5a6a5Lik5Liq5a2X56ym5LiyIHRleHQxIOWSjCB0ZXh0Mu+8jOi/lOWbnuWug+S7rOeahOacgOmVv+WFrOWFseWtkOW6j+WIl++8iExDU++8ieeahOmVv+W6puOAguWmguaenOS4jeWtmOWcqOWFrOWFseWtkOW6j+WIl++8jOi/lOWbniAw44CCCgrlrZDluo/liJfmmK/mjIflnKjkuI3mlLnlj5jlrZfnrKbnm7jlr7npobrluo/nmoTmg4XlhrXkuIvvvIzliKDpmaTmn5DkupvlrZfnrKbvvIjkuZ/lj6/ku6XkuI3liKDpmaTvvInlkI7lvpfliLDnmoTmlrDluo/liJfjgILkvovlpoIgImFjZSIg5pivICJhYmNkZSIg55qE5a2Q5bqP5YiX44CCCgoqKui/m+mYtioq77ya5LiN5LuF6L+U5Zue6ZW/5bqm77yM6L+Y6KaB5rGC6L6T5Ye65YW35L2T55qEIExDUyDlrZfnrKbkuLLjgILlpoLmnpzlrZjlnKjlpJrkuKrvvIzku7vmhI/ovpPlh7rkuIDkuKrljbPlj6/jgIIKCioq56S65L6LKirvvJoKYGBgCui+k+WFpTogdGV4dDEgPSAiYWJjZGUiLCB0ZXh0MiA9ICJhY2UiCui+k+WHujogMwrop6Pph4o6IOacgOmVv+WFrOWFseWtkOW6j+WIl+S4uiAiYWNlIu+8jOmVv+W6puS4uiAzCgrovpPlhaU6IHRleHQxID0gImFiYyIsIHRleHQyID0gImRlZiIK6L6T5Ye6OiAwCmBgYAoKIyMjIOWPguiAg+etlOahiAoK5pyA6ZW/5YWs5YWx5a2Q5bqP5YiX5piv5LqM57u05Yqo5oCB6KeE5YiS55qE57uP5YW46Zeu6aKY44CC5a6a5LmJIGRwW2ldW2pdIOihqOekuiB0ZXh0MVswLi5pLTFdIOS4jiB0ZXh0MlswLi5qLTFdIOeahCBMQ1Mg6ZW/5bqm44CC54q25oCB6L2s56e777yaCi0g6IulIHRleHQxW2ktMV0gPT0gdGV4dDJbai0xXe+8mmRwW2ldW2pdID0gZHBbaS0xXVtqLTFdICsgMQotIOWQpuWIme+8mmRwW2ldW2pdID0gbWF4KGRwW2ktMV1bal0sIGRwW2ldW2otMV0pCgrml7bpl7QgTyhtw5duKe+8jOepuumXtCBPKG3Dl24p77yM5YW25LitIG0g5ZKMIG4g5YiG5Yir5piv5Lik5Liq5a2X56ym5Liy55qE6ZW/5bqm44CC56m66Ze05Y+v5LyY5YyW5Li6IE8obWluKG0sIG4pKe+8jOS9v+eUqOa7muWKqOaVsOe7hOWPquS/neeVmeS4iuS4gOihjOOAggoK5Zue5rqv6L6T5Ye65YW35L2TIExDU++8muS7jiBkcFttXVtuXSDlh7rlj5HvvIzlvZPlrZfnrKbnm7jnrYnml7bliqDlhaXnu5PmnpzlubblkJHlt6bkuIrnp7vliqjvvIzlkKbliJnlkJEgZHAg5YC85pu05aSn55qE5pa55ZCR56e75Yqo77yI5bem5oiW5LiK77yJ44CC5Y+m5LiA56eN55CG6Kej5pa55byP5piv5bCGIGRwIOihqOeci+S9nOe8lui+keWbvueahOi3r+W+hOaQnOe0ouOAggoKTENTIOeahOWPmOS9k+mdnuW4uOWkmu+8muacgOmVv+WFrOWFseWtkOS4su+8iOimgeaxgui/nue7re+8ieOAgeacgOefreWFrOWFsei2heW6j+WIl++8iFNDU++8ieOAgee8lui+kei3neemu++8iOmAmui/hyBMQ1Mg5Y+v5o6o5Ye677yJ562J44CC55CG6KejIExDUyDnmoTnirbmgIHovaznp7vmgJ3mg7Plr7nkuo7op6PlhrPmm7TlpI3mnYLnmoTlrZfnrKbkuLIgRFAg6Zeu6aKY6Iez5YWz6YeN6KaB44CCCgpgYGBqYXZhCnB1YmxpYyBpbnQgbG9uZ2VzdENvbW1vblN1YnNlcXVlbmNlKFN0cmluZyB0ZXh0MSwgU3RyaW5nIHRleHQyKSB7CiAgICBpbnQgbSA9IHRleHQxLmxlbmd0aCgpLCBuID0gdGV4dDIubGVuZ3RoKCk7CiAgICBpbnRbXVtdIGRwID0gbmV3IGludFttICsgMV1bbiArIDFdOwogICAgZm9yIChpbnQgaSA9IDE7IGkgPD0gbTsgaSsrKSB7CiAgICAgICAgZm9yIChpbnQgaiA9IDE7IGogPD0gbjsgaisrKSB7CiAgICAgICAgICAgIGlmICh0ZXh0MS5jaGFyQXQoaSAtIDEpID09IHRleHQyLmNoYXJBdChqIC0gMSkpIHsKICAgICAgICAgICAgICAgIGRwW2ldW2pdID0gZHBbaSAtIDFdW2ogLSAxXSArIDE7CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBkcFtpXVtqXSA9IE1hdGgubWF4KGRwW2kgLSAxXVtqXSwgZHBbaV1baiAtIDFdKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KICAgIHJldHVybiBkcFttXVtuXTsKfQoKLy8g5Zue5rqv6L6T5Ye6IExDUyDlrZfnrKbkuLIKcHVibGljIFN0cmluZyBnZXRMQ1MoU3RyaW5nIHRleHQxLCBTdHJpbmcgdGV4dDIpIHsKICAgIGludCBtID0gdGV4dDEubGVuZ3RoKCksIG4gPSB0ZXh0Mi5sZW5ndGgoKTsKICAgIGludFtdW10gZHAgPSBuZXcgaW50W20gKyAxXVtuICsgMV07CiAgICAvLyAuLi4g5aGr5YWFIGRwIOihqO+8iOWQjOS4iu+8iS4uLgogICAgU3RyaW5nQnVpbGRlciBzYiA9IG5ldyBTdHJpbmdCdWlsZGVyKCk7CiAgICBpbnQgaSA9IG0sIGogPSBuOwogICAgd2hpbGUgKGkgPiAwICYmIGogPiAwKSB7CiAgICAgICAgaWYgKHRleHQxLmNoYXJBdChpIC0gMSkgPT0gdGV4dDIuY2hhckF0KGogLSAxKSkgewogICAgICAgICAgICBzYi5hcHBlbmQodGV4dDEuY2hhckF0KGkgLSAxKSk7CiAgICAgICAgICAgIGktLTsgai0tOwogICAgICAgIH0gZWxzZSBpZiAoZHBbaSAtIDFdW2pdID4gZHBbaV1baiAtIDFdKSB7CiAgICAgICAgICAgIGktLTsKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBqLS07CiAgICAgICAgfQogICAgfQogICAgcmV0dXJuIHNiLnJldmVyc2UoKS50b1N0cmluZygpOwp9CmBgYAoKIyMjIOiAg+afpeimgeeCuQoKLSDkuoznu7QgRFAg6KGo55qE6K6+6K6h77yaZHBbaV1bal0g5ZCr5LmJ55qE5a6a5LmJCi0g54q25oCB6L2s56e75pa556iL55qE55CG6Kej5ZKM5o6o5a+877yI5a2Q5bqP5YiXIHZzIOWtkOS4sueahOWMuuWIq++8iQotIOepuumXtOS8mOWMlu+8mua7muWKqOaVsOe7hCBPKG1pbihtLCBuKSkg55qE5a6e546wCi0g5Zue5rqv6L6T5Ye65YW35L2T6Kej55qE5pa55rOV77yI5LuOIGRwIOihqOacq+WwvumAhuWQkei/vei4qu+8iQotIExDUyDkuI7nvJbovpHot53nprvjgIHmnIDplb/lm57mloflrZDluo/liJfnrYnpl67popjnmoTlhbPogZQKLSDmianlsZXliLDkuInkuKrmiJbmm7TlpJrlrZfnrKbkuLLnmoQgTENTCg==
+---
+category: 算法
+tags: [动态规划, LCS, 字符串匹配, 二维DP]
+difficulty: 中
+---
+
+## 最长公共子序列（Longest Common Subsequence）
+
+给定两个字符串 text1 和 text2，返回它们的最长公共子序列（LCS）的长度。如果不存在公共子序列，返回 0。
+
+子序列是指在不改变字符相对顺序的情况下，删除某些字符（也可以不删除）后得到的新序列。例如 "ace" 是 "abcde" 的子序列。
+
+**进阶**：不仅返回长度，还要求输出具体的 LCS 字符串。如果存在多个，任意输出一个即可。
+
+**示例**：
+```
+输入: text1 = "abcde", text2 = "ace"
+输出: 3
+解释: 最长公共子序列为 "ace"，长度为 3
+
+输入: text1 = "abc", text2 = "def"
+输出: 0
+```
+
+### 参考答案
+
+最长公共子序列是二维动态规划的经典问题。定义 dp[i][j] 表示 text1[0..i-1] 与 text2[0..j-1] 的 LCS 长度。状态转移：
+- 若 text1[i-1] == text2[j-1]：dp[i][j] = dp[i-1][j-1] + 1
+- 否则：dp[i][j] = max(dp[i-1][j], dp[i][j-1])
+
+时间 O(m×n)，空间 O(m×n)，其中 m 和 n 分别是两个字符串的长度。空间可优化为 O(min(m, n))，使用滚动数组只保留上一行。
+
+回溯输出具体 LCS：从 dp[m][n] 出发，当字符相等时加入结果并向左上移动，否则向 dp 值更大的方向移动（左或上）。另一种理解方式是将 dp 表看作编辑图的路径搜索。
+
+LCS 的变体非常多：最长公共子串（要求连续）、最短公共超序列（SCS）、编辑距离（通过 LCS 可推出）等。理解 LCS 的状态转移思想对于解决更复杂的字符串 DP 问题至关重要。
+
+```java
+public int longestCommonSubsequence(String text1, String text2) {
+    int m = text1.length(), n = text2.length();
+    int[][] dp = new int[m + 1][n + 1];
+    for (int i = 1; i <= m; i++) {
+        for (int j = 1; j <= n; j++) {
+            if (text1.charAt(i - 1) == text2.charAt(j - 1)) {
+                dp[i][j] = dp[i - 1][j - 1] + 1;
+            } else {
+                dp[i][j] = Math.max(dp[i - 1][j], dp[i][j - 1]);
+            }
+        }
+    }
+    return dp[m][n];
+}
+
+// 回溯输出 LCS 字符串
+public String getLCS(String text1, String text2) {
+    int m = text1.length(), n = text2.length();
+    int[][] dp = new int[m + 1][n + 1];
+    // ... 填充 dp 表（同上）...
+    StringBuilder sb = new StringBuilder();
+    int i = m, j = n;
+    while (i > 0 && j > 0) {
+        if (text1.charAt(i - 1) == text2.charAt(j - 1)) {
+            sb.append(text1.charAt(i - 1));
+            i--; j--;
+        } else if (dp[i - 1][j] > dp[i][j - 1]) {
+            i--;
+        } else {
+            j--;
+        }
+    }
+    return sb.reverse().toString();
+}
+```
+
+### 考查要点
+
+- 二维 DP 表的设计：dp[i][j] 含义的定义
+- 状态转移方程的理解和推导（子序列 vs 子串的区别）
+- 空间优化：滚动数组 O(min(m, n)) 的实现
+- 回溯输出具体解的方法（从 dp 表末尾逆向追踪）
+- LCS 与编辑距离、最长回文子序列等问题的关联
+- 扩展到三个或更多字符串的 LCS

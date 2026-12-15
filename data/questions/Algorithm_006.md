@@ -1,1 +1,35 @@
-LS0tCmNhdGVnb3J5OiDnrpfms5UKdGFnczogW+aOkuW6j+eul+azlSwg5q+U6L6D5o6S5bqPLCDnrpfms5XliIbmnpAsIOaXtumXtOWkjeadguW6puS4i+eVjF0KZGlmZmljdWx0eTog6Zq+Ci0tLQoKIyMg5o6S5bqP566X5rOV5q+U6L6D5YiG5p6QCgrku47ml7bpl7TlpI3mnYLluqbjgIHnqbrpl7TlpI3mnYLluqbjgIHnqLPlrprmgKflkozpgILnlKjlnLrmma/nrYnop5LluqbvvIzlhajpnaLmr5TovoPku6XkuIvmjpLluo/nrpfms5XvvJrlhpLms6HmjpLluo/jgIHpgInmi6nmjpLluo/jgIHmj5LlhaXmjpLluo/jgIHluIzlsJTmjpLluo/jgIHlv6vpgJ/mjpLluo/jgIHlvZLlubbmjpLluo/jgIHloIbmjpLluo/jgIHorqHmlbDmjpLluo/jgIHmobbmjpLluo/jgIHln7rmlbDmjpLluo/jgIIKCuivt+a3seWFpeWbnuetlOS7peS4i+mXrumimO+8mgoxLiDln7rkuo7mr5TovoPnmoTmjpLluo/nrpfms5Xml7bpl7TlpI3mnYLluqbkuIvnlYzkuLrku4DkuYjmmK8gTyhuIGxvZyBuKe+8n+ivt+e7meWHuuWGs+etluagkeaooeWei+eahOivgeaYjuaAnei3r+OAggoyLiDku4DkuYjlnLrmma/kuIsgTyhuwrIpIOeahOeugOWNleaOkuW6j+avlCBPKG4gbG9nIG4pIOeahOmrmOe6p+aOkuW6j+abtOWlve+8nwozLiDnqLPlrprmgKflnKjlrp7pmYXlvIDlj5HkuK3nmoTmhI/kuYnmmK/ku4DkuYjvvJ/kuL7kvovor7TmmI7jgIIKCiMjIyDlj4LogIPnrZTmoYgKCuWfuuS6juavlOi+g+eahOaOkuW6j+eul+azleeahOeQhuiuuuS4i+eVjOaYryDOqShuIGxvZyBuKe+8jOi/meWPr+S7pemAmui/h+WGs+etluagkeaooeWei+ivgeaYju+8mm4g5Liq5YWD57Sg55qE5o6S5YiX5pyJIG4hIOenjeWPr+iDve+8jOWGs+etluagkemcgOimgeWvueavj+enjeWPr+iDveS6p+eUn+S4gOS4quWPtuWtkOiKgueCue+8jOagkeeahOmrmOW6piBoIOmcgOa7oei2syAyXmgg4omlIG4h44CC55Sx5pav54m55p6X5YWs5byPIG4hIOKJiCDiiJooMs+AbinCtyhuL2UpXm7vvIzlj5blr7nmlbDlvpcgaCDiiaUgbG9nKG4hKSA9IM6pKG4gbG9nIG4p44CC6K6h5pWw5o6S5bqP44CB5Z+65pWw5o6S5bqP562J6Z2e5q+U6L6D5o6S5bqP6YCa6L+H5Yip55So5pWw5o2u5YiG5biD54m55b6B56qB56C05LqG5q2k5LiL55WM77yM5Y+v6L6+IE8obiArIGspIOaIliBPKGTCtyhuICsgaykp44CCCgrpgInmi6nmjpLluo/mlrnmoYjml7bpnIDopoHogIPomZHku6XkuIvlm6DntKDvvJoKLSAqKuaVsOaNrumHjyoq77ya5bCP5pWw5o2u6YeP77yIbiA8IDUw77yJ5pe25o+S5YWl5o6S5bqP5Zug5YW25L2O5bi45pWw5Zug5a2Q6ICM5LyY5LqOIE8obiBsb2cgbikg566X5rOV77yM6K645aSa5bqT55qE5YaF572u5o6S5bqP77yI5aaCIFRpbVNvcnTvvInkvJrlnKjmlbDmja7ph4/lsI/kuo7pmIjlgLzml7bliIfmjaLliLDmj5LlhaXmjpLluo/jgIIKLSAqKueos+WumuaAp+mcgOaxgioq77ya5aSa57qn5o6S5bqP77yI5aaC5YWI5oyJ5oiQ57up5o6S5bqP77yM5YaN5oyJ5aeT5ZCN5o6S5bqP77yJ6KaB5rGC5YmN5LiA6L2u5o6S5bqP55qE55u45a+56aG65bqP6KKr5L+d55WZ77yM5b+F6aG75L2/55So56iz5a6a5o6S5bqP77yI5b2S5bm244CB5o+S5YWl44CB5YaS5rOh44CBVGltc29ydO+8ieOAguW/q+aOkuWSjOWghuaOkuS4jeeos+WumuOAggotICoq5YaF5a2Y57qm5p2fKirvvJrlhoXlrZjmnoHmnInpmZDml7bpgInmi6nljp/lnLDmjpLluo/vvIjloIbmjpLjgIHlv6vmjpLvvInvvIzmlL7lvIPlvZLlubbmjpLluo/nmoQgTyhuKSDpop3lpJbnqbrpl7TjgIIKLSAqKuaVsOaNrueJueW+gSoq77ya6L+R5LmO5pyJ5bqP55qE5pWw5o2u55So5o+S5YWl5o6S5bqP5o6l6L+RIE8obinvvJvlpKfph4/ph43lpI3lhYPntKDnlKjkuInot6/lv6vmjpLvvJvmlbDmja7ojIPlm7TlsI/nlKjorqHmlbDmjpLluo8gTyhuICsgaynjgIIKCueos+WumuaAp+eahOWunumZheaEj+S5ie+8muWcqOWvueaVsOaNruW6k+iusOW9lei/m+ihjOWkmuWIl+aOkuW6j+aXtu+8jOiLpeaOkuW6j+S4jeeos+Wumu+8jOesrOS6jOasoeaOkuW6j+S8muaJk+S5seesrOS4gOasoeaOkuW6j+eahOe7k+aenOOAguS+i+WmguWvueWtpueUn+WIl+ihqOWFiOaMieePree6p+aOkuW6j++8jOWGjeaMieaIkOe7qeaOkuW6j+KAlOKAlOiLpeS9v+eUqOeos+WumuaOkuW6j++8jOWQjOS4gOePree6p+WGheWtpueUn+eahOebuOWvueaIkOe7qemhuuW6j+iiq+S/neeVme+8m+iLpeS9v+eUqOS4jeeos+WumuaOkuW6j++8jOePree6p+mhuuW6j+WPr+iDveiiq+egtOWdj+OAggoKIyMjIOiAg+afpeimgeeCuQoKLSDmr5TovoPmjpLluo/ml7bpl7TkuIvnlYznmoTlhrPnrZbmoJHor4HmmI7vvIhsb2cobiEpID0gzqkobiBsb2cgbinvvIkKLSDlkITlpKfmjpLluo/nrpfms5XnmoTlpI3mnYLluqbjgIHnqbrpl7TjgIHnqLPlrprmgKflr7nmr5TooajmoLwKLSDpnZ7mr5TovoPmjpLluo/vvIjorqHmlbAv5Z+65pWwL+ahtu+8ieeqgeegtCBPKG4gbG9nIG4pIOeahOWOn+eQhuWSjOmZkOWItuadoeS7tgotIOWunumZheW3peeoi+S4reaOkuW6j+eul+azleeahOmAieaLqeWGs+etlu+8iOaVsOaNrumHj+OAgeaVsOaNruexu+Wei+OAgeWGheWtmOe6puadn++8iQotIEphdmEgQXJyYXlzLnNvcnQoKSDlr7nln7rmnKznsbvlnovkvb/nlKggRHVhbFBpdm90UXVpY2tTb3J077yM5a+55a+56LGh57G75Z6L5L2/55SoIFRpbVNvcnTvvIjlvZLlubYr5o+S5YWl77yJ55qE5Y6f5ZugCi0g56iz5a6a5oCn5Zyo5aSN5ZCI5o6S5bqP6ZSu5Zy65pmv5Lit55qE5YWz6ZSu5L2c55SoCg==
+---
+category: 算法
+tags: [排序算法, 比较排序, 算法分析, 时间复杂度下界]
+difficulty: 难
+---
+
+## 排序算法比较分析
+
+从时间复杂度、空间复杂度、稳定性和适用场景等角度，全面比较以下排序算法：冒泡排序、选择排序、插入排序、希尔排序、快速排序、归并排序、堆排序、计数排序、桶排序、基数排序。
+
+请深入回答以下问题：
+1. 基于比较的排序算法时间复杂度下界为什么是 O(n log n)？请给出决策树模型的证明思路。
+2. 什么场景下 O(n²) 的简单排序比 O(n log n) 的高级排序更好？
+3. 稳定性在实际开发中的意义是什么？举例说明。
+
+### 参考答案
+
+基于比较的排序算法的理论下界是 Ω(n log n)，这可以通过决策树模型证明：n 个元素的排列有 n! 种可能，决策树需要对每种可能产生一个叶子节点，树的高度 h 需满足 2^h ≥ n!。由斯特林公式 n! ≈ √(2πn)·(n/e)^n，取对数得 h ≥ log(n!) = Ω(n log n)。计数排序、基数排序等非比较排序通过利用数据分布特征突破了此下界，可达 O(n + k) 或 O(d·(n + k))。
+
+选择排序方案时需要考虑以下因素：
+- **数据量**：小数据量（n < 50）时插入排序因其低常数因子而优于 O(n log n) 算法，许多库的内置排序（如 TimSort）会在数据量小于阈值时切换到插入排序。
+- **稳定性需求**：多级排序（如先按成绩排序，再按姓名排序）要求前一轮排序的相对顺序被保留，必须使用稳定排序（归并、插入、冒泡、Timsort）。快排和堆排不稳定。
+- **内存约束**：内存极有限时选择原地排序（堆排、快排），放弃归并排序的 O(n) 额外空间。
+- **数据特征**：近乎有序的数据用插入排序接近 O(n)；大量重复元素用三路快排；数据范围小用计数排序 O(n + k)。
+
+稳定性的实际意义：在对数据库记录进行多列排序时，若排序不稳定，第二次排序会打乱第一次排序的结果。例如对学生列表先按班级排序，再按成绩排序——若使用稳定排序，同一班级内学生的相对成绩顺序被保留；若使用不稳定排序，班级顺序可能被破坏。
+
+### 考查要点
+
+- 比较排序时间下界的决策树证明（log(n!) = Ω(n log n)）
+- 各大排序算法的复杂度、空间、稳定性对比表格
+- 非比较排序（计数/基数/桶）突破 O(n log n) 的原理和限制条件
+- 实际工程中排序算法的选择决策（数据量、数据类型、内存约束）
+- Java Arrays.sort() 对基本类型使用 DualPivotQuickSort，对对象类型使用 TimSort（归并+插入）的原因
+- 稳定性在复合排序键场景中的关键作用

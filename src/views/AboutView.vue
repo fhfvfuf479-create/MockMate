@@ -1,1 +1,186 @@
-PHRlbXBsYXRlPgogIDxkaXYgY2xhc3M9ImFib3V0LXZpZXciPgogICAgPGRpdiBjbGFzcz0iYWJvdXQtY29udGVudCBjYXJkLXdyYXBwZXIiPgogICAgICA8ZGl2IGNsYXNzPSJsb2dvLXdyYXBwZXIiPgogICAgICAgIDxkaXYgY2xhc3M9ImxvZ28taWNvbiI+SUE8L2Rpdj4KICAgICAgPC9kaXY+CiAgICAgIDxoMSBjbGFzcz0iYXBwLW5hbWUiPkludGVydmlldyBBc3Npc3RhbnQ8L2gxPgogICAgICA8cCBjbGFzcz0idmVyc2lvbi10ZXh0Ij52e3sgc3RvcmUudmVyc2lvbiB8fCAnMS4wLjAnIH19PC9wPgoKICAgICAgPCEtLSBHaXRIdWIg6ZO+5o6lIC0tPgogICAgICA8ZGl2IGNsYXNzPSJnaXRodWItYXJlYSI+CiAgICAgICAgPGEgY2xhc3M9ImdpdGh1Yi1saW5rIiBAY2xpY2sucHJldmVudD0ib3BlbkdpdEh1YiIgdGl0bGU9IuWcqOa1j+iniOWZqOS4reaJk+W8gCI+CiAgICAgICAgICA8c3ZnIGNsYXNzPSJnaXRodWItaWNvbiIgdmlld0JveD0iMCAwIDI0IDI0IiB3aWR0aD0iMTgiIGhlaWdodD0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+CiAgICAgICAgICAgIDxwYXRoIGQ9Ik0xMiAwYy02LjYyNiAwLTEyIDUuMzczLTEyIDEyIDAgNS4zMDIgMy40MzggOS44IDguMjA3IDExLjM4Ny41OTkuMTExLjc5My0uMjYxLjc5My0uNTc3di0yLjIzNGMtMy4zMzguNzI2LTQuMDMzLTEuNDE2LTQuMDMzLTEuNDE2LS41NDYtMS4zODctMS4zMzMtMS43NTYtMS4zMzMtMS43NTYtMS4wODktLjc0NS4wODMtLjcyOS4wODMtLjcyOSAxLjIwNS4wODQgMS44MzkgMS4yMzcgMS44MzkgMS4yMzcgMS4wNyAxLjgzNCAyLjgwNyAxLjMwNCAzLjQ5Mi45OTcuMTA3LS43NzUuNDE4LTEuMzA1Ljc2Mi0xLjYwNC0yLjY2NS0uMzA1LTUuNDY3LTEuMzM0LTUuNDY3LTUuOTMxIDAtMS4zMTEuNDY5LTIuMzgxIDEuMjM2LTMuMjIxLS4xMjQtLjMwMy0uNTM1LTEuNTI0LjExNy0zLjE3NiAwIDAgMS4wMDgtLjMyMiAzLjMwMSAxLjIzLjk1Ny0uMjY2IDEuOTgzLS4zOTkgMy4wMDMtLjQwNCAxLjAyLjAwNSAyLjA0Ny4xMzggMy4wMDYuNDA0IDIuMjkxLTEuNTUyIDMuMjk3LTEuMjMgMy4yOTctMS4yMy42NTMgMS42NTMuMjQyIDIuODc0LjExOCAzLjE3Ni43Ny44NCAxLjIzNSAxLjkxMSAxLjIzNSAzLjIyMSAwIDQuNjA5LTIuODA3IDUuNjI0LTUuNDc5IDUuOTIxLjQzLjM3Mi44MjMgMS4xMDIuODIzIDIuMjIydjMuMjkzYzAgLjMxOS4xOTIuNjk0LjgwMS41NzYgNC43NjUtMS41ODkgOC4xOTktNi4wODYgOC4xOTktMTEuMzg2IDAtNi42MjctNS4zNzMtMTItMTItMTJ6Ii8+CiAgICAgICAgICA8L3N2Zz4KICAgICAgICAgIEdpdEh1YgogICAgICAgICAgPHN2ZyBjbGFzcz0iZXh0ZXJuYWwtYXJyb3ciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEyIiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj4KICAgICAgICAgICAgPHBhdGggZD0iTTcgMTdMMTcgN003IDdoMTB2MTAiIC8+CiAgICAgICAgICA8L3N2Zz4KICAgICAgICA8L2E+CiAgICAgIDwvZGl2PgoKICAgICAgPGVsLWJ1dHRvbgogICAgICAgIGNsYXNzPSJ1cGRhdGUtYnRuIgogICAgICAgIDppY29uPSJSZWZyZXNoIgogICAgICAgIDpsb2FkaW5nPSJjaGVja2luZyIKICAgICAgICBAY2xpY2s9ImNoZWNrVXBkYXRlIgogICAgICA+CiAgICAgICAge3sgY2hlY2tpbmcgPyAn5qOA5p+l5LitLi4uJyA6ICfmo4Dmn6Xmm7TmlrAnIH19CiAgICAgIDwvZWwtYnV0dG9uPgogICAgICA8cCB2LWlmPSJ1cGRhdGVNc2ciIGNsYXNzPSJ1cGRhdGUtbXNnIj57eyB1cGRhdGVNc2cgfX08L3A+CgogICAgICA8cCBjbGFzcz0iY29weXJpZ2h0Ij7CqSAyMDI0IEludGVydmlldyBBc3Npc3RhbnQuIEFsbCByaWdodHMgcmVzZXJ2ZWQuPC9wPgogICAgPC9kaXY+CiAgPC9kaXY+CjwvdGVtcGxhdGU+Cgo8c2NyaXB0IHNldHVwIGxhbmc9InRzIj4KaW1wb3J0IHsgcmVmIH0gZnJvbSAndnVlJwppbXBvcnQgeyBSZWZyZXNoIH0gZnJvbSAnQGVsZW1lbnQtcGx1cy9pY29ucy12dWUnCmltcG9ydCB7IHVzZUFwcFN0b3JlIH0gZnJvbSAnQC9zdG9yZXMnCmltcG9ydCB7IG9wZW5VcmwgfSBmcm9tICdAL3V0aWxzL2JyaWRnZScKCmNvbnN0IHN0b3JlID0gdXNlQXBwU3RvcmUoKQpjb25zdCBjaGVja2luZyA9IHJlZihmYWxzZSkKY29uc3QgdXBkYXRlTXNnID0gcmVmKCcnKQoKZnVuY3Rpb24gb3BlbkdpdEh1YigpIHsKICBvcGVuVXJsKCdodHRwczovL2dpdGh1Yi5jb20vU2VyZW5kaXBpdHkxMDMnKQp9Cgphc3luYyBmdW5jdGlvbiBjaGVja1VwZGF0ZSgpIHsKICBjaGVja2luZy52YWx1ZSA9IHRydWUKICB1cGRhdGVNc2cudmFsdWUgPSAnJwoKICB0cnkgewogICAgY29uc3QgcmVzdWx0U3RyID0gYXdhaXQgbmV3IFByb21pc2U8c3RyaW5nPigocmVzb2x2ZSkgPT4gewogICAgICBjb25zdCBiYWNrZW5kID0gKHdpbmRvdyBhcyBhbnkpLmJhY2tlbmRPYmoKICAgICAgaWYgKCFiYWNrZW5kKSB7CiAgICAgICAgcmVzb2x2ZShKU09OLnN0cmluZ2lmeSh7IGVycm9yOiAn5ZCO56uv5pyq6L+e5o6lJyB9KSkKICAgICAgICByZXR1cm4KICAgICAgfQoKICAgICAgY29uc3QgaGFuZGxlciA9IChyZXN1bHQ6IGFueSkgPT4gewogICAgICAgIGJhY2tlbmQudXBkYXRlX2NoZWNrX3Jlc3VsdC5kaXNjb25uZWN0KGhhbmRsZXIpCiAgICAgICAgcmVzb2x2ZSh0eXBlb2YgcmVzdWx0ID09PSAnc3RyaW5nJyA/IHJlc3VsdCA6IEpTT04uc3RyaW5naWZ5KHJlc3VsdCkpCiAgICAgIH0KICAgICAgYmFja2VuZC51cGRhdGVfY2hlY2tfcmVzdWx0LmNvbm5lY3QoaGFuZGxlcikKCiAgICAgIHNldFRpbWVvdXQoKCkgPT4gewogICAgICAgIGJhY2tlbmQudXBkYXRlX2NoZWNrX3Jlc3VsdC5kaXNjb25uZWN0KGhhbmRsZXIpCiAgICAgICAgcmVzb2x2ZShKU09OLnN0cmluZ2lmeSh7IGVycm9yOiAn5qOA5p+l6LaF5pe277yM6K+356iN5ZCO6YeN6K+VJyB9KSkKICAgICAgfSwgMTAwMDApCgogICAgICBiYWNrZW5kLmNoZWNrX3VwZGF0ZSgpCiAgICB9KQoKICAgIGNvbnN0IGRhdGEgPSBKU09OLnBhcnNlKHJlc3VsdFN0cikKICAgIGlmIChkYXRhLmVycm9yKSB7CiAgICAgIHVwZGF0ZU1zZy52YWx1ZSA9IGRhdGEuZXJyb3IKICAgIH0gZWxzZSBpZiAoZGF0YS5oYXNfdXBkYXRlKSB7CiAgICAgIHVwZGF0ZU1zZy52YWx1ZSA9IGDlj5HnjrDmlrDniYjmnKwgdiR7ZGF0YS5sYXRlc3R977yBYAogICAgfSBlbHNlIHsKICAgICAgdXBkYXRlTXNnLnZhbHVlID0gJ+W3suaYr+acgOaWsOeJiOacrCcKICAgIH0KICB9IGNhdGNoIHsKICAgIHVwZGF0ZU1zZy52YWx1ZSA9ICfmo4Dmn6Xmm7TmlrDlpLHotKUnCiAgfSBmaW5hbGx5IHsKICAgIGNoZWNraW5nLnZhbHVlID0gZmFsc2UKICB9Cn0KPC9zY3JpcHQ+Cgo8c3R5bGUgc2NvcGVkPgouYWJvdXQtdmlldyB7CiAgaGVpZ2h0OiAxMDAlOwogIGRpc3BsYXk6IGZsZXg7CiAgYWxpZ24taXRlbXM6IGNlbnRlcjsKICBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjsKICBwYWRkaW5nOiA0MHB4Owp9CgouYWJvdXQtY29udGVudCB7CiAgdGV4dC1hbGlnbjogY2VudGVyOwogIHBhZGRpbmc6IDQ4cHggNDBweDsKICBtYXgtd2lkdGg6IDM4MHB4OwogIHdpZHRoOiAxMDAlOwp9CgoubG9nby13cmFwcGVyIHsKICBtYXJnaW4tYm90dG9tOiAyMHB4Owp9CgoubG9nby1pY29uIHsKICB3aWR0aDogNjRweDsKICBoZWlnaHQ6IDY0cHg7CiAgYm9yZGVyLXJhZGl1czogMTZweDsKICBiYWNrZ3JvdW5kOiBsaW5lYXItZ3JhZGllbnQoMTM1ZGVnLCAjNDA5ZWZmIDAlLCAjNjM2NmYxIDEwMCUpOwogIGNvbG9yOiAjZmZmOwogIGZvbnQtc2l6ZTogMjRweDsKICBmb250LXdlaWdodDogNzAwOwogIGRpc3BsYXk6IGZsZXg7CiAgYWxpZ24taXRlbXM6IGNlbnRlcjsKICBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjsKICBtYXJnaW46IDAgYXV0bzsKfQoKLmFwcC1uYW1lIHsKICBmb250LXNpemU6IDIycHg7CiAgZm9udC13ZWlnaHQ6IDcwMDsKICBtYXJnaW46IDAgMCA4cHg7CiAgY29sb3I6IHZhcigtLXRleHQtcHJpbWFyeSk7Cn0KCi52ZXJzaW9uLXRleHQgewogIGZvbnQtc2l6ZTogMTRweDsKICBjb2xvcjogdmFyKC0tdGV4dC1zZWNvbmRhcnkpOwogIG1hcmdpbjogMCAwIDI4cHg7Cn0KCi5naXRodWItYXJlYSB7CiAgbWFyZ2luLWJvdHRvbTogMjRweDsKfQoKLmdpdGh1Yi1saW5rIHsKICBkaXNwbGF5OiBpbmxpbmUtZmxleDsKICBhbGlnbi1pdGVtczogY2VudGVyOwogIGdhcDogNnB4OwogIGZvbnQtc2l6ZTogMTRweDsKICBjb2xvcjogdmFyKC0tcHJpbWFyeS1jb2xvcik7CiAgY3Vyc29yOiBwb2ludGVyOwogIHRleHQtZGVjb3JhdGlvbjogbm9uZTsKICB0cmFuc2l0aW9uOiBvcGFjaXR5IDAuMnM7Cn0KCi5naXRodWItbGluazpob3ZlciB7CiAgb3BhY2l0eTogMC43ODsKICB0ZXh0LWRlY29yYXRpb246IHVuZGVybGluZTsKfQoKLmdpdGh1Yi1pY29uIHsKICBmbGV4LXNocmluazogMDsKfQoKLmV4dGVybmFsLWFycm93IHsKICBmbGV4LXNocmluazogMDsKICBvcGFjaXR5OiAwLjU1Owp9CgoudXBkYXRlLWJ0biB7CiAgbWFyZ2luLWJvdHRvbTogOHB4Owp9CgoudXBkYXRlLW1zZyB7CiAgZm9udC1zaXplOiAxM3B4OwogIGNvbG9yOiB2YXIoLS10ZXh0LXNlY29uZGFyeSk7CiAgbWFyZ2luOiA4cHggMCAwOwp9CgouY29weXJpZ2h0IHsKICBtYXJnaW4tdG9wOiAzMnB4OwogIGZvbnQtc2l6ZTogMTJweDsKICBjb2xvcjogdmFyKC0tdGV4dC1zZWNvbmRhcnkpOwogIG9wYWNpdHk6IDAuNjsKfQo8L3N0eWxlPgo=
+<template>
+  <div class="about-view">
+    <div class="about-content card-wrapper">
+      <div class="logo-wrapper">
+        <div class="logo-icon">IA</div>
+      </div>
+      <h1 class="app-name">Interview Assistant</h1>
+      <p class="version-text">v{{ store.version || '1.0.0' }}</p>
+
+      <!-- GitHub 链接 -->
+      <div class="github-area">
+        <a class="github-link" @click.prevent="openGitHub" title="在浏览器中打开">
+          <svg class="github-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+          </svg>
+          GitHub
+          <svg class="external-arrow" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M7 17L17 7M7 7h10v10" />
+          </svg>
+        </a>
+      </div>
+
+      <el-button
+        class="update-btn"
+        :icon="Refresh"
+        :loading="checking"
+        @click="checkUpdate"
+      >
+        {{ checking ? '检查中...' : '检查更新' }}
+      </el-button>
+      <p v-if="updateMsg" class="update-msg">{{ updateMsg }}</p>
+
+      <p class="copyright">© 2024 Interview Assistant. All rights reserved.</p>
+    </div>
+  </div>
+</template>
+
+<script setup lang="ts">
+import { ref } from 'vue'
+import { Refresh } from '@element-plus/icons-vue'
+import { useAppStore } from '@/stores'
+import { openUrl } from '@/utils/bridge'
+
+const store = useAppStore()
+const checking = ref(false)
+const updateMsg = ref('')
+
+function openGitHub() {
+  openUrl('https://github.com/Serendipity103')
+}
+
+async function checkUpdate() {
+  checking.value = true
+  updateMsg.value = ''
+
+  try {
+    const resultStr = await new Promise<string>((resolve) => {
+      const backend = (window as any).backendObj
+      if (!backend) {
+        resolve(JSON.stringify({ error: '后端未连接' }))
+        return
+      }
+
+      const handler = (result: any) => {
+        backend.update_check_result.disconnect(handler)
+        resolve(typeof result === 'string' ? result : JSON.stringify(result))
+      }
+      backend.update_check_result.connect(handler)
+
+      setTimeout(() => {
+        backend.update_check_result.disconnect(handler)
+        resolve(JSON.stringify({ error: '检查超时，请稍后重试' }))
+      }, 10000)
+
+      backend.check_update()
+    })
+
+    const data = JSON.parse(resultStr)
+    if (data.error) {
+      updateMsg.value = data.error
+    } else if (data.has_update) {
+      updateMsg.value = `发现新版本 v${data.latest}！`
+    } else {
+      updateMsg.value = '已是最新版本'
+    }
+  } catch {
+    updateMsg.value = '检查更新失败'
+  } finally {
+    checking.value = false
+  }
+}
+</script>
+
+<style scoped>
+.about-view {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.about-content {
+  text-align: center;
+  padding: 48px 40px;
+  max-width: 380px;
+  width: 100%;
+}
+
+.logo-wrapper {
+  margin-bottom: 20px;
+}
+
+.logo-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #409eff 0%, #6366f1 100%);
+  color: #fff;
+  font-size: 24px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.app-name {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0 0 8px;
+  color: var(--text-primary);
+}
+
+.version-text {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin: 0 0 28px;
+}
+
+.github-area {
+  margin-bottom: 24px;
+}
+
+.github-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: var(--primary-color);
+  cursor: pointer;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.github-link:hover {
+  opacity: 0.78;
+  text-decoration: underline;
+}
+
+.github-icon {
+  flex-shrink: 0;
+}
+
+.external-arrow {
+  flex-shrink: 0;
+  opacity: 0.55;
+}
+
+.update-btn {
+  margin-bottom: 8px;
+}
+
+.update-msg {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin: 8px 0 0;
+}
+
+.copyright {
+  margin-top: 32px;
+  font-size: 12px;
+  color: var(--text-secondary);
+  opacity: 0.6;
+}
+</style>

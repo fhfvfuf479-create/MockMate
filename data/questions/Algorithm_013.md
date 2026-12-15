@@ -1,1 +1,92 @@
-LS0tCmNhdGVnb3J5OiDnrpfms5UKdGFnczogW+S6jOWPieagkSwg6YGN5Y6GLCDliY3luo8sIOS4reW6jywg5ZCO5bqPLCDlsYLluo8sIOagiF0KZGlmZmljdWx0eTog5piTCi0tLQoKIyMg5LqM5Y+J5qCR55qE6YGN5Y6GCgrlrp7njrDkuozlj4nmoJHnmoTliY3luo/jgIHkuK3luo/jgIHlkI7luo/pgY3ljobvvIjpgJLlvZLlkozov63ku6PniYjmnKzvvInvvIzku6Xlj4rlsYLluo/pgY3ljobjgILor7fop6Pph4rku6XkuIvpl67popjvvJoKMS4g5Li65LuA5LmI5YmN5bqP5ZKM5ZCO5bqP6YGN5Y6G55qE6L+t5Luj5a6e546w5LiN6IO95YOP5Lit5bqP5LiA5qC3566A5Y2V5Zyw55So5LiA5Liq5qCI77yfCjIuIOe7meWumuWJjeW6j+WSjOS4reW6j+mBjeWOhue7k+aenO+8jOWmguS9lemHjeW7uuS6jOWPieagke+8nwoKKirnpLrkvosqKu+8mgpgYGAK5LqM5Y+J5qCROgogICAgMQogICAvIFwKICAyICAgMwogLyBcICAgXAo0ICAgNSAgIDYKCuWJjeW6jzogWzEsIDIsIDQsIDUsIDMsIDZdCuS4reW6jzogWzQsIDIsIDUsIDEsIDMsIDZdCuWQjuW6jzogWzQsIDUsIDIsIDYsIDMsIDFdCuWxguW6jzogWzEsIDIsIDMsIDQsIDUsIDZdCmBgYAoKIyMjIOWPguiAg+etlOahiAoK5LqM5Y+J5qCR6YGN5Y6G5piv5omA5pyJ5qCR5pON5L2c55qE5Z+656GA44CC6YCS5b2S5a6e546w5pyA566A5Y2V77ya5oyJ6K6/6Zeu5qC56IqC54K555qE5pe25py65YiG5Li65YmN5bqP77yI5qC5LeW3pi3lj7PvvInjgIHkuK3luo/vvIjlt6Yt5qC5LeWPs++8ieOAgeWQjuW6j++8iOW3pi3lj7Mt5qC577yJ77yM6YCS5b2S5Ye95pWw5aSp54S25Yip55So6LCD55So5qCI57u05oqk6YGN5Y6G6Lev5b6E44CCCgrov63ku6Plrp7njrDkuK3vvIzkuK3luo/pgY3ljobmnIDnm7Top4LvvJrnlKjkuIDkuKrmoIjmqKHmi5/pgJLlvZLvvIzkuI3mlq3lsIblt6blrZDoioLngrnlhaXmoIjnm7TliLDlj7blrZDvvIzlvLnlh7rorr/pl67lkI7lho3ovazlkJHlj7PlrZDmoJHjgILliY3luo/pgY3ljobov63ku6PkuZ/ovoPnroDljZXvvJrlhaXmoIjml7blhYjlj7PlkI7lt6bnoa7kv53lt6blrZDmoJHlhYjlpITnkIbjgILlkI7luo/pgY3ljobov63ku6PmmK/mnIDlpI3mnYLnmoTvvIzluLjop4HmioDlt6fmmK/kvb/nlKgi5YmN5bqP55qE6YCG5bqPIu+8iOaguS3lj7Mt5bem5YaN5Y+N6L2s77yJ77yM5oiW5L2/55So6aKd5aSW5qCH5b+X5L2N5qCH6K6w6IqC54K55piv5ZCm5bey6K6/6Zeu6L+H5YW25a2Q6IqC54K544CCCgrlsYLluo/pgY3ljobkvb/nlKjpmJ/liJfvvIhCRlPvvInvvIzmjInlsYLovpPlh7rml7bpnIDopoHorrDlvZXlvZPliY3lsYLnmoTlpKflsI/jgILph43lu7rkuozlj4nmoJHvvJrliY3luo/nmoTnrKzkuIDkuKrlhYPntKDmmK/moLnoioLngrnvvIzlnKjkuK3luo/kuK3mib7liLDmoLnkvY3nva7vvIzlt6blrZDmoJHnlLHkuK3luo/lt6bkvqflkozliY3luo/lr7nlupTpg6jliIbmnoTmiJDvvIzlj7PlrZDmoJHlkIznkIbvvIzpgJLlvZLmnoTlu7rjgIIKCmBgYGphdmEKLy8g6L+t5Luj5Lit5bqPCnB1YmxpYyBMaXN0PEludGVnZXI+IGlub3JkZXJUcmF2ZXJzYWwoVHJlZU5vZGUgcm9vdCkgewogICAgTGlzdDxJbnRlZ2VyPiByZXN1bHQgPSBuZXcgQXJyYXlMaXN0PD4oKTsKICAgIFN0YWNrPFRyZWVOb2RlPiBzdGFjayA9IG5ldyBTdGFjazw+KCk7CiAgICBUcmVlTm9kZSBjdXJyID0gcm9vdDsKICAgIHdoaWxlIChjdXJyICE9IG51bGwgfHwgIXN0YWNrLmlzRW1wdHkoKSkgewogICAgICAgIHdoaWxlIChjdXJyICE9IG51bGwpIHsKICAgICAgICAgICAgc3RhY2sucHVzaChjdXJyKTsKICAgICAgICAgICAgY3VyciA9IGN1cnIubGVmdDsKICAgICAgICB9CiAgICAgICAgY3VyciA9IHN0YWNrLnBvcCgpOwogICAgICAgIHJlc3VsdC5hZGQoY3Vyci52YWwpOwogICAgICAgIGN1cnIgPSBjdXJyLnJpZ2h0OwogICAgfQogICAgcmV0dXJuIHJlc3VsdDsKfQoKLy8g6L+t5Luj5YmN5bqPCnB1YmxpYyBMaXN0PEludGVnZXI+IHByZW9yZGVyVHJhdmVyc2FsKFRyZWVOb2RlIHJvb3QpIHsKICAgIExpc3Q8SW50ZWdlcj4gcmVzdWx0ID0gbmV3IEFycmF5TGlzdDw+KCk7CiAgICBpZiAocm9vdCA9PSBudWxsKSByZXR1cm4gcmVzdWx0OwogICAgU3RhY2s8VHJlZU5vZGU+IHN0YWNrID0gbmV3IFN0YWNrPD4oKTsKICAgIHN0YWNrLnB1c2gocm9vdCk7CiAgICB3aGlsZSAoIXN0YWNrLmlzRW1wdHkoKSkgewogICAgICAgIFRyZWVOb2RlIG5vZGUgPSBzdGFjay5wb3AoKTsKICAgICAgICByZXN1bHQuYWRkKG5vZGUudmFsKTsKICAgICAgICBpZiAobm9kZS5yaWdodCAhPSBudWxsKSBzdGFjay5wdXNoKG5vZGUucmlnaHQpOwogICAgICAgIGlmIChub2RlLmxlZnQgIT0gbnVsbCkgc3RhY2sucHVzaChub2RlLmxlZnQpOwogICAgfQogICAgcmV0dXJuIHJlc3VsdDsKfQoKLy8g6L+t5Luj5ZCO5bqP77yI5YmN5bqP6YCG5bqP5rOV77yJCnB1YmxpYyBMaXN0PEludGVnZXI+IHBvc3RvcmRlclRyYXZlcnNhbChUcmVlTm9kZSByb290KSB7CiAgICBMaW5rZWRMaXN0PEludGVnZXI+IHJlc3VsdCA9IG5ldyBMaW5rZWRMaXN0PD4oKTsKICAgIGlmIChyb290ID09IG51bGwpIHJldHVybiByZXN1bHQ7CiAgICBTdGFjazxUcmVlTm9kZT4gc3RhY2sgPSBuZXcgU3RhY2s8PigpOwogICAgc3RhY2sucHVzaChyb290KTsKICAgIHdoaWxlICghc3RhY2suaXNFbXB0eSgpKSB7CiAgICAgICAgVHJlZU5vZGUgbm9kZSA9IHN0YWNrLnBvcCgpOwogICAgICAgIHJlc3VsdC5hZGRGaXJzdChub2RlLnZhbCk7ICAvLyDlpLTmj5LvvIzlrp7njrDpgIbluo8KICAgICAgICBpZiAobm9kZS5sZWZ0ICE9IG51bGwpIHN0YWNrLnB1c2gobm9kZS5sZWZ0KTsKICAgICAgICBpZiAobm9kZS5yaWdodCAhPSBudWxsKSBzdGFjay5wdXNoKG5vZGUucmlnaHQpOwogICAgfQogICAgcmV0dXJuIHJlc3VsdDsKfQpgYGAKCiMjIyDogIPmn6XopoHngrkKCi0g5LiJ56eN5rex5bqm5LyY5YWI6YGN5Y6G55qE6YCS5b2S5a6e546w5Y+K5YW25pys6LSoCi0g5Lit5bqP6L+t5Luj55qE57uP5YW45YaZ5rOV77yI5qCI5qih5ouf6YCS5b2S6Lev5b6E77yJCi0g5ZCO5bqP6L+t5Luj55qE5Lik56eN5a6e546w562W55Wl77yI5Y+M5qCIL+agh+W/l+S9jeazleOAgeWJjeW6j+mAhuW6j+azle+8iQotIOWxguW6j+mBjeWOhu+8mkJGUyArIOmYn+WIlyArIOWIhuWxguagh+iusAotIOWJjeW6jyvkuK3luo/ph43lu7rkuozlj4nmoJHnmoTljp/nkIblkozku6PnoIEKLSBNb3JyaXMg6YGN5Y6G77yaTygxKSDnqbrpl7TnmoTpgY3ljobmlrnms5XvvIjliqDliIbpobnvvIkK
+---
+category: 算法
+tags: [二叉树, 遍历, 前序, 中序, 后序, 层序, 栈]
+difficulty: 易
+---
+
+## 二叉树的遍历
+
+实现二叉树的前序、中序、后序遍历（递归和迭代版本），以及层序遍历。请解释以下问题：
+1. 为什么前序和后序遍历的迭代实现不能像中序一样简单地用一个栈？
+2. 给定前序和中序遍历结果，如何重建二叉树？
+
+**示例**：
+```
+二叉树:
+    1
+   / \
+  2   3
+ / \   \
+4   5   6
+
+前序: [1, 2, 4, 5, 3, 6]
+中序: [4, 2, 5, 1, 3, 6]
+后序: [4, 5, 2, 6, 3, 1]
+层序: [1, 2, 3, 4, 5, 6]
+```
+
+### 参考答案
+
+二叉树遍历是所有树操作的基础。递归实现最简单：按访问根节点的时机分为前序（根-左-右）、中序（左-根-右）、后序（左-右-根），递归函数天然利用调用栈维护遍历路径。
+
+迭代实现中，中序遍历最直观：用一个栈模拟递归，不断将左子节点入栈直到叶子，弹出访问后再转向右子树。前序遍历迭代也较简单：入栈时先右后左确保左子树先处理。后序遍历迭代是最复杂的，常见技巧是使用"前序的逆序"（根-右-左再反转），或使用额外标志位标记节点是否已访问过其子节点。
+
+层序遍历使用队列（BFS），按层输出时需要记录当前层的大小。重建二叉树：前序的第一个元素是根节点，在中序中找到根位置，左子树由中序左侧和前序对应部分构成，右子树同理，递归构建。
+
+```java
+// 迭代中序
+public List<Integer> inorderTraversal(TreeNode root) {
+    List<Integer> result = new ArrayList<>();
+    Stack<TreeNode> stack = new Stack<>();
+    TreeNode curr = root;
+    while (curr != null || !stack.isEmpty()) {
+        while (curr != null) {
+            stack.push(curr);
+            curr = curr.left;
+        }
+        curr = stack.pop();
+        result.add(curr.val);
+        curr = curr.right;
+    }
+    return result;
+}
+
+// 迭代前序
+public List<Integer> preorderTraversal(TreeNode root) {
+    List<Integer> result = new ArrayList<>();
+    if (root == null) return result;
+    Stack<TreeNode> stack = new Stack<>();
+    stack.push(root);
+    while (!stack.isEmpty()) {
+        TreeNode node = stack.pop();
+        result.add(node.val);
+        if (node.right != null) stack.push(node.right);
+        if (node.left != null) stack.push(node.left);
+    }
+    return result;
+}
+
+// 迭代后序（前序逆序法）
+public List<Integer> postorderTraversal(TreeNode root) {
+    LinkedList<Integer> result = new LinkedList<>();
+    if (root == null) return result;
+    Stack<TreeNode> stack = new Stack<>();
+    stack.push(root);
+    while (!stack.isEmpty()) {
+        TreeNode node = stack.pop();
+        result.addFirst(node.val);  // 头插，实现逆序
+        if (node.left != null) stack.push(node.left);
+        if (node.right != null) stack.push(node.right);
+    }
+    return result;
+}
+```
+
+### 考查要点
+
+- 三种深度优先遍历的递归实现及其本质
+- 中序迭代的经典写法（栈模拟递归路径）
+- 后序迭代的两种实现策略（双栈/标志位法、前序逆序法）
+- 层序遍历：BFS + 队列 + 分层标记
+- 前序+中序重建二叉树的原理和代码
+- Morris 遍历：O(1) 空间的遍历方法（加分项）

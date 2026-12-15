@@ -1,1 +1,64 @@
-LS0tCmNhdGVnb3J5OiDnrpfms5UKdGFnczogW+mTvuihqCwg5b+r5oWi5oyH6ZKILCDnjq/lvaLmo4DmtYssIEZsb3lk566X5rOVXQpkaWZmaWN1bHR5OiDkuK0KLS0tCgojIyDnjq/lvaLpk77ooajmo4DmtYvvvIhMaW5rZWQgTGlzdCBDeWNsZSBEZXRlY3Rpb27vvIkKCue7meWumuS4gOS4qumTvuihqO+8jOWIpOaWremTvuihqOS4reaYr+WQpuacieeOr+OAguWmguaenOacieeOr++8jOivt+i/lOWbnueOr+eahOWFpeWPo+iKgueCue+8m+WmguaenOaXoOeOr++8jOi/lOWbniBudWxs44CCCgror7fkvb/nlKggRmxveWQg5Yik5ZyI566X5rOV77yI5b+r5oWi5oyH6ZKI5rOV77yJ5a6e546w77yM6KaB5rGCIE8oMSkg6aKd5aSW56m66Ze044CC6K+m57uG5o6o5a+8IEZsb3lkIOeul+azleeahOaVsOWtpuWOn+eQhu+8muS4uuS7gOS5iOW/q+aFouaMh+mSiOebuOmBh+WQju+8jOS7juWktOiKgueCueWSjOebuOmBh+eCueWQjOaXtuWHuuWPkeeahOaMh+mSiOS8muWcqOeOr+WFpeWPo+ebuOmBh++8nwoKKirnpLrkvosqKu+8mgpgYGAK5pyJ546v6ZO+6KGoOiAzIC0+IDIgLT4gMCAtPiAtNAogICAgICAgICAgICAgICBeICAgICAgICAgfAogICAgICAgICAgICAgICB8X19fX19fX19ffAoK6L6T5YWlOiBoZWFkID0gWzMsMiwwLC00XSwgcG9zID0gMSAo546v5YWl5Y+j57Si5byV5Li6IDEpCui+k+WHujog6L+U5Zue5YC85Li6IDIg55qE6IqC54K577yI546v5YWl5Y+j77yJCuino+mHijog6ZO+6KGo5bC+6YOoIC00IOaMh+WQkee0ouW8lSAxIOeahOiKgueCuSAy77yM5b2i5oiQ546vCmBgYAoKIyMjIOWPguiAg+etlOahiAoKRmxveWQg5Yik5ZyI566X5rOV77yI6b6f5YWU6LWb6LeR566X5rOV77yJ5L2/55So5b+r5oWi5oyH6ZKI77ya5oWi5oyH6ZKI5q+P5qyh6LWwIDEg5q2l77yM5b+r5oyH6ZKI5q+P5qyh6LWwIDIg5q2l44CC6Iul5a2Y5Zyo546v77yM5Lik5oyH6ZKI5b+F5a6a5Zyo546v5Lit55u46YGH77yI5b+r5oyH6ZKI5q+P5qyh6L+96L+RIDEg5q2l77yM5LiN5Lya6Lez6L+H77yJ44CC6Iul5b+r5oyH6ZKI5Yiw6L6+IG51bGzvvIzliJnml6Dnjq/jgIIKCuaxgueOr+WFpeWPo+eahOaVsOWtpuaOqOWvvO+8muiuvuWktOiKgueCueWIsOeOr+WFpeWPo+i3neemu+S4uiBh77yM546v5YWl5Y+j5Yiw55u46YGH54K56Led56a75Li6IGLvvIznm7jpgYfngrnliLDnjq/lhaXlj6Pot53nprvkuLogY++8iOeOr+mVvyBMID0gYiArIGPvvInjgILnm7jpgYfml7bvvJoKLSDmhaLmjIfpkojotbDov4fvvJphICsgYgotIOW/q+aMh+mSiOi1sOi/h++8mmEgKyBiICsga8K3TO+8iGsg5Li65b+r5oyH6ZKI5aSa6LWw55qE5ZyI5pWw77yJCgrnlLHkuo7lv6vmjIfpkojpgJ/luqbmmK/mhaLmjIfpkojnmoQgMiDlgI3vvJoyKGEgKyBiKSA9IGEgKyBiICsga8K3TO+8jOW+lyBhID0ga8K3TCAtIGIgPSAoay0xKcK3TCArIGPjgIIKCuWNs+S7juWktOiKgueCueWHuuWPkei1sCBhIOatpSA9IOS7juebuOmBh+eCueWHuuWPkei1sCBjICsgKGstMSnCt0wg5q2l77yM5Lik6ICF5Lya5ZCM5pe25Yiw6L6+546v5YWl5Y+j44CC5Zug5q2k77yM55u46YGH5ZCO6K6p5LiA5Liq5oyH6ZKI5Zue5Yiw5aS06IqC54K577yM5Lik5oyH6ZKI5ZCM6YCf5YmN6L+b77yM55u46YGH54K55Y2z5Li6546v5YWl5Y+j44CC5pe26Ze05aSN5p2C5bqmIE8obinvvIznqbrpl7QgTygxKeOAggoKYGBgamF2YQpwdWJsaWMgTGlzdE5vZGUgZGV0ZWN0Q3ljbGUoTGlzdE5vZGUgaGVhZCkgewogICAgTGlzdE5vZGUgc2xvdyA9IGhlYWQsIGZhc3QgPSBoZWFkOwogICAgLy8g56ys5LiA6Zi25q6177ya5Yik5pat5piv5ZCm5pyJ546vCiAgICB3aGlsZSAoZmFzdCAhPSBudWxsICYmIGZhc3QubmV4dCAhPSBudWxsKSB7CiAgICAgICAgc2xvdyA9IHNsb3cubmV4dDsKICAgICAgICBmYXN0ID0gZmFzdC5uZXh0Lm5leHQ7CiAgICAgICAgaWYgKHNsb3cgPT0gZmFzdCkgeyAgLy8g55u46YGH77yM5pyJ546vCiAgICAgICAgICAgIC8vIOesrOS6jOmYtuaute+8muaJvueOr+WFpeWPowogICAgICAgICAgICBMaXN0Tm9kZSBwdHIgPSBoZWFkOwogICAgICAgICAgICB3aGlsZSAocHRyICE9IHNsb3cpIHsKICAgICAgICAgICAgICAgIHB0ciA9IHB0ci5uZXh0OwogICAgICAgICAgICAgICAgc2xvdyA9IHNsb3cubmV4dDsKICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gcHRyOyAgLy8g546v5YWl5Y+jCiAgICAgICAgfQogICAgfQogICAgcmV0dXJuIG51bGw7ICAvLyDml6Dnjq8KfQpgYGAKCiMjIyDogIPmn6XopoHngrkKCi0g5b+r5oWi5oyH6ZKI55qE6K6+572u77yI5q2l6ZW/5q+U5Li6IDI6MSDkv53or4Hnm7jpgYfvvIkKLSDnjq/lrZjlnKjnmoTliKTlrprmnaHku7blkozovrnnlYzlpITnkIYKLSDnjq/lhaXlj6PoioLngrnnmoTmlbDlrabmjqjlr7zor4HmmI4KLSDlv6vmhaLmjIfpkojnmoTpgJrnlKjmgKfvvJrmn6Xmib7pk77ooajkuK3ngrnjgIHlgJLmlbDnrKwgayDkuKroioLngrkKLSDml7bpl7QgTyhuKSDnqbrpl7QgTygxKSDnmoTlrp7njrDkvJjlir8KLSDmianlsZXpl67popjvvJrmsYLnjq/nmoTplb/luqbjgIHpk77ooajmgLvplb/luqYK
+---
+category: 算法
+tags: [链表, 快慢指针, 环形检测, Floyd算法]
+difficulty: 中
+---
+
+## 环形链表检测（Linked List Cycle Detection）
+
+给定一个链表，判断链表中是否有环。如果有环，请返回环的入口节点；如果无环，返回 null。
+
+请使用 Floyd 判圈算法（快慢指针法）实现，要求 O(1) 额外空间。详细推导 Floyd 算法的数学原理：为什么快慢指针相遇后，从头节点和相遇点同时出发的指针会在环入口相遇？
+
+**示例**：
+```
+有环链表: 3 -> 2 -> 0 -> -4
+               ^         |
+               |_________|
+
+输入: head = [3,2,0,-4], pos = 1 (环入口索引为 1)
+输出: 返回值为 2 的节点（环入口）
+解释: 链表尾部 -4 指向索引 1 的节点 2，形成环
+```
+
+### 参考答案
+
+Floyd 判圈算法（龟兔赛跑算法）使用快慢指针：慢指针每次走 1 步，快指针每次走 2 步。若存在环，两指针必定在环中相遇（快指针每次追近 1 步，不会跳过）。若快指针到达 null，则无环。
+
+求环入口的数学推导：设头节点到环入口距离为 a，环入口到相遇点距离为 b，相遇点到环入口距离为 c（环长 L = b + c）。相遇时：
+- 慢指针走过：a + b
+- 快指针走过：a + b + k·L（k 为快指针多走的圈数）
+
+由于快指针速度是慢指针的 2 倍：2(a + b) = a + b + k·L，得 a = k·L - b = (k-1)·L + c。
+
+即从头节点出发走 a 步 = 从相遇点出发走 c + (k-1)·L 步，两者会同时到达环入口。因此，相遇后让一个指针回到头节点，两指针同速前进，相遇点即为环入口。时间复杂度 O(n)，空间 O(1)。
+
+```java
+public ListNode detectCycle(ListNode head) {
+    ListNode slow = head, fast = head;
+    // 第一阶段：判断是否有环
+    while (fast != null && fast.next != null) {
+        slow = slow.next;
+        fast = fast.next.next;
+        if (slow == fast) {  // 相遇，有环
+            // 第二阶段：找环入口
+            ListNode ptr = head;
+            while (ptr != slow) {
+                ptr = ptr.next;
+                slow = slow.next;
+            }
+            return ptr;  // 环入口
+        }
+    }
+    return null;  // 无环
+}
+```
+
+### 考查要点
+
+- 快慢指针的设置（步长比为 2:1 保证相遇）
+- 环存在的判定条件和边界处理
+- 环入口节点的数学推导证明
+- 快慢指针的通用性：查找链表中点、倒数第 k 个节点
+- 时间 O(n) 空间 O(1) 的实现优势
+- 扩展问题：求环的长度、链表总长度

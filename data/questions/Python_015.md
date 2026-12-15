@@ -1,1 +1,56 @@
-LS0tCmNhdGVnb3J5OiBQeXRob24KdGFnczogW2FzeW5jaW8sIOWNj+eoiywgYXN5bmMvYXdhaXRdCmRpZmZpY3VsdHk6IOS4rQotLS0KCiMjIOS7gOS5iOaYr+WNj+eoi++8n2FzeW5jL2F3YWl055qE5Z+65pys55So5rOV5piv5LuA5LmI77yfCgror7fop6Pph4pQeXRob27kuK3ljY/nqIvvvIhjb3JvdXRpbmXvvInnmoTmpoLlv7XvvIxgYXN5bmMgZGVmYCDlkowgYGF3YWl0YCDnmoTnlKjms5XvvIzku6Xlj4rljY/nqIvkuI7nur/nqIvjgIHov5vnqIvnmoTljLrliKvjgIIKCiMjIyDlj4LogIPnrZTmoYgKCuWNj+eoi+aYr+S4gOenjei9u+mHj+e6p+eahOW5tuWPkee8lueoi+aWueW8j++8jOWug+WFgeiuuOWcqOWNlee6v+eoi+WGhemAmui/h+WNj+S9nOW8j+iwg+W6puWunueOsOW5tuWPkeaJp+ihjOOAglB5dGhvbuS7jjMuNeW8gOWni+W8leWFpeS6hiBgYXN5bmNgL2Bhd2FpdGAg6K+t5rOV5p2l5a6a5LmJ5ZKM5L2/55So5Y2P56iL44CCCgrljY/nqIvkuI7nur/nqIvjgIHov5vnqIvnmoTkuLvopoHljLrliKvlnKjkuo7osIPluqbmlrnlvI/jgILov5vnqIvmmK/mk43kvZzns7vnu5/osIPluqbnmoTni6znq4vmiafooYzljZXlhYPvvIzmi6XmnInni6znq4vnmoTlhoXlrZjnqbrpl7TvvIzliJvlu7rlvIDplIDlpKfjgILnur/nqIvmmK/ov5vnqIvlhoXnmoTmiafooYzljZXlhYPvvIznlLHmk43kvZzns7vnu5/miqLljaDlvI/osIPluqbvvIznur/nqIvpl7TlhbHkuqvlhoXlrZjkvYbpnIDopoHlpITnkIblkIzmraXpl67popjjgILljY/nqIvov5DooYzlnKjljZXnur/nqIvlhoXvvIznlLHnlKjmiLfmgIHnmoTlvILmraXmoYbmnrbvvIjlpoJhc3luY2lv77yJ6YCa6L+H5LqL5Lu25b6q546v6L+b6KGM5Y2P5L2c5byP6LCD5bqm77yM5YiH5o2i55Sx5Y2P56iL5Li75Yqo6K6p5Ye677yIYGF3YWl0YO+8ieinpuWPke+8jOW8gOmUgOaegeWwj+OAggoK5ZyoUHl0aG9u5Lit77yM5L2/55SoIGBhc3luYyBkZWZgIOWumuS5ieWNj+eoi+WHveaVsO+8jOiwg+eUqOWNj+eoi+WHveaVsOi/lOWbnuS4gOS4quWNj+eoi+Wvueixoe+8iGNvcm91dGluZSBvYmplY3TvvInvvIzljY/nqIvlr7nosaHpnIDopoHooqvkuovku7blvqrnjq/osIPluqbmiY3og73miafooYzjgIJgYXdhaXRgIOeUqOS6juetieW+heS4gOS4quWPr+etieW+heWvueixoe+8iGF3YWl0YWJsZe+8ieWujOaIkO+8jOWQjOaXtuWwhuaOp+WItuadg+S6pOi/mOe7meS6i+S7tuW+queOr++8jOWFgeiuuOWFtuS7luWNj+eoi+aJp+ihjOOAggoKYGBgcHl0aG9uCmltcG9ydCBhc3luY2lvCgphc3luYyBkZWYgZmV0Y2hfZGF0YSh1cmwpOgogICAgcHJpbnQoZiLlvIDlp4vojrflj5Yge3VybH0iKQogICAgYXdhaXQgYXN5bmNpby5zbGVlcCgxKSAgIyDmqKHmi5/lvILmraVJT+aTjeS9nAogICAgcHJpbnQoZiLlrozmiJDojrflj5Yge3VybH0iKQogICAgcmV0dXJuIGYi5pWw5o2u5p2l6IeqIHt1cmx9IgoKYXN5bmMgZGVmIG1haW4oKToKICAgICMg5Liy6KGM5omn6KGMCiAgICByZXN1bHQxID0gYXdhaXQgZmV0Y2hfZGF0YSgidXJsMSIpCiAgICByZXN1bHQyID0gYXdhaXQgZmV0Y2hfZGF0YSgidXJsMiIpCgogICAgIyDlubblj5HmiafooYwKICAgIHJlc3VsdHMgPSBhd2FpdCBhc3luY2lvLmdhdGhlcigKICAgICAgICBmZXRjaF9kYXRhKCJ1cmwxIiksCiAgICAgICAgZmV0Y2hfZGF0YSgidXJsMiIpLAogICAgICAgIGZldGNoX2RhdGEoInVybDMiKQogICAgKQogICAgcHJpbnQocmVzdWx0cykKCmFzeW5jaW8ucnVuKG1haW4oKSkKYGBgCgpgYXN5bmNpby5ydW4oKWAg5pivUHl0aG9uIDMuNyvmj5DkvpvnmoTkvr/mjbflhaXlj6PvvIzlroPliJvlu7rkuovku7blvqrnjq/jgIHov5DooYzljY/nqIvlubblhbPpl63kuovku7blvqrnjq/jgILlnKgzLjfkuYvliY3vvIzpnIDopoHmiYvliqjliJvlu7rkuovku7blvqrnjq/vvJpgbG9vcCA9IGFzeW5jaW8uZ2V0X2V2ZW50X2xvb3AoKTsgbG9vcC5ydW5fdW50aWxfY29tcGxldGUoY29ybylg44CCCgrljY/nqIvnmoTmoLjlv4PkvJjlir/lnKjkuo5JT+WvhumbhuWei+WcuuaZr+eahOmrmOaViOW5tuWPkeOAgueUseS6juWNj+eoi+WIh+aNouS4jea2ieWPiuaTjeS9nOezu+e7n+S4iuS4i+aWh+WIh+aNou+8jOWNlee6v+eoi+WPr+S7pei9u+advueuoeeQhuaVsOS4h+S4quW5tuWPkei/nuaOpe+8jOmdnuW4uOmAguWQiOe9kee7nOivt+axguOAgeaVsOaNruW6k+afpeivouOAgeaWh+S7tklP562J5Zy65pmv44CC5L2G5Y2P56iL5Lmf5pyJ5bGA6ZmQ77ya5Y2P56iL5Lit5LiN6IO955u05o6l5L2/55So6Zi75aGe5Z6L5pON5L2c77yI5aaCIGB0aW1lLnNsZWVwKClg44CB5ZCM5q2l55qEIGByZXF1ZXN0cy5nZXQoKWDvvInvvIzlkKbliJnkvJrpmLvloZ7mlbTkuKrkuovku7blvqrnjq/vvJtDUFXlr4bpm4blnovku7vliqHkuZ/kuI3kvJrlm6DljY/nqIvogIzoh6rliqjlubbooYzjgIIKCuS9v+eUqOWNj+eoi+aXtumcgOazqOaEjyLkvKDmn5PmgKci4oCU4oCU5LiA5pem5L2/55So5LqGYXN5bmMvYXdhaXTvvIzmlbTkuKrosIPnlKjpk77pg73pnIDopoHmmK/lvILmraXnmoTvvIzov5nkuZ/mhI/lkbPnnYDlkIzmraXlkozlvILmraXku6PnoIHkuI3og73nroDljZXmt7fnlKjvvIzpnIDopoHkvb/nlKggYGFzeW5jaW8udG9fdGhyZWFkKClgIOaIliBgbG9vcC5ydW5faW5fZXhlY3V0b3IoKWAg5p2l5qGl5o6l44CCCgojIyMg6ICD5p+l6KaB54K5CgotIOWNj+eoi+aYr+WNlee6v+eoi+WNj+S9nOW8j+iwg+W6pu+8jOS4jue6v+eoiy/ov5vnqIvmiqLljaDlvI/osIPluqbnmoTljLrliKsKLSBgYXN5bmMgZGVmYCDlrprkuYnljY/nqIvlh73mlbDvvIzosIPnlKjov5Tlm57ljY/nqIvlr7nosaEKLSBgYXdhaXRgIOiuqeWHuuaOp+WItuadg+eahOacuuWItgotIGBhc3luY2lvLnJ1bigpYCDlkowgYGFzeW5jaW8uZ2F0aGVyKClgIOeahOWfuuacrOeUqOazlQotIOWNj+eoi+WcqElP5a+G6ZuG5Z6L5Zy65pmv55qE5LyY5Yq/5ZKM6Zi75aGe6LCD55So55qE6ZmQ5Yi2Cg==
+---
+category: Python
+tags: [asyncio, 协程, async/await]
+difficulty: 中
+---
+
+## 什么是协程？async/await的基本用法是什么？
+
+请解释Python中协程（coroutine）的概念，`async def` 和 `await` 的用法，以及协程与线程、进程的区别。
+
+### 参考答案
+
+协程是一种轻量级的并发编程方式，它允许在单线程内通过协作式调度实现并发执行。Python从3.5开始引入了 `async`/`await` 语法来定义和使用协程。
+
+协程与线程、进程的主要区别在于调度方式。进程是操作系统调度的独立执行单元，拥有独立的内存空间，创建开销大。线程是进程内的执行单元，由操作系统抢占式调度，线程间共享内存但需要处理同步问题。协程运行在单线程内，由用户态的异步框架（如asyncio）通过事件循环进行协作式调度，切换由协程主动让出（`await`）触发，开销极小。
+
+在Python中，使用 `async def` 定义协程函数，调用协程函数返回一个协程对象（coroutine object），协程对象需要被事件循环调度才能执行。`await` 用于等待一个可等待对象（awaitable）完成，同时将控制权交还给事件循环，允许其他协程执行。
+
+```python
+import asyncio
+
+async def fetch_data(url):
+    print(f"开始获取 {url}")
+    await asyncio.sleep(1)  # 模拟异步IO操作
+    print(f"完成获取 {url}")
+    return f"数据来自 {url}"
+
+async def main():
+    # 串行执行
+    result1 = await fetch_data("url1")
+    result2 = await fetch_data("url2")
+
+    # 并发执行
+    results = await asyncio.gather(
+        fetch_data("url1"),
+        fetch_data("url2"),
+        fetch_data("url3")
+    )
+    print(results)
+
+asyncio.run(main())
+```
+
+`asyncio.run()` 是Python 3.7+提供的便捷入口，它创建事件循环、运行协程并关闭事件循环。在3.7之前，需要手动创建事件循环：`loop = asyncio.get_event_loop(); loop.run_until_complete(coro)`。
+
+协程的核心优势在于IO密集型场景的高效并发。由于协程切换不涉及操作系统上下文切换，单线程可以轻松管理数万个并发连接，非常适合网络请求、数据库查询、文件IO等场景。但协程也有局限：协程中不能直接使用阻塞型操作（如 `time.sleep()`、同步的 `requests.get()`），否则会阻塞整个事件循环；CPU密集型任务也不会因协程而自动并行。
+
+使用协程时需注意"传染性"——一旦使用了async/await，整个调用链都需要是异步的，这也意味着同步和异步代码不能简单混用，需要使用 `asyncio.to_thread()` 或 `loop.run_in_executor()` 来桥接。
+
+### 考查要点
+
+- 协程是单线程协作式调度，与线程/进程抢占式调度的区别
+- `async def` 定义协程函数，调用返回协程对象
+- `await` 让出控制权的机制
+- `asyncio.run()` 和 `asyncio.gather()` 的基本用法
+- 协程在IO密集型场景的优势和阻塞调用的限制

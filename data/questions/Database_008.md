@@ -1,1 +1,53 @@
-LS0tCmNhdGVnb3J5OiDmlbDmja7lupMKdGFnczogW1JlZGlzLCDov4fmnJ/nrZbnlaUsIOWGheWtmOa3mOaxsCwg57yT5a2YXQpkaWZmaWN1bHR5OiDkuK0KLS0tCgojIyBSZWRpcyDnmoTov4fmnJ/plK7liKDpmaTnrZbnlaXlkozlhoXlrZjmt5jmsbDmnLrliLbmmK/ku4DkuYjvvJ8KCuivt+S7i+e7jSBSZWRpcyDkuK3ov4fmnJ/nmoQgS2V5IOaYr+WmguS9leiiq+WIoOmZpOeahO+8iOaDsOaAp+WIoOmZpCArIOWumuacn+WIoOmZpO+8ie+8jOS7peWPiuW9k+WGheWtmOS9v+eUqOi+vuWIsOS4iumZkO+8iG1heG1lbW9yee+8ieaXtueahOWFq+enjeWGheWtmOa3mOaxsOetlueVpe+8jOWMheaLrOWug+S7rOeahOW3peS9nOWOn+eQhuWSjOmAgueUqOWcuuaZr+OAggoKIyMjIOWPguiAg+etlOahiAoKKirov4fmnJ/plK7liKDpmaTnrZbnlaXvvJoqKgoKUmVkaXMg6YeH55So44CM5oOw5oCn5Yig6ZmkICsg5a6a5pyf5Yig6Zmk44CN57uE5ZCI562W55Wl77yaCgoxLiAqKuaDsOaAp+WIoOmZpO+8iExhenkgRXhwaXJhdGlvbu+8iSoq77ya5b2T5a6i5oi356uv6K6/6Zeu5p+Q5LiqIEtleSDml7bvvIxSZWRpcyDlhYjmo4Dmn6Xor6UgS2V5IOaYr+WQpui/h+acn++8jOWmguaenOi/h+acn+WImeeri+WNs+WIoOmZpOW5tui/lOWbnuepuuOAgui/meenjeaWueW8j+eahOS8mOeCueaYryBDUFUg5Y+L5aW977yM5Y+q5Zyo6K6/6Zeu5pe25omN5qOA5p+l77yb57y654K55piv5aaC5p6c6L+H5pyf55qEIEtleSDkuIDnm7TkuI3ooqvorr/pl67vvIzlsLHkvJrkuIDnm7TljaDnlKjlhoXlrZjvvIzpgKDmiJDlhoXlrZjms4TmvI/jgIIKCjIuICoq5a6a5pyf5Yig6Zmk77yIQWN0aXZlIEV4cGlyYXRpb27vvIkqKu+8mlJlZGlzIOm7mOiupOavj+enkuaJp+ihjCAxMCDmrKHvvIjnlLEgYGh6YCDlj4LmlbDmjqfliLbvvIxgaHogMTBgIOihqOekuuavj+enkiAxMCDmrKHvvInov4fmnJ/miavmj4/jgILmr4/mrKHku47ov4fmnJ/lrZflhbjkuK3pmo/mnLrmir3lj5YgMjAg5LiqIEtlee+8jOWIoOmZpOWFtuS4reW3sui/h+acn+eahCBLZXnvvJvlpoLmnpzmnKzmrKHmiavmj4/kuK3mnInotoXov4cgMjUl77yI5Y2zIDUg5Liq5Lul5LiK77yJ55qEIEtleSDov4fmnJ/vvIzliJnnu6fnu63ph43lpI3miavmj4/vvIzkvYbmgLvmiavmj4/ml7bpl7TmnInkuIrpmZDvvIjkuI3otoXov4cgMjVtc++8ie+8jOmYsuatoumYu+WhnuS4u+e6v+eoi+OAggoK6YCa6L+H5oOw5oCn5Yig6Zmk5L+d6K+B5LiN6L+U5Zue6L+H5pyf5pWw5o2u77yM6YCa6L+H5a6a5pyf5Yig6Zmk5Li75Yqo5riF55CG6L+H5pyfIEtleSDph4rmlL7lhoXlrZjjgIIKCioq5YaF5a2Y5reY5rGw5py65Yi277yIbWF4bWVtb3J5LXBvbGljee+8ie+8mioqCgrlvZMgUmVkaXMg5YaF5a2Y5L2/55So6L6+5YiwIGBtYXhtZW1vcnlgIOmZkOWItuaXtu+8jOinpuWPkeWGheWtmOa3mOaxsO+8mgoKLSAqKm5vZXZpY3Rpb24qKu+8iOm7mOiupO+8ie+8muS4jea3mOaxsOS7u+S9lSBLZXnvvIzlhpnlhaXmk43kvZzov5Tlm57plJnor6/jgILpgILnlKjkuo7mlbDmja7kuI3lj6/kuKLlpLHnmoTlnLrmma/jgIIKCi0gKip2b2xhdGlsZS1scnUqKu+8muS7juiuvue9ruS6hui/h+acn+aXtumXtOeahCBLZXkg5Lit5L2/55SoIExSVe+8iExlYXN0IFJlY2VudGx5IFVzZWTvvInnrpfms5Xmt5jmsbDmnIDkuYXmnKrkvb/nlKjnmoQgS2V544CCCgotICoqYWxsa2V5cy1scnUqKu+8muS7juaJgOaciSBLZXkg5Lit5L2/55SoIExSVSDnrpfms5Xmt5jmsbDjgILpgILnlKjkuo7nvJPlrZjlnLrmma/vvIzlr7nmiYDmnInmlbDmja7kuIDop4blkIzku4HjgIIKCi0gKip2b2xhdGlsZS1sZnUqKu+8iFJlZGlzIDQuMCvvvInvvJrku47orr7nva7kuobov4fmnJ/ml7bpl7TnmoQgS2V5IOS4reS9v+eUqCBMRlXvvIhMZWFzdCBGcmVxdWVudGx5IFVzZWTvvInnrpfms5Xmt5jmsbDmnIDkuI3popHnuYHkvb/nlKjnmoQgS2V544CCTEZVIOebuOavlCBMUlUg5pu06IO95L+d55WZ54Ot54K55pWw5o2u77yM5Zug5Li6IExSVSDlj6/og73or6/mt5jmsbDlgbblsJTooqvorr/pl67nmoTlpKfph4/lhrfmlbDmja7jgIIKCi0gKiphbGxrZXlzLWxmdSoq77yIUmVkaXMgNC4wK++8ie+8muS7juaJgOaciSBLZXkg5Lit5L2/55SoIExGVSDnrpfms5Xmt5jmsbDjgIIKCi0gKip2b2xhdGlsZS1yYW5kb20qKu+8muS7juiuvue9ruS6hui/h+acn+aXtumXtOeahCBLZXkg5Lit6ZqP5py65reY5rGw44CCCgotICoqYWxsa2V5cy1yYW5kb20qKu+8muS7juaJgOaciSBLZXkg5Lit6ZqP5py65reY5rGw44CCCgotICoqdm9sYXRpbGUtdHRsKirvvJrku47orr7nva7kuobov4fmnJ/ml7bpl7TnmoQgS2V5IOS4rea3mOaxsCBUVEwg5pyA55+t77yI5Y2z5bCG6L+H5pyf77yJ55qEIEtleeOAggoKKipMUlUgdnMgTEZV77yaKiogTFJVIOWFs+azqOOAjOacgOi/keaYr+WQpuiiq+S9v+eUqOOAje+8jOWmguaenOS4gOS4qiBLZXkg5b6I5LmF5rKh6KKr6K6/6Zeu5bCx5Lya6KKr5reY5rGw77ybTEZVIOWFs+azqOOAjOiiq+S9v+eUqOeahOmikeeOh+OAje+8jOWNs+S9v+acgOi/keiiq+S9v+eUqOi/h++8jOWmguaenOS9v+eUqOmikeeOh+S9juS5n+WPr+iDveiiq+a3mOaxsOOAgkxGVSDmm7TpgILlkIjlrZjlnKjmmI7mmL7lhrfng63mlbDmja7ljLrliIbnmoTlnLrmma/jgIIKCioq55Sf5Lqn546v5aKD5o6o6I2Q77yaKiog57yT5a2Y5Zy65pmv5L2/55SoIGBhbGxrZXlzLWxydWAg5oiWIGBhbGxrZXlzLWxmdWDvvJvlpoLmnpznvJPlrZjlkozmlbDmja7lrZjlgqjmt7fnlKjvvIzkvb/nlKggYHZvbGF0aWxlLWxydWAg5Lul5L+d5oqk5pyq6K6+572u6L+H5pyf55qE5oyB5LmF5pWw5o2u44CCCgojIyMg6ICD5p+l6KaB54K5CgotIOaDsOaAp+WIoOmZpCArIOWumuacn+WIoOmZpOeahOW3peS9nOacuuWItgotIOWumuacn+WIoOmZpOeahOmHh+agt+etlueVpeWSjOmikeeOh+aOp+WItgotIOWFq+enjea3mOaxsOetlueVpeeahOWQjeensOWSjOS9v+eUqOWcuuaZrwotIExSVSDkuI4gTEZVIOeul+azleeahOWMuuWIqwotIOagueaNruS4muWKoeWcuuaZr+mAieaLqeWQiOmAgueahOa3mOaxsOetlueVpQo=
+---
+category: 数据库
+tags: [Redis, 过期策略, 内存淘汰, 缓存]
+difficulty: 中
+---
+
+## Redis 的过期键删除策略和内存淘汰机制是什么？
+
+请介绍 Redis 中过期的 Key 是如何被删除的（惰性删除 + 定期删除），以及当内存使用达到上限（maxmemory）时的八种内存淘汰策略，包括它们的工作原理和适用场景。
+
+### 参考答案
+
+**过期键删除策略：**
+
+Redis 采用「惰性删除 + 定期删除」组合策略：
+
+1. **惰性删除（Lazy Expiration）**：当客户端访问某个 Key 时，Redis 先检查该 Key 是否过期，如果过期则立即删除并返回空。这种方式的优点是 CPU 友好，只在访问时才检查；缺点是如果过期的 Key 一直不被访问，就会一直占用内存，造成内存泄漏。
+
+2. **定期删除（Active Expiration）**：Redis 默认每秒执行 10 次（由 `hz` 参数控制，`hz 10` 表示每秒 10 次）过期扫描。每次从过期字典中随机抽取 20 个 Key，删除其中已过期的 Key；如果本次扫描中有超过 25%（即 5 个以上）的 Key 过期，则继续重复扫描，但总扫描时间有上限（不超过 25ms），防止阻塞主线程。
+
+通过惰性删除保证不返回过期数据，通过定期删除主动清理过期 Key 释放内存。
+
+**内存淘汰机制（maxmemory-policy）：**
+
+当 Redis 内存使用达到 `maxmemory` 限制时，触发内存淘汰：
+
+- **noeviction**（默认）：不淘汰任何 Key，写入操作返回错误。适用于数据不可丢失的场景。
+
+- **volatile-lru**：从设置了过期时间的 Key 中使用 LRU（Least Recently Used）算法淘汰最久未使用的 Key。
+
+- **allkeys-lru**：从所有 Key 中使用 LRU 算法淘汰。适用于缓存场景，对所有数据一视同仁。
+
+- **volatile-lfu**（Redis 4.0+）：从设置了过期时间的 Key 中使用 LFU（Least Frequently Used）算法淘汰最不频繁使用的 Key。LFU 相比 LRU 更能保留热点数据，因为 LRU 可能误淘汰偶尔被访问的大量冷数据。
+
+- **allkeys-lfu**（Redis 4.0+）：从所有 Key 中使用 LFU 算法淘汰。
+
+- **volatile-random**：从设置了过期时间的 Key 中随机淘汰。
+
+- **allkeys-random**：从所有 Key 中随机淘汰。
+
+- **volatile-ttl**：从设置了过期时间的 Key 中淘汰 TTL 最短（即将过期）的 Key。
+
+**LRU vs LFU：** LRU 关注「最近是否被使用」，如果一个 Key 很久没被访问就会被淘汰；LFU 关注「被使用的频率」，即使最近被使用过，如果使用频率低也可能被淘汰。LFU 更适合存在明显冷热数据区分的场景。
+
+**生产环境推荐：** 缓存场景使用 `allkeys-lru` 或 `allkeys-lfu`；如果缓存和数据存储混用，使用 `volatile-lru` 以保护未设置过期的持久数据。
+
+### 考查要点
+
+- 惰性删除 + 定期删除的工作机制
+- 定期删除的采样策略和频率控制
+- 八种淘汰策略的名称和使用场景
+- LRU 与 LFU 算法的区别
+- 根据业务场景选择合适的淘汰策略

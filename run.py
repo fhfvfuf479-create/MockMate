@@ -1,1 +1,146 @@
-IiIiQUkg6Z2i6K+V5Yqp5omLIOKAlCDlkK/liqjlmagKCui0n+i0o+eOr+Wig+ajgOafpeOAgeW8guW4uOaNleiOt+OAgeaXpeW/l+iusOW9le+8jOehruS/neS7u+S9lemUmeivr+mDveiDveS7pSBHVUkg5by556qX5b2i5byP5Y+N6aaI57uZ55So5oi344CCCiIiIgoKaW1wb3J0IG9zCmltcG9ydCBzeXMKaW1wb3J0IHRyYWNlYmFjawppbXBvcnQgbG9nZ2luZwpmcm9tIGRhdGV0aW1lIGltcG9ydCBkYXRldGltZQoKIyDilIDilIAg6aG555uu5qC555uu5b2VIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAppZiBnZXRhdHRyKHN5cywgImZyb3plbiIsIEZhbHNlKToKICAgIFBST0pFQ1RfUk9PVCA9IG9zLnBhdGguZGlybmFtZShzeXMuZXhlY3V0YWJsZSkKZWxzZToKICAgIFBST0pFQ1RfUk9PVCA9IG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKQpMT0dfUEFUSCA9IG9zLnBhdGguam9pbihQUk9KRUNUX1JPT1QsICJydW4ubG9nIikKCiMg4pSA4pSAIOaXpeW/lyDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKbG9nZ2luZy5iYXNpY0NvbmZpZygKICAgIGxldmVsPWxvZ2dpbmcuREVCVUcsCiAgICBmb3JtYXQ9IiUoYXNjdGltZSlzIFslKGxldmVsbmFtZSlzXSAlKG1lc3NhZ2UpcyIsCiAgICBoYW5kbGVycz1bCiAgICAgICAgbG9nZ2luZy5GaWxlSGFuZGxlcihMT0dfUEFUSCwgZW5jb2Rpbmc9InV0Zi04IiwgbW9kZT0idyIpLAogICAgICAgIGxvZ2dpbmcuU3RyZWFtSGFuZGxlcihzeXMuc3RkZXJyKSwKICAgIF0sCikKbG9nID0gbG9nZ2luZy5nZXRMb2dnZXIoImxhdW5jaGVyIikKCgpkZWYgc2hvd19lcnJvcih0aXRsZTogc3RyLCBtZXNzYWdlOiBzdHIpIC0+IE5vbmU6CiAgICAiIiLnlKggR1VJIOW8ueeql+aYvuekuumUmeivr+OAguS8mOWFiOeUqCBQeVF0Nu+8jOWksei0peWImeeUqCB0a2ludGVy44CCIiIiCiAgICB0cnk6CiAgICAgICAgZnJvbSBQeVF0Ni5RdFdpZGdldHMgaW1wb3J0IFFBcHBsaWNhdGlvbiwgUU1lc3NhZ2VCb3gKCiAgICAgICAgYXBwID0gUUFwcGxpY2F0aW9uLmluc3RhbmNlKCkgb3IgUUFwcGxpY2F0aW9uKHN5cy5hcmd2KQogICAgICAgIG1zZyA9IFFNZXNzYWdlQm94KCkKICAgICAgICBtc2cuc2V0SWNvbihRTWVzc2FnZUJveC5JY29uLkNyaXRpY2FsKQogICAgICAgIG1zZy5zZXRXaW5kb3dUaXRsZSh0aXRsZSkKICAgICAgICBtc2cuc2V0VGV4dChtZXNzYWdlKQogICAgICAgIG1zZy5leGVjKCkKICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgdHJ5OgogICAgICAgICAgICBpbXBvcnQgdGtpbnRlci5tZXNzYWdlYm94IGFzIG1iICAjIHR5cGU6IGlnbm9yZVtpbXBvcnQtdW50eXBlZF0KCiAgICAgICAgICAgIG1iLnNob3dlcnJvcih0aXRsZSwgbWVzc2FnZSkKICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICBsb2cuY3JpdGljYWwoIuaXoOazleaYvuekuiBHVUkg6ZSZ6K+v5by556qX77yM6ZSZ6K+v5L+h5oGv5aaC5LiL77yaXG4lcyIsIG1lc3NhZ2UpCgoKZGVmIGNoZWNrX2Vudmlyb25tZW50KCkgLT4gYm9vbDoKICAgICIiIuajgOafpei/kOihjOeOr+Wig+aYr+WQpuWwsee7quOAgui/lOWbniBUcnVlIOihqOekuumAmui/h+OAgiIiIgogICAgbG9nLmluZm8oIj09PT09IOeOr+Wig+ajgOafpSA9PT09PSIpCiAgICBsb2cuaW5mbygi6aG555uu6Lev5b6EOiAlcyIsIFBST0pFQ1RfUk9PVCkKICAgIGxvZy5pbmZvKCJQeXRob246ICVzIiwgc3lzLmV4ZWN1dGFibGUpCiAgICBsb2cuaW5mbygiQ1dEOiAlcyIsIG9zLmdldGN3ZCgpKQoKICAgICMgMS4g5qOA5p+lIFB5dGhvbiDniYjmnKwKICAgIHZpID0gc3lzLnZlcnNpb25faW5mbwogICAgaWYgdmkgPCAoMywgMTApOgogICAgICAgIG1zZyA9IGYiUHl0aG9uIOeJiOacrOi/h+S9ju+8mumcgOimgSA+PSAzLjEw77yM5b2T5YmNIHt2aS5tYWpvcn0ue3ZpLm1pbm9yfSIKICAgICAgICBsb2cuZXJyb3IobXNnKQogICAgICAgIHNob3dfZXJyb3IoIueOr+Wig+mUmeivryIsIG1zZykKICAgICAgICByZXR1cm4gRmFsc2UKICAgIGxvZy5pbmZvKCJQeXRob24g54mI5pysOiAlZC4lZC4lZCAoT0spIiwgdmkubWFqb3IsIHZpLm1pbm9yLCB2aS5taWNybykKCiAgICAjIDIuIOajgOafpeWFs+mUruS+nei1lgogICAgZGVwcyA9IFsKICAgICAgICAoIlB5UXQ2IiwgIlB5UXQ2LlF0V2lkZ2V0cyIpLAogICAgICAgICgiUHlRdDYtV2ViRW5naW5lIiwgIlB5UXQ2LlF0V2ViRW5naW5lV2lkZ2V0cyIpLAogICAgICAgICgiUHlRdDYtUVdlYkNoYW5uZWwiLCAiUHlRdDYuUXRXZWJDaGFubmVsIiksCiAgICAgICAgKCJyZXF1ZXN0cyIsICJyZXF1ZXN0cyIpLAogICAgXQogICAgZm9yIG5hbWUsIG1vZHVsZSBpbiBkZXBzOgogICAgICAgIHRyeToKICAgICAgICAgICAgX19pbXBvcnRfXyhtb2R1bGUpCiAgICAgICAgICAgIGxvZy5pbmZvKCLkvp3otZYgJXMgKE9LKSIsIG5hbWUpCiAgICAgICAgZXhjZXB0IEltcG9ydEVycm9yOgogICAgICAgICAgICBtc2cgPSBmIue8uuWwkeS+nei1lu+8mntuYW1lfVxuXG7or7fov5DooYzvvJpwaXAgaW5zdGFsbCB7bmFtZX0iCiAgICAgICAgICAgIGxvZy5lcnJvcihtc2cpCiAgICAgICAgICAgIHNob3dfZXJyb3IoIuS+nei1lue8uuWksSIsIG1zZykKICAgICAgICAgICAgcmV0dXJuIEZhbHNlCgogICAgIyAzLiDmo4Dmn6XliY3nq6/mnoTlu7rkuqfnianvvIjlvIDlj5HmqKHlvI/vvInvvIzmiZPljIXmqKHlvI/ot7Pov4cKICAgIGlmIGdldGF0dHIoc3lzLCAiZnJvemVuIiwgRmFsc2UpOgogICAgICAgIGxvZy5pbmZvKCLmiZPljIXmqKHlvI/vvIzot7Pov4fliY3nq6/kuqfnianmo4Dmn6UiKQogICAgZWxzZToKICAgICAgICBkaXN0X2luZGV4ID0gb3MucGF0aC5qb2luKFBST0pFQ1RfUk9PVCwgImZyb250ZW5kIiwgImRpc3QiLCAiaW5kZXguaHRtbCIpCiAgICAgICAgaWYgbm90IG9zLnBhdGguZXhpc3RzKGRpc3RfaW5kZXgpOgogICAgICAgICAgICBtc2cgPSAoCiAgICAgICAgICAgICAgICAi5pyq5om+5Yiw5YmN56uv5p6E5bu65Lqn54mp44CCXG5cbiIKICAgICAgICAgICAgICAgICLor7flhYjmnoTlu7rliY3nq6/vvJpcbiIKICAgICAgICAgICAgICAgICIgIGNkIGZyb250ZW5kXG4iCiAgICAgICAgICAgICAgICAiICBucG0gcnVuIGJ1aWxkXG5cbiIKICAgICAgICAgICAgICAgIGYi5pyf5pyb6Lev5b6E77yae2Rpc3RfaW5kZXh9IgogICAgICAgICAgICApCiAgICAgICAgICAgIGxvZy5lcnJvcihtc2cpCiAgICAgICAgICAgIHNob3dfZXJyb3IoIuWJjeerr+e8uuWksSIsIG1zZykKICAgICAgICAgICAgcmV0dXJuIEZhbHNlCiAgICAgICAgbG9nLmluZm8oIuWJjeerr+aehOW7uuS6p+eJqSAoT0spIikKCiAgICBsb2cuaW5mbygiPT09PT0g546v5aKD5qOA5p+l6YCa6L+HID09PT09IikKICAgIHJldHVybiBUcnVlCgoKZGVmIG1haW4oKSAtPiBpbnQ6CiAgICAiIiLlkK/liqjlmajkuLvlh73mlbDjgILov5Tlm54gZXhpdCBjb2Rl44CCIiIiCiAgICB0cnk6CiAgICAgICAgIyDliIfmjaLliLDpobnnm67moLnnm67lvZUKICAgICAgICBvcy5jaGRpcihQUk9KRUNUX1JPT1QpCiAgICAgICAgIyDnoa7kv50gc3JjIOWMheWPr+S7peiiqyBpbXBvcnQoZnJvemVuIOaooeW8j+S4i+a6kOeggeW3suWcqOWGheWtmOmHjCwKICAgICAgICAjIOatpOWkhOaPkuWFpeS4u+imgeaYr+WFvOWuueW8gOWPkeaooeW8jykKICAgICAgICBzeXMucGF0aC5pbnNlcnQoMCwgUFJPSkVDVF9ST09UKQoKICAgICAgICAjIOeOr+Wig+ajgOafpQogICAgICAgIGlmIG5vdCBjaGVja19lbnZpcm9ubWVudCgpOgogICAgICAgICAgICByZXR1cm4gMQoKICAgICAgICAjIOehruS/neaVsOaNruebruW9leWtmOWcqAogICAgICAgIG9zLm1ha2VkaXJzKCJkYXRhIiwgZXhpc3Rfb2s9VHJ1ZSkKICAgICAgICBvcy5tYWtlZGlycygiZGF0YS9xdWVzdGlvbnMiLCBleGlzdF9vaz1UcnVlKQogICAgICAgIG9zLm1ha2VkaXJzKCJkYXRhL2ludGVydmlld3MiLCBleGlzdF9vaz1UcnVlKQoKICAgICAgICBsb2cuaW5mbygiPT09PT0g5ZCv5Yqo5bqU55SoID09PT09IikKICAgICAgICBmcm9tIHNyYy5hcHAgaW1wb3J0IG1haW4gYXMgYXBwX21haW4KCiAgICAgICAgcmV0dXJuIGFwcF9tYWluKCkKCiAgICBleGNlcHQgU3lzdGVtRXhpdCBhcyBlOgogICAgICAgIGxvZy5pbmZvKCLlupTnlKjmraPluLjpgIDlh7ogKGNvZGU9JXMpIiwgZS5jb2RlKQogICAgICAgIHJldHVybiBlLmNvZGUgaWYgaXNpbnN0YW5jZShlLmNvZGUsIGludCkgZWxzZSAwCiAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgIGxvZy5jcml0aWNhbCgi5pyq5o2V6I6355qE5byC5bi4OlxuJXMiLCB0cmFjZWJhY2suZm9ybWF0X2V4YygpKQogICAgICAgIG1zZyA9ICgKICAgICAgICAgICAgIkFJIOmdouivleWKqeaJi+WQr+WKqOWksei0pe+8jOivt+ajgOafpTpcblxuIgogICAgICAgICAgICBmIjEuIOaXpeW/l+aWh+S7tu+8mntMT0dfUEFUSH1cbiIKICAgICAgICAgICAgIjIuIFB5dGhvbiDnjq/looPlkozkvp3otZbmmK/lkKblrozmlbRcbiIKICAgICAgICAgICAgIjMuIOWJjeerr+aYr+WQpuW3suaehOW7ulxuXG4iCiAgICAgICAgICAgIGYi6ZSZ6K+v6K+m5oOF77yaXG57dHJhY2ViYWNrLmZvcm1hdF9leGMoKVstNTAwOl19IgogICAgICAgICkKICAgICAgICBzaG93X2Vycm9yKCLlkK/liqjlpLHotKUiLCBtc2cpCiAgICAgICAgcmV0dXJuIDEKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgc3lzLmV4aXQobWFpbigpKQo=
+"""AI 面试助手 — 启动器
+
+负责环境检查、异常捕获、日志记录，确保任何错误都能以 GUI 弹窗形式反馈给用户。
+"""
+
+import os
+import sys
+import traceback
+import logging
+from datetime import datetime
+
+# ── 项目根目录 ──────────────────────────────────────────
+if getattr(sys, "frozen", False):
+    PROJECT_ROOT = os.path.dirname(sys.executable)
+else:
+    PROJECT_ROOT = os.path.dirname(os.path.abspath(__file__))
+LOG_PATH = os.path.join(PROJECT_ROOT, "run.log")
+
+# ── 日志 ────────────────────────────────────────────────
+logging.basicConfig(
+    level=logging.DEBUG,
+    format="%(asctime)s [%(levelname)s] %(message)s",
+    handlers=[
+        logging.FileHandler(LOG_PATH, encoding="utf-8", mode="w"),
+        logging.StreamHandler(sys.stderr),
+    ],
+)
+log = logging.getLogger("launcher")
+
+
+def show_error(title: str, message: str) -> None:
+    """用 GUI 弹窗显示错误。优先用 PyQt6，失败则用 tkinter。"""
+    try:
+        from PyQt6.QtWidgets import QApplication, QMessageBox
+
+        app = QApplication.instance() or QApplication(sys.argv)
+        msg = QMessageBox()
+        msg.setIcon(QMessageBox.Icon.Critical)
+        msg.setWindowTitle(title)
+        msg.setText(message)
+        msg.exec()
+    except Exception:
+        try:
+            import tkinter.messagebox as mb  # type: ignore[import-untyped]
+
+            mb.showerror(title, message)
+        except Exception:
+            log.critical("无法显示 GUI 错误弹窗，错误信息如下：\n%s", message)
+
+
+def check_environment() -> bool:
+    """检查运行环境是否就绪。返回 True 表示通过。"""
+    log.info("===== 环境检查 =====")
+    log.info("项目路径: %s", PROJECT_ROOT)
+    log.info("Python: %s", sys.executable)
+    log.info("CWD: %s", os.getcwd())
+
+    # 1. 检查 Python 版本
+    vi = sys.version_info
+    if vi < (3, 10):
+        msg = f"Python 版本过低：需要 >= 3.10，当前 {vi.major}.{vi.minor}"
+        log.error(msg)
+        show_error("环境错误", msg)
+        return False
+    log.info("Python 版本: %d.%d.%d (OK)", vi.major, vi.minor, vi.micro)
+
+    # 2. 检查关键依赖
+    deps = [
+        ("PyQt6", "PyQt6.QtWidgets"),
+        ("PyQt6-WebEngine", "PyQt6.QtWebEngineWidgets"),
+        ("PyQt6-QWebChannel", "PyQt6.QtWebChannel"),
+        ("requests", "requests"),
+    ]
+    for name, module in deps:
+        try:
+            __import__(module)
+            log.info("依赖 %s (OK)", name)
+        except ImportError:
+            msg = f"缺少依赖：{name}\n\n请运行：pip install {name}"
+            log.error(msg)
+            show_error("依赖缺失", msg)
+            return False
+
+    # 3. 检查前端构建产物（开发模式），打包模式跳过
+    if getattr(sys, "frozen", False):
+        log.info("打包模式，跳过前端产物检查")
+    else:
+        dist_index = os.path.join(PROJECT_ROOT, "frontend", "dist", "index.html")
+        if not os.path.exists(dist_index):
+            msg = (
+                "未找到前端构建产物。\n\n"
+                "请先构建前端：\n"
+                "  cd frontend\n"
+                "  npm run build\n\n"
+                f"期望路径：{dist_index}"
+            )
+            log.error(msg)
+            show_error("前端缺失", msg)
+            return False
+        log.info("前端构建产物 (OK)")
+
+    log.info("===== 环境检查通过 =====")
+    return True
+
+
+def main() -> int:
+    """启动器主函数。返回 exit code。"""
+    try:
+        # 切换到项目根目录
+        os.chdir(PROJECT_ROOT)
+        # 确保 src 包可以被 import(frozen 模式下源码已在内存里,
+        # 此处插入主要是兼容开发模式)
+        sys.path.insert(0, PROJECT_ROOT)
+
+        # 环境检查
+        if not check_environment():
+            return 1
+
+        # 确保数据目录存在
+        os.makedirs("data", exist_ok=True)
+        os.makedirs("data/questions", exist_ok=True)
+        os.makedirs("data/interviews", exist_ok=True)
+
+        log.info("===== 启动应用 =====")
+        from src.app import main as app_main
+
+        return app_main()
+
+    except SystemExit as e:
+        log.info("应用正常退出 (code=%s)", e.code)
+        return e.code if isinstance(e.code, int) else 0
+    except Exception:
+        log.critical("未捕获的异常:\n%s", traceback.format_exc())
+        msg = (
+            "AI 面试助手启动失败，请检查:\n\n"
+            f"1. 日志文件：{LOG_PATH}\n"
+            "2. Python 环境和依赖是否完整\n"
+            "3. 前端是否已构建\n\n"
+            f"错误详情：\n{traceback.format_exc()[-500:]}"
+        )
+        show_error("启动失败", msg)
+        return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

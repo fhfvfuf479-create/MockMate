@@ -1,1 +1,138 @@
-IiIi5ZCR6YeP5a2Y5YKo5LiO5qOA57Si5qih5Z2XCgrmlK/mjIHkuKTnp43mo4DntKLmqKHlvI/vvJoKMS4gVEYtSURG77yI6buY6K6k77yM6Zu25oiQ5pys77yM5q+P5qyh5ZCv5Yqo5LuO5paH5Lu26YeN5paw6K6h566X77yJCjIuIOWklumDqCBFbWJlZGRpbmcgQVBJ77yI55So5oi36Ieq6KGM6YWN572u77yJCiIiIgoKaW1wb3J0IGpzb24KaW1wb3J0IG9zCmltcG9ydCBwaWNrbGUKZnJvbSB0eXBpbmcgaW1wb3J0IExpc3QsIFR1cGxlLCBPcHRpb25hbAoKaW1wb3J0IG51bXB5IGFzIG5wCmZyb20gc2tsZWFybi5mZWF0dXJlX2V4dHJhY3Rpb24udGV4dCBpbXBvcnQgVGZpZGZWZWN0b3JpemVyCmZyb20gc2tsZWFybi5tZXRyaWNzLnBhaXJ3aXNlIGltcG9ydCBjb3NpbmVfc2ltaWxhcml0eQoKCmNsYXNzIFZlY3RvclN0b3JlOgogICAgIiIi5ZCR6YeP5a2Y5YKo5LiO5qOA57SiIiIiCgogICAgZGVmIF9faW5pdF9fKAogICAgICAgIHNlbGYsCiAgICAgICAgbW9kZTogc3RyID0gInRmaWRmIiwKICAgICAgICBlbWJlZGRpbmdfY29uZmlnOiBPcHRpb25hbFtkaWN0XSA9IE5vbmUsCiAgICAgICAgY2FjaGVfcGF0aDogc3RyID0gImRhdGEvZW1iZWRkaW5ncy5qc29uIiwKICAgICkgLT4gTm9uZToKICAgICAgICBzZWxmLl9tb2RlID0gbW9kZSAgIyAidGZpZGYiIOaIliAiZW1iZWRkaW5nIgogICAgICAgIHNlbGYuX2VtYmVkZGluZ19jb25maWcgPSBlbWJlZGRpbmdfY29uZmlnIG9yIHt9CiAgICAgICAgc2VsZi5fY2FjaGVfcGF0aCA9IGNhY2hlX3BhdGgKICAgICAgICBzZWxmLl92ZWN0b3JpemVyOiBPcHRpb25hbFtUZmlkZlZlY3Rvcml6ZXJdID0gTm9uZQogICAgICAgIHNlbGYuX2RvY3VtZW50czogTGlzdFtzdHJdID0gW10gICMg5paH5qGj5YaF5a655YiX6KGoCiAgICAgICAgc2VsZi5fZG9jX2lkczogTGlzdFtzdHJdID0gW10gICMg5paH5qGjIElEIOWIl+ihqAogICAgICAgIHNlbGYuX2RvY192ZWN0b3JzOiBPcHRpb25hbFtucC5uZGFycmF5XSA9IE5vbmUgICMg5paH5qGj5ZCR6YeP55+p6Zi1CiAgICAgICAgc2VsZi5faXNfYnVpbHQgPSBGYWxzZQoKICAgIGRlZiBidWlsZF9pbmRleChzZWxmLCBkb2N1bWVudHM6IExpc3Rbc3RyXSwgZG9jX2lkczogTGlzdFtzdHJdKSAtPiBOb25lOgogICAgICAgICIiIuaehOW7uue0ouW8lQoKICAgICAgICBBcmdzOgogICAgICAgICAgICBkb2N1bWVudHM6IOaWh+aho+WGheWuueWIl+ihqAogICAgICAgICAgICBkb2NfaWRzOiDmlofmoaMgSUQg5YiX6KGo77yI5LiOIGRvY3VtZW50cyDkuIDkuIDlr7nlupTvvIkKICAgICAgICAiIiIKICAgICAgICBpZiBub3QgZG9jdW1lbnRzOgogICAgICAgICAgICBzZWxmLl9pc19idWlsdCA9IFRydWUKICAgICAgICAgICAgcmV0dXJuCgogICAgICAgIHNlbGYuX2RvY3VtZW50cyA9IGRvY3VtZW50cwogICAgICAgIHNlbGYuX2RvY19pZHMgPSBkb2NfaWRzCgogICAgICAgIGlmIHNlbGYuX21vZGUgPT0gInRmaWRmIjoKICAgICAgICAgICAgc2VsZi5fYnVpbGRfdGZpZGZfaW5kZXgoKQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIHNlbGYuX2J1aWxkX2VtYmVkZGluZ19pbmRleCgpCgogICAgICAgIHNlbGYuX2lzX2J1aWx0ID0gVHJ1ZQoKICAgIGRlZiBfYnVpbGRfdGZpZGZfaW5kZXgoc2VsZikgLT4gTm9uZToKICAgICAgICAiIiLmnoTlu7ogVEYtSURGIOe0ouW8lSIiIgogICAgICAgIHNlbGYuX3ZlY3Rvcml6ZXIgPSBUZmlkZlZlY3Rvcml6ZXIoCiAgICAgICAgICAgIG1heF9mZWF0dXJlcz01MDAwLAogICAgICAgICAgICBhbmFseXplcj0iY2hhcl93YiIsCiAgICAgICAgICAgIG5ncmFtX3JhbmdlPSgyLCA0KSwKICAgICAgICApCiAgICAgICAgc2VsZi5fZG9jX3ZlY3RvcnMgPSBzZWxmLl92ZWN0b3JpemVyLmZpdF90cmFuc2Zvcm0oc2VsZi5fZG9jdW1lbnRzKQoKICAgIGRlZiBfYnVpbGRfZW1iZWRkaW5nX2luZGV4KHNlbGYpIC0+IE5vbmU6CiAgICAgICAgIiIi5p6E5bu6IEVtYmVkZGluZyDntKLlvJXvvIjln7rkuo7lpJbpg6ggQVBJIOiwg+eUqO+8iSIiIgogICAgICAgICMg5bCd6K+V5LuO57yT5a2Y5Yqg6L29CiAgICAgICAgaWYgb3MucGF0aC5leGlzdHMoc2VsZi5fY2FjaGVfcGF0aCk6CiAgICAgICAgICAgIHdpdGggb3BlbihzZWxmLl9jYWNoZV9wYXRoLCAiciIsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGY6CiAgICAgICAgICAgICAgICBjYWNoZSA9IGpzb24ubG9hZChmKQogICAgICAgICAgICBzZWxmLl9kb2NfdmVjdG9ycyA9IG5wLmFycmF5KGNhY2hlLmdldCgidmVjdG9ycyIsIFtdKSkKICAgICAgICAgICAgcmV0dXJuCgogICAgICAgICMg5ZCm5YiZ5L2/55SoIFRGLUlERiDkvZzkuLogZmFsbGJhY2sKICAgICAgICBzZWxmLl9idWlsZF90ZmlkZl9pbmRleCgpCgogICAgZGVmIHNlYXJjaCgKICAgICAgICBzZWxmLCBxdWVyeTogc3RyLCB0b3BfazogaW50ID0gNQogICAgKSAtPiBMaXN0W1R1cGxlW3N0ciwgZmxvYXQsIHN0cl1dOgogICAgICAgICIiIuaQnOe0ouacgOebuOS8vOeahOaWh+ahowoKICAgICAgICBBcmdzOgogICAgICAgICAgICBxdWVyeTog5p+l6K+i5paH5pysCiAgICAgICAgICAgIHRvcF9rOiDov5Tlm54gVG9wLUsg57uT5p6cCgogICAgICAgIFJldHVybnM6CiAgICAgICAgICAgIFsoZG9jX2lkLCBzaW1pbGFyaXR5X3Njb3JlLCBjb250ZW50KSwgLi4uXQogICAgICAgICIiIgogICAgICAgIGlmIG5vdCBzZWxmLl9pc19idWlsdCBvciBub3Qgc2VsZi5fZG9jdW1lbnRzOgogICAgICAgICAgICByZXR1cm4gW10KCiAgICAgICAgaWYgc2VsZi5fbW9kZSA9PSAidGZpZGYiIGFuZCBzZWxmLl92ZWN0b3JpemVyOgogICAgICAgICAgICBxdWVyeV92ZWMgPSBzZWxmLl92ZWN0b3JpemVyLnRyYW5zZm9ybShbcXVlcnldKQogICAgICAgICAgICBzaW1pbGFyaXRpZXMgPSBjb3NpbmVfc2ltaWxhcml0eShxdWVyeV92ZWMsIHNlbGYuX2RvY192ZWN0b3JzKVswXQogICAgICAgIGVsaWYgc2VsZi5fZG9jX3ZlY3RvcnMgaXMgbm90IE5vbmUgYW5kIHNlbGYuX2RvY192ZWN0b3JzLnNoYXBlWzBdID4gMDoKICAgICAgICAgICAgIyBFbWJlZGRpbmcg5qih5byP77yI5L2/55So5bey57yT5a2Y55qE5ZCR6YeP77yJCiAgICAgICAgICAgICMgRmFsbGJhY2s6IOS9v+eUqCBURi1JREYKICAgICAgICAgICAgdGVtcF92ZWN0b3JpemVyID0gVGZpZGZWZWN0b3JpemVyKAogICAgICAgICAgICAgICAgbWF4X2ZlYXR1cmVzPTUwMDAsIGFuYWx5emVyPSJjaGFyX3diIiwgbmdyYW1fcmFuZ2U9KDIsIDQpCiAgICAgICAgICAgICkKICAgICAgICAgICAgYWxsX3RleHRzID0gc2VsZi5fZG9jdW1lbnRzICsgW3F1ZXJ5XQogICAgICAgICAgICB0ZW1wX3ZlY3MgPSB0ZW1wX3ZlY3Rvcml6ZXIuZml0X3RyYW5zZm9ybShhbGxfdGV4dHMpCiAgICAgICAgICAgIHNpbWlsYXJpdGllcyA9IGNvc2luZV9zaW1pbGFyaXR5KAogICAgICAgICAgICAgICAgdGVtcF92ZWNzWy0xOl0sIHRlbXBfdmVjc1s6LTFdCiAgICAgICAgICAgIClbMF0KICAgICAgICBlbHNlOgogICAgICAgICAgICByZXR1cm4gW10KCiAgICAgICAgIyDojrflj5YgVG9wLUsKICAgICAgICB0b3BfaW5kaWNlcyA9IG5wLmFyZ3NvcnQoc2ltaWxhcml0aWVzKVs6Oi0xXVs6dG9wX2tdCiAgICAgICAgcmVzdWx0cyA9IFtdCiAgICAgICAgZm9yIGlkeCBpbiB0b3BfaW5kaWNlczoKICAgICAgICAgICAgaWYgc2ltaWxhcml0aWVzW2lkeF0gPiAwOgogICAgICAgICAgICAgICAgcmVzdWx0cy5hcHBlbmQoCiAgICAgICAgICAgICAgICAgICAgKAogICAgICAgICAgICAgICAgICAgICAgICBzZWxmLl9kb2NfaWRzW2lkeF0sCiAgICAgICAgICAgICAgICAgICAgICAgIGZsb2F0KHNpbWlsYXJpdGllc1tpZHhdKSwKICAgICAgICAgICAgICAgICAgICAgICAgc2VsZi5fZG9jdW1lbnRzW2lkeF1bOjIwMF0sICAjIOaIquWPluWJjTIwMOWtl+S9nOS4uumihOiniAogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICkKICAgICAgICByZXR1cm4gcmVzdWx0cwoKICAgIGRlZiBzYXZlX2NhY2hlKHNlbGYpIC0+IE5vbmU6CiAgICAgICAgIiIi5L+d5a2Y5ZCR6YeP57yT5a2Y77yI5LuFIEVtYmVkZGluZyDmqKHlvI/kvb/nlKjvvIkiIiIKICAgICAgICBpZiBzZWxmLl9tb2RlICE9ICJlbWJlZGRpbmciOgogICAgICAgICAgICByZXR1cm4KICAgICAgICBpZiBzZWxmLl9kb2NfdmVjdG9ycyBpcyBub3QgTm9uZToKICAgICAgICAgICAgd2l0aCBvcGVuKHNlbGYuX2NhY2hlX3BhdGgsICJ3IiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgICAgICAgICAgICAgIGpzb24uZHVtcCgKICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgICJtb2RlIjogImVtYmVkZGluZyIsCiAgICAgICAgICAgICAgICAgICAgICAgICJ2ZWN0b3JzIjogc2VsZi5fZG9jX3ZlY3RvcnMudG9saXN0KCksCiAgICAgICAgICAgICAgICAgICAgICAgICJkb2NfaWRzIjogc2VsZi5fZG9jX2lkcywKICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgIGYsCiAgICAgICAgICAgICAgICAgICAgZW5zdXJlX2FzY2lpPUZhbHNlLAogICAgICAgICAgICAgICAgKQo=
+"""向量存储与检索模块
+
+支持两种检索模式：
+1. TF-IDF（默认，零成本，每次启动从文件重新计算）
+2. 外部 Embedding API（用户自行配置）
+"""
+
+import json
+import os
+import pickle
+from typing import List, Tuple, Optional
+
+import numpy as np
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.metrics.pairwise import cosine_similarity
+
+
+class VectorStore:
+    """向量存储与检索"""
+
+    def __init__(
+        self,
+        mode: str = "tfidf",
+        embedding_config: Optional[dict] = None,
+        cache_path: str = "data/embeddings.json",
+    ) -> None:
+        self._mode = mode  # "tfidf" 或 "embedding"
+        self._embedding_config = embedding_config or {}
+        self._cache_path = cache_path
+        self._vectorizer: Optional[TfidfVectorizer] = None
+        self._documents: List[str] = []  # 文档内容列表
+        self._doc_ids: List[str] = []  # 文档 ID 列表
+        self._doc_vectors: Optional[np.ndarray] = None  # 文档向量矩阵
+        self._is_built = False
+
+    def build_index(self, documents: List[str], doc_ids: List[str]) -> None:
+        """构建索引
+
+        Args:
+            documents: 文档内容列表
+            doc_ids: 文档 ID 列表（与 documents 一一对应）
+        """
+        if not documents:
+            self._is_built = True
+            return
+
+        self._documents = documents
+        self._doc_ids = doc_ids
+
+        if self._mode == "tfidf":
+            self._build_tfidf_index()
+        else:
+            self._build_embedding_index()
+
+        self._is_built = True
+
+    def _build_tfidf_index(self) -> None:
+        """构建 TF-IDF 索引"""
+        self._vectorizer = TfidfVectorizer(
+            max_features=5000,
+            analyzer="char_wb",
+            ngram_range=(2, 4),
+        )
+        self._doc_vectors = self._vectorizer.fit_transform(self._documents)
+
+    def _build_embedding_index(self) -> None:
+        """构建 Embedding 索引（基于外部 API 调用）"""
+        # 尝试从缓存加载
+        if os.path.exists(self._cache_path):
+            with open(self._cache_path, "r", encoding="utf-8") as f:
+                cache = json.load(f)
+            self._doc_vectors = np.array(cache.get("vectors", []))
+            return
+
+        # 否则使用 TF-IDF 作为 fallback
+        self._build_tfidf_index()
+
+    def search(
+        self, query: str, top_k: int = 5
+    ) -> List[Tuple[str, float, str]]:
+        """搜索最相似的文档
+
+        Args:
+            query: 查询文本
+            top_k: 返回 Top-K 结果
+
+        Returns:
+            [(doc_id, similarity_score, content), ...]
+        """
+        if not self._is_built or not self._documents:
+            return []
+
+        if self._mode == "tfidf" and self._vectorizer:
+            query_vec = self._vectorizer.transform([query])
+            similarities = cosine_similarity(query_vec, self._doc_vectors)[0]
+        elif self._doc_vectors is not None and self._doc_vectors.shape[0] > 0:
+            # Embedding 模式（使用已缓存的向量）
+            # Fallback: 使用 TF-IDF
+            temp_vectorizer = TfidfVectorizer(
+                max_features=5000, analyzer="char_wb", ngram_range=(2, 4)
+            )
+            all_texts = self._documents + [query]
+            temp_vecs = temp_vectorizer.fit_transform(all_texts)
+            similarities = cosine_similarity(
+                temp_vecs[-1:], temp_vecs[:-1]
+            )[0]
+        else:
+            return []
+
+        # 获取 Top-K
+        top_indices = np.argsort(similarities)[::-1][:top_k]
+        results = []
+        for idx in top_indices:
+            if similarities[idx] > 0:
+                results.append(
+                    (
+                        self._doc_ids[idx],
+                        float(similarities[idx]),
+                        self._documents[idx][:200],  # 截取前200字作为预览
+                    )
+                )
+        return results
+
+    def save_cache(self) -> None:
+        """保存向量缓存（仅 Embedding 模式使用）"""
+        if self._mode != "embedding":
+            return
+        if self._doc_vectors is not None:
+            with open(self._cache_path, "w", encoding="utf-8") as f:
+                json.dump(
+                    {
+                        "mode": "embedding",
+                        "vectors": self._doc_vectors.tolist(),
+                        "doc_ids": self._doc_ids,
+                    },
+                    f,
+                    ensure_ascii=False,
+                )

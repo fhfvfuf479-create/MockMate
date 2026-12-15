@@ -1,1 +1,54 @@
-LS0tCmNhdGVnb3J5OiDnrpfms5UKdGFnczogW+W9kuW5tuaOkuW6jywg5o6S5bqP566X5rOVLCDliIbmsrvms5VdCmRpZmZpY3VsdHk6IOS4rQotLS0KCiMjIOW9kuW5tuaOkuW6j++8iE1lcmdlIFNvcnTvvIkKCuWunueOsOW9kuW5tuaOkuW6j++8iOiHqumhtuWQkeS4i+mAkuW9kueJiOacrOWSjOiHquW6leWQkeS4iui/reS7o+eJiOacrO+8ie+8jOW5tuWIhuaekOeul+azleeahOeos+WumuaAp+OAgemAgueUqOWcuuaZr+WSjOepuumXtOWkjeadguW6puOAggoKKirov5vpmLYqKu+8muWmguS9leS9v+eUqOW9kuW5tuaOkuW6j+axguino+aVsOe7hOS4reeahOmAhuW6j+WvueaVsOmHj++8nwoKKirnpLrkvosqKu+8mgpgYGAK6L6T5YWlOiBbMzgsIDI3LCA0MywgMywgOSwgODIsIDEwXQrovpPlh7o6IFszLCA5LCAxMCwgMjcsIDM4LCA0MywgODJdCmBgYAoKIyMjIOWPguiAg+etlOahiAoK5b2S5bm25o6S5bqP5ZCM5qC35Z+65LqO5YiG5rK75oCd5oOz77ya5bCG5pWw57uE6YCS5b2S5Zyw5YiG5oiQ5Lik5Y2K77yM5YiG5Yir5o6S5bqP5ZCO5ZCI5bm277yIbWVyZ2XvvInjgILlkIjlubbmk43kvZzmmK/moLjlv4PvvIzpnIDopoHpop3lpJbmlbDnu4TlrZjlgqjkuLTml7bnu5PmnpzjgILlvZLlubbmjpLluo/mmK/nqLPlrprnmoTmjpLluo/nrpfms5XvvIjlkIjlubbml7boi6XlhYPntKDnm7jnrYnvvIzkvJjlhYjlj5blt6bkvqflhYPntKDvvInjgIIKCuaXtumXtOWkjeadguW6puWni+e7iOS4uiBPKG4gbG9nIG4p77yM5LiN5Y+X6L6T5YWl5pWw5o2u5b2x5ZON77yM6L+Z5piv5a6D55u45a+55LqO5b+r5o6S55qE5Li76KaB5LyY5Yq/44CC56m66Ze05aSN5p2C5bqmIE8obinvvIzlm6DkuLrpnIDopoHpop3lpJbnmoTkuLTml7bmlbDnu4TjgILlr7nkuo7pk77ooajmjpLluo/vvIzlvZLlubbmjpLluo/nibnliKvpgILlkIjvvIzlm6DkuLrpk77ooajlkIjlubbkuI3pnIDopoHpop3lpJbnqbrpl7TkuJTlvZLlubbmk43kvZzlpKnnhLbpgILlkIjpk77ooajnu5PmnoTjgIIKCuiHquW6leWQkeS4iueahOi/reS7o+eJiOacrOmBv+WFjeS6humAkuW9kuW8gOmUgO+8jOmAmui/h+mAkOatpeWinuWkp+WtkOaVsOe7hOWwuuWvuO+8iHNpemU9MSwyLDQsLi4u77yJ6L+b6KGM5ZCI5bm244CC5rGC6Kej6YCG5bqP5a+55piv5b2S5bm25o6S5bqP55qE57uP5YW45bqU55So77ya5Zyo5ZCI5bm26L+H56iL5Lit77yM5b2T5Y+z5L6n5YWD57Sg5bCP5LqO5bem5L6n5YWD57Sg5pe277yM5bem5L6n5Ymp5L2Z5YWD57Sg6YO95LiO6K+l5Y+z5L6n5YWD57Sg5p6E5oiQ6YCG5bqP5a+544CCCgpgYGBqYXZhCnB1YmxpYyB2b2lkIG1lcmdlU29ydChpbnRbXSBudW1zLCBpbnQgbGVmdCwgaW50IHJpZ2h0LCBpbnRbXSB0ZW1wKSB7CiAgICBpZiAobGVmdCA+PSByaWdodCkgcmV0dXJuOwogICAgaW50IG1pZCA9IGxlZnQgKyAocmlnaHQgLSBsZWZ0KSAvIDI7CiAgICBtZXJnZVNvcnQobnVtcywgbGVmdCwgbWlkLCB0ZW1wKTsKICAgIG1lcmdlU29ydChudW1zLCBtaWQgKyAxLCByaWdodCwgdGVtcCk7CiAgICBtZXJnZShudW1zLCBsZWZ0LCBtaWQsIHJpZ2h0LCB0ZW1wKTsKfQoKcHJpdmF0ZSB2b2lkIG1lcmdlKGludFtdIG51bXMsIGludCBsZWZ0LCBpbnQgbWlkLCBpbnQgcmlnaHQsIGludFtdIHRlbXApIHsKICAgIGludCBpID0gbGVmdCwgaiA9IG1pZCArIDEsIGsgPSBsZWZ0OwogICAgd2hpbGUgKGkgPD0gbWlkICYmIGogPD0gcmlnaHQpIHsKICAgICAgICB0ZW1wW2srK10gPSBudW1zW2ldIDw9IG51bXNbal0gPyBudW1zW2krK10gOiBudW1zW2orK107CiAgICB9CiAgICB3aGlsZSAoaSA8PSBtaWQpIHRlbXBbaysrXSA9IG51bXNbaSsrXTsKICAgIHdoaWxlIChqIDw9IHJpZ2h0KSB0ZW1wW2srK10gPSBudW1zW2orK107CiAgICBTeXN0ZW0uYXJyYXljb3B5KHRlbXAsIGxlZnQsIG51bXMsIGxlZnQsIHJpZ2h0IC0gbGVmdCArIDEpOwp9CmBgYAoKIyMjIOiAg+afpeimgeeCuQoKLSDlvZLlubbmjpLluo/nmoTliIbmsrvov4fnqIvvvJrpgJLlvZLliIbop6MgKyDmnInluo/lkIjlubYKLSDnqLPlrprmgKfliIbmnpDvvJrlkIjlubbml7Yi55u4562J5Y+W5bemIuS/neivgeeos+WumuaApwotIOaXtumXtOWkjeadguW6piBPKG4gbG9nIG4pIOS4jeWPl+i+k+WFpeW9seWTjeeahOWOn+WboAotIOepuumXtOWkjeadguW6piBPKG4p77yI5Li05pe25pWw57uE77yJ77yM6Z2e5Y6f5Zyw5o6S5bqPCi0g6Ieq6aG25ZCR5LiL77yI6YCS5b2S77yJ5LiO6Ieq5bqV5ZCR5LiK77yI6L+t5Luj77yJ5Lik56eN5a6e546w5pa55byPCi0g57uP5YW45bqU55So77ya5rGC6Kej6YCG5bqP5a+55pWw6YeP44CB5ZCI5bm2IEsg5Liq5pyJ5bqP6ZO+6KGo44CB5aSW6YOo5o6S5bqPCg==
+---
+category: 算法
+tags: [归并排序, 排序算法, 分治法]
+difficulty: 中
+---
+
+## 归并排序（Merge Sort）
+
+实现归并排序（自顶向下递归版本和自底向上迭代版本），并分析算法的稳定性、适用场景和空间复杂度。
+
+**进阶**：如何使用归并排序求解数组中的逆序对数量？
+
+**示例**：
+```
+输入: [38, 27, 43, 3, 9, 82, 10]
+输出: [3, 9, 10, 27, 38, 43, 82]
+```
+
+### 参考答案
+
+归并排序同样基于分治思想：将数组递归地分成两半，分别排序后合并（merge）。合并操作是核心，需要额外数组存储临时结果。归并排序是稳定的排序算法（合并时若元素相等，优先取左侧元素）。
+
+时间复杂度始终为 O(n log n)，不受输入数据影响，这是它相对于快排的主要优势。空间复杂度 O(n)，因为需要额外的临时数组。对于链表排序，归并排序特别适合，因为链表合并不需要额外空间且归并操作天然适合链表结构。
+
+自底向上的迭代版本避免了递归开销，通过逐步增大子数组尺寸（size=1,2,4,...）进行合并。求解逆序对是归并排序的经典应用：在合并过程中，当右侧元素小于左侧元素时，左侧剩余元素都与该右侧元素构成逆序对。
+
+```java
+public void mergeSort(int[] nums, int left, int right, int[] temp) {
+    if (left >= right) return;
+    int mid = left + (right - left) / 2;
+    mergeSort(nums, left, mid, temp);
+    mergeSort(nums, mid + 1, right, temp);
+    merge(nums, left, mid, right, temp);
+}
+
+private void merge(int[] nums, int left, int mid, int right, int[] temp) {
+    int i = left, j = mid + 1, k = left;
+    while (i <= mid && j <= right) {
+        temp[k++] = nums[i] <= nums[j] ? nums[i++] : nums[j++];
+    }
+    while (i <= mid) temp[k++] = nums[i++];
+    while (j <= right) temp[k++] = nums[j++];
+    System.arraycopy(temp, left, nums, left, right - left + 1);
+}
+```
+
+### 考查要点
+
+- 归并排序的分治过程：递归分解 + 有序合并
+- 稳定性分析：合并时"相等取左"保证稳定性
+- 时间复杂度 O(n log n) 不受输入影响的原因
+- 空间复杂度 O(n)（临时数组），非原地排序
+- 自顶向下（递归）与自底向上（迭代）两种实现方式
+- 经典应用：求解逆序对数量、合并 K 个有序链表、外部排序

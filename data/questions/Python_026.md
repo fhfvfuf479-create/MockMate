@@ -1,1 +1,83 @@
-LS0tCmNhdGVnb3J5OiBQeXRob24KdGFnczogW+aPj+i/sOWZqCwgZGVzY3JpcHRvciwgcHJvcGVydHksIOWFg+e8lueoi10KZGlmZmljdWx0eTog6Zq+Ci0tLQoKIyMg5LuA5LmI5piv5o+P6L+w5Zmo5Y2P6K6u77yfcHJvcGVydHnnmoTlrp7njrDljp/nkIbmmK/ku4DkuYjvvJ8KCuaPj+i/sOWZqO+8iERlc2NyaXB0b3LvvInmmK9QeXRob27kuK3mnIDlvLrlpKfnmoTlhYPnvJbnqIvlt6XlhbfkuYvkuIDjgILor7fop6Pph4rmj4/ov7DlmajljY/orq7nmoTlrozmlbTlrprkuYnjgIHmlbDmja7mj4/ov7DlmajkuI7pnZ7mlbDmja7mj4/ov7DlmajnmoTljLrliKvvvIzku6Xlj4ogYHByb3BlcnR5YCDnmoTlupXlsYLlrp7njrDljp/nkIbjgIIKCiMjIyDlj4LogIPnrZTmoYgKCuaPj+i/sOWZqOaYr+S4gOS4quWunueOsOS6huaPj+i/sOWZqOWNj+iurueahOexu++8jOaPj+i/sOWZqOWNj+iuruWMheWQq+S4ieS4quaWueazle+8mmBfX2dldF9fYOOAgWBfX3NldF9fYCDlkowgYF9fZGVsZXRlX19g44CC5b2T5o+P6L+w5Zmo5a6e5L6L5L2c5Li65Y+m5LiA5Liq57G755qE5bGe5oCn5pe277yM5a+56L+Z5Lqb5bGe5oCn55qE6K6/6Zeu5Lya5aeU5omY57uZ5o+P6L+w5Zmo55qE5pa55rOV44CCCgpgYGBweXRob24KY2xhc3MgVGVtcGVyYXR1cmU6CiAgICBkZWYgX19pbml0X18oc2VsZiwgdmFsdWU9MC4wKToKICAgICAgICBzZWxmLnZhbHVlID0gdmFsdWUKCiAgICBkZWYgX19nZXRfXyhzZWxmLCBvYmosIG9ianR5cGU9Tm9uZSk6CiAgICAgICAgcmV0dXJuIHNlbGYudmFsdWUKCiAgICBkZWYgX19zZXRfXyhzZWxmLCBvYmosIHZhbHVlKToKICAgICAgICBpZiB2YWx1ZSA8IC0yNzMuMTU6CiAgICAgICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoIua4qeW6puS4jeiDveS9juS6jue7neWvuembtuW6piIpCiAgICAgICAgc2VsZi52YWx1ZSA9IHZhbHVlCgogICAgZGVmIF9fZGVsZXRlX18oc2VsZiwgb2JqKToKICAgICAgICBzZWxmLnZhbHVlID0gMC4wCgpjbGFzcyBXYXRlcjoKICAgIHRlbXAgPSBUZW1wZXJhdHVyZSgyNS4wKQoKdyA9IFdhdGVyKCkKcHJpbnQody50ZW1wKSAgICAgICMgMjUuMCAo6LCD55SoIF9fZ2V0X18pCncudGVtcCA9IDEwMC4wICAgICAjIOiwg+eUqCBfX3NldF9fCncudGVtcCA9IC0zMDAgICAgICAjIOaKm+WHuiBWYWx1ZUVycm9yCmBgYAoK5o+P6L+w5Zmo5YiG5Li65Lik57G777ya5pWw5o2u5o+P6L+w5Zmo77yIZGF0YSBkZXNjcmlwdG9y77yJ5a6e546w5LqGIGBfX2dldF9fYCDlkowgYF9fc2V0X19g77yI5ZKML+aIliBgX19kZWxldGVfX2DvvInvvJvpnZ7mlbDmja7mj4/ov7DlmajvvIhub24tZGF0YSBkZXNjcmlwdG9y77yJ5Y+q5a6e546w5LqGIGBfX2dldF9fYOOAguS4pOiAheeahOWMuuWIq+WcqOS6juWxnuaAp+afpeaJvueahOS8mOWFiOe6p++8muaVsOaNruaPj+i/sOWZqOeahOS8mOWFiOe6p+mrmOS6juWunuS+i+Wtl+WFuO+8iGBfX2RpY3RfX2DvvInvvIzpnZ7mlbDmja7mj4/ov7DlmajnmoTkvJjlhYjnuqfkvY7kuo7lrp7kvovlrZflhbjjgILov5nmhI/lkbPnnYDlpoLmnpzlkIzlkI3lsZ7mgKflkIzml7blrZjlnKjkuo7mlbDmja7mj4/ov7Dlmajlkozlrp7kvovlrZflhbjkuK3vvIzmlbDmja7mj4/ov7DlmajkvJjlhYjvvJvlr7nkuo7pnZ7mlbDmja7mj4/ov7DlmajvvIzlrp7kvovlrZflhbjkuK3nmoTlkIzlkI3lsZ7mgKfkvJjlhYjjgIIKClB5dGhvbuWxnuaAp+afpeaJvueahOWujOaVtOmhuuW6j+WmguS4i++8muesrOS4gOatpe+8jOajgOafpeaVsOaNruaPj+i/sOWZqO+8iOWcqCBgdHlwZShvYmopLl9fbXJvX19gIOS4reeahOexu+S4reafpeaJvu+8ie+8m+esrOS6jOatpe+8jOajgOafpeWunuS+i+Wtl+WFuCBgb2JqLl9fZGljdF9fYO+8m+esrOS4ieatpe+8jOajgOafpemdnuaVsOaNruaPj+i/sOWZqO+8m+esrOWbm+atpe+8jOi/lOWbniBgdHlwZShvYmopLl9fZGljdF9fYCDkuK3nmoTlgLzmiJbmipvlh7ogYEF0dHJpYnV0ZUVycm9yYOOAggoKYHByb3BlcnR5YCDlsLHmmK9QeXRob27lhoXnva7nmoTmlbDmja7mj4/ov7DlmajjgILlhbblrp7njrDljp/nkIblpoLkuIvvvJoKCmBgYHB5dGhvbgpjbGFzcyBwcm9wZXJ0eToKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBmZ2V0PU5vbmUsIGZzZXQ9Tm9uZSwgZmRlbD1Ob25lLCBkb2M9Tm9uZSk6CiAgICAgICAgc2VsZi5mZ2V0ID0gZmdldAogICAgICAgIHNlbGYuZnNldCA9IGZzZXQKICAgICAgICBzZWxmLmZkZWwgPSBmZGVsCiAgICAgICAgc2VsZi5fX2RvY19fID0gZG9jCgogICAgZGVmIF9fZ2V0X18oc2VsZiwgb2JqLCBvYmp0eXBlPU5vbmUpOgogICAgICAgIGlmIG9iaiBpcyBOb25lOgogICAgICAgICAgICByZXR1cm4gc2VsZgogICAgICAgIGlmIHNlbGYuZmdldCBpcyBOb25lOgogICAgICAgICAgICByYWlzZSBBdHRyaWJ1dGVFcnJvcigi5LiN5Y+v6K+7IikKICAgICAgICByZXR1cm4gc2VsZi5mZ2V0KG9iaikKCiAgICBkZWYgX19zZXRfXyhzZWxmLCBvYmosIHZhbHVlKToKICAgICAgICBpZiBzZWxmLmZzZXQgaXMgTm9uZToKICAgICAgICAgICAgcmFpc2UgQXR0cmlidXRlRXJyb3IoIuS4jeWPr+WGmSIpCiAgICAgICAgc2VsZi5mc2V0KG9iaiwgdmFsdWUpCgogICAgZGVmIHNldHRlcihzZWxmLCBmc2V0KToKICAgICAgICByZXR1cm4gdHlwZShzZWxmKShzZWxmLmZnZXQsIGZzZXQsIHNlbGYuZmRlbCwgc2VsZi5fX2RvY19fKQoKICAgIGRlZiBkZWxldGVyKHNlbGYsIGZkZWwpOgogICAgICAgIHJldHVybiB0eXBlKHNlbGYpKHNlbGYuZmdldCwgc2VsZi5mc2V0LCBmZGVsLCBzZWxmLl9fZG9jX18pCmBgYAoK5o+P6L+w5Zmo55qE5bqU55So5Zy65pmv6Z2e5bi45bm/5rOb77yaYHByb3BlcnR5YCDnlKjkuo7lj5fmjqflsZ7mgKforr/pl67vvJtgY2xhc3NtZXRob2RgIOWSjCBgc3RhdGljbWV0aG9kYCDmnKzotKjkuIrmmK/pnZ7mlbDmja7mj4/ov7DlmajvvJtPUk3moYbmnrbvvIjlpoJEamFuZ2/jgIFTUUxBbGNoZW1577yJ5L2/55So5o+P6L+w5Zmo5a6e546w5a2X5q615Yiw5pWw5o2u5bqT5YiX55qE5pig5bCE77ybYF9fc2xvdHNfX2Ag55qE5a6e546w5Lmf5L6d6LWW5LqO5o+P6L+w5Zmo44CC5Ye95pWw5pys6Lqr5Lmf5piv5o+P6L+w5Zmo4oCU4oCUYGZ1bmN0aW9uLl9fZ2V0X19gIOWcqOexu+S4reWumuS5ieaXtuWwhuWHveaVsOe7keWumuS4uuaWueazle+8jOi/meWwseaYr+S4uuS7gOS5iCBgb2JqLm1ldGhvZCgpYCDkuK0gYHNlbGZgIOS8muiiq+iHquWKqOS8oOWFpeOAggoK55CG6Kej5o+P6L+w5Zmo5a+55LqO6ZiF6K+7UHl0aG9u5rqQ56CB5ZKM57yW5YaZ5qGG5p6257qn5Luj56CB6Iez5YWz6YeN6KaB77yM5a6D5piv55CG6KejUHl0aG9u5a+56LGh5qih5Z6L5Lit5bGe5oCn6K6/6Zeu44CB5pa55rOV57uR5a6a44CBcHJvcGVydHnnrYnmnLrliLbnmoTnu5/kuIDnkIborrrln7rnoYDjgIIKCiMjIyDogIPmn6XopoHngrkKCi0g5o+P6L+w5Zmo5Y2P6K6u55qE5LiJ5Liq5pa55rOV77yIYF9fZ2V0X19g44CBYF9fc2V0X19g44CBYF9fZGVsZXRlX19g77yJCi0g5pWw5o2u5o+P6L+w5Zmo5LiO6Z2e5pWw5o2u5o+P6L+w5Zmo5Zyo5bGe5oCn5p+l5om+5LyY5YWI57qn5LiK55qE5Yy65YirCi0gUHl0aG9u5bGe5oCn5p+l5om+55qE5a6M5pW06aG65bqP77yI5pWw5o2u5o+P6L+w5Zmo4oaS5a6e5L6L5a2X5YW44oaS6Z2e5pWw5o2u5o+P6L+w5Zmo77yJCi0gYHByb3BlcnR5YCDnmoTlupXlsYLlrp7njrDljp/nkIYKLSDmj4/ov7DlmajlnKhPUk3jgIFgY2xhc3NtZXRob2Rg44CB5pa55rOV57uR5a6a5Lit55qE5bqU55SoCg==
+---
+category: Python
+tags: [描述器, descriptor, property, 元编程]
+difficulty: 难
+---
+
+## 什么是描述器协议？property的实现原理是什么？
+
+描述器（Descriptor）是Python中最强大的元编程工具之一。请解释描述器协议的完整定义、数据描述器与非数据描述器的区别，以及 `property` 的底层实现原理。
+
+### 参考答案
+
+描述器是一个实现了描述器协议的类，描述器协议包含三个方法：`__get__`、`__set__` 和 `__delete__`。当描述器实例作为另一个类的属性时，对这些属性的访问会委托给描述器的方法。
+
+```python
+class Temperature:
+    def __init__(self, value=0.0):
+        self.value = value
+
+    def __get__(self, obj, objtype=None):
+        return self.value
+
+    def __set__(self, obj, value):
+        if value < -273.15:
+            raise ValueError("温度不能低于绝对零度")
+        self.value = value
+
+    def __delete__(self, obj):
+        self.value = 0.0
+
+class Water:
+    temp = Temperature(25.0)
+
+w = Water()
+print(w.temp)      # 25.0 (调用 __get__)
+w.temp = 100.0     # 调用 __set__
+w.temp = -300      # 抛出 ValueError
+```
+
+描述器分为两类：数据描述器（data descriptor）实现了 `__get__` 和 `__set__`（和/或 `__delete__`）；非数据描述器（non-data descriptor）只实现了 `__get__`。两者的区别在于属性查找的优先级：数据描述器的优先级高于实例字典（`__dict__`），非数据描述器的优先级低于实例字典。这意味着如果同名属性同时存在于数据描述器和实例字典中，数据描述器优先；对于非数据描述器，实例字典中的同名属性优先。
+
+Python属性查找的完整顺序如下：第一步，检查数据描述器（在 `type(obj).__mro__` 中的类中查找）；第二步，检查实例字典 `obj.__dict__`；第三步，检查非数据描述器；第四步，返回 `type(obj).__dict__` 中的值或抛出 `AttributeError`。
+
+`property` 就是Python内置的数据描述器。其实现原理如下：
+
+```python
+class property:
+    def __init__(self, fget=None, fset=None, fdel=None, doc=None):
+        self.fget = fget
+        self.fset = fset
+        self.fdel = fdel
+        self.__doc__ = doc
+
+    def __get__(self, obj, objtype=None):
+        if obj is None:
+            return self
+        if self.fget is None:
+            raise AttributeError("不可读")
+        return self.fget(obj)
+
+    def __set__(self, obj, value):
+        if self.fset is None:
+            raise AttributeError("不可写")
+        self.fset(obj, value)
+
+    def setter(self, fset):
+        return type(self)(self.fget, fset, self.fdel, self.__doc__)
+
+    def deleter(self, fdel):
+        return type(self)(self.fget, self.fset, fdel, self.__doc__)
+```
+
+描述器的应用场景非常广泛：`property` 用于受控属性访问；`classmethod` 和 `staticmethod` 本质上是非数据描述器；ORM框架（如Django、SQLAlchemy）使用描述器实现字段到数据库列的映射；`__slots__` 的实现也依赖于描述器。函数本身也是描述器——`function.__get__` 在类中定义时将函数绑定为方法，这就是为什么 `obj.method()` 中 `self` 会被自动传入。
+
+理解描述器对于阅读Python源码和编写框架级代码至关重要，它是理解Python对象模型中属性访问、方法绑定、property等机制的统一理论基础。
+
+### 考查要点
+
+- 描述器协议的三个方法（`__get__`、`__set__`、`__delete__`）
+- 数据描述器与非数据描述器在属性查找优先级上的区别
+- Python属性查找的完整顺序（数据描述器→实例字典→非数据描述器）
+- `property` 的底层实现原理
+- 描述器在ORM、`classmethod`、方法绑定中的应用
